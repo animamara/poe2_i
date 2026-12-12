@@ -1,0 +1,17 @@
+{
+ "schema": "gemme/v1",
+ "aggiornato": "2026-12-12",
+ "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 14:15, nemico senza resistenze. Fireball aggiunta a liv. 1. Scelta di Giuseppe (12/12): divisione B.",
+ "consigli": [
+  {"gemma": "Spark", "ruolo": "Attacco di tutti i giorni", "supporti": ["Lightning Attunement", "Rapid Casting I"],
+   "dps_pob2_prima": 13.24, "dps_pob2_dopo": 19.70, "chiave_gioco": "dps:Spark",
+   "perche": "Più danno da fulmine e lanci più veloci; tiene il suo 9% di critico. Controlled Destruction qui varrebbe solo +0,3 DPS.",
+   "costo": "6 mana a lancio, nessuno Spirito", "affidabilita": "DA VERIFICARE", "pre_1_0": false, "fonti": []},
+  {"gemma": "Fireball", "ruolo": "Boss e situazioni difficili", "supporti": ["Controlled Destruction", "Fire Attunement"],
+   "dps_pob2_prima": 15.25, "dps_pob2_dopo": 23.10, "chiave_gioco": "dps:Fireball",
+   "perche": "Colpi grossi e lenti: Controlled Destruction rende di più qui (+1,2 DPS). Il critico di Fireball è solo 7% e i supporti di critico sono di livello 3-4, quindi rinunciarci costa poco.",
+   "costo": "10 mana a lancio, nessuno Spirito", "affidabilita": "DA VERIFICARE", "pre_1_0": false, "fonti": [],
+   "prossimo_passo": "Con una gemma grezza liv. 3 su Fireball (CD + Fire Attunement): 42,3 DPS PoB2, quasi il doppio."}
+ ],
+ "nota": "Nessuna guida validata usa la coppia Spark + Fireball: è un calcolo PoB2, da verificare in gioco. Fireball non ha ancora un valore in gioco: al prossimo export con screenshot si aggiorna."
+}

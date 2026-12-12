@@ -1,0 +1,507 @@
+{
+ "schema": "upgrade/v1",
+ "aggiornato": "2026-12-12",
+ "attuale": {
+  "dps:Spark": 13.24,
+  "dps:Flame Wall": 5.11,
+  "dps:Unearth": 5.71,
+  "dps:Skeletal Warrior": 5.88,
+  "vita": 148.0,
+  "es": 51.0,
+  "res_fuoco": 0.0,
+  "res_freddo": 0.0,
+  "res_fulmine": 7.0,
+  "res_caos": 0.0,
+  "spirito_libero": 100.0
+ },
+ "origine": "Ricalcolo PoB2 (versione dev del 12/12, albero 1.0) sul tuo export delle 14:15 del 12/12, contro un nemico normale senza resistenze: è lo stesso riferimento del DPS mostrato in gioco. Ogni opzione è calcolata da sola rispetto al build attuale.",
+ "nota": "Le fasce indicano da quale livello del personaggio una gemma può salire. Le gemme si trovano esplorando, quindi puoi anticipare o posticipare. Il DPS dei servitori è per un singolo servitore.",
+ "fasce": [
+  {
+   "id": "f8",
+   "livelli": "8-9",
+   "gemme_max": 3,
+   "titolo": "Livelli 8-9",
+   "sottotitolo": "Le gemme possono salire fino a liv. 3 (richiede liv. 6)",
+   "opzioni": [
+    {
+     "id": "spark3",
+     "tipo": "gemma",
+     "titolo": "Spark a liv. 3",
+     "descrizione": "Alza Spark da liv. 2 a liv. 3 con una Uncut Skill Gem liv. 3",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 17.13,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "flame3",
+     "tipo": "gemma",
+     "titolo": "Flame Wall a liv. 3",
+     "descrizione": "Alza Flame Wall da liv. 2 a liv. 3",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 6.97,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "unearth3",
+     "tipo": "gemma",
+     "titolo": "Unearth a liv. 3",
+     "descrizione": "Alza Unearth da liv. 1 a liv. 3",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 12.19,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "ew3",
+     "tipo": "nuova gemma",
+     "titolo": "Elemental Weakness liv. 3",
+     "descrizione": "Nuova maledizione da lanciare sui boss",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 18.79,
+      "dps:Flame Wall": 7.25,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "ars3",
+     "tipo": "nuova gemma",
+     "titolo": "Skeletal Arsonist liv. 3",
+     "descrizione": "Nuovo servitore di danno, riserva Spirito",
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Skeletal Arsonist": 7.37,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 50.0
+     }
+    },
+    {
+     "id": "p-pure",
+     "tipo": "passivo",
+     "titolo": "Passivo Pure Energy",
+     "descrizione": "1 punto: +30% Energy Shield, +10 Intelligenza",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "p-smd",
+     "tipo": "passivo",
+     "titolo": "Passivo Spell and Minion Damage",
+     "descrizione": "1 punto: +10% danno incantesimi e servitori",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 14.01,
+      "dps:Flame Wall": 5.28,
+      "dps:Unearth": 6.29,
+      "dps:Skeletal Warrior": 6.9,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "livelli": "10-13",
+   "gemme_max": 4,
+   "titolo": "Livelli 10-13",
+   "sottotitolo": "Le gemme possono salire fino a liv. 4 (richiede liv. 10)",
+   "opzioni": [
+    {
+     "id": "spark4",
+     "tipo": "gemma",
+     "titolo": "Spark a liv. 4",
+     "descrizione": "Alza Spark a liv. 4",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 21.02,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "inc4",
+     "tipo": "nuova gemma",
+     "titolo": "Incinerate liv. 4",
+     "descrizione": "Il tuo incantesimo principale previsto",
+     "fonti": [],
+     "nota": "Nessuna guida validata usa Incinerate con i servitori",
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Incinerate": 17.93,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "ars4ea",
+     "tipo": "nuova gemma",
+     "titolo": "Skeletal Arsonist liv. 4 + Elemental Armament I",
+     "descrizione": "Arsonist con il supporto consigliato dalla guida",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "nota": "Serve uno slot di supporto sulla gemma",
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Skeletal Arsonist": 12.94,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 53.0
+     }
+    },
+    {
+     "id": "ew4hc",
+     "tipo": "nuova gemma",
+     "titolo": "Elemental Weakness liv. 4 + Heightened Curse",
+     "descrizione": "Maledizione rinforzata",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "nota": "Serve uno slot di supporto sulla gemma",
+     "dopo": {
+      "dps:Spark": 20.38,
+      "dps:Flame Wall": 7.87,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "p-practiced",
+     "tipo": "passivo",
+     "titolo": "Passivi verso Practiced Signs",
+     "descrizione": "3 punti: Pure Energy, Cast Speed, Practiced Signs",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 14.69,
+      "dps:Flame Wall": 5.21,
+      "dps:Unearth": 6.34,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "p-living",
+     "tipo": "passivo",
+     "titolo": "Passivi verso Living Death",
+     "descrizione": "3 punti: Pure Energy, Minion Life, Living Death (vita e rinascita dei servitori)",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "livelli": "14-17",
+   "gemme_max": 5,
+   "titolo": "Livelli 14-17",
+   "sottotitolo": "Le gemme possono salire fino a liv. 5 (richiede liv. 14)",
+   "opzioni": [
+    {
+     "id": "spark5",
+     "tipo": "gemma",
+     "titolo": "Spark a liv. 5",
+     "descrizione": "Alza Spark a liv. 5",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 25.69,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "inc5",
+     "tipo": "nuova gemma",
+     "titolo": "Incinerate liv. 5",
+     "descrizione": "Incinerate a liv. 5",
+     "fonti": [],
+     "nota": "Nessuna guida validata usa Incinerate con i servitori",
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Incinerate": 22.74,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "ars5",
+     "tipo": "nuova gemma",
+     "titolo": "Skeletal Arsonist liv. 5",
+     "descrizione": "Arsonist a liv. 5",
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Skeletal Arsonist": 14.56,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 53.0
+     }
+    },
+    {
+     "id": "p-dampening",
+     "tipo": "passivo",
+     "titolo": "Passivi verso Dampening Shield",
+     "descrizione": "3 punti: Pure Energy, soglia stordimento da ES, Dampening Shield",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 81.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "f18",
+   "livelli": "18-20",
+   "gemme_max": 6,
+   "titolo": "Livelli 18-20",
+   "sottotitolo": "Le gemme possono salire fino a liv. 6 (richiede liv. 18)",
+   "opzioni": [
+    {
+     "id": "spark6",
+     "tipo": "gemma",
+     "titolo": "Spark a liv. 6",
+     "descrizione": "Alza Spark a liv. 6",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 31.92,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "inc6",
+     "tipo": "nuova gemma",
+     "titolo": "Incinerate liv. 6",
+     "descrizione": "Incinerate a liv. 6",
+     "fonti": [],
+     "nota": "Nessuna guida validata usa Incinerate con i servitori",
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Incinerate": 28.05,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 100.0
+     }
+    },
+    {
+     "id": "ars6",
+     "tipo": "nuova gemma",
+     "titolo": "Skeletal Arsonist liv. 6",
+     "descrizione": "Arsonist a liv. 6",
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "nota": null,
+     "dopo": {
+      "dps:Spark": 13.24,
+      "dps:Flame Wall": 5.11,
+      "dps:Unearth": 5.71,
+      "dps:Skeletal Warrior": 5.88,
+      "dps:Skeletal Arsonist": 19.38,
+      "vita": 148.0,
+      "es": 51.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "spirito_libero": 53.0
+     }
+    }
+   ]
+  }
+ ],
+ "gioco": {
+  "origine": "screenshot in gioco 12/12 ore 14:15 (The Grim Tangle)",
+  "dps:Spark": 13.2,
+  "dps:Flame Wall": 12.1,
+  "dps:Unearth": 7.2,
+  "dps:Skeletal Warrior": null,
+  "nota": "Il gioco non mostra il DPS dei servitori. Spark coincide con il gioco; Flame Wall e Unearth in PoB2 restano più bassi: PoB2 non è ancora allineato alla 1.0 per queste due gemme."
+ }
+}

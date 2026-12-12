@@ -5,7 +5,7 @@ import json,base64,os,shutil,sys
 R=os.path.join(os.path.dirname(__file__),'..'); d=sys.argv[1]
 out=f'/mnt/project-files/app/versioni/v2_{d}/'; os.makedirs(out+'data',exist_ok=True); os.makedirs(out+'img',exist_ok=True)
 s=open(R+'/app/index.html').read()
-D={n:json.load(open(f'{R}/data/{n}.json')) for n in ['stato','upgrade','piano','equipaggiamento','fonti','servitori']}
+D={n:json.load(open(f'{R}/data/{n}.json')) for n in ['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme']}
 old="const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};"
 assert old in s
 s=s.replace(old,"const EMB="+json.dumps(D,ensure_ascii=False).replace('</','<\\/')+";const get=async n=>EMB[n]??null;",1)
