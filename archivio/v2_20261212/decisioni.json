@@ -1,0 +1,89 @@
+{
+  "schema": "decisioni/v1",
+  "decisioni": [
+    {
+      "id_fonte": "ggg-patch-1.0.0",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "ggg-live-updates-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "poe2db-infernalist",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "poe2db-priest-of-the-sun",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "maxroll-minion-army",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "maxroll-minion-army-leveling",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "maxroll-bombarding",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "poevault-hotfix-tracker",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "poevault-patch-classi",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "conquestcapped-patch-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "outputlag-best-minion-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "mobalytics-aaron-levelling",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    }
+  ]
+}

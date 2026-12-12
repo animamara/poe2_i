@@ -1,0 +1,246 @@
+{
+ "schema": "servitori/v1",
+ "aggiornato": "2026-12-12",
+ "spirito": {
+  "totale": 100,
+  "totale_origine": "screenshot 12/12",
+  "usato": 0,
+  "libero": 100,
+  "nota": "Spirito libero da ricalcolo PoB2: lo Skeletal Warrior dello scettro non riserva Spirito secondo PoB2. La schermata di gioco mostra solo il massimo (100): verificalo in gioco."
+ },
+ "fonti_spirito": [
+  {
+   "nome": "Freythorn (Atto 1)",
+   "valore": 30,
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA"
+  },
+  {
+   "nome": "Azak Bog (Atto 3)",
+   "valore": 30,
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA"
+  },
+  {
+   "nome": "Beidat's Will (ascendenza)",
+   "valore": null,
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true
+  }
+ ],
+ "servitori": [
+  {
+   "id": "skeletal-warrior",
+   "nome": "Skeletal Warrior",
+   "tipo": "gemma (dallo scettro)",
+   "ruolo": "tank",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "in uso",
+   "dove": "Beryl Rattling Sceptre",
+   "note": "Ce l'hai: concesso dallo scettro a livello 2.",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto1"
+  },
+  {
+   "id": "unearth",
+   "nome": "Unearth",
+   "tipo": "gemma",
+   "ruolo": "carne da macello",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "in uso",
+   "dove": "gemma",
+   "note": "In 1.0 i servitori di Unearth hanno 30% di danno ridotto (prima 50%).",
+   "fonti": [
+    "poevault-patch-classi",
+    "maxroll-minion-army-leveling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto1"
+  },
+  {
+   "id": "skeletal-arsonist",
+   "nome": "Skeletal Arsonist",
+   "tipo": "gemma",
+   "ruolo": "danno",
+   "spirito": 65,
+   "spirito_origine": "PoB2 v0.25 (gemma liv. 2)",
+   "livello": "dato mancante",
+   "dove": "gemma",
+   "note": "Base del danno nelle guide 1.0 (Arsonist Army).",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling",
+    "maxroll-bombarding"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto1"
+  },
+  {
+   "id": "raging-spirits",
+   "nome": "Raging Spirits",
+   "tipo": "gemma / Volcano",
+   "ruolo": "danno",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dopo The King in the Mists",
+   "dove": "gemma",
+   "note": "Maxroll (pre-1.0) da gemma; Outputlag (1.0) li evoca con Volcano.",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "outputlag-best-minion-1.0"
+   ],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "atto1"
+  },
+  {
+   "id": "infernal-hound",
+   "nome": "Infernal Hound",
+   "tipo": "ascendenza",
+   "ruolo": "danno + esplosione",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "prima ascendenza",
+   "dove": "Trial of the Sekhemas",
+   "note": "In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "fonti": [
+    "poevault-patch-classi",
+    "ggg-patch-1.0.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto2"
+  },
+  {
+   "id": "demon-magus",
+   "nome": "Demon Magus",
+   "tipo": "ascendenza (Vassal of K'Tash)",
+   "ruolo": "danno",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "ascendenza",
+   "dove": "Trial of the Sekhemas",
+   "note": "Nuovo in 1.0.",
+   "fonti": [
+    "poevault-patch-classi",
+    "outputlag-best-minion-1.0"
+   ],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto2"
+  },
+  {
+   "id": "priest-of-the-sun",
+   "nome": "Priest of the Sun",
+   "tipo": "spettro",
+   "ruolo": "danno di fuoco + supporto",
+   "spirito": 84,
+   "spirito_origine": "poe2db pre-1.0",
+   "livello": "Atto 3",
+   "dove": "Temple of Kopec, The Ziggurat Refuge",
+   "note": "Proiettile di fuoco, raggio (cd 20 s), minisole (cd 15 s). In 1.0 Bind Spectre costa fino al 35% in meno e gli spettri fanno ~55% di danno in meno.",
+   "fonti": [
+    "poe2db-priest-of-the-sun",
+    "conquestcapped-patch-1.0"
+   ],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "atto3"
+  },
+  {
+   "id": "vaal-guard",
+   "nome": "Vaal Guard",
+   "tipo": "spettro",
+   "ruolo": "danno (bombe)",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "fine Atto 3",
+   "dove": "Utzaal",
+   "note": "Spettro consigliato da Outputlag per la campagna.",
+   "fonti": [
+    "outputlag-best-minion-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto3"
+  },
+  {
+   "id": "skeletal-cleric",
+   "nome": "Skeletal Cleric",
+   "tipo": "gemma",
+   "ruolo": "supporto (cura servitori)",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "gemma liv. 13 (opzionale)",
+   "dove": "gemma",
+   "note": "In 1.0 20% di danno ridotto (prima 40%). Solo se gli Arsonist muoiono spesso.",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "poevault-patch-classi"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "atto3"
+  },
+  {
+   "id": "storm-mage",
+   "nome": "Skeletal Storm Mage",
+   "tipo": "gemma",
+   "ruolo": "danno",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dato mancante",
+   "dove": "gemma",
+   "note": "In 1.0 20% di danno ridotto (prima 30%). Endgame nelle guide Maxroll.",
+   "fonti": [
+    "maxroll-minion-army",
+    "maxroll-bombarding",
+    "poevault-patch-classi"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "mappe"
+  },
+  {
+   "id": "adorned-miscreation",
+   "nome": "Adorned Miscreation",
+   "tipo": "spettro",
+   "ruolo": "tank",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dato mancante",
+   "dove": "dato mancante",
+   "note": "Il tuo tank previsto: non verificato su poe2db né citato dalle fonti validate.",
+   "fonti": [],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": null
+  }
+ ]
+}
