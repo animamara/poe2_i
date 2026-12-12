@@ -160,15 +160,15 @@ function gain(o){const a=D.up.attuale;let best=null;
 function rows(list,a,b,dec){return list.map(([k,l])=>{
  const x=a?.[k], y=b?b[k]:undefined;
  if(x==null&&y==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">non nel build</span><span class="d"></span></div>`;
- if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?`<span class="small" title="Valore in gioco">gioco ${esc(fmt(g,1))}</span>`:''}</span><span class="b">${esc(fmt(x,dec))}</span><span class="d"></span></div>`}
+ if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`:list===DPS?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
  const d=x==null?null:y-x;
  const cls=d==null?'up':Math.abs(d)<0.005?'eq':d>0?'up':'dn';
  const max=Math.max(x||0,y||0)||1;
  return `<div class="row"><span>${esc(l)}</span><span class="a">${x==null?'—':esc(fmt(x,dec))}</span><span class="b">${esc(fmt(y,dec))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dec))}</span>${dec&&(x||y)?`<span class="bar"><i style="width:${(Math.min(x||0,y)||0)/max*100}%"></i>${y>(x||0)?`<i style="width:${(y-(x||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
 function panelHtml(){
  const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
- return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>`:`<div class="cap">Oggi · PoB2</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(a['dps:Spark']))}</span><span class="mut">DPS Spark</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
- <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap">· PoB2${o?'':', a sinistra il valore in gioco'}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
+ return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark in gioco</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
+ <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap">· ${o?'ricalcolo PoB2':'in gioco, in grigio PoB2'}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
  <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}%</span></h3>${resBlock(a,b)}
  <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
  ${o?`<button class="btn" data-clr="1" style="margin-top:12px;width:100%">Torna ai valori di oggi</button>`:''}`;
