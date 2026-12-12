@@ -131,7 +131,7 @@
       "alimenta": [
         "storico"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "notizie",
       "pertinenza_build": "media",
@@ -154,7 +154,7 @@
         "ascendenza",
         "servitori"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "riassunto patch",
       "pertinenza_build": "alta",
@@ -180,7 +180,7 @@
         "servitori",
         "percorso"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "riassunto patch",
       "pertinenza_build": "alta",
@@ -205,7 +205,7 @@
         "percorso",
         "servitori"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "tier list",
       "pertinenza_build": "media",
@@ -276,7 +276,7 @@
         "percorso",
         "servitori"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "guida livellamento",
       "pertinenza_build": "alta",

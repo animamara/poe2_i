@@ -49,6 +49,41 @@
       "motivo": "Decisione di Giuseppe in chat",
       "data": "2026-12-12",
       "canale": "chat"
+    },
+    {
+      "id_fonte": "poevault-hotfix-tracker",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "poevault-patch-classi",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "conquestcapped-patch-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "outputlag-best-minion-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "mobalytics-aaron-levelling",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+      "data": "2026-12-12",
+      "canale": "chat"
     }
   ]
 }
