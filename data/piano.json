@@ -1,0 +1,752 @@
+{
+ "schema": "piano/v1",
+ "aggiornato": "2026-12-12",
+ "livello_riferimento": 7,
+ "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
+ "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
+ "prossimo_livello": {
+  "livello": 8,
+  "scelte": [
+   {
+    "id": "l8-res-freddo",
+    "titolo": "Chiudere la resistenza al freddo prima del boss dell'Atto 1",
+    "perche": "Il boss dell'Atto 1 fa danni da freddo e la tua resistenza al freddo è 0%. La difesa è il tuo punto debole storico.",
+    "categoria": "difesa",
+    "opzioni": [
+     {
+      "id": "clearfell",
+      "nome": "Ricompensa di Clearfell",
+      "sotto": "missione · +10% res. freddo permanente",
+      "pro": [
+       "Gratis e permanente",
+       "Non occupa slot di equipaggiamento"
+      ],
+      "contro": [
+       "Solo +10%: da sola non basta"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling"
+      ],
+      "effetto_dichiarato": "+10% resistenza al freddo (dichiarato dalla guida)",
+      "nota_adattamento": "Dalla schermata la res. al freddo è 0%: probabilmente la ricompensa non è ancora presa.",
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     },
+     {
+      "id": "vendor-res",
+      "nome": "Oggetto con res. freddo",
+      "sotto": "venditore o drop · cambia uno slot",
+      "pro": [
+       "Può dare più del +10%",
+       "Puoi unire vita e resistenza sullo stesso pezzo"
+      ],
+      "contro": [
+       "Costa oro o un orb",
+       "Rischi di perdere altri modificatori del pezzo che togli"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": true,
+      "fonti": [
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     },
+     {
+      "id": "runa-res",
+      "nome": "Runa di resistenza",
+      "sotto": "runa su armatura · non sugli scettri",
+      "pro": [
+       "Non sostituisce l'oggetto",
+       "Si cambia facilmente"
+      ],
+      "contro": [
+       "Serve un oggetto con slot runa libero e la runa giusta"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": true,
+      "fonti": [
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     }
+    ]
+   },
+   {
+    "id": "l8-secondo-servitore",
+    "titolo": "Secondo servitore con lo Spirito",
+    "perche": "Hai 100 di Spirito e un solo Skeletal Warrior attivo (dallo scettro). Le guide 1.0 puntano sugli Skeletal Arsonist presto.",
+    "categoria": "servitori",
+    "opzioni": [
+     {
+      "id": "freythorn",
+      "nome": "Freythorn (+30 Spirito) poi Arsonist",
+      "sotto": "missione Atto 1 · poi gemma Skeletal Arsonist",
+      "pro": [
+       "Tieni il Warrior come tank e aggiungi danno",
+       "+30 Spirito permanenti"
+      ],
+      "contro": [
+       "Devi completare Freythorn prima"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     },
+     {
+      "id": "arsonist-subito",
+      "nome": "Skeletal Arsonist subito",
+      "sotto": "gemma · prende Spirito libero se basta",
+      "pro": [
+       "Danno di fuoco a distanza subito, in linea con le guide 1.0"
+      ],
+      "contro": [
+       "Costo in Spirito dell'Arsonist: dato mancante, potrebbe non starci insieme al Warrior"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling",
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     },
+     {
+      "id": "unearth",
+      "nome": "Più Unearth",
+      "sotto": "già in tuo possesso · nessuno Spirito",
+      "pro": [
+       "Nessun costo in Spirito",
+       "Distrae i nemici"
+      ],
+      "contro": [
+       "In 1.0 i servitori di Unearth hanno 30% di danno ridotto"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "poevault-patch-classi",
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     }
+    ]
+   },
+   {
+    "id": "l8-danno",
+    "titolo": "Danno principale per l'Atto 1",
+    "perche": "Oggi il danno principale nel codice PoB2 è Flame Wall. Incinerate è il tuo obiettivo, ma nessuna guida validata lo usa.",
+    "categoria": "danno",
+    "opzioni": [
+     {
+      "id": "flamewall-supporti",
+      "nome": "Supporti su Flame Wall",
+      "sotto": "Faster Cast I · Wall Fortress · Mobility",
+      "pro": [
+       "Rinforza l'abilità che hai già",
+       "Flame Wall potenzia anche i servitori di fuoco"
+      ],
+      "contro": [
+       "Flame Wall resta un danno lento contro i boss"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": "Hai già Prolonged Duration I su Flame Wall: la guida usa altri supporti, tieni il tuo se ti trovi bene.",
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     },
+     {
+      "id": "incinerate",
+      "nome": "Incinerate appena disponibile",
+      "sotto": "gemma · danno principale della tua build",
+      "pro": [
+       "È il cuore della build che vuoi",
+       "Incinerate è tra gli incantesimi potenziati in 1.0"
+      ],
+      "contro": [
+       "Nessuna guida validata lo usa con i servitori",
+       "Livello richiesto della gemma: dato mancante"
+      ],
+      "affidabilita": "DA VERIFICARE",
+      "pre_1_0": false,
+      "fonti": [
+       "conquestcapped-patch-1.0"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     },
+     {
+      "id": "elemental-weakness",
+      "nome": "Elemental Weakness sui boss",
+      "sotto": "maledizione · Faster Cast I · Heightened Curse · Efficiency I",
+      "pro": [
+       "Aumenta il danno di tutti, servitori compresi",
+       "Già prevista dalla tua build"
+      ],
+      "contro": [
+       "Non è danno diretto: utile soprattutto sui boss"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling",
+       "outputlag-best-minion-1.0"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "fasi": [
+  {
+   "id": "atto1",
+   "nome": "Atto 1",
+   "livelli": "1-13 circa",
+   "stato": "corrente",
+   "obiettivo": "Arrivare al boss con res. al freddo alta, secondo servitore attivo e Flame Wall rinforzata.",
+   "passi": [
+    {
+     "id": "a1-clearfell",
+     "testo": "Ricompensa di Clearfell: +10% res. al freddo",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a1-ogham",
+     "testo": "Ogham Manor: +20 vita massima",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a1-freythorn",
+     "testo": "Freythorn: +30 Spirito",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "spirito",
+     "nota": null
+    },
+    {
+     "id": "a1-punti-armi",
+     "testo": "Hunting Grounds e Ogham Farmlands: punti passivi per il set di armi",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "passivi",
+     "nota": null
+    },
+    {
+     "id": "a1-flamewall",
+     "testo": "Flame Wall con Faster Cast I, Wall Fortress, Mobility",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    },
+    {
+     "id": "a1-arsonist",
+     "testo": "Skeletal Arsonist con Multiple Projectiles, Elemental Armament, Faster Attack I",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    },
+    {
+     "id": "a1-pain",
+     "testo": "Pain Offering (buff all'esercito) con Efficiency I, Prolonged Duration I, Magnified Area I",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    },
+    {
+     "id": "a1-ew",
+     "testo": "Elemental Weakness sui boss con Faster Cast I, Heightened Curse, Efficiency I",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    },
+    {
+     "id": "a1-incinerate",
+     "testo": "Incinerate come danno principale quando disponibile",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": false,
+     "fonti": [
+      "conquestcapped-patch-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "Adattamento alla tua build: nessuna guida validata lo usa, va provato in gioco."
+    },
+    {
+     "id": "a1-spark",
+     "testo": "Spark con esposizione al fuoco: le guide usano Frost Bomb con Potent Exposure; Exposure in 1.0 passa da -20% a -30%",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "conquestcapped-patch-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "La tua idea Spark + Fire Exposure non è in nessuna guida validata."
+    },
+    {
+     "id": "a1-raging",
+     "testo": "Dopo The King in the Mists: Raging Spirits",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "outputlag-best-minion-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "Maxroll (pre-1.0) li prende da gemma; Outputlag (1.0) li evoca con Volcano: fonti in conflitto."
+    },
+    {
+     "id": "a1-vendor",
+     "testo": "Controlla il venditore a ogni livello: res. freddo e fulmine, vita",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "id": "atto2",
+   "nome": "Atto 2",
+   "livelli": "dato mancante",
+   "stato": "futuro",
+   "obiettivo": "Prima ascendenza e res. al fulmine per il boss dell'Atto 2.",
+   "passi": [
+    {
+     "id": "a2-spires",
+     "testo": "Spires of Deshar: +10% res. al fulmine",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a2-titans",
+     "testo": "Valley of the Titans: +1 slot charm",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a2-ascend",
+     "testo": "Trial of the Sekhemas: primi 2 punti ascendenza (vedi scelta)",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "outputlag-best-minion-1.0",
+      "poevault-patch-classi"
+     ],
+     "tipo": "ascendenza",
+     "nota": null
+    },
+    {
+     "id": "a2-flamm",
+     "testo": "Flammability al posto di Enfeeble",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    }
+   ],
+   "scelte": [
+    {
+     "id": "a2-prima-ascendenza",
+     "titolo": "Prima ascendenza Infernalist",
+     "perche": "Le fonti validate non concordano sul primo nodo.",
+     "categoria": "ascendenza",
+     "opzioni": [
+      {
+       "id": "hound",
+       "nome": "Infernal Hound (Loyal Hellhound)",
+       "sotto": "segugio di fuoco",
+       "pro": [
+        "Prima scelta nella guida Maxroll",
+        "In 1.0 non è più Companion e ha il comando carica-ed-esplodi"
+       ],
+       "contro": [
+        "Il testo dei nodi in 1.0 non è ancora riletto su poe2db"
+       ],
+       "affidabilita": "DA GUIDA",
+       "pre_1_0": true,
+       "fonti": [
+        "maxroll-minion-army-leveling",
+        "poevault-patch-classi"
+       ],
+       "effetto_dichiarato": null,
+       "nota_adattamento": null,
+       "dopo": {
+        "origine": null,
+        "data": null,
+        "valori": null,
+        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+       }
+      },
+      {
+       "id": "magus",
+       "nome": "Demon Magus (Vassal of K'Tash)",
+       "sotto": "nuovo in 1.0",
+       "pro": [
+        "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag"
+       ],
+       "contro": [
+        "Meccanica nuova, pochi dati"
+       ],
+       "affidabilita": "DA VERIFICARE",
+       "pre_1_0": false,
+       "fonti": [
+        "outputlag-best-minion-1.0",
+        "poevault-patch-classi"
+       ],
+       "effetto_dichiarato": null,
+       "nota_adattamento": null,
+       "dopo": {
+        "origine": null,
+        "data": null,
+        "valori": null,
+        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+       }
+      },
+      {
+       "id": "altered",
+       "nome": "Altered Flesh",
+       "sotto": "converte parte del danno fisico subito",
+       "pro": [
+        "Difensivo, in linea con il tuo punto debole"
+       ],
+       "contro": [
+        "In 1.0 converte in fuoco, non più in caos: il testo letto su poe2db è pre-1.0"
+       ],
+       "affidabilita": "DA VERIFICARE",
+       "pre_1_0": true,
+       "fonti": [
+        "maxroll-minion-army-leveling",
+        "poevault-patch-classi",
+        "poe2db-infernalist"
+       ],
+       "effetto_dichiarato": null,
+       "nota_adattamento": null,
+       "dopo": {
+        "origine": null,
+        "data": null,
+        "valori": null,
+        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "atto3",
+   "nome": "Atto 3",
+   "livelli": "dato mancante",
+   "stato": "futuro",
+   "obiettivo": "Priest of the Sun come spettro, res. al fuoco, più Spirito.",
+   "passi": [
+    {
+     "id": "a3-jiquani",
+     "testo": "Jiquani's Machinarium: +10% res. al fuoco",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a3-azak",
+     "testo": "Azak Bog: +30 Spirito",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "spirito",
+     "nota": null
+    },
+    {
+     "id": "a3-venom",
+     "testo": "The Venom Crypts: +30% soglia di alterazione elementale",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a3-priest",
+     "testo": "Priest of the Sun (spettro): Temple of Kopec o The Ziggurat Refuge",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": true,
+     "fonti": [
+      "poe2db-priest-of-the-sun"
+     ],
+     "tipo": "servitore",
+     "nota": "Costo 84 Spirito pre-1.0; in 1.0 Bind Spectre costa fino al 35% in meno e gli spettri fanno ~55% di danno in meno a gemma 20."
+    },
+    {
+     "id": "a3-vaal",
+     "testo": "Alternativa: Vaal Guard come spettri da fine Atto 3 (Utzaal)",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "outputlag-best-minion-1.0"
+     ],
+     "tipo": "servitore",
+     "nota": null
+    },
+    {
+     "id": "a3-jeweller",
+     "testo": "Primi Lesser Jeweller's Orb: terzo slot su Raging Spirits (Feeding Frenzy) e Arsonist (Fire Penetration)",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    },
+    {
+     "id": "a3-cleric",
+     "testo": "Skeletal Cleric solo se gli Arsonist muoiono spesso",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "tipo": "servitore",
+     "nota": null
+    }
+   ]
+  },
+  {
+   "id": "atto4",
+   "nome": "Atto 4",
+   "livelli": "dato mancante",
+   "stato": "futuro",
+   "obiettivo": "Nessuna fonte validata dà indicazioni specifiche per l'Atto 4.",
+   "passi": [
+    {
+     "id": "a4-ascend",
+     "testo": "Punti ascendenza 3-4: Beidat's Will (più Spirito massimo)",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "tipo": "ascendenza",
+     "nota": "In 1.0 i nodi Beidat riservano il 33% della vita (prima 25%)."
+    }
+   ]
+  },
+  {
+   "id": "interludi",
+   "nome": "Interludi",
+   "livelli": "dato mancante",
+   "stato": "futuro",
+   "obiettivo": "Nessuna fonte validata copre gli interludi.",
+   "passi": []
+  },
+  {
+   "id": "mappe",
+   "nome": "Mappe",
+   "livelli": "dato mancante",
+   "stato": "futuro",
+   "obiettivo": "Difese da endgame prima di spingere i tier.",
+   "passi": [
+    {
+     "id": "m-res",
+     "testo": "Res. elementali al 75% e caos al 60% o più",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "m-es",
+     "testo": "Energy Shield con Grim Feast (servono circa 400 ES)",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army",
+      "maxroll-minion-army-leveling"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "m-block",
+     "testo": "Scudo o focus con blocco",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "maxroll-minion-army",
+      "outputlag-best-minion-1.0"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "m-beidat-hand",
+     "testo": "Beidat's Hand solo con 2000+ vita e circa 60% res. al caos",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "maxroll-minion-army"
+     ],
+     "tipo": "ascendenza",
+     "nota": null
+    },
+    {
+     "id": "m-detonate",
+     "testo": "Detonate Dead o Flame Wall come abilità d'endgame",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true,
+     "fonti": [
+      "maxroll-minion-army"
+     ],
+     "tipo": "gemma",
+     "nota": null
+    }
+   ]
+  }
+ ],
+ "alternative_in_attesa": [
+  {
+   "testo": "Terzo interludio: +40 Spirito",
+   "fonte": "poevault-minion-leveling",
+   "nota": "Fonte IN ATTESA e dichiaratamente da aggiornare per la 1.0"
+  },
+  {
+   "testo": "Endgame a spettri (Powered Zealot) con Cleric, Storm Mage, Frost Mage",
+   "fonte": "poevault-spectre",
+   "nota": "Fonte IN ATTESA, pre-1.0"
+  },
+  {
+   "testo": "Infernal Covenant con 3 aure (Beidat, Ghorr, K'Tash)",
+   "fonte": "aoeah-minion-1.0",
+   "nota": "Fonte IN ATTESA, scritta prima del lancio"
+  }
+ ]
+}

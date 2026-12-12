@@ -1,0 +1,64 @@
+{
+ "schema": "storico/v1",
+ "voci": [
+  {
+   "id": "2026-12-12-registro",
+   "data": "2026-12-12",
+   "sezione": "fonti",
+   "cosa": "Registro fonti iniziale: 20 fonti, 4 ufficiali validate di default",
+   "perche": "Primo passo del progetto",
+   "fonti": []
+  },
+  {
+   "id": "2026-12-12-validazioni",
+   "data": "2026-12-12",
+   "sezione": "fonti",
+   "cosa": "Validate 3 guide Maxroll e 5 fonti 1.0 (poe-vault ×2, ConquestCapped, Mobalytics AaronActionRPG, Outputlag)",
+   "perche": "Decisione di Giuseppe in chat",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "maxroll-minion-army",
+    "maxroll-bombarding",
+    "poevault-hotfix-tracker",
+    "poevault-patch-classi",
+    "conquestcapped-patch-1.0",
+    "mobalytics-aaron-levelling",
+    "outputlag-best-minion-1.0"
+   ]
+  },
+  {
+   "id": "2026-12-12-pre10",
+   "data": "2026-12-12",
+   "sezione": "piano",
+   "cosa": "Introdotto il flag PRE_1.0 per i consigli da fonti precedenti alla 1.0",
+   "perche": "Decisione di Giuseppe",
+   "fonti": []
+  },
+  {
+   "id": "2026-12-12-stato",
+   "data": "2026-12-12",
+   "sezione": "stato",
+   "cosa": "Primo stato reale: Eliha, Witch liv. 7, Atto 1. Difese dallo screenshot (prevalgono su PoB2)",
+   "perche": "Export PoB2 code_12122026.txt + screenshot",
+   "fonti": []
+  },
+  {
+   "id": "2026-12-12-piano-v1",
+   "data": "2026-12-12",
+   "sezione": "piano",
+   "cosa": "Prima versione del piano: scelte per il livello 8, fasi Atto 1 → Mappe, tabella servitori",
+   "perche": "Costruito solo da fonti VALIDATE; Incinerate, Spark ed Adorned Miscreation marcati DA VERIFICARE perché nessuna guida validata li usa",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling",
+    "maxroll-minion-army",
+    "maxroll-bombarding",
+    "outputlag-best-minion-1.0",
+    "conquestcapped-patch-1.0",
+    "poevault-patch-classi",
+    "poe2db-priest-of-the-sun",
+    "poe2db-infernalist"
+   ]
+  }
+ ]
+}
