@@ -10,7 +10,8 @@
       "RIFIUTATA",
       "SCADUTA"
     ],
-    "ufficiali_validate_di_default": true
+    "ufficiali_validate_di_default": true,
+    "flag_pre_1_0": "Ogni consiglio che deriva da una fonte con pre_1_0=true porta il flag PRE_1.0, visibile in app accanto al livello di affidabilità (CONFERMATO / DA GUIDA / DA VERIFICARE). Il flag si toglie solo quando il dato è riconfermato da una fonte 1.0."
   },
   "note_ricerca": [
     "Nessuna guida trovata usa Incinerate come danno principale con Priest of the Sun e Adorned Miscreation: il piano dovrà adattare guide a base Arsonists/Raging Spirits.",
@@ -41,7 +42,8 @@
       "letta_direttamente": false,
       "avvisi": [
         "Il sito ufficiale richiede JavaScript e non è raggiungibile dal mio ambiente cloud: contenuto ricavato da poe-vault e ConquestCapped. Ogni valore preso da qui resta DA VERIFICARE finché non lo leggo dalla pagina ufficiale (posso farlo dal browser del tuo PC)."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "ggg-live-updates-1.0",
@@ -64,7 +66,8 @@
       "letta_direttamente": false,
       "avvisi": [
         "Non letta direttamente (JavaScript / rete): stessa limitazione della pagina note di patch."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "poe2db-infernalist",
@@ -87,7 +90,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Dati pre-1.0 nella copia letta: da riverificare prima di usarli. Per le regole del registro potrebbe valere come SCADUTA finché poe2db non aggiorna."
-      ]
+      ],
+      "pre_1_0": true
     },
     {
       "id": "poe2db-priest-of-the-sun",
@@ -110,7 +114,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Costo Spirito pre-1.0: dato da riverificare."
-      ]
+      ],
+      "pre_1_0": true
     },
     {
       "id": "poevault-hotfix-tracker",
@@ -131,7 +136,8 @@
       "tipo": "notizie",
       "pertinenza_build": "media",
       "letta_direttamente": true,
-      "avvisi": []
+      "avvisi": [],
+      "pre_1_0": false
     },
     {
       "id": "poevault-patch-classi",
@@ -155,7 +161,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Date non indicate sulla pagina."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "conquestcapped-patch-1.0",
@@ -180,7 +187,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Non linka le note ufficiali."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "outputlag-best-minion-1.0",
@@ -202,7 +210,8 @@
       "tipo": "tier list",
       "pertinenza_build": "media",
       "letta_direttamente": true,
-      "avvisi": []
+      "avvisi": [],
+      "pre_1_0": false
     },
     {
       "id": "aoeah-minion-1.0",
@@ -225,7 +234,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Sito di vendita valuta; scritto prima del lancio."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "poecurrency-infernalist-1.0",
@@ -248,7 +258,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Precedente alle note di patch, nessuna fonte ufficiale citata: suggerisco di rifiutarla."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "mobalytics-aaron-levelling",
@@ -272,7 +283,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Work in progress. È la più vicina alla tua build (Flame Wall, Elemental Weakness, Arsonists, Warriors) ma non usa Incinerate né spettri."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "mobalytics-p4wnyhof-1.0",
@@ -293,7 +305,8 @@
       "letta_direttamente": false,
       "avvisi": [
         "Contenuto non verificato."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "maxroll-minion-army",
@@ -318,8 +331,9 @@
       "letta_direttamente": true,
       "avvisi": [
         "La copia letta non ha date né versione e descrive meccaniche pre-1.0 (Altered Flesh al caos, Snipers): probabilmente non ancora aggiornata.",
-        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano vanno marcati DA VERIFICARE se toccano meccaniche cambiate in 1.0."
-      ]
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0."
+      ],
+      "pre_1_0": true
     },
     {
       "id": "maxroll-minion-army-leveling",
@@ -342,8 +356,9 @@
       "letta_direttamente": true,
       "avvisi": [
         "Copia senza date, probabilmente pre-1.0.",
-        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano vanno marcati DA VERIFICARE se toccano meccaniche cambiate in 1.0."
-      ]
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0."
+      ],
+      "pre_1_0": true
     },
     {
       "id": "maxroll-bombarding",
@@ -366,8 +381,9 @@
       "letta_direttamente": true,
       "avvisi": [
         "Copia senza date, probabilmente pre-1.0.",
-        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano vanno marcati DA VERIFICARE se toccano meccaniche cambiate in 1.0."
-      ]
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0."
+      ],
+      "pre_1_0": true
     },
     {
       "id": "poevault-minion-leveling",
@@ -390,7 +406,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Dichiaratamente da aggiornare per la 1.0."
-      ]
+      ],
+      "pre_1_0": true
     },
     {
       "id": "poevault-spectre",
@@ -413,7 +430,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Pre-1.0; spettri molto cambiati con la 1.0."
-      ]
+      ],
+      "pre_1_0": true
     },
     {
       "id": "poevault-arsonists",
@@ -434,7 +452,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Archiviata dagli autori: suggerisco di rifiutarla."
-      ]
+      ],
+      "pre_1_0": true
     },
     {
       "id": "yt-complete-infernalist-1.0",
@@ -455,7 +474,8 @@
       "letta_direttamente": false,
       "avvisi": [
         "Contenuto non verificato."
-      ]
+      ],
+      "pre_1_0": false
     },
     {
       "id": "yt-op-minion-witch-1.0",
@@ -476,7 +496,8 @@
       "letta_direttamente": false,
       "avvisi": [
         "Contenuto non verificato."
-      ]
+      ],
+      "pre_1_0": false
     }
   ]
 }
