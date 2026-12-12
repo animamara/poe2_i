@@ -80,6 +80,14 @@ details.fase.hl{animation:hl 1.2s ease-out}
 .rb div{height:12px;border-radius:6px;position:absolute;left:0;top:0}
 .rb .ghost{opacity:.35}
 .res b{min-width:44px;text-align:right}.res .dd{min-width:40px;text-align:right;font-weight:700;font-size:13px}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mrow{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line2);font-size:14px;flex-wrap:wrap}
+.mrow:last-child{border-bottom:none}.mrow .n{font-weight:600}.mrow .r{text-align:right;white-space:nowrap}
+.r{text-align:right}
+.stack td[colspan]{padding-inline-start:0!important}
+.stack td[colspan]::before{content:none}
+.spbar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:#2e4a36;margin:4px 0 12px}
+@media(max-width:760px){.mgrid{grid-template-columns:minmax(0,1fr)}}
 .inl{display:none}
 @media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr) 320px}}
 @media(max-width:760px){
@@ -95,7 +103,7 @@ details.fase.hl{animation:hl 1.2s ease-out}
  .inl.on{display:block;margin-top:12px}
  .opts{grid-template-columns:minmax(0,1fr)}
  .opt{min-height:64px}
- .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}
+ .stack thead{display:none}.stack .r{text-align:left}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}
  .stack td,.stack tbody th{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}
  .stack td::before,.stack tbody th::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-weight:600}
 }
@@ -112,6 +120,7 @@ details.fase.hl{animation:hl 1.2s ease-out}
  <div class="cols">
   <main>
    <section class="box" id="upgrade" aria-labelledby="upH"></section>
+   <section class="box" id="serv"></section>
    <section class="box" id="atti"></section>
    <section class="box" id="equip"></section>
    <div class="foot" id="foot"></div>
@@ -205,10 +214,30 @@ function renderTl(){
  tl.innerHTML=`<div class="tbar" style="width:${pct}%"></div>`+fasi.map((f,i)=>{const c=i<ci?'done':i===ci?'cur':'';const lab=f.nome.replace('Atto ','');
   return `<a href="#fase-${esc(f.id)}" data-fase="${esc(f.id)}" class="${c}"${i===ci?' aria-current="step"':''}><span class="dot">${i<ci?'✓':esc(/^\d+$/.test(lab)?lab:lab[0])}</span><span>${esc(f.nome)}${i===ci?' · sei qui':''}</span></a>`}).join('');
 }
+function renderServ(){
+ const S=D.serv; if(!S){$('#serv').hidden=true;return}
+ const sp=S.spirito||{}, a=D.up?.attuale||{};
+ const cur=S.servitori.filter(m=>m.in_uso), rec=S.servitori.filter(m=>!m.in_uso);
+ const dps=m=>{const v=a['dps:'+m.nome];return v==null?'':`<b style="color:var(--fire2)">${esc(fmt(v))}</b> <span class="mut">DPS</span>`};
+ const cost=m=>m.spirito==null?'<span class="mut">Spirito: dato mancante</span>':`<b>${esc(m.spirito)}</b> <span class="mut">Spirito</span>${m.spirito>(sp.libero??0)?' <span class="chip c-verif">non basta</span>':''}`;
+ const flag=m=>`<span class="chip ${affChip(m.affidabilita)}">${esc(m.affidabilita)}</span>${m.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
+ const used=sp.usato??0, tot=sp.totale||0;
+ const fase=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
+ const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
+ const now=rec.filter(m=>m.consigliato_fase===fase), later=rec.filter(m=>m.consigliato_fase!==fase);
+ $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">Spirito <b>${esc(sp.usato??'–')}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:var(--okt)">${esc(sp.libero??'–')}</b> libero</span></div>
+ ${tot?`<div class="spbar" role="img" aria-label="Spirito usato ${esc(used)} su ${esc(tot)}"><div style="width:${Math.min(100,used/tot*100)}%;background:var(--fire)"></div></div>`:''}
+ <table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col">Ruolo</th><th scope="col">Quando</th><th scope="col" class="r">Spirito</th><th scope="col" class="r">DPS</th><th scope="col">Affidabilità</th></tr></thead><tbody>
+ ${cur.map(row).join('')}
+ ${now.length?`<tr><td colspan="6" class="cap" style="padding-top:14px">Consigliati adesso</td></tr>${now.map(row).join('')}`:''}
+ </tbody></table>
+ ${later.length?`<details class="fase"><summary><span>Più avanti (${later.length}) <span class="small mut" style="font-weight:400">${later.map(m=>esc(m.nome)).join(', ')}</span></span></summary><table class="stack"><tbody>${later.map(row).join('')}</tbody></table></details>`:''}
+ <p class="small mut" style="margin:10px 0 0">${esc(sp.nota||'')} DPS per singolo servitore, da PoB2.</p>`;
+}
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  $('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(p.livello??'?')} · Atto ${esc(pos.atto??'?')}</span>`;
- renderTl();renderUp();renderAtti();renderEquip();
+ renderTl();renderUp();renderServ();renderAtti();renderEquip();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}.`;
 }
 document.addEventListener('click',ev=>{const a=ev.target.closest('a[data-fase]');
@@ -226,7 +255,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti'].map(get));
+ const [st,up,pi,eq,fo,sv]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori'].map(get));D.serv=sv;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;
  renderAll();
