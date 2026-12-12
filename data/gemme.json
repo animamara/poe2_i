@@ -1,17 +1,113 @@
 {
- "schema": "gemme/v1",
+ "schema": "gemme/v2",
  "aggiornato": "2026-12-12",
- "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 14:15, nemico senza resistenze. Fireball aggiunta a liv. 1. Scelta di Giuseppe (12/12): divisione B.",
+ "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 14:15, nemico senza resistenze. Fireball aggiunta a liv. 1. Nessun supporto è ripetuto su due abilità e il piano rispetta la capacità di supporti che hai oggi.",
+ "capacita": {
+  "testo": "Capacità supporti oggi (schermata di gioco): Forza 3, Destrezza 1, Intelligenza 4. Con questo piano: Forza 3/3, Destrezza 1/1, Intelligenza 4/4.",
+  "origine": "screenshot 12/12 14:15"
+ },
  "consigli": [
-  {"gemma": "Spark", "ruolo": "Attacco di tutti i giorni", "supporti": ["Lightning Attunement", "Rapid Casting I"],
-   "dps_pob2_prima": 13.24, "dps_pob2_dopo": 19.70, "chiave_gioco": "dps:Spark",
-   "perche": "Più danno da fulmine e lanci più veloci; tiene il suo 9% di critico. Controlled Destruction qui varrebbe solo +0,3 DPS.",
-   "costo": "6 mana a lancio, nessuno Spirito", "affidabilita": "DA VERIFICARE", "pre_1_0": false, "fonti": []},
-  {"gemma": "Fireball", "ruolo": "Boss e situazioni difficili", "supporti": ["Controlled Destruction", "Fire Attunement"],
-   "dps_pob2_prima": 15.25, "dps_pob2_dopo": 23.10, "chiave_gioco": "dps:Fireball",
-   "perche": "Colpi grossi e lenti: Controlled Destruction rende di più qui (+1,2 DPS). Il critico di Fireball è solo 7% e i supporti di critico sono di livello 3-4, quindi rinunciarci costa poco.",
-   "costo": "10 mana a lancio, nessuno Spirito", "affidabilita": "DA VERIFICARE", "pre_1_0": false, "fonti": [],
-   "prossimo_passo": "Con una gemma grezza liv. 3 su Fireball (CD + Fire Attunement): 42,3 DPS PoB2, quasi il doppio."}
+  {
+   "gemma": "Spark",
+   "ruolo": "Attacco di tutti i giorni",
+   "supporti_attuali": [],
+   "togli": [],
+   "supporti": [
+    "Lightning Attunement",
+    "Rapid Casting I"
+   ],
+   "dps_pob2_prima": 13.24,
+   "dps_pob2_dopo": 19.7,
+   "chiave_gioco": "dps:Spark",
+   "perche": "Più danno da fulmine e lanci più veloci; tiene il suo 9% di critico.",
+   "costo": "6 mana a lancio, nessuno Spirito",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": []
+  },
+  {
+   "gemma": "Fireball",
+   "ruolo": "Boss e situazioni difficili",
+   "supporti_attuali": [],
+   "togli": [],
+   "supporti": [
+    "Controlled Destruction",
+    "Fire Attunement"
+   ],
+   "dps_pob2_prima": 15.25,
+   "dps_pob2_dopo": 23.1,
+   "chiave_gioco": "dps:Fireball",
+   "perche": "Colpi grossi e lenti: Controlled Destruction rende di più qui. Il critico è solo 7% e i supporti di critico sono di livello 3-4.",
+   "costo": "10 mana a lancio, nessuno Spirito",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Con una gemma grezza liv. 3: 42,3 DPS PoB2, quasi il doppio."
+  },
+  {
+   "gemma": "Flame Wall",
+   "ruolo": "Zona di fuoco, rinforza i proiettili",
+   "supporti_attuali": [
+    "Prolonged Duration I"
+   ],
+   "togli": [
+    "Prolonged Duration I"
+   ],
+   "supporti": [
+    "Ignite I",
+    "Concentrated Area"
+   ],
+   "dps_pob2_prima": 5.11,
+   "dps_pob2_dopo": 6.82,
+   "chiave_gioco": "dps:Flame Wall",
+   "perche": "Prolonged Duration allunga il muro (da 4,6 a 6 s) ma non aumenta il danno e costa 2 mana in più. Ignite + Concentrated Area danno +33%. Swift Affliction renderebbe simile ma l'unico slot di Destrezza va a Spark.",
+   "costo": "14 mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "nota": "PoB2 non torna con il gioco su Flame Wall (5,1 contro 12,1): la stima in gioco è meno affidabile."
+  },
+  {
+   "gemma": "Unearth",
+   "ruolo": "Carne da macello e danno fisico",
+   "supporti_attuali": [],
+   "togli": [],
+   "supporti": [
+    "Minion Pact I"
+   ],
+   "dps_pob2_prima": 5.71,
+   "dps_pob2_dopo": 8.04,
+   "chiave_gioco": "dps:Unearth",
+   "perche": "+41% al danno dell'incantesimo, consumando vita di un tuo servitore a ogni lancio (funziona solo se ne ha abbastanza).",
+   "costo": "7 mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "sostituire": "Più avanti le guide sostituiscono il danno di Unearth con Skeletal Arsonist (65 Spirito).",
+   "sostituire_affidabilita": "DA GUIDA",
+   "sostituire_fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling"
+   ]
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "ruolo": "Tank (dallo scettro)",
+   "supporti_attuali": [],
+   "togli": [],
+   "supporti": [
+    "Meat Shield I"
+   ],
+   "dps_pob2_prima": 5.88,
+   "dps_pob2_dopo": 3.4,
+   "chiave_gioco": "dps:Skeletal Warrior",
+   "perche": "Facoltativo: il guerriero subisce meno danni e tiene i nemici lontano da te, ma fa meno danno. Usa l'ultimo slot di Forza.",
+   "costo": "nessun costo",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "difensivo": true
+  }
  ],
- "nota": "Nessuna guida validata usa la coppia Spark + Fireball: è un calcolo PoB2, da verificare in gioco. Fireball non ha ancora un valore in gioco: al prossimo export con screenshot si aggiorna."
+ "nota": "Nessuna guida validata usa questa combinazione di supporti: è un calcolo PoB2, da verificare in gioco. Fireball non ha ancora un valore in gioco."
 }

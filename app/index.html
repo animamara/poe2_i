@@ -248,18 +248,22 @@ function renderServ(){
 }
 function renderGemme(){
  const G=D.gemme; if(!G){$('#gemme').hidden=true;return}
- $('#gemme').innerHTML=`<div class="sec-h"><h2>Consigli gemme</h2><span class="small mut">Supporti per ogni abilità</span></div>
- <div class="ggrid">${G.consigli.map(c=>{const g=D.up?.gioco?.[c.chiave_gioco];const r=c.dps_pob2_dopo/c.dps_pob2_prima;const pct=(r-1)*100;
+ const card=c=>{const g=D.up?.gioco?.[c.chiave_gioco];const r=c.dps_pob2_dopo/c.dps_pob2_prima;const pct=(r-1)*100;const up=pct>=0;
   const main=g!=null?`<span class="mut">${esc(fmt(g,1))} →</span> <span class="n">≈${esc(fmt(g*r,1))}</span> <span class="mut">DPS in gioco</span>`:`<span class="mut">${esc(fmt(c.dps_pob2_prima))} →</span> <span class="n" style="color:var(--mut)">${esc(fmt(c.dps_pob2_dopo))}</span> <span class="mut">DPS, solo PoB2</span>`;
   return `<div class="gcard"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3>${esc(c.gemma)}</h3><span class="small mut">${esc(c.ruolo)}</span></div>
-  <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">${c.supporti.map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}</div>
-  <div class="gnum">${main} <b class="up">+${esc(fmt(pct,0))}%</b></div>
+  <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">${c.togli.map(x=>`<span class="chip" style="background:#4a1a16;color:var(--badt)">− ${esc(x)}</span>`).join('')}${c.supporti.map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}${c.supporti_attuali.filter(x=>!c.togli.includes(x)).map(x=>`<span class="chip c-off">tieni ${esc(x)}</span>`).join('')}</div>
+  <div class="gnum">${main} <b class="${up?'up':'dn'}">${up?'+':'−'}${esc(fmt(Math.abs(pct),0))}%</b>${c.difensivo?' <span class="chip c-guida">difesa</span>':''}</div>
   ${g!=null?`<div class="small mut">PoB2 ${esc(fmt(c.dps_pob2_prima))} → ${esc(fmt(c.dps_pob2_dopo))}</div>`:''}
   <p class="small" style="margin:8px 0 4px">${esc(c.perche)}</p>
+  ${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}
   ${c.prossimo_passo?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(c.prossimo_passo)}</p>`:''}
+  ${c.sostituire?`<p class="small" style="margin:4px 0;color:var(--warn)">Da sostituire: ${esc(c.sostituire)} <span class="chip ${affChip(c.sostituire_affidabilita)}">${esc(c.sostituire_affidabilita)}</span> ${srcLine(c.sostituire_fonti)}</p>`:''}
   <div class="small mut">${esc(c.costo)}</div>
-  <div style="margin-top:6px">${tags(c)}</div></div>`}).join('')}</div>
- <p class="small mut" style="margin:10px 0 0">${esc(G.nota)}</p>`;
+  <div style="margin-top:6px">${tags(c)}</div></div>`};
+ $('#gemme').innerHTML=`<div class="sec-h"><h2>Consigli gemme</h2><span class="small mut">Ogni gemma del tuo build</span></div>
+ <p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
+ <div class="ggrid">${G.consigli.map(card).join('')}</div>
+ <p class="small mut" style="margin:10px 0 0">${esc(G.origine)} ${esc(G.nota)}</p>`;
 }
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
