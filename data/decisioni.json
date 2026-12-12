@@ -1,0 +1,33 @@
+{
+  "schema": "decisioni/v1",
+  "decisioni": [
+    {
+      "id_fonte": "ggg-patch-1.0.0",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "ggg-live-updates-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "poe2db-infernalist",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    },
+    {
+      "id_fonte": "poe2db-priest-of-the-sun",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-12",
+      "canale": "regola"
+    }
+  ]
+}
