@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eliha · Infernalist</title>
-<meta name="claude:search" content="Companion personale per una build Witch Infernalist di Path of Exile 2: riquadro sempre visibile con DPS, resistenze, vita e Spirito, scelte suggerite per il livello successivo con confronto prima e dopo, percorso per atto, tabella dei servitori, registro delle fonti da validare e storico. Tema scuro pietra e bronzo con accenti di fuoco, vista notebook e smartphone.">
+<meta name="claude:search" content="Companion personale per una build Witch Infernalist di Path of Exile 2: riquadro sempre visibile con DPS, resistenze, vita e Spirito, scelte suggerite per il livello successivo con confronto prima e dopo, vista livello per livello con passivi e gemme, percorso per atto, tabella dei servitori, registro delle fonti da validare e storico. Tema scuro pietra e bronzo con accenti di fuoco, vista notebook e smartphone.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -100,6 +100,16 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 textarea{width:100%;min-height:80px;background:#121110;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font:16px Inter,sans-serif}
 .banner{font-size:13px;padding:10px 14px;border-radius:10px;border:1px solid #6b5a20;background:rgba(74,58,16,.55)}
 .foot{font-size:12px;color:#8a847a}
+details.lv{border-top:1px solid var(--line2)}
+details.lv>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 0}
+details.lv>summary b{font-family:'Space Grotesk',sans-serif;font-size:18px}
+.lvgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;padding:4px 0 14px}
+.lvgrid h3{font-size:14px;color:var(--mut);font-family:Inter,sans-serif;font-weight:600;margin-bottom:6px}
+.pas{border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;background:var(--box)}
+.pas.rec{border:2px solid var(--fire);background:var(--box2)}
+.pas .d{font-size:13px;margin-top:4px}
+.up{color:var(--okt);font-weight:700}.dn{color:var(--badt);font-weight:700}
+@media(max-width:1100px){.lvgrid{grid-template-columns:minmax(0,1fr)}}
 .strip{display:none}
 .phonetabs{display:none}
 @media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr) 320px}.two{grid-template-columns:minmax(0,1fr)}}
@@ -154,6 +164,7 @@ textarea{width:100%;min-height:80px;background:#121110;color:var(--ink);border:1
   <span class="sp"></span>
   <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
   <a class="btn" href="#fonti" data-go="fonti">Fonti <span class="chip c-alert" id="badge">…</span></a>
+  <a class="btn hide-phone" href="#livelli" data-go="livelli">Livello per livello</a>
   <a class="btn hide-phone" href="#storico" data-go="storico">Storico</a>
   <button class="btn pri hide-phone" id="pobBtn">Aggiorna da PoB2</button>
  </header>
@@ -164,6 +175,7 @@ textarea{width:100%;min-height:80px;background:#121110;color:var(--ink);border:1
   <main>
    <section class="box next" id="next" aria-labelledby="nextH"></section>
    <div class="phonetabs" role="tablist" id="ptabs"></div>
+   <section class="box sect" id="livelli"></section>
    <div class="two">
     <section class="box sect" id="percorso"></section>
     <section class="box sect" id="servitori"></section>
@@ -199,7 +211,7 @@ const days=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 const D={stato:null,piano:null,serv:null,fonti:{},storico:[],scelte:{}};
-let db=null, selScelta=0, selOpt=ls.get('selOpt',{}), ptab=ls.get('ptab','percorso'), ffilter='tutte';
+let db=null, selScelta=0, selOpt=ls.get('selOpt',{}), ptab=ls.get('ptab','livelli'), ffilter='tutte';
 
 /* ---------- regole fonti ---------- */
 const effStato=f=>{if(!f)return 'SCONOSCIUTA';if(f.stato==='VALIDATA'&&f.ultima_verifica&&days(f.ultima_verifica,today())>(D.regole?.scadenza_giorni||21))return 'SCADUTA';return f.stato};
@@ -330,6 +342,33 @@ function renderPercorso(){
  ${alt.length?`<details class="fase"><summary>Alternative da valutare <span class="chip c-att">fonti IN ATTESA</span></summary><p class="small mut">Non fanno parte del piano finché non validi la fonte.</p>${alt.map(a=>`<div class="step"><div class="t">${esc(a.testo)}<div class="small mut">${esc(a.nota||'')}</div><div class="src"><a href="#f-${esc(a.fonte)}" data-go="fonti">${esc(D.fonti[a.fonte]?.titolo||a.fonte)}</a></div></div><div class="tags"><span class="chip ${stChip(effStato(D.fonti[a.fonte]))}">${esc(effStato(D.fonti[a.fonte]))}</span></div></div>`).join('')}</details>`:''}`;
 }
 
+/* ---------- livello per livello ---------- */
+const LM=[['vita','Vita'],['es','ES'],['res_fuoco','Res. fuoco'],['res_freddo','Res. freddo'],['res_fulmine','Res. fulmine'],['res_caos','Res. caos'],['armatura','Armatura'],['dps_spark','DPS Spark'],['dps_warrior','DPS Skeletal Warrior']];
+function deltas(base,a){const out=LM.filter(([k])=>a&&base&&a[k]!=null&&base[k]!=null&&Math.abs(a[k]-base[k])>0.005).map(([k,l])=>{const d=a[k]-base[k];return `${esc(l)} ${esc(fmt(base[k],2))} → <b>${esc(fmt(a[k],2))}</b> <span class="${d>0?'up':'dn'}">${d>0?'+':'−'}${esc(fmt(Math.abs(d),2))}</span>`});
+ return out.length?out.join(' · '):'<span class="mut">nessun cambiamento sui valori misurati</span>'}
+const CAT={consigliato:'consigliato',difesa:'migliore per la difesa',danno:'migliore per il danno',servitori:'migliore per i servitori',alternativa:'alternativa'};
+function pasHtml(o,base,rec){if(!o)return'';
+ return `<div class="pas ${rec?'rec':''}"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><b>${esc(o.nome)}</b><span class="chip ${rec?'c-fire':'c-off'}">${esc(CAT[rec?'consigliato':o.categoria]||o.categoria)}</span><span class="small mut">${o.punti===1?'1 punto':esc(o.punti)+' punti'}</span></div>
+ <div class="small">${esc(o.effetto)}</div>
+ ${o.punti>1?`<div class="small mut">Primo nodo da prendere: ${esc(o.primo_nodo_nome||'')}</div>`:''}
+ <div class="d">${deltas(base,o.dopo)}${o.punti>1?' <span class="small mut">(con tutti i '+esc(o.punti)+' punti)</span>':''}</div></div>`}
+function renderLivelli(){
+ const L=D.livelli, el=$('#livelli'); if(!L){el.innerHTML='<h2>Livello per livello</h2><p class="mut">Dati non disponibili.</p>';return}
+ const cur=D.stato?.personaggio?.livello??L.livello_attuale;
+ el.innerHTML=`<div class="sec-h"><h2>Livello per livello</h2><span class="small mut">Dal livello ${esc(cur+1)} · passivi e gemme ricalcolati con PoB2</span></div>
+ <div class="note" style="margin-bottom:8px">${esc(L.metodo.passivi)}</div>
+ ${(L.avvisi||[]).map(a=>`<div class="small" style="color:var(--warn)">${esc(a)}</div>`).join('')}
+ ${L.livelli.filter(x=>x.livello>cur).map((x,i)=>{const done=D.scelte['liv:'+x.livello];const c=x.passivi.consigliato;
+  return `<details class="lv" id="lv-${esc(x.livello)}" ${i<2?'open':''}><summary><b>Liv. ${esc(x.livello)}</b>${i===0?' <span class="chip c-fire">prossimo</span>':''}<span class="small">${c?'Passivo: '+esc(c.punti>1?c.primo_nodo_nome+' → '+c.nome:c.nome):''}</span>${x.gemme.length?' <span class="chip c-guida">gemme</span>':''}${x.guida.length?' <span class="chip c-off">'+x.guida.length+' dalle guide</span>':''}${done?' <span class="chip c-conf">fatto</span>':''}</summary>
+  <div class="lvgrid">
+   <div><h3>Passivo (1 punto) <span class="chip c-verif">DA VERIFICARE</span></h3>${pasHtml(c,x.base,true)}${x.passivi.alternative.map(a=>pasHtml(a,x.base,false)).join('')}</div>
+   <div><h3>Gemme e upgrade</h3>${x.gemme.length?x.gemme.map(g=>`<div class="step"><div class="t">${esc(g.testo)}${g.dettaglio?'<div class="small">'+Object.entries(g.dettaglio).map(([k,v])=>`${esc(k)} ${esc(fmt(v[0],2))} → <b>${esc(fmt(v[1],2))}</b> <span class="up">+${esc(fmt(v[1]-v[0],2))}</span>`).join(' · ')+'</div>':''}<div class="src">${esc(g.origine||'')}</div></div><div class="tags"><span class="chip ${affChip(g.affidabilita)}">${esc(g.affidabilita)}</span></div></div>`).join(''):'<p class="small mut">Nessun cambiamento sulle gemme a questo livello.</p>'}</div>
+   <div><h3>Dalle guide validate</h3>${x.guida.length?x.guida.map(g=>`<div class="step"><div class="t">${esc(g.testo)}<div>${srcLine(g.fonti)}</div></div><div class="tags">${tags(g)}</div></div>`).join(''):'<p class="small mut">Nessuna indicazione delle guide per questo livello.</p>'}</div>
+  </div>
+  <div style="padding-bottom:12px"><button class="btn" data-lv="${esc(x.livello)}" ${db?'':'disabled'}>${done?'Segna come da fare':'Segna livello '+esc(x.livello)+' come fatto'}</button></div></details>`}).join('')}
+ <p class="small mut">${esc(L.metodo.gemme)} ${esc(L.metodo.guida)}</p>`;
+}
+
 /* ---------- servitori ---------- */
 function renderServ(){
  const V=D.serv; if(!V)return;
@@ -407,10 +446,10 @@ function renderStorico(){
 }
 
 /* ---------- phone tabs ---------- */
-const PT=[['percorso','Percorso'],['servitori','Servitori'],['stato','Stato'],['fonti','Fonti'],['storico','Storico'],['danni','Danni e difese']];
+const PT=[['livelli','Livelli'],['percorso','Percorso'],['servitori','Servitori'],['stato','Stato'],['fonti','Fonti'],['storico','Storico'],['danni','Danni e difese']];
 function renderTabs(){
  $('#ptabs').innerHTML=PT.map(([k,l])=>`<button role="tab" aria-selected="${k===ptab}" data-pt="${k}">${l}</button>`).join('');
- ['percorso','servitori','stato','fonti','storico'].forEach(k=>$('#'+k).classList.toggle('vis',k===ptab));
+ ['livelli','percorso','servitori','stato','fonti','storico'].forEach(k=>$('#'+k).classList.toggle('vis',k===ptab));
 }
 function go(k){
  if(k==='danni'){openStats(true);return}
@@ -418,7 +457,7 @@ function go(k){
 }
 function openStats(v){$('#stats').classList.toggle('open',v);$('#strip').setAttribute('aria-expanded',v);if(v)window.scrollTo({top:0})}
 
-function renderAll(){if(!D.stato&&!D.piano)return;renderHead();renderStats();renderNext();renderPercorso();renderServ();renderStato();renderFonti();renderStorico();renderTabs();
+function renderAll(){if(!D.stato&&!D.piano)return;renderHead();renderStats();renderNext();renderLivelli();renderPercorso();renderServ();renderStato();renderFonti();renderStorico();renderTabs();
  $('#foot').textContent=`Piano e stato aggiornati da Claude · decisioni e spunte salvate nell'app · DPS da PoB2, difese dalla schermata di gioco quando disponibile · nessun valore stimato a mano.`;
  $('#banner').innerHTML=dbState==='assente'?'<div class="banner">Salvataggio non disponibile in questa vista: le decisioni sulle fonti e le spunte non si possono salvare da qui. Puoi decidere in chat.</div>':'';
 }
@@ -451,6 +490,10 @@ async function toggleStep(id){
  if(!db)return; const k='passo:'+id, ref=db.doc('scelte/'+encodeURIComponent(k).replace(/%/g,'_'));
  try{ if(D.scelte[k]) await ref.delete(); else await ref.set({id:k,data:today(),ts:Date.now()}) }catch(e){alertBox('Salvataggio non riuscito: '+(e.message||e))}
 }
+async function toggleLv(l){
+ if(!db)return; const k='liv:'+l, ref=db.doc('scelte/liv_'+l);
+ try{ if(D.scelte[k]) await ref.delete(); else await ref.set({id:k,data:today(),ts:Date.now()}) }catch(e){alertBox('Salvataggio non riuscito: '+(e.message||e))}
+}
 function alertBox(t){$('#banner').innerHTML=`<div class="banner" role="alert">${esc(t)}</div>`}
 
 document.addEventListener('click',ev=>{
@@ -460,6 +503,7 @@ document.addEventListener('click',ev=>{
  else if(t.dataset.op!=null){const sc=D.piano.prossimo_livello.scelte[selScelta];selOpt[sc.id]=+t.dataset.op;ls.set('selOpt',selOpt);renderNext()}
  else if(t.id==='doneBtn'){const sc=D.piano.prossimo_livello.scelte[selScelta];markChoice(sc,sc.opzioni[selOpt[sc.id]||0])}
  else if(t.dataset.step){toggleStep(t.dataset.step)}
+ else if(t.dataset.lv){toggleLv(t.dataset.lv)}
  else if(t.dataset.ff){ffilter=t.dataset.ff;renderFonti()}
  else if(t.dataset.dec){askDecision(t.dataset.id,t.dataset.dec)}
  else if(t.dataset.pt){go(t.dataset.pt)}
@@ -470,13 +514,14 @@ document.addEventListener('click',ev=>{
 $('#dlg').addEventListener('close',()=>{if($('#dlg').returnValue==='ok'&&pending)saveDecision(pending.id,pending.stato,$('#dlgM').value.trim());pending=null});
 function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn').textContent='Sfondo: '+(on?'sì':'no');$('#bgBtn').setAttribute('aria-pressed',on);ls.set('bg',on)}
 setBg(ls.get('bg',true));
-window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('f-'))go('fonti');else if(h.startsWith('fase-'))go('percorso');else go(h)});
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('f-'))go('fonti');else if(h.startsWith('fase-'))go('percorso');else if(h.startsWith('lv-'))go('livelli');else go(h)});
 
 /* ---------- caricamento ---------- */
 let dbState='attesa';
 async function loadFiles(){
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,pi,se,fo,sto]=await Promise.all(['stato','piano','servitori','fonti','storico'].map(get));
+ const [st,pi,se,fo,sto,lv]=await Promise.all(['stato','piano','servitori','fonti','storico','livelli'].map(get));
+ D.livelli=lv;
  D.stato=st;D.piano=pi;D.serv=se;D.regole=fo?.regole;
  FONTI0=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  STORICO0=sto?.voci||[];

@@ -10,6 +10,7 @@ Per aggiornare piano, stato o fonti basta ripubblicare i file JSON: l'interfacci
 | `servitori.json` | servitori/v1 | servitori e spettri, costo Spirito, ruolo, fase consigliata, budget Spirito | Claude |
 | `fonti.json` | fonti/v1 | registro fonti con stato IN ATTESA / VALIDATA / RIFIUTATA / SCADUTA | ricerca di Claude, stato deciso da Giuseppe |
 | `decisioni.json` | decisioni/v1 | decisioni prese in chat | Claude |
+| `livelli.json` | livelli/v1 | vista livello per livello: passivo consigliato + alternative (PoB2), upgrade gemme, consigli delle guide | Claude (`tools/genera_livelli.py` + `tools/pob2_headless/driver_passivi.py`) |
 | `storico.json` | storico/v1 | modifiche al piano e decisioni | Claude |
 
 ## Database dell'artifact (capacità `db`)
@@ -17,7 +18,7 @@ Per aggiornare piano, stato o fonti basta ripubblicare i file JSON: l'interfacci
 La pagina salva nel proprio database solo ciò che Giuseppe fa dall'app:
 
 - `decisioni/{ts}-{id_fonte}`: `{id_fonte, stato, motivo, data, canale:"app", ts}` (pulsanti Valida/Rifiuta)
-- `scelte/{id}`: opzione segnata come fatta per una scelta del livello successivo, o spunta di un passo (`id` = `passo:<id>`)
+- `scelte/{id}`: opzione segnata come fatta per una scelta del livello successivo, spunta di un passo (`id` = `passo:<id>`) o livello completato (`id` = `liv:<n>`, documento `scelte/liv_<n>`)
 - `storico/{ts}`: voci generate dall'app
 
 Una decisione nel database prevale sullo stato del file se è più recente di `fonti[].ultima_decisione.ts`.

@@ -67,6 +67,17 @@
    "cosa": "Valori «dopo» delle opzioni del livello 8 ricalcolati con PoB2 senza interfaccia (7 su 9); DPS di Spark, Skeletal Warrior e Unearth ora disponibili",
    "perche": "OK di Giuseppe a far girare PoB2 automaticamente. Penalità resistenze impostata su Atto 1: le resistenze PoB2 ora coincidono con la schermata",
    "fonti": []
+  },
+  {
+   "id": "2026-12-12-livelli",
+   "data": "2026-12-12",
+   "sezione": "livelli",
+   "cosa": "Nuova vista Livello per livello (8-20): passivo consigliato e 2 alternative calcolati con PoB2, livelli di upgrade delle gemme, consigli delle guide collocati per livello",
+   "perche": "Richiesta di Giuseppe",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling"
+   ]
   }
  ]
 }
