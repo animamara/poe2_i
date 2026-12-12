@@ -13,3 +13,12 @@ A ogni giro:
 5. Riepilogo per Giuseppe, breve e in italiano: fonti nuove da valutare (con link), fonti scadute e parti del piano che ne dipendevano, cambiamenti rilevanti per la build. Se nulla è cambiato, dillo in una riga.
 
 Se sei in un thread del progetto, invia il riepilogo con i tuoi strumenti di messaggistica del progetto. Altrimenti mettilo come risposta finale.
+
+
+## Salvataggio di ogni nuova versione dell'app (regola di Giuseppe, 12/12/2026)
+Ogni volta che l'app cambia (pagina o dati), salvarla SEMPRE in tutti e quattro i posti:
+1. cronologia della pagina: publish_files sull'artifact c3b51c8e-e3c2-428d-a060-3d554aaad16b;
+2. repository animamara/poe2_i, branch claude/project-thread-nb83hk (commit + push; copia in archivio/);
+3. cartella del progetto sul PC: C:\progetti\POE2_I\app_v2_<AAAAMMGG>\ (file unico offline + sorgente);
+4. Google Drive, cartella "POE2 Infernalist" (id 1Afm3qg24n5I3ohvl5zerqF4QnKWFPLoX): file unico offline.
+Il file unico si genera con `python3 tools/salva_versione.py <AAAAMMGG>`.
