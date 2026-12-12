@@ -59,6 +59,14 @@
     "poe2db-priest-of-the-sun",
     "poe2db-infernalist"
    ]
+  },
+  {
+   "id": "2026-12-12-ricalcolo",
+   "data": "2026-12-12",
+   "sezione": "piano",
+   "cosa": "Valori «dopo» delle opzioni del livello 8 ricalcolati con PoB2 senza interfaccia (7 su 9); DPS di Spark, Skeletal Warrior e Unearth ora disponibili",
+   "perche": "OK di Giuseppe a far girare PoB2 automaticamente. Penalità resistenze impostata su Atto 1: le resistenze PoB2 ora coincidono con la schermata",
+   "fonti": []
   }
  ]
 }

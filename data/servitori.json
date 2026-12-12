@@ -4,9 +4,9 @@
  "spirito": {
   "totale": 100,
   "totale_origine": "screenshot 12/12",
-  "usato": null,
-  "libero": null,
-  "nota": "La schermata del gioco mostra solo il massimo (100). PoB2 indica 0 riservato con Skeletal Warrior attivo: valore non affidabile."
+  "usato": 0,
+  "libero": 100,
+  "nota": "Spirito libero da ricalcolo PoB2: lo Skeletal Warrior dello scettro non riserva Spirito secondo PoB2. La schermata di gioco mostra solo il massimo (100): verificalo in gioco."
  },
  "fonti_spirito": [
   {
@@ -78,8 +78,8 @@
    "nome": "Skeletal Arsonist",
    "tipo": "gemma",
    "ruolo": "danno",
-   "spirito": null,
-   "spirito_origine": null,
+   "spirito": 65,
+   "spirito_origine": "PoB2 v0.25 (gemma liv. 2)",
    "livello": "dato mancante",
    "dove": "gemma",
    "note": "Base del danno nelle guide 1.0 (Arsonist Army).",

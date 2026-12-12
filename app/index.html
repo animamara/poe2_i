@@ -241,8 +241,8 @@ function renderStats(){
  <div class="box" id="danni">
   <div class="cap">Danni · PoB2</div>
   <div style="display:flex;align-items:baseline;gap:10px;margin-top:6px;flex-wrap:wrap"><div class="big ${main.valore==null?'na':''}">${main.valore==null?'dato mancante':esc(fmt(main.valore,2))}</div><div class="mut">${esc(main.nome||'')}</div></div>
-  <div class="dgrid">${others.map(d=>`<div>${esc(d.nome)}${d.valore==null?'<i>dato mancante</i>':'<b>'+esc(fmt(d.valore,2))+'</b>'}</div>`).join('')}</div>
-  <p class="small mut" style="margin:10px 0 0">${esc(main.origine||'')}${main.nota?' · '+esc(main.nota):''}. Il codice PoB2 contiene il DPS solo dell'abilità principale.</p>
+  <div class="dgrid">${others.map(d=>`<div>${esc(d.nome)}${d.valore==null?'<i>'+(/nel build/i.test(d.nota||'')?'non nel build':'dato mancante')+'</i>':'<b>'+esc(fmt(d.valore,2))+'</b>'}</div>`).join('')}</div>
+  <p class="small mut" style="margin:10px 0 0">${esc(main.origine||'')}${main.nota?' · '+esc(main.nota):''}. </p>
  </div>
  <div class="box" style="display:flex;flex-direction:column;gap:10px">
   <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="cap">Difese · limite ${esc(rm)}%</span><span><b>${esc(fmt(e.vita))}</b> vita · <b>${esc(fmt(e.scudo_energia))}</b> ES</span></div>
@@ -251,8 +251,8 @@ function renderStats(){
   <div style="display:flex;gap:6px;flex-wrap:wrap">${fx}</div>
  </div>
  <div class="box">
-  <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="cap">Spirito</span><span>${sp.usato==null?'usato: <span class="mut">dato mancante</span>':'<b>'+esc(sp.usato)+'</b>'} / <b>${esc(sp.totale??'–')}</b></span></div>
-  <div class="spbar" role="img" aria-label="Spirito riservato: dato mancante"></div>
+  <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="cap">Spirito</span><span>${sp.usato==null?'usato: <span class="mut">dato mancante</span>':'usato <b>'+esc(sp.usato)+'</b>'} / <b>${esc(sp.totale??'–')}</b>${sp.libero!=null?' · <b style="color:var(--okt)">'+esc(sp.libero)+'</b> libero':''}</span></div>
+  <div class="spbar" role="img" aria-label="Spirito usato ${esc(sp.usato??'dato mancante')} su ${esc(sp.totale??'?')}">${sp.usato!=null&&sp.totale?`<div style="width:${Math.min(100,sp.usato/sp.totale*100)}%;background:var(--fire)"></div><div style="flex:1;background:#2e4a36"></div>`:''}</div>
   <div class="small mut" style="margin-top:8px">${esc(sp.nota||'')}</div>
   <a href="#servitori" data-go="servitori" class="small">Tutti i servitori per livello</a>
  </div>`;
@@ -289,7 +289,9 @@ function renderNext(){
  const rows=metrics().map(m=>{
   const now=m.now==null?NA:esc(fmt(m.now,m.dec||0));
   const a=o.dopo?.valori?o.dopo.valori[m.k]:null;
-  if(a==null)return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale">${now}</td><td class="r" data-l="Dopo">${NA}</td><td class="r" data-l="Differenza"><span class="mut">—</span></td></tr>`;
+  if(a==null){const nb=o.dopo?.valori&&m.now==null;
+   return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale">${nb?'<span class="mut">non nel build</span>':now}</td><td class="r" data-l="Dopo">${nb?'<span class="mut">non nel build</span>':NA}</td><td class="r" data-l="Differenza"><span class="mut">—</span></td></tr>`}
+  if(m.now==null)return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale"><span class="mut">non nel build</span></td><td class="r" data-l="Dopo" style="font-weight:700">${esc(fmt(a,m.dec||0))}</td><td class="r" data-l="Differenza" style="font-weight:700;color:var(--okt)">nuovo</td></tr>`;
   const d=m.now==null?null:a-m.now; const good=m.res&&a>=resMax();
   return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale">${now}</td><td class="r" data-l="Dopo" style="font-weight:700;color:${good?'var(--okt)':'var(--ink)'}">${esc(fmt(a,m.dec||0))}</td><td class="r" data-l="Differenza" style="font-weight:700;color:${d==null||d===0?'var(--mut)':d>0?'var(--okt)':'var(--badt)'}">${d==null?'—':d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),m.dec||0))}</td></tr>`}).join('');
  el.innerHTML=`
@@ -300,8 +302,9 @@ function renderNext(){
  <div class="proco"><div><b style="color:var(--okt)">Pro</b><ul>${o.pro.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div><div><b style="color:var(--badt)">Contro</b><ul>${o.contro.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></div>
  ${o.effetto_dichiarato?`<div class="note">Effetto dichiarato dalla fonte: ${esc(o.effetto_dichiarato)}. Non è un ricalcolo PoB2, quindi non entra nella colonna «dopo».</div>`:''}
  ${o.nota_adattamento?`<div class="note">Adattamento al tuo stato: ${esc(o.nota_adattamento)}</div>`:''}
+ ${o.nota_ricalcolo?`<div class="note">Ricalcolo: ${esc(o.nota_ricalcolo)}</div>`:''}
  <table class="stack"><thead><tr><th scope="col">Valore</th><th scope="col" class="r">Attuale</th><th scope="col" class="r">Con «${esc(o.nome)}»</th><th scope="col" class="r">Differenza</th></tr></thead><tbody>${rows}</tbody></table>
- <div class="small mut">${o.dopo?.valori?'Valori «dopo»: '+esc(o.dopo.origine)+' · '+esc(o.dopo.data):esc(o.dopo?.motivo_mancante||'Valori «dopo» non disponibili.')} Per averli: un ricalcolo PoB2 sul tuo build, oppure un export PoB2 con l'opzione applicata.</div>
+ <div class="small mut">${o.dopo?.valori?'Valori «dopo»: '+esc(o.dopo.origine)+' · '+esc(o.dopo.data)+(pl.nota_ricalcolo?'. '+esc(pl.nota_ricalcolo):''):'Valori «dopo» non calcolati: '+esc(o.dopo?.motivo_mancante||'manca un ricalcolo PoB2.')}</div>
  <div>${srcLine(o.fonti)}</div>
  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
   <button class="btn pri" id="doneBtn" ${db?'':'disabled'}>${done?'Cambia: ho scelto «'+esc(o.nome)+'»':'Fatto: ho scelto «'+esc(o.nome)+'»'}</button>

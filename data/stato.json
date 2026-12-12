@@ -42,9 +42,9 @@
   "mana": 138.0,
   "armatura": 170.0,
   "evasione": 7.0,
-  "res_fuoco": -60.0,
-  "res_freddo": -60.0,
-  "res_fulmine": -53.0,
+  "res_fuoco": 0.0,
+  "res_freddo": 0.0,
+  "res_fulmine": 7.0,
   "res_caos": 0.0,
   "ehp_totale": 123.09627276612
  },
@@ -381,20 +381,16 @@
  },
  "discrepanze_pob2": [
   {
-   "campo": "resistenze",
-   "pob2": "fuoco -60, freddo -60, fulmine -53, caos 0",
-   "gioco": "0 / 0 / 7 / 0",
-   "nota": "PoB2 probabilmente non aggiornato alla 1.0 (targetVersion 0_1)"
-  },
-  {
    "campo": "riduzione_fisica_pct",
    "pob2": 2,
-   "gioco": 52
+   "gioco": 52,
+   "nota": "Vale il valore di gioco"
   },
   {
-   "campo": "spirito",
-   "pob2": "100/100 libero con Skeletal Warrior attivo",
-   "gioco": "100 massimo, riservato non visibile"
+   "campo": "resistenze",
+   "pob2": "0 / 0 / 7 / 0 con penalità Atto 1",
+   "gioco": "0 / 0 / 7 / 0",
+   "nota": "Allineate: il -60 di prima veniva dalla penalità Endgame di default in PoB2"
   }
  ],
  "difese_effettive": {
@@ -417,11 +413,18 @@
  },
  "dps": [
   {
+   "nome": "Spark",
+   "tipo": "abilità",
+   "valore": 5.84,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": null
+  },
+  {
    "nome": "Flame Wall",
    "tipo": "abilità",
    "valore": 1.18,
-   "origine": "PoB2 CombinedDPS (abilità principale del codice)",
-   "nota": "PoB2 non allineato alla 1.0 (targetVersion 0_1)"
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS da bruciatura a terra"
   },
   {
    "nome": "Incinerate",
@@ -431,18 +434,25 @@
    "nota": "Non ancora nel build"
   },
   {
-   "nome": "Spark",
-   "tipo": "abilità",
-   "valore": null,
-   "origine": null,
-   "nota": "Il codice PoB2 contiene il DPS solo dell'abilità principale"
+   "nome": "Skeletal Warrior",
+   "tipo": "servitore",
+   "valore": 1.31,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS del servitore"
   },
   {
-   "nome": "Skeletal Warrior",
+   "nome": "Unearth",
+   "tipo": "servitore",
+   "valore": 0.62,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS del servitore"
+  },
+  {
+   "nome": "Skeletal Arsonist",
    "tipo": "servitore",
    "valore": null,
    "origine": null,
-   "nota": "Serve un export con Skeletal Warrior come abilità principale"
+   "nota": "Non ancora nel build"
   }
  ],
  "effetti": [
@@ -457,5 +467,11 @@
    "nota": "Non nel build"
   }
  ],
- "aggiornato": "2026-12-12"
+ "aggiornato": "2026-12-12",
+ "ricalcolo_pob2": {
+  "versione": "0.25.0",
+  "data": "2026-12-12",
+  "config": "resistancePenalty = Act 1 (0%)",
+  "note": "Con la penalità Atto 1 le resistenze PoB2 coincidono con la schermata (0/0/7/0). Riduzione fisica: PoB2 2%, schermata 52% (definizioni diverse): vale la schermata."
+ }
 }
