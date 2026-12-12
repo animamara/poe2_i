@@ -28,6 +28,27 @@
       "motivo": "Fonte ufficiale: validata di default",
       "data": "2026-12-12",
       "canale": "regola"
+    },
+    {
+      "id_fonte": "maxroll-minion-army",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "maxroll-minion-army-leveling",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat",
+      "data": "2026-12-12",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "maxroll-bombarding",
+      "stato": "VALIDATA",
+      "motivo": "Decisione di Giuseppe in chat",
+      "data": "2026-12-12",
+      "canale": "chat"
     }
   ]
 }

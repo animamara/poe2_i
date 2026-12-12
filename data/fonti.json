@@ -311,13 +311,14 @@
         "servitori",
         "ascendenza"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "guida build",
       "pertinenza_build": "media",
       "letta_direttamente": true,
       "avvisi": [
-        "La copia letta non ha date né versione e descrive meccaniche pre-1.0 (Altered Flesh al caos, Snipers): probabilmente non ancora aggiornata."
+        "La copia letta non ha date né versione e descrive meccaniche pre-1.0 (Altered Flesh al caos, Snipers): probabilmente non ancora aggiornata.",
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano vanno marcati DA VERIFICARE se toccano meccaniche cambiate in 1.0."
       ]
     },
     {
@@ -334,13 +335,14 @@
       "alimenta": [
         "percorso"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "guida livellamento",
       "pertinenza_build": "media",
       "letta_direttamente": true,
       "avvisi": [
-        "Copia senza date, probabilmente pre-1.0."
+        "Copia senza date, probabilmente pre-1.0.",
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano vanno marcati DA VERIFICARE se toccano meccaniche cambiate in 1.0."
       ]
     },
     {
@@ -357,13 +359,14 @@
       "alimenta": [
         "servitori"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "guida build",
       "pertinenza_build": "media",
       "letta_direttamente": true,
       "avvisi": [
-        "Copia senza date, probabilmente pre-1.0."
+        "Copia senza date, probabilmente pre-1.0.",
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano vanno marcati DA VERIFICARE se toccano meccaniche cambiate in 1.0."
       ]
     },
     {
