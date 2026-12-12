@@ -2,6 +2,7 @@ local f = io.open(arg[1]) local xml = f:read("*a") f:close()
 dofile("HeadlessWrapper.lua")
 loadBuildFromXML(xml, "eliha")
 build.configTab.varControls["resistancePenalty"]:SetSel(1)
+build.configTab.varControls["enemyIsBoss"]:SetSel(1) -- nemico normale senza resistenze, come il DPS mostrato in gioco
 runCallback("OnFrame")
 local function num(v) return v and string.format("%.4f", v) or "null" end
 local res = {}

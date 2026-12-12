@@ -3,7 +3,7 @@ import json,os,sys
 D=os.path.join(os.path.dirname(__file__),'..','data')+'/'
 R={l.split('\t')[0]:json.loads(l.split('\t',1)[1]) for l in open(sys.argv[1])}
 DATA=sys.argv[2] if len(sys.argv)>2 else '2026-12-12'
-MIN={'Skeletal Warrior','Unearth','Skeletal Arsonist'}
+MIN={'Skeletal Warrior','Skeletal Arsonist'}  # Unearth: DPS dell'incantesimo, come in gioco
 def vals(r):
     v={}
     for g in r['gruppi']:
@@ -43,7 +43,7 @@ fasce=[
    o('inc6','nuova gemma','Incinerate liv. 6','Incinerate a liv. 6',None,'Nessuna guida validata usa Incinerate con i servitori'),
    o('ars6','nuova gemma','Skeletal Arsonist liv. 6','Arsonist a liv. 6',[AA,M])]}]
 out={'schema':'upgrade/v1','aggiornato':DATA,'attuale':vals(R['attuale']),
- 'origine':"Ricalcolo PoB2 v0.25 (albero 1.0) sul tuo export code_12122026.txt. Ogni opzione è calcolata da sola rispetto al build attuale.",
+ 'origine':"Ricalcolo PoB2 (versione dev del 12/12, albero 1.0) sul tuo export delle 14:15 del 12/12, contro un nemico normale senza resistenze: è lo stesso riferimento del DPS mostrato in gioco. Ogni opzione è calcolata da sola rispetto al build attuale.",
  'nota':"Le fasce indicano da quale livello del personaggio una gemma può salire. Le gemme si trovano esplorando, quindi puoi anticipare o posticipare. Il DPS dei servitori è per un singolo servitore.",
  'fasce':fasce}
 json.dump(out,open(D+'upgrade.json','w'),ensure_ascii=False,indent=1)

@@ -469,9 +469,19 @@
  ],
  "aggiornato": "2026-12-12",
  "ricalcolo_pob2": {
-  "versione": "0.25.0",
-  "data": "2026-12-12",
-  "config": "resistancePenalty = Act 1 (0%)",
-  "note": "Con la penalità Atto 1 le resistenze PoB2 coincidono con la schermata (0/0/7/0). Riduzione fisica: PoB2 2%, schermata 52% (definizioni diverse): vale la schermata."
+  "data": "2026-12-12 14:15",
+  "config": "Atto 1, nemico normale senza resistenze (come il DPS in gioco)",
+  "dps": {
+   "Spark": 13.24,
+   "Flame Wall": 5.11,
+   "Unearth": 5.71,
+   "Skeletal Warrior": 5.88
+  }
+ },
+ "dps_gioco": {
+  "Spark": 13.2,
+  "Flame Wall": 12.1,
+  "Unearth": 7.2,
+  "origine": "screenshot 12/12 14:15"
  }
 }
