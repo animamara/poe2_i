@@ -497,11 +497,17 @@
   }
  ],
  "gioco": {
-  "origine": "screenshot in gioco 12/12 ore 14:15 (The Grim Tangle)",
-  "dps:Spark": 13.2,
-  "dps:Flame Wall": 12.1,
-  "dps:Unearth": 7.2,
+  "origine": "screenshot in gioco 12/12 sera, liv. 11 (Hunting Grounds)",
+  "dps:Spark": 21,
+  "dps:Flame Wall": 17.5,
+  "dps:Unearth": 14,
+  "dps:Fireball": 28.2,
   "dps:Skeletal Warrior": null,
-  "nota": "Il gioco non mostra il DPS dei servitori. Spark coincide con il gioco; Flame Wall e Unearth in PoB2 restano più bassi: PoB2 non è ancora allineato alla 1.0 per queste due gemme."
- }
+  "vita": 258,
+  "es": 156,
+  "nota": "Valori in gioco del liv. 11. I calcoli PoB2 (in grigio e nelle opzioni) sono ancora quelli del liv. 7 (export delle 14:15): per aggiornarli serve un nuovo export PoB2. Il gioco non mostra il DPS dei servitori.",
+  "spirito_libero": 11,
+  "dps:Skeletal Arsonist": null
+ },
+ "avviso": "PoB2 fermo al liv. 7: le opzioni qui sotto partono dal build delle 14:15. Manda un nuovo export per ricalcolarle sul liv. 11."
 }

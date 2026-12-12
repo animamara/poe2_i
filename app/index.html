@@ -143,7 +143,7 @@ const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 const D={};
 let fascia=ls.get('fascia',0), sel=ls.get('sel',null);
 
-const DPS=[['dps:Spark','Spark'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
+const DPS=[['dps:Spark','Spark'],['dps:Fireball','Fireball'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
 const DEF=[['vita','Vita'],['es','Energy Shield'],['res_fuoco','Res. fuoco %'],['res_freddo','Res. freddo %'],['res_fulmine','Res. fulmine %'],['res_caos','Res. caos %'],['spirito_libero','Spirito libero']];
 const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
 const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
@@ -166,8 +166,9 @@ function gain(o){const a=D.up.attuale;let best=null;
 
 function rows(list,a,b,dec){return list.map(([k,l])=>{
  const x=a?.[k], y=b?b[k]:undefined;
- if(x==null&&y==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">non nel build</span><span class="d"></span></div>`;
- if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`:list===DPS?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
+ if(x==null&&y==null&&!b&&D.up?.gioco&&(k in D.up.gioco)&&D.up.gioco[k]==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">serve nuovo export</span><span class="d"></span></div>`;
+ if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">non nel build</span><span class="d"></span></div>`;
+ if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
  const g=list===DPS?D.up?.gioco?.[k]:null, est=g!=null&&x>0&&y!=null;
  const X=est?g:x, Y=est?g*y/x:y, dd=est?1:dec;
  const d=X==null?null:Y-X;
@@ -192,7 +193,7 @@ function renderUp(){
  const f=U.fasce[fascia]||U.fasce[0];
  $('#upgrade').innerHTML=`<div class="sec-h"><h2 id="upH">Cosa migliorare</h2><span class="small mut">Dal tuo build attuale: gemme, supporti, passivi</span></div>
  <div class="tabs" role="tablist">${U.fasce.map((x,i)=>`<button class="tab" role="tab" aria-selected="${i===fascia}" data-f="${i}">Liv. ${esc(x.livelli)}</button>`).join('')}</div>
- <p class="small" style="margin:0 0 10px">${esc(f.sottotitolo)}</p>
+ ${U.avviso?`<p class="small" style="margin:0 0 10px;color:var(--warn)">${esc(U.avviso)}</p>`:''}<p class="small" style="margin:0 0 10px">${esc(f.sottotitolo)}</p>
  <div class="opts">${f.opzioni.map(o=>{const g=gain(o);return `<button class="opt" aria-pressed="${o.id===sel}" data-o="${esc(o.id)}"><span><span class="chip ${o.tipo==='passivo'?'c-off':o.tipo==='gemma'?'c-fire':'c-guida'}">${esc(o.tipo)}</span></span><b>${esc(o.titolo)}</b><span class="s">${esc(o.descrizione)}</span>${o.nota?`<span class="s" style="color:var(--warn)">${esc(o.nota)}</span>`:''}<span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button>`}).join('')}</div>
  <div class="inl box" id="inl" style="padding:14px"></div>
  <p class="small mut" style="margin:12px 0 0">${esc(U.origine)} ${esc(U.nota)}</p>`;
@@ -233,11 +234,11 @@ function renderServ(){
  const dps=m=>{const v=a['dps:'+m.nome];return v==null?'':`<b style="color:var(--fire2)">${esc(fmt(v))}</b> <span class="mut">DPS</span>`};
  const cost=m=>m.spirito==null?'<span class="mut">Spirito: dato mancante</span>':`<b>${esc(m.spirito)}</b> <span class="mut">Spirito</span>${m.spirito>(sp.libero??0)?' <span class="chip c-verif">non basta</span>':''}`;
  const flag=m=>`<span class="chip ${affChip(m.affidabilita)}">${esc(m.affidabilita)}</span>${m.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
- const used=sp.usato??0, tot=sp.totale||0;
+ const tot=sp.totale||0, used=sp.usato??(tot&&sp.libero!=null?tot-sp.libero:0);
  const fase=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
  const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
  const now=rec.filter(m=>m.consigliato_fase===fase), later=rec.filter(m=>m.consigliato_fase!==fase);
- $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">Spirito <b>${esc(sp.usato??'–')}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:var(--okt)">${esc(sp.libero??'–')}</b> libero</span></div>
+ $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">Spirito <b>${esc(sp.usato??(tot&&sp.libero!=null?tot-sp.libero:'–'))}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:var(--okt)">${esc(sp.libero??'–')}</b> libero</span></div>
  ${tot?`<div class="spbar" role="img" aria-label="Spirito usato ${esc(used)} su ${esc(tot)}"><div style="width:${Math.min(100,used/tot*100)}%;background:var(--fire)"></div></div>`:''}
  <table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col">Ruolo</th><th scope="col">Quando</th><th scope="col" class="r">Spirito</th><th scope="col" class="r">DPS</th><th scope="col">Affidabilità</th></tr></thead><tbody>
  ${cur.map(row).join('')}
@@ -248,7 +249,7 @@ function renderServ(){
 }
 function renderGemme(){
  const G=D.gemme; if(!G){$('#gemme').hidden=true;return}
- const card=c=>{const g=D.up?.gioco?.[c.chiave_gioco];const r=c.dps_pob2_dopo/c.dps_pob2_prima;const pct=(r-1)*100;const up=pct>=0;
+ const card=c=>{const g=G.stima_gioco===false?null:D.up?.gioco?.[c.chiave_gioco];const r=c.dps_pob2_dopo/c.dps_pob2_prima;const pct=(r-1)*100;const up=pct>=0;
   const main=g!=null?`<span class="mut">${esc(fmt(g,1))} →</span> <span class="n">≈${esc(fmt(g*r,1))}</span> <span class="mut">DPS in gioco</span>`:`<span class="mut">${esc(fmt(c.dps_pob2_prima))} →</span> <span class="n" style="color:var(--mut)">${esc(fmt(c.dps_pob2_dopo))}</span> <span class="mut">DPS, solo PoB2</span>`;
   return `<div class="gcard"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3>${esc(c.gemma)}</h3><span class="small mut">${esc(c.ruolo)}</span></div>
   <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">${c.togli.map(x=>`<span class="chip" style="background:#4a1a16;color:var(--badt)">− ${esc(x)}</span>`).join('')}${c.supporti.map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}${c.supporti_attuali.filter(x=>!c.togli.includes(x)).map(x=>`<span class="chip c-off">tieni ${esc(x)}</span>`).join('')}</div>
@@ -261,7 +262,7 @@ function renderGemme(){
   <div class="small mut">${esc(c.costo)}</div>
   <div style="margin-top:6px">${tags(c)}</div></div>`};
  $('#gemme').innerHTML=`<div class="sec-h"><h2>Consigli gemme</h2><span class="small mut">Ogni gemma del tuo build</span></div>
- <p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
+ ${G.avviso?`<p class="small" style="margin:0 0 8px;color:var(--warn)">${esc(G.avviso)}</p>`:''}<p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
  <div class="ggrid">${G.consigli.map(card).join('')}</div>
  <p class="small mut" style="margin:10px 0 0">${esc(G.origine)} ${esc(G.nota)}</p>`;
 }

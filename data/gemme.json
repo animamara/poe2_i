@@ -1,10 +1,10 @@
 {
  "schema": "gemme/v2",
  "aggiornato": "2026-12-12",
- "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 14:15, nemico senza resistenze. Fireball aggiunta a liv. 1. Nessun supporto è ripetuto su due abilità e il piano rispetta la capacità di supporti che hai oggi.",
+ "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 14:15 (liv. 7), nemico senza resistenze, Fireball aggiunta a liv. 1.",
  "capacita": {
-  "testo": "Capacità supporti oggi (schermata di gioco): Forza 3, Destrezza 1, Intelligenza 4. Con questo piano: Forza 3/3, Destrezza 1/1, Intelligenza 4/4.",
-  "origine": "screenshot 12/12 14:15"
+  "testo": "Capacità supporti oggi (schermata liv. 11): Forza 1/5, Destrezza 1/1, Intelligenza 2/9. L'unico slot di Destrezza ora è usato dal supporto di Skeletal Arsonist: Lightning Attunement (Destrezza) su Spark non entra finché non sali di Destrezza.",
+  "origine": "screenshot 12/12 sera"
  },
  "consigli": [
   {
@@ -23,7 +23,8 @@
    "costo": "6 mana a lancio, nessuno Spirito",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": []
+   "fonti": [],
+   "nota": "Lightning Attunement richiede lo slot di Destrezza, oggi occupato da Arsonist: in alternativa tieni Rapid Casting e aspetta il ricalcolo."
   },
   {
    "gemma": "Fireball",
@@ -42,7 +43,8 @@
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Con una gemma grezza liv. 3: 42,3 DPS PoB2, quasi il doppio."
+   "prossimo_passo": null,
+   "nota": "Fatto: Fireball è già a liv. 3 (28,2 DPS in gioco)."
   },
   {
    "gemma": "Flame Wall",
@@ -83,7 +85,7 @@
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "sostituire": "Più avanti le guide sostituiscono il danno di Unearth con Skeletal Arsonist (65 Spirito).",
+   "sostituire": "Hai già Skeletal Arsonist: Unearth resta come carne da macello.",
    "sostituire_affidabilita": "DA GUIDA",
    "sostituire_fonti": [
     "mobalytics-aaron-levelling",
@@ -109,5 +111,7 @@
    "difensivo": true
   }
  ],
- "nota": "Nessuna guida validata usa questa combinazione di supporti: è un calcolo PoB2, da verificare in gioco. Fireball non ha ancora un valore in gioco."
+ "nota": "Nessuna guida validata usa questa combinazione di supporti: è un calcolo PoB2, da verificare in gioco. Finché non arriva un nuovo export, la stima in gioco non si mostra: i tuoi valori in gioco del liv. 11 includono già alcuni supporti.",
+ "avviso": "Consigli calcolati sul build del liv. 7 (export 14:15). Al liv. 11 hai Spark, Flame Wall, Fireball e Unearth a liv. 3 e Skeletal Arsonist liv. 4: con un nuovo export PoB2 li ricalcolo.",
+ "stima_gioco": false
 }

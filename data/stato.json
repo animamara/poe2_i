@@ -5,7 +5,7 @@
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "None",
-  "livello": 7,
+  "livello": 11,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -394,9 +394,9 @@
   }
  ],
  "difese_effettive": {
-  "vita": 148,
-  "scudo_energia": 51,
-  "mana": 138,
+  "vita": 258,
+  "scudo_energia": 156,
+  "mana": 207,
   "armatura": 170,
   "riduzione_fisica_pct": 52,
   "res_fuoco": 0,
@@ -404,12 +404,12 @@
   "res_fulmine": 7,
   "res_caos": 0,
   "res_max": 75,
-  "origine": "screenshot"
+  "origine": "screenshot 12/12 sera (resistenze del 12/12 14:15)"
  },
  "posizione": {
   "atto": 1,
-  "zona": "Clearfell Encampment",
-  "origine": "screenshot 12/12"
+  "zona": "Hunting Grounds",
+  "origine": "screenshot 12/12 sera"
  },
  "dps": [
   {
@@ -483,5 +483,35 @@
   "Flame Wall": 12.1,
   "Unearth": 7.2,
   "origine": "screenshot 12/12 14:15"
+ },
+ "schermata_gioco_ultima": {
+  "data": "2026-12-12 sera",
+  "livello": 11,
+  "vita": 258,
+  "scudo_energia": 156,
+  "mana": 207,
+  "spirito_hud": "11/132",
+  "spirito_nota": "La barra in basso mostra Spirito 11/132; il pannello abilità mostra 26 Spirito. Non è chiaro quale sia il libero: DA VERIFICARE.",
+  "gemme": {
+   "Skeletal Warrior": 4,
+   "Unearth": 3,
+   "Spark": 3,
+   "Flame Wall": 3,
+   "Skeletal Arsonist": 4,
+   "Fireball": 3
+  },
+  "dps_gioco": {
+   "Unearth": 14,
+   "Spark": 21,
+   "Flame Wall": 17.5,
+   "Fireball": 28.2
+  },
+  "supporti_visibili": "Spark 1 supporto (Int), Fireball 1 supporto (Int), Flame Wall 1 supporto (Str, probabilmente ancora Prolonged Duration), Skeletal Arsonist 1 supporto (Dex). Nomi non leggibili: DA VERIFICARE.",
+  "capacita_supporti": {
+   "str": "1/5",
+   "dex": "1/1",
+   "int": "2/9"
+  },
+  "resistenze": "non visibili negli ultimi screenshot: restano quelle del 12/12 14:15 (0/0/7/0), DA VERIFICARE"
  }
 }

@@ -2,11 +2,11 @@
  "schema": "servitori/v1",
  "aggiornato": "2026-12-12",
  "spirito": {
-  "totale": 100,
-  "totale_origine": "screenshot 12/12",
-  "usato": 0,
-  "libero": 100,
-  "nota": "Spirito libero da ricalcolo PoB2: lo Skeletal Warrior dello scettro non riserva Spirito secondo PoB2. La schermata di gioco mostra solo il massimo (100): verificalo in gioco."
+  "totale": 132,
+  "totale_origine": "screenshot 12/12 sera",
+  "usato": null,
+  "libero": 11,
+  "nota": "Barra in gioco: Spirito 11/132; il pannello abilità mostra 26 Spirito. Quale sia il libero è DA VERIFICARE."
  },
  "fonti_spirito": [
   {
@@ -43,7 +43,7 @@
    "ruolo": "tank",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso",
+   "livello": "in uso (liv. 4)",
    "dove": "Beryl Rattling Sceptre",
    "note": "Ce l'hai: concesso dallo scettro a livello 2.",
    "fonti": [
@@ -61,7 +61,7 @@
    "ruolo": "carne da macello",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso",
+   "livello": "in uso (liv. 3)",
    "dove": "gemma",
    "note": "In 1.0 i servitori di Unearth hanno 30% di danno ridotto (prima 50%).",
    "fonti": [
@@ -80,9 +80,9 @@
    "ruolo": "danno",
    "spirito": 65,
    "spirito_origine": "PoB2 v0.25 (gemma liv. 2)",
-   "livello": "dato mancante",
+   "livello": "in uso (liv. 4)",
    "dove": "gemma",
-   "note": "Base del danno nelle guide 1.0 (Arsonist Army).",
+   "note": "Ce l'hai: gemma liv. 4 con un supporto di Destrezza.",
    "fonti": [
     "mobalytics-aaron-levelling",
     "maxroll-minion-army-leveling",
@@ -90,7 +90,7 @@
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
-   "in_uso": false,
+   "in_uso": true,
    "consigliato_fase": "atto1"
   },
   {
