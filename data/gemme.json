@@ -1,0 +1,130 @@
+{
+ "schema": "gemme/v3",
+ "aggiornato": "2026-12-12",
+ "stima_gioco": false,
+ "origine": "Ricalcolo PoB2 sul tuo export delle 23:27 (liv. 15, scettro Honour Crack), nemico senza resistenze. Piano completo verificato insieme: nessun supporto ripetuto su due abilità.",
+ "capacita": {
+  "testo": "Supporti con questo piano: Forza 4 (Fire Attunement, Meat Shield, Elemental Armament, Ignite), Destrezza 1 (Lightning Attunement), Intelligenza 4 (Rapid Casting, Controlled Destruction, Concentrated Area, Minion Pact). Al liv. 11 la capacità era Forza 5, Destrezza 1, Intelligenza 9: controlla in gioco che ci stia ancora."
+ },
+ "avviso": null,
+ "consigli": [
+  {
+   "gemma": "Skeletal Arsonist",
+   "ruolo": "Danno (servitore)",
+   "supporti_attuali": [
+    "Multishot I"
+   ],
+   "togli": [
+    "Multishot I"
+   ],
+   "supporti": [
+    "Elemental Armament I"
+   ],
+   "dps_pob2_prima": 13.49,
+   "dps_pob2_dopo": 33.4,
+   "chiave_gioco": "dps:Skeletal Arsonist",
+   "perche": "Multishot dimezza il danno di ogni colpo: senza, l'Arsonist passa da 13,5 a 27,6 DPS. Con Elemental Armament arriva a 33,4 e libera lo slot di Destrezza per Spark.",
+   "costo": "Spirito invariato",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": []
+  },
+  {
+   "gemma": "Spark",
+   "ruolo": "Attacco di tutti i giorni",
+   "supporti_attuali": [
+    "Rapid Casting I"
+   ],
+   "togli": [],
+   "supporti": [
+    "Lightning Attunement"
+   ],
+   "dps_pob2_prima": 32.02,
+   "dps_pob2_dopo": 40.26,
+   "chiave_gioco": "dps:Spark",
+   "perche": "Con lo slot di Destrezza libero, Lightning Attunement dà +26%. Unleash (Intelligenza) darebbe +20% ma costa 4 mana in più.",
+   "costo": "8 mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": []
+  },
+  {
+   "gemma": "Fireball",
+   "ruolo": "Boss e situazioni difficili",
+   "supporti_attuali": [
+    "Controlled Destruction",
+    "Fire Attunement"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 53.91,
+   "dps_pob2_dopo": 53.91,
+   "chiave_gioco": "dps:Fireball",
+   "perche": "Già a posto: è la tua abilità che fa più danno. Il passo che conta è alzare la gemma: liv. 5 = 90,7 DPS (+68%).",
+   "costo": "14 mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Fireball liv. 5 con una gemma grezza liv. 5: 53,9 → 90,7 DPS PoB2."
+  },
+  {
+   "gemma": "Flame Wall",
+   "ruolo": "Zona di fuoco, rinforza i proiettili",
+   "supporti_attuali": [
+    "Prolonged Duration I"
+   ],
+   "togli": [
+    "Prolonged Duration I"
+   ],
+   "supporti": [
+    "Ignite I",
+    "Concentrated Area"
+   ],
+   "dps_pob2_prima": 10.05,
+   "dps_pob2_dopo": 13.87,
+   "chiave_gioco": "dps:Flame Wall",
+   "perche": "Prolonged Duration non aumenta il danno. Ignite + Concentrated Area danno +38% e costano 3 mana in meno.",
+   "costo": "da 20 a 20 mana",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "nota": "Al liv. 7 PoB2 dava a Flame Wall meno della metà del valore in gioco: verifica con uno screenshot."
+  },
+  {
+   "gemma": "Unearth",
+   "ruolo": "Carne da macello e danno fisico",
+   "supporti_attuali": [],
+   "togli": [],
+   "supporti": [
+    "Minion Pact I"
+   ],
+   "dps_pob2_prima": 18.07,
+   "dps_pob2_dopo": 25.33,
+   "chiave_gioco": "dps:Unearth",
+   "perche": "+40% al danno dell'incantesimo, consumando vita di un tuo servitore a ogni lancio.",
+   "costo": "12 mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": []
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "ruolo": "Tank (scettro Honour Crack)",
+   "supporti_attuali": [
+    "Meat Shield I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 13.92,
+   "dps_pob2_dopo": 13.92,
+   "chiave_gioco": "dps:Skeletal Warrior",
+   "perche": "Già a posto con Meat Shield: fa da scudo. Honour Crack gli dà +36% danno (aura dello scettro).",
+   "costo": "nessun costo",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "difensivo": true
+  }
+ ],
+ "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco. Con un nuovo screenshot delle gemme aggiungo i valori in gioco."
+}
