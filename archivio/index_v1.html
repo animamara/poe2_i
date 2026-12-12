@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="it" data-bg="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliha · Infernalist</title>
+<meta name="claude:search" content="Companion personale per una build Witch Infernalist di Path of Exile 2: riquadro sempre visibile con DPS, resistenze, vita e Spirito, scelte suggerite per il livello successivo con confronto prima e dopo, vista livello per livello con passivi e gemme, percorso per atto, tabella dei servitori, registro delle fonti da validare e storico. Tema scuro pietra e bronzo con accenti di fuoco, vista notebook e smartphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121110;--box:rgba(28,27,25,.62);--box2:rgba(34,26,20,.66);--line:#33302b;--line2:#2a2825;--ink:#eeeae3;--mut:#a39d93;--fire:#ff7a2f;--fire2:#ff8a3d;--fire3:#ffa463;--ok:#3fa35a;--okt:#7fd18b;--bad:#d9534a;--badt:#ff7b70;--warn:#f0cf6b;--blue:#9cc8f5}
+html[data-bg=on]{--box:rgba(28,27,25,.40);--box2:rgba(34,26,20,.48)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+html[data-bg=on] body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,17,16,.10) 0%,rgba(18,17,16,.30) 35%,rgba(18,17,16,.50) 75%),url(img/bg_notebook.jpg) center 35%/cover no-repeat;background-color:var(--bg)}
+@media(max-width:760px){html[data-bg=on] body::before{background:linear-gradient(180deg,rgba(18,17,16,.10) 0,rgba(18,17,16,.30) 300px,rgba(18,17,16,.55) 700px),url(img/bg_phone.jpg) center top/100% auto no-repeat;background-color:var(--bg)}}
+a{color:var(--fire3)}a:hover{color:#ffc79d}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;line-height:1.15}
+h2{font-size:22px}h3{font-size:17px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible,textarea:focus-visible{outline:2px solid var(--fire3);outline-offset:2px}
+.box{background:var(--box);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:12px;padding:18px}
+.cap{font-size:13px;color:var(--mut);font-weight:600}
+.mut{color:var(--mut)}.small{font-size:13px}
+.chip{display:inline-block;padding:3px 9px;border-radius:12px;font-size:12px;font-weight:700;white-space:nowrap;vertical-align:middle}
+.c-guida{background:#1d3a5c;color:var(--blue)}.c-verif{background:#4a3a10;color:var(--warn)}.c-conf{background:#173222;color:var(--okt)}
+.c-pre{background:transparent;color:#e0b48a;border:1px solid #8a5a32}
+.c-val{background:#173222;color:var(--okt)}.c-att{background:#4a3a10;color:var(--warn)}.c-rif{background:#3a1715;color:var(--badt)}.c-sca{background:#4a2410;color:#ffb27a}
+.c-off{background:#2a2825;color:var(--mut)}.c-fire{background:#4a2410;color:#ffb27a}.c-alert{background:#c2410c;color:#fff}
+.btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--box);color:var(--ink);font-size:14px;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.pri{background:var(--fire);border-color:var(--fire);color:#1a0d04;font-weight:700}
+.btn.ok{border-color:#2e6b40}.btn.no{border-color:#6b2e2a}
+.wrap{max-width:1440px;margin:0 auto;padding:20px 28px 40px;display:flex;flex-direction:column;gap:20px}
+header.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header.top h1{font-size:30px}header.top h1 span{color:var(--mut);font-weight:500}
+.sp{flex:1}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative}
+.tl::before{content:"";position:absolute;left:8%;right:8%;top:15px;height:3px;background:var(--line)}
+.tl .bar{position:absolute;left:8%;top:15px;height:3px;background:var(--fire)}
+.tl a{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;text-decoration:none;color:var(--mut);font-size:14px}
+.dot{width:32px;height:32px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;background:#2a2825;color:var(--mut)}
+.tl .done .dot{background:var(--fire);color:#1a0d04}
+.tl .cur .dot{background:var(--bg);border:3px solid var(--fire);color:var(--fire)}
+.tl .cur{color:var(--ink);font-weight:700}
+/* layout */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
+aside.stats{grid-column:2;grid-row:1;position:sticky;top:16px;display:flex;flex-direction:column;gap:14px}
+main{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:20px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+.big{font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700;color:var(--fire2);line-height:1}
+.big.na{font-size:22px;color:var(--mut)}
+.dgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;font-size:13px;color:var(--mut)}
+.dgrid b{display:block;font-size:18px;color:var(--ink)}.dgrid i{display:block;font-style:normal;font-size:13px;font-weight:600;color:var(--mut);margin-top:3px}
+.res{display:flex;align-items:center;gap:10px;font-size:14px}
+.res span:first-child{width:62px}
+.rb{flex:1;height:12px;background:#2a2825;border-radius:6px;overflow:hidden}
+.rb div{height:12px;border-radius:6px}
+.res b{width:44px;text-align:right}
+.spbar{display:flex;height:22px;border-radius:6px;overflow:hidden;margin-top:10px;background:repeating-linear-gradient(45deg,#2a2825 0 8px,#24221f 8px 16px)}
+/* next level */
+.next{display:flex;flex-direction:column;gap:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
+.tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.opt{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:96px;padding:12px;border-radius:10px;background:var(--box);border:1px solid var(--line)}
+.opt[aria-pressed=true]{background:var(--box2);border:2px solid var(--fire)}
+.opt b{font-size:15px}.opt .s{font-size:13px;color:var(--mut)}
+.proco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;font-size:14px}
+.proco ul{margin:4px 0 0;padding-left:18px}
+.note{font-size:13px;color:var(--mut);border-left:3px solid #6b3a18;padding-left:10px}
+.warnline{font-size:13px;color:var(--badt);border-left:3px solid var(--bad);padding-left:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mut);padding:7px 8px;border-bottom:1px solid var(--line)}
+td,tbody th{padding:8px;border-bottom:1px solid var(--line2);vertical-align:top}
+tbody th{color:var(--ink);font-weight:500}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
+.r{text-align:right}td[data-l=Data]{white-space:nowrap}
+/* steps */
+.step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line2)}
+.step:last-child{border-bottom:none}
+.step .t{flex:1}.step .tags{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.chk{width:28px;height:28px;flex:none;border-radius:14px;border:2px solid var(--line);background:transparent;display:flex;align-items:center;justify-content:center;font-size:14px;color:#1a0d04;padding:0}
+.chk[aria-pressed=true]{background:var(--fire);border-color:var(--fire)}
+.step.fatto .t{color:var(--mut);text-decoration:line-through}
+details.fase{border-top:1px solid var(--line2);padding:8px 0}
+details.fase summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:600}
+.src{font-size:12px;color:var(--mut)}
+.badgefonti{position:relative}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.fcard{border-top:1px solid var(--line2);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px}
+.fcard:first-of-type{border-top:none}
+.fcard .acts{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap;justify-content:flex-end}
+.fcard .meta{font-size:13px;color:var(--mut)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+dialog{background:#1c1b19;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:20px;max-width:520px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+textarea{width:100%;min-height:80px;background:#121110;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font:16px Inter,sans-serif}
+.banner{font-size:13px;padding:10px 14px;border-radius:10px;border:1px solid #6b5a20;background:rgba(74,58,16,.55)}
+.foot{font-size:12px;color:#8a847a}
+details.lv{border-top:1px solid var(--line2)}
+details.lv>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 0}
+details.lv>summary b{font-family:'Space Grotesk',sans-serif;font-size:18px}
+.lvgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;padding:4px 0 14px}
+.lvgrid h3{font-size:14px;color:var(--mut);font-family:Inter,sans-serif;font-weight:600;margin-bottom:6px}
+.pas{border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;background:var(--box)}
+.pas.rec{border:2px solid var(--fire);background:var(--box2)}
+.pas .d{font-size:13px;margin-top:4px}
+.up{color:var(--okt);font-weight:700}.dn{color:var(--badt);font-weight:700}
+@media(max-width:1100px){.lvgrid{grid-template-columns:minmax(0,1fr)}}
+.strip{display:none}
+.phonetabs{display:none}
+@media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr) 320px}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+ .wrap{padding:0 12px 32px;gap:14px}
+ .cols{display:block}
+ aside.stats{position:static;display:none;margin-bottom:14px}
+ aside.stats.open{display:flex}
+ .strip{display:flex;position:sticky;top:0;z-index:5;margin:0;align-items:center;gap:10px;padding:10px 12px;width:100%;background:rgba(28,27,25,.85);backdrop-filter:blur(6px);border:none;border-bottom:1px solid var(--line);text-align:left}
+ .strip .k{font-size:11px;color:var(--mut)}
+ .strip .v{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;color:var(--fire2);line-height:1}
+ .strip .rc{flex:1;display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
+ header.top h1{font-size:24px}
+ .hide-phone{display:none}
+ .tl{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+ .tl::before,.tl .bar{display:none}
+ .tl a{flex:none;flex-direction:row;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--box);scroll-snap-align:start}
+ .tl .dot{width:auto;height:auto;background:none!important;border:none!important;color:inherit!important}
+ .tl .cur{border-color:var(--fire);background:#221a14}
+ .opts{grid-template-columns:minmax(0,1fr)}
+ .opt{min-height:56px}
+ .proco{grid-template-columns:minmax(0,1fr)}
+ .phonetabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .phonetabs button{min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--box);font-size:14px}
+ .phonetabs button[aria-selected=true]{border-color:var(--fire);background:#221a14;font-weight:700}
+ main>section.sect{display:none}
+ main>section.sect.vis{display:block}
+ .two{display:block}.two>section{display:none}.two>section.vis{display:block}
+ .big{font-size:36px}
+ .fcard{grid-template-columns:minmax(0,1fr)}
+ .fcard .acts{justify-content:flex-start}
+ .fcard .acts .btn{flex:1;justify-content:center}
+ table{font-size:13px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}
+ .stack td,.stack tbody th{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}
+ .stack td::before,.stack tbody th::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--mut);font-weight:600}
+ .stack td:empty{display:none}
+}
+@media(prefers-reduced-motion:no-preference){.opt,.tab,.chk{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<button class="strip" id="strip" aria-expanded="false" aria-controls="stats">
+ <span><span class="k" id="stripK">DANNO</span><br><span class="v" id="stripV">–</span></span>
+ <span class="rc" id="stripRes"></span>
+ <span style="text-align:right"><span class="k">SPIRITO</span><br><b id="stripSp">–</b></span>
+ <span aria-hidden="true" class="mut">▾</span>
+</button>
+<div class="wrap">
+ <header class="top">
+  <h1 id="title">Eliha <span>· caricamento…</span></h1>
+  <span class="sp"></span>
+  <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
+  <a class="btn" href="#fonti" data-go="fonti">Fonti <span class="chip c-alert" id="badge">…</span></a>
+  <a class="btn hide-phone" href="#livelli" data-go="livelli">Livello per livello</a>
+  <a class="btn hide-phone" href="#storico" data-go="storico">Storico</a>
+  <button class="btn pri hide-phone" id="pobBtn">Aggiorna da PoB2</button>
+ </header>
+ <div id="banner"></div>
+ <nav class="tl" id="tl" aria-label="Avanzamento per atto"></nav>
+ <div class="cols">
+  <aside class="stats" id="stats" aria-label="Danni e difese"></aside>
+  <main>
+   <section class="box next" id="next" aria-labelledby="nextH"></section>
+   <div class="phonetabs" role="tablist" id="ptabs"></div>
+   <section class="box sect" id="livelli"></section>
+   <div class="two">
+    <section class="box sect" id="percorso"></section>
+    <section class="box sect" id="servitori"></section>
+   </div>
+   <section class="box sect" id="stato"></section>
+   <section class="box sect" id="fonti"></section>
+   <section class="box sect" id="storico"></section>
+   <div class="foot" id="foot"></div>
+  </main>
+ </div>
+</div>
+<dialog id="dlg"><form method="dialog" id="dlgForm">
+ <h3 id="dlgT">Decisione</h3>
+ <p class="small mut" id="dlgP"></p>
+ <label for="dlgM" class="cap">Motivo</label>
+ <textarea id="dlgM" placeholder="Perché? (resta nello storico)"></textarea>
+ <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px"><button class="btn" value="cancel" id="dlgNo">Annulla</button><button class="btn pri" value="ok" id="dlgOk">Conferma</button></div>
+</form></dialog>
+<dialog id="pobDlg"><form method="dialog">
+ <h3>Aggiornare lo stato</h3>
+ <p class="small">La pagina non legge PoB2 da sola. Esporta il build da Path of Building PoE2 e salvalo in <b>C:\progetti\POE2_I\code_GGMMAAAA.txt</b>, oppure incolla il codice o una schermata del personaggio nella chat del progetto: Claude lo decodifica e aggiorna questa pagina.</p>
+ <p class="small mut">I valori delle schermate di gioco prevalgono su PoB2 finché PoB2 non è allineato alla 1.0.</p>
+ <div style="display:flex;justify-content:flex-end"><button class="btn pri" value="ok">Ho capito</button></div>
+</form></dialog>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=0)=>n==null?null:Number(n).toLocaleString('it-IT',{maximumFractionDigits:d});
+const NA='<span class="mut">dato mancante</span>';
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const days=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+const D={stato:null,piano:null,serv:null,fonti:{},storico:[],scelte:{}};
+let db=null, selScelta=0, selOpt=ls.get('selOpt',{}), ptab=ls.get('ptab','livelli'), ffilter='tutte';
+
+/* ---------- regole fonti ---------- */
+const effStato=f=>{if(!f)return 'SCONOSCIUTA';if(f.stato==='VALIDATA'&&f.ultima_verifica&&days(f.ultima_verifica,today())>(D.regole?.scadenza_giorni||21))return 'SCADUTA';return f.stato};
+const stChip=s=>({'VALIDATA':'c-val','IN ATTESA':'c-att','RIFIUTATA':'c-rif','SCADUTA':'c-sca'}[s]||'c-off');
+const affChip=a=>({'CONFERMATO':'c-conf','DA GUIDA':'c-guida','DA VERIFICARE':'c-verif'}[a]||'c-off');
+const tags=(it)=>{
+ let h=`<span class="chip ${affChip(it.affidabilita)}">${esc(it.affidabilita)}</span>`;
+ if(it.pre_1_0)h+=` <span class="chip c-pre" title="Da fonte precedente alla 1.0">PRE_1.0</span>`;
+ const bad=(it.fonti||[]).filter(id=>effStato(D.fonti[id])!=='VALIDATA');
+ if(bad.length)h+=` <span class="chip c-rif" title="${esc(bad.map(id=>(D.fonti[id]?.titolo||id)+': '+effStato(D.fonti[id])).join('; '))}">fonte ${esc(bad.map(id=>effStato(D.fonti[id]).toLowerCase()).join(', '))}</span>`;
+ return h};
+const srcLine=ids=>(ids&&ids.length)?'<span class="src">Fonti: '+ids.map(id=>{const f=D.fonti[id];return f?`<a href="#f-${esc(id)}" data-go="fonti">${esc(f.autore&&!/^non /.test(f.autore)?f.autore:f.sito)}</a>`:esc(id)}).join(', ')+'</span>':'<span class="src">Nessuna fonte validata</span>';
+
+/* ---------- valori ---------- */
+const eff=()=>D.stato?.difese_effettive||{};
+const dpsList=()=>D.stato?.dps||[];
+function metrics(){
+ const e=eff(),s=D.stato||{},sp=D.serv?.spirito||{};
+ const m=dpsList().map(d=>({k:'dps:'+d.nome,label:'DPS '+d.nome,now:d.valore,dec:2}));
+ return m.concat([
+  {k:'res_fuoco',label:'Res. fuoco %',now:e.res_fuoco,res:1},{k:'res_freddo',label:'Res. freddo %',now:e.res_freddo,res:1},
+  {k:'res_fulmine',label:'Res. fulmine %',now:e.res_fulmine,res:1},{k:'res_caos',label:'Res. caos %',now:e.res_caos,res:1},
+  {k:'vita',label:'Vita',now:e.vita},{k:'scudo_energia',label:'Energy Shield',now:e.scudo_energia},
+  {k:'spirito_libero',label:'Spirito libero',now:sp.libero}]);
+}
+const resMax=()=>eff().res_max||75;
+
+/* ---------- render: stats ---------- */
+function renderStats(){
+ const s=D.stato; if(!s)return;
+ const e=eff(), dl=dpsList(), main=dl.find(d=>d.valore!=null)||dl[0]||{};
+ const others=dl.filter(d=>d!==main);
+ const rm=resMax();
+ const resRow=(n,v)=>{const ok=v!=null&&v>=rm;const w=v==null?0:Math.max(2,Math.min(100,(v/rm)*100));
+  return `<div class="res"><span>${n}</span><div class="rb"><div style="width:${w}%;background:${ok?'var(--ok)':'var(--bad)'}"></div></div><b style="color:${v==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${v==null?'–':esc(v)}</b></div>`};
+ const sp=D.serv?.spirito||{};
+ const fx=(s.effetti||[]).map(x=>`<span class="chip ${x.attivo?'c-fire':'c-off'}" title="${esc(x.nota||'')}">${esc(x.nome)}${x.attivo?'':' · non attivo'}</span>`).join(' ');
+ $('#stats').innerHTML=`
+ <div class="box" id="danni">
+  <div class="cap">Danni · PoB2</div>
+  <div style="display:flex;align-items:baseline;gap:10px;margin-top:6px;flex-wrap:wrap"><div class="big ${main.valore==null?'na':''}">${main.valore==null?'dato mancante':esc(fmt(main.valore,2))}</div><div class="mut">${esc(main.nome||'')}</div></div>
+  <div class="dgrid">${others.map(d=>`<div>${esc(d.nome)}${d.valore==null?'<i>'+(/nel build/i.test(d.nota||'')?'non nel build':'dato mancante')+'</i>':'<b>'+esc(fmt(d.valore,2))+'</b>'}</div>`).join('')}</div>
+  <p class="small mut" style="margin:10px 0 0">${esc(main.origine||'')}${main.nota?' · '+esc(main.nota):''}. </p>
+ </div>
+ <div class="box" style="display:flex;flex-direction:column;gap:10px">
+  <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="cap">Difese · limite ${esc(rm)}%</span><span><b>${esc(fmt(e.vita))}</b> vita · <b>${esc(fmt(e.scudo_energia))}</b> ES</span></div>
+  ${resRow('Fuoco',e.res_fuoco)}${resRow('Freddo',e.res_freddo)}${resRow('Fulmine',e.res_fulmine)}${resRow('Caos',e.res_caos)}
+  <div class="small mut">Armatura ${esc(fmt(e.armatura))} · riduzione fisica ${esc(e.riduzione_fisica_pct)}% · origine: ${esc(e.origine||'PoB2')}</div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap">${fx}</div>
+ </div>
+ <div class="box">
+  <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span class="cap">Spirito</span><span>${sp.usato==null?'usato: <span class="mut">dato mancante</span>':'usato <b>'+esc(sp.usato)+'</b>'} / <b>${esc(sp.totale??'–')}</b>${sp.libero!=null?' · <b style="color:var(--okt)">'+esc(sp.libero)+'</b> libero':''}</span></div>
+  <div class="spbar" role="img" aria-label="Spirito usato ${esc(sp.usato??'dato mancante')} su ${esc(sp.totale??'?')}">${sp.usato!=null&&sp.totale?`<div style="width:${Math.min(100,sp.usato/sp.totale*100)}%;background:var(--fire)"></div><div style="flex:1;background:#2e4a36"></div>`:''}</div>
+  <div class="small mut" style="margin-top:8px">${esc(sp.nota||'')}</div>
+  <a href="#servitori" data-go="servitori" class="small">Tutti i servitori per livello</a>
+ </div>`;
+ // strip phone
+ $('#stripK').textContent=(main.nome||'DANNO').toUpperCase();
+ $('#stripV').textContent=main.valore==null?'n/d':fmt(main.valore,2);
+ $('#stripRes').innerHTML=[e.res_fuoco,e.res_freddo,e.res_fulmine,e.res_caos].map((v,i)=>`<span class="chip ${v!=null&&v>=rm?'c-conf':'c-rif'}" title="${['Fuoco','Freddo','Fulmine','Caos'][i]}">${['Fu','Fr','Fl','Ca'][i]} ${esc(v??'–')}</span>`).join('');
+ $('#stripSp').textContent=(sp.usato??'?')+'/'+(sp.totale??'?');
+}
+
+/* ---------- header, timeline ---------- */
+function renderHead(){
+ const p=D.stato?.personaggio||{};
+ $('#title').innerHTML=`${esc(p.nome||'Personaggio')} <span>· ${esc(p.ascendenza&&p.ascendenza!=='None'?p.ascendenza:p.classe||'')} liv. ${esc(p.livello??'?')}</span>`;
+ const n=Object.values(D.fonti).filter(f=>['IN ATTESA','SCADUTA'].includes(effStato(f))).length;
+ $('#badge').textContent=n+' da rivedere';
+ $('#badge').className='chip '+(n?'c-alert':'c-conf');
+ const fasi=D.piano?.fasi||[]; const ci=Math.max(0,fasi.findIndex(f=>f.stato==='corrente'));
+ $('#tl').style.setProperty('--n',fasi.length||1);
+ const pct=fasi.length>1?(ci/(fasi.length-1))*84:0;
+ $('#tl').innerHTML=`<div class="bar" style="width:${pct}%"></div>`+fasi.map((f,i)=>{const c=i<ci?'done':i===ci?'cur':'';
+  const lab=f.nome.replace('Atto ','');
+  return `<a href="#fase-${esc(f.id)}" data-go="percorso" class="${c}"><span class="dot">${i<ci?'✓':esc(/^\d+$/.test(lab)?lab:lab[0])}</span><span>${esc(f.nome)}${i===ci?' · sei qui':''}</span></a>`}).join('');
+}
+
+/* ---------- prossimo livello ---------- */
+function renderNext(){
+ const pl=D.piano?.prossimo_livello; const el=$('#next');
+ if(!pl){el.innerHTML='<h2 id="nextH">Scelte suggerite</h2><p class="mut">Piano non disponibile.</p>';return}
+ const sc=pl.scelte[selScelta]||pl.scelte[0];
+ const oi=Math.min(selOpt[sc.id]||0,sc.opzioni.length-1); const o=sc.opzioni[oi];
+ const lv=D.stato?.personaggio?.livello;
+ const done=D.scelte[sc.id];
+ const rows=metrics().map(m=>{
+  const now=m.now==null?NA:esc(fmt(m.now,m.dec||0));
+  const a=o.dopo?.valori?o.dopo.valori[m.k]:null;
+  if(a==null){const nb=o.dopo?.valori&&m.now==null;
+   return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale">${nb?'<span class="mut">non nel build</span>':now}</td><td class="r" data-l="Dopo">${nb?'<span class="mut">non nel build</span>':NA}</td><td class="r" data-l="Differenza"><span class="mut">—</span></td></tr>`}
+  if(m.now==null)return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale"><span class="mut">non nel build</span></td><td class="r" data-l="Dopo" style="font-weight:700">${esc(fmt(a,m.dec||0))}</td><td class="r" data-l="Differenza" style="font-weight:700;color:var(--okt)">nuovo</td></tr>`;
+  const d=m.now==null?null:a-m.now; const good=m.res&&a>=resMax();
+  return `<tr><th scope="row" data-l="Valore">${esc(m.label)}</th><td class="r" data-l="Attuale">${now}</td><td class="r" data-l="Dopo" style="font-weight:700;color:${good?'var(--okt)':'var(--ink)'}">${esc(fmt(a,m.dec||0))}</td><td class="r" data-l="Differenza" style="font-weight:700;color:${d==null||d===0?'var(--mut)':d>0?'var(--okt)':'var(--badt)'}">${d==null?'—':d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),m.dec||0))}</td></tr>`}).join('');
+ el.innerHTML=`
+ <div class="sec-h"><h2 id="nextH">Livello ${esc(pl.livello)} · scelte suggerite</h2><span class="small mut">Sempre il livello dopo quello attuale (${esc(lv??'?')})</span></div>
+ <div class="tabs" role="tablist">${pl.scelte.map((s,i)=>`<button class="tab" role="tab" aria-selected="${i===selScelta}" data-sc="${i}">${esc(s.titolo)}${D.scelte[s.id]?' ✓':''}</button>`).join('')}</div>
+ <div class="small">${esc(sc.perche)}</div>
+ <div class="opts">${sc.opzioni.map((x,i)=>`<button class="opt" aria-pressed="${i===oi}" data-op="${i}"><b>${esc(x.nome)}</b><span class="s">${esc(x.sotto)}</span><span>${tags(x)}</span></button>`).join('')}</div>
+ <div class="proco"><div><b style="color:var(--okt)">Pro</b><ul>${o.pro.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div><div><b style="color:var(--badt)">Contro</b><ul>${o.contro.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div></div>
+ ${o.effetto_dichiarato?`<div class="note">Effetto dichiarato dalla fonte: ${esc(o.effetto_dichiarato)}. Non è un ricalcolo PoB2, quindi non entra nella colonna «dopo».</div>`:''}
+ ${o.nota_adattamento?`<div class="note">Adattamento al tuo stato: ${esc(o.nota_adattamento)}</div>`:''}
+ ${o.nota_ricalcolo?`<div class="note">Ricalcolo: ${esc(o.nota_ricalcolo)}</div>`:''}
+ <table class="stack"><thead><tr><th scope="col">Valore</th><th scope="col" class="r">Attuale</th><th scope="col" class="r">Con «${esc(o.nome)}»</th><th scope="col" class="r">Differenza</th></tr></thead><tbody>${rows}</tbody></table>
+ <div class="small mut">${o.dopo?.valori?'Valori «dopo»: '+esc(o.dopo.origine)+' · '+esc(o.dopo.data)+(pl.nota_ricalcolo?'. '+esc(pl.nota_ricalcolo):''):'Valori «dopo» non calcolati: '+esc(o.dopo?.motivo_mancante||'manca un ricalcolo PoB2.')}</div>
+ <div>${srcLine(o.fonti)}</div>
+ <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+  <button class="btn pri" id="doneBtn" ${db?'':'disabled'}>${done?'Cambia: ho scelto «'+esc(o.nome)+'»':'Fatto: ho scelto «'+esc(o.nome)+'»'}</button>
+  ${done?`<span class="small mut">Registrato il ${esc(done.data)}: «${esc(done.opzione_nome)}»</span>`:''}
+  ${db?'':'<span class="small mut">Salvataggio non disponibile in questa vista: dillo in chat.</span>'}
+ </div>`;
+}
+
+/* ---------- percorso ---------- */
+function stepHtml(p){const f=D.scelte['passo:'+p.id];
+ return `<div class="step ${f?'fatto':''}"><button class="chk" aria-pressed="${!!f}" aria-label="Segna come fatto: ${esc(p.testo)}" data-step="${esc(p.id)}" ${db?'':'disabled'}>${f?'✓':''}</button><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`}
+function sceltaHtml(sc){return `<div class="box" style="padding:12px;margin:8px 0"><b>${esc(sc.titolo)}</b><div class="small mut">${esc(sc.perche||'')}</div>${sc.opzioni.map(o=>`<div class="step"><div class="t"><b>${esc(o.nome)}</b> <span class="small mut">${esc(o.sotto)}</span><div class="small"><span style="color:var(--okt)">+</span> ${esc(o.pro.join(' · '))}</div><div class="small"><span style="color:var(--badt)">−</span> ${esc(o.contro.join(' · '))}</div><div>${srcLine(o.fonti)}</div></div><div class="tags">${tags(o)}</div></div>`).join('')}</div>`}
+function renderPercorso(){
+ const P=D.piano; if(!P)return;
+ const alt=P.alternative_in_attesa||[];
+ $('#percorso').innerHTML=`<div class="sec-h"><h2>Percorso</h2><span class="small mut">Solo fonti validate</span></div>
+ ${P.nota_confermato?`<div class="note" style="margin-bottom:8px">${esc(P.nota_confermato)}</div>`:''}
+ ${P.fasi.map(f=>{const n=f.passi.length,d=f.passi.filter(p=>D.scelte['passo:'+p.id]).length;
+  return `<details class="fase" id="fase-${esc(f.id)}" ${f.stato==='corrente'?'open':''}><summary>${esc(f.nome)} <span class="small mut">· livelli ${esc(f.livelli)} · ${d} di ${n} fatti</span>${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''}</summary>
+  <div class="small mut">${esc(f.obiettivo||'')}</div>
+  ${f.passi.map(stepHtml).join('')||'<p class="small mut">Nessun passo da fonti validate.</p>'}
+  ${(f.scelte||[]).map(sceltaHtml).join('')}</details>`}).join('')}
+ ${alt.length?`<details class="fase"><summary>Alternative da valutare <span class="chip c-att">fonti IN ATTESA</span></summary><p class="small mut">Non fanno parte del piano finché non validi la fonte.</p>${alt.map(a=>`<div class="step"><div class="t">${esc(a.testo)}<div class="small mut">${esc(a.nota||'')}</div><div class="src"><a href="#f-${esc(a.fonte)}" data-go="fonti">${esc(D.fonti[a.fonte]?.titolo||a.fonte)}</a></div></div><div class="tags"><span class="chip ${stChip(effStato(D.fonti[a.fonte]))}">${esc(effStato(D.fonti[a.fonte]))}</span></div></div>`).join('')}</details>`:''}`;
+}
+
+/* ---------- livello per livello ---------- */
+const LM=[['vita','Vita'],['es','ES'],['res_fuoco','Res. fuoco'],['res_freddo','Res. freddo'],['res_fulmine','Res. fulmine'],['res_caos','Res. caos'],['armatura','Armatura'],['dps_spark','DPS Spark'],['dps_warrior','DPS Skeletal Warrior']];
+function deltas(base,a){const out=LM.filter(([k])=>a&&base&&a[k]!=null&&base[k]!=null&&Math.abs(a[k]-base[k])>0.005).map(([k,l])=>{const d=a[k]-base[k];return `${esc(l)} ${esc(fmt(base[k],2))} → <b>${esc(fmt(a[k],2))}</b> <span class="${d>0?'up':'dn'}">${d>0?'+':'−'}${esc(fmt(Math.abs(d),2))}</span>`});
+ return out.length?out.join(' · '):'<span class="mut">nessun cambiamento sui valori misurati</span>'}
+const CAT={consigliato:'consigliato',difesa:'migliore per la difesa',danno:'migliore per il danno',servitori:'migliore per i servitori',alternativa:'alternativa'};
+function pasHtml(o,base,rec){if(!o)return'';
+ return `<div class="pas ${rec?'rec':''}"><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><b>${esc(o.nome)}</b><span class="chip ${rec?'c-fire':'c-off'}">${esc(CAT[rec?'consigliato':o.categoria]||o.categoria)}</span><span class="small mut">${o.punti===1?'1 punto':esc(o.punti)+' punti'}</span></div>
+ <div class="small">${esc(o.effetto)}</div>
+ ${o.punti>1?`<div class="small mut">Primo nodo da prendere: ${esc(o.primo_nodo_nome||'')}</div>`:''}
+ <div class="d">${deltas(base,o.dopo)}${o.punti>1?' <span class="small mut">(con tutti i '+esc(o.punti)+' punti)</span>':''}</div></div>`}
+function renderLivelli(){
+ const L=D.livelli, el=$('#livelli'); if(!L){el.innerHTML='<h2>Livello per livello</h2><p class="mut">Dati non disponibili.</p>';return}
+ const cur=D.stato?.personaggio?.livello??L.livello_attuale;
+ el.innerHTML=`<div class="sec-h"><h2>Livello per livello</h2><span class="small mut">Dal livello ${esc(cur+1)} · passivi e gemme ricalcolati con PoB2</span></div>
+ <div class="note" style="margin-bottom:8px">${esc(L.metodo.passivi)}</div>
+ ${(L.avvisi||[]).map(a=>`<div class="small" style="color:var(--warn)">${esc(a)}</div>`).join('')}
+ ${L.livelli.filter(x=>x.livello>cur).map((x,i)=>{const done=D.scelte['liv:'+x.livello];const c=x.passivi.consigliato;
+  return `<details class="lv" id="lv-${esc(x.livello)}" ${i<2?'open':''}><summary><b>Liv. ${esc(x.livello)}</b>${i===0?' <span class="chip c-fire">prossimo</span>':''}<span class="small">${c?'Passivo: '+esc(c.punti>1?c.primo_nodo_nome+' → '+c.nome:c.nome):''}</span>${x.gemme.length?' <span class="chip c-guida">gemme</span>':''}${x.guida.length?' <span class="chip c-off">'+x.guida.length+' dalle guide</span>':''}${done?' <span class="chip c-conf">fatto</span>':''}</summary>
+  <div class="lvgrid">
+   <div><h3>Passivo (1 punto) <span class="chip c-verif">DA VERIFICARE</span></h3>${pasHtml(c,x.base,true)}${x.passivi.alternative.map(a=>pasHtml(a,x.base,false)).join('')}</div>
+   <div><h3>Gemme e upgrade</h3>${x.gemme.length?x.gemme.map(g=>`<div class="step"><div class="t">${esc(g.testo)}${g.dettaglio?'<div class="small">'+Object.entries(g.dettaglio).map(([k,v])=>`${esc(k)} ${esc(fmt(v[0],2))} → <b>${esc(fmt(v[1],2))}</b> <span class="up">+${esc(fmt(v[1]-v[0],2))}</span>`).join(' · ')+'</div>':''}<div class="src">${esc(g.origine||'')}</div></div><div class="tags"><span class="chip ${affChip(g.affidabilita)}">${esc(g.affidabilita)}</span></div></div>`).join(''):'<p class="small mut">Nessun cambiamento sulle gemme a questo livello.</p>'}</div>
+   <div><h3>Dalle guide validate</h3>${x.guida.length?x.guida.map(g=>`<div class="step"><div class="t">${esc(g.testo)}<div>${srcLine(g.fonti)}</div></div><div class="tags">${tags(g)}</div></div>`).join(''):'<p class="small mut">Nessuna indicazione delle guide per questo livello.</p>'}</div>
+  </div>
+  <div style="padding-bottom:12px"><button class="btn" data-lv="${esc(x.livello)}" ${db?'':'disabled'}>${done?'Segna come da fare':'Segna livello '+esc(x.livello)+' come fatto'}</button></div></details>`}).join('')}
+ <p class="small mut">${esc(L.metodo.gemme)} ${esc(L.metodo.guida)}</p>`;
+}
+
+/* ---------- servitori ---------- */
+function renderServ(){
+ const V=D.serv; if(!V)return;
+ const sp=V.spirito||{};
+ const fasi=Object.fromEntries((D.piano?.fasi||[]).map(f=>[f.id,f]));
+ const cur=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
+ $('#servitori').innerHTML=`<div class="sec-h"><h2>Servitori e Spirito</h2><span class="small">Spirito <b>${esc(sp.totale??'?')}</b> · libero ${sp.libero==null?'<span class="mut">dato mancante</span>':'<b>'+esc(sp.libero)+'</b>'}</span></div>
+ <table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col">Ruolo</th><th scope="col" class="r">Spirito</th><th scope="col">Quando</th><th scope="col">Affidabilità</th></tr></thead><tbody>
+ ${V.servitori.map(s=>`<tr><th scope="row" data-l="Servitore"><b>${esc(s.nome)}</b>${s.in_uso?' <span class="chip c-conf">in uso</span>':''}${s.consigliato_fase===cur?' <span class="chip c-fire">consigliato ora</span>':''}<div class="small mut">${esc(s.tipo)} · ${esc(s.note)}</div></th><td data-l="Ruolo">${esc(s.ruolo)}</td><td class="r" data-l="Spirito">${s.spirito==null?NA:esc(s.spirito)+'<div class="src">'+esc(s.spirito_origine||'')+'</div>'}</td><td data-l="Quando">${esc(s.livello)}<div class="src">${esc(s.dove)}</div></td><td data-l="Affidabilità">${tags(s)}<div>${srcLine(s.fonti)}</div></td></tr>`).join('')}
+ </tbody></table>
+ <h3 style="margin-top:14px">Da dove arriva altro Spirito</h3>
+ ${(V.fonti_spirito||[]).map(x=>`<div class="step"><div class="t">${esc(x.nome)} <b>${x.valore==null?'':'+'+esc(x.valore)}</b>${x.valore==null?' <span class="small mut">valore: dato mancante</span>':''}<div>${srcLine(x.fonti)}</div></div><div class="tags">${tags(x)}</div></div>`).join('')}
+ <p class="small mut">Combinazioni nel budget: non calcolabili finché i costi in Spirito dei servitori 1.0 restano dato mancante.</p>`;
+}
+
+/* ---------- stato ---------- */
+function renderStato(){
+ const s=D.stato; if(!s)return;
+ const p=s.personaggio||{}, pos=s.posizione||{};
+ const gr=(s.gruppi_abilita||[]).map(g=>`<li>${g.gemme.map(x=>`${x.supporto?'<span class="mut">+ ':'<b>'}${esc(x.nome)} ${esc(x.livello)}${x.supporto?'</span>':'</b>'}`).join(' ')}${g.slot?` <span class="src">(${esc(g.slot)})</span>`:''}</li>`).join('');
+ const eq=Object.entries(s.equipaggiamento||{}).map(([k,v])=>{const lines=(v||[]).filter(l=>!/^(Unique ID|Item Level|Quality|LevelReq|Implicits|Rarity):/.test(l));
+  return `<tr><th scope="row" data-l="Slot">${esc(k)}</th><td data-l="Oggetto"><b>${esc(lines[0]||'')}</b>${lines[1]&&!/[:%+]/.test(lines[1])?' <span class="mut">'+esc(lines[1])+'</span>':''}<div class="small mut">${esc(lines.slice(/[:%+]/.test(lines[1]||'')?1:2).join(' · '))}</div></td></tr>`}).join('');
+ const disc=(s.discrepanze_pob2||[]).map(d=>`<li><b>${esc(d.campo)}</b>: PoB2 ${esc(d.pob2)} · gioco ${esc(d.gioco)}${d.nota?' <span class="mut">('+esc(d.nota)+')</span>':''}</li>`).join('');
+ const at=s.attributi||{};
+ $('#stato').innerHTML=`<div class="sec-h"><h2>Stato</h2><span class="small mut">Aggiornato ${esc(s.aggiornato||'')} · ${esc(s.fonte||'')}</span></div>
+ <div class="two" style="gap:16px">
+  <div>
+   <p style="margin:0 0 8px"><b>${esc(p.nome)}</b> · ${esc(p.classe)} liv. ${esc(p.livello)} · ascendenza ${esc(p.ascendenza==='None'?'non ancora scelta':p.ascendenza)} · Atto ${esc(pos.atto??'?')} (${esc(pos.zona||'')}) · lega ${esc(p.lega||'')}</p>
+   <p class="small" style="margin:0 0 8px">For ${esc(at.for)} · Des ${esc(at.des)} · Int ${esc(at.int)} · ${esc(s.passivi?.numero_nodi??'?')} nodi passivi</p>
+   <h3>Gemme</h3><ul style="padding-left:18px;margin:6px 0">${gr}</ul>
+   ${disc?`<h3>PoB2 e gioco non concordano</h3><ul class="small" style="padding-left:18px;margin:6px 0">${disc}</ul><p class="small mut">I valori delle schermate di gioco prevalgono.</p>`:''}
+  </div>
+  <div><h3>Equipaggiamento</h3><table class="stack"><tbody>${eq}</tbody></table></div>
+ </div>`;
+}
+
+/* ---------- fonti ---------- */
+function usedBy(id){const out=[];const P=D.piano;if(!P)return out;
+ (P.prossimo_livello?.scelte||[]).forEach(s=>s.opzioni.forEach(o=>{if((o.fonti||[]).includes(id))out.push('Liv. '+P.prossimo_livello.livello+': '+o.nome)}));
+ P.fasi.forEach(f=>{f.passi.forEach(p=>{if((p.fonti||[]).includes(id))out.push(f.nome+': '+p.testo)});(f.scelte||[]).forEach(s=>s.opzioni.forEach(o=>{if((o.fonti||[]).includes(id))out.push(f.nome+': '+o.nome)}))});
+ (D.serv?.servitori||[]).forEach(s=>{if((s.fonti||[]).includes(id))out.push('Servitori: '+s.nome)});
+ return out}
+function renderFonti(){
+ const all=Object.values(D.fonti);
+ const cnt=s=>all.filter(f=>effStato(f)===s).length;
+ const FL=['tutte','da rivedere','VALIDATA','IN ATTESA','SCADUTA','RIFIUTATA'];
+ const list=all.filter(f=>{const s=effStato(f);return ffilter==='tutte'||(ffilter==='da rivedere'?['IN ATTESA','SCADUTA'].includes(s):s===ffilter)})
+  .sort((a,b)=>{const o={'SCADUTA':0,'IN ATTESA':1,'VALIDATA':2,'RIFIUTATA':3};return (o[effStato(a)]-o[effStato(b)])||(a.titolo||'').localeCompare(b.titolo||'')});
+ $('#fonti').innerHTML=`<div class="sec-h"><h2>Fonti</h2><span class="small">${cnt('VALIDATA')} validate · ${cnt('IN ATTESA')} in attesa · ${cnt('SCADUTA')} scadute · ${cnt('RIFIUTATA')} rifiutate</span></div>
+ <div class="filters" role="group" aria-label="Filtra fonti">${FL.map(x=>`<button class="tab" aria-selected="${x===ffilter}" data-ff="${esc(x)}">${esc(x==='tutte'||x==='da rivedere'?x:x.toLowerCase())}</button>`).join('')}</div>
+ <p class="small mut" style="margin:4px 0">Solo le fonti VALIDATE alimentano il piano. Una fonte validata scade dopo ${esc(D.regole?.scadenza_giorni||21)} giorni senza verifica. Le ufficiali (GGG, poe2db) sono validate di default.</p>
+ ${list.map(f=>{const s=effStato(f);const u=usedBy(f.id);
+  return `<div class="fcard" id="f-${esc(f.id)}"><div>
+   <div><span class="chip ${stChip(s)}">${esc(s)}</span>${f.ufficiale?' <span class="chip c-conf">ufficiale</span>':''}${f.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''} <b>${/^https:\/\//.test(f.link||'')?`<a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.titolo)}</a>`:esc(f.titolo)}</b></div>
+   <div class="meta">${esc(f.autore||'')} · ${esc(f.sito||'')} · ${esc(f.tipo||'')} · versione ${esc(f.versione_gioco||'dato mancante')} · pubblicata ${esc(f.data_pubblicazione||'n/d')} · aggiornata ${esc(f.ultimo_aggiornamento||'n/d')} · verificata ${esc(f.ultima_verifica||'n/d')}</div>
+   <div class="small" style="margin-top:4px">${esc(f.sintesi||'')}</div>
+   ${(f.avvisi||[]).map(a=>`<div class="small" style="color:var(--warn)">${esc(a)}</div>`).join('')}
+   <div class="small mut" style="margin-top:4px">Alimenta: ${esc((f.alimenta||[]).join(', ')||'—')}${u.length?' · usata in '+u.length+' punti del piano':''}</div>
+   ${u.length&&s!=='VALIDATA'?`<div class="warnline" style="margin-top:6px">Queste parti del piano dipendono da questa fonte e vanno sostituite: ${esc(u.slice(0,6).join(' · '))}${u.length>6?' …':''}. Chiedi in chat una sostituzione.</div>`:''}
+   ${f.ultima_decisione?`<div class="small mut" style="margin-top:4px">Ultima decisione: ${esc(f.ultima_decisione.stato)} il ${esc(f.ultima_decisione.data)} (${esc(f.ultima_decisione.canale)})${f.ultima_decisione.motivo?' · '+esc(f.ultima_decisione.motivo):''}</div>`:''}
+  </div><div class="acts">
+   ${s!=='VALIDATA'?`<button class="btn ok" data-dec="VALIDATA" data-id="${esc(f.id)}" ${db?'':'disabled'}>Valida</button>`:''}
+   ${s!=='RIFIUTATA'?`<button class="btn no" data-dec="RIFIUTATA" data-id="${esc(f.id)}" ${db?'':'disabled'}>Rifiuta</button>`:''}
+   ${s==='SCADUTA'?'':''}
+  </div></div>`}).join('')||'<p class="mut">Nessuna fonte in questo filtro.</p>'}`;
+}
+
+/* ---------- storico ---------- */
+function renderStorico(){
+ const v=[...D.storico].sort((a,b)=>(b.data||'').localeCompare(a.data||'')||(b.ts||0)-(a.ts||0));
+ $('#storico').innerHTML=`<div class="sec-h"><h2>Storico</h2><span class="small mut">${v.length} voci</span></div>
+ <table class="stack"><thead><tr><th scope="col">Data</th><th scope="col">Sezione</th><th scope="col">Cosa</th><th scope="col">Perché</th></tr></thead><tbody>
+ ${v.map(x=>`<tr><td data-l="Data">${esc(x.data)}</td><td data-l="Sezione">${esc(x.sezione)}</td><td data-l="Cosa">${esc(x.cosa)}</td><td data-l="Perché">${esc(x.perche||'')}${(x.fonti||[]).length?'<div>'+srcLine(x.fonti)+'</div>':''}</td></tr>`).join('')}
+ </tbody></table>`;
+}
+
+/* ---------- phone tabs ---------- */
+const PT=[['livelli','Livelli'],['percorso','Percorso'],['servitori','Servitori'],['stato','Stato'],['fonti','Fonti'],['storico','Storico'],['danni','Danni e difese']];
+function renderTabs(){
+ $('#ptabs').innerHTML=PT.map(([k,l])=>`<button role="tab" aria-selected="${k===ptab}" data-pt="${k}">${l}</button>`).join('');
+ ['livelli','percorso','servitori','stato','fonti','storico'].forEach(k=>$('#'+k).classList.toggle('vis',k===ptab));
+}
+function go(k){
+ if(k==='danni'){openStats(true);return}
+ if(PT.some(p=>p[0]===k)){ptab=k;ls.set('ptab',k);renderTabs()}
+}
+function openStats(v){$('#stats').classList.toggle('open',v);$('#strip').setAttribute('aria-expanded',v);if(v)window.scrollTo({top:0})}
+
+function renderAll(){if(!D.stato&&!D.piano)return;renderHead();renderStats();renderNext();renderLivelli();renderPercorso();renderServ();renderStato();renderFonti();renderStorico();renderTabs();
+ $('#foot').textContent=`Piano e stato aggiornati da Claude · decisioni e spunte salvate nell'app · DPS da PoB2, difese dalla schermata di gioco quando disponibile · nessun valore stimato a mano.`;
+ $('#banner').innerHTML=dbState==='assente'?'<div class="banner">Salvataggio non disponibile in questa vista: le decisioni sulle fonti e le spunte non si possono salvare da qui. Puoi decidere in chat.</div>':'';
+}
+
+/* ---------- azioni ---------- */
+let pending=null;
+function askDecision(id,stato){
+ const f=D.fonti[id]; pending={id,stato};
+ $('#dlgT').textContent=(stato==='VALIDATA'?'Validare':'Rifiutare')+' «'+(f?.titolo||id)+'»';
+ const u=usedBy(id);
+ $('#dlgP').textContent=stato==='RIFIUTATA'&&u.length?`Questa fonte alimenta ${u.length} punti del piano: verranno segnalati come da sostituire.`:'La decisione resta nello storico con data e motivo.';
+ $('#dlgM').value=''; $('#dlg').showModal();
+}
+async function saveDecision(id,stato,motivo){
+ const f=D.fonti[id]; if(!db||!f)return;
+ const data=today(), ts=Date.now();
+ try{
+  await db.doc('decisioni/'+ts+'-'+id).set({id_fonte:id,stato,motivo,data,canale:'app',ts});
+  await db.doc('storico/'+ts).set({data,ts,sezione:'fonti',cosa:(stato==='VALIDATA'?'Validata':'Rifiutata')+': '+(f.titolo||id),perche:motivo||'(nessun motivo)',fonti:[id]});
+ }catch(e){alertBox('Salvataggio non riuscito: '+(e.message||e))}
+}
+async function markChoice(sc,o){
+ if(!db)return; const data=today(),ts=Date.now();
+ try{
+  await db.doc('scelte/'+sc.id).set({id:sc.id,opzione:o.id,opzione_nome:o.nome,data,ts,livello:D.piano.prossimo_livello.livello});
+  await db.doc('storico/'+ts).set({data,ts,sezione:'piano',cosa:'Scelta «'+sc.titolo+'»: '+o.nome,perche:'Segnata dall\'app',fonti:o.fonti||[]});
+ }catch(e){alertBox('Salvataggio non riuscito: '+(e.message||e))}
+}
+async function toggleStep(id){
+ if(!db)return; const k='passo:'+id, ref=db.doc('scelte/'+encodeURIComponent(k).replace(/%/g,'_'));
+ try{ if(D.scelte[k]) await ref.delete(); else await ref.set({id:k,data:today(),ts:Date.now()}) }catch(e){alertBox('Salvataggio non riuscito: '+(e.message||e))}
+}
+async function toggleLv(l){
+ if(!db)return; const k='liv:'+l, ref=db.doc('scelte/liv_'+l);
+ try{ if(D.scelte[k]) await ref.delete(); else await ref.set({id:k,data:today(),ts:Date.now()}) }catch(e){alertBox('Salvataggio non riuscito: '+(e.message||e))}
+}
+function alertBox(t){$('#banner').innerHTML=`<div class="banner" role="alert">${esc(t)}</div>`}
+
+document.addEventListener('click',ev=>{
+ const t=ev.target.closest('button,a'); if(!t)return;
+ if(t.dataset.go){go(t.dataset.go)}
+ if(t.dataset.sc!=null){selScelta=+t.dataset.sc;renderNext()}
+ else if(t.dataset.op!=null){const sc=D.piano.prossimo_livello.scelte[selScelta];selOpt[sc.id]=+t.dataset.op;ls.set('selOpt',selOpt);renderNext()}
+ else if(t.id==='doneBtn'){const sc=D.piano.prossimo_livello.scelte[selScelta];markChoice(sc,sc.opzioni[selOpt[sc.id]||0])}
+ else if(t.dataset.step){toggleStep(t.dataset.step)}
+ else if(t.dataset.lv){toggleLv(t.dataset.lv)}
+ else if(t.dataset.ff){ffilter=t.dataset.ff;renderFonti()}
+ else if(t.dataset.dec){askDecision(t.dataset.id,t.dataset.dec)}
+ else if(t.dataset.pt){go(t.dataset.pt)}
+ else if(t.id==='strip'){openStats(!$('#stats').classList.contains('open'))}
+ else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}
+ else if(t.id==='pobBtn'){$('#pobDlg').showModal()}
+});
+$('#dlg').addEventListener('close',()=>{if($('#dlg').returnValue==='ok'&&pending)saveDecision(pending.id,pending.stato,$('#dlgM').value.trim());pending=null});
+function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn').textContent='Sfondo: '+(on?'sì':'no');$('#bgBtn').setAttribute('aria-pressed',on);ls.set('bg',on)}
+setBg(ls.get('bg',true));
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(h.startsWith('f-'))go('fonti');else if(h.startsWith('fase-'))go('percorso');else if(h.startsWith('lv-'))go('livelli');else go(h)});
+
+/* ---------- caricamento ---------- */
+let dbState='attesa';
+async function loadFiles(){
+ const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
+ const [st,pi,se,fo,sto,lv]=await Promise.all(['stato','piano','servitori','fonti','storico','livelli'].map(get));
+ D.livelli=lv;
+ D.stato=st;D.piano=pi;D.serv=se;D.regole=fo?.regole;
+ FONTI0=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
+ STORICO0=sto?.voci||[];
+ applyDb();renderAll();
+}
+/* Dati del piano: file JSON accanto alla pagina (li aggiorna Claude).
+   Decisioni, scelte e voci di storico dell'app: database della pagina. */
+let FONTI0={}, STORICO0=[], DEC=[], STDB=[];
+function applyDb(){
+ const F=JSON.parse(JSON.stringify(FONTI0));
+ [...DEC].sort((a,b)=>a.ts-b.ts).forEach(d=>{const f=F[d.id_fonte];if(!f)return;
+  const base=f.ultima_decisione?.ts||0; if(d.ts<=base)return;
+  f.stato=d.stato;f.ultima_decisione={stato:d.stato,motivo:d.motivo,data:d.data,canale:d.canale,ts:d.ts};
+  if(d.stato==='VALIDATA')f.ultima_verifica=d.data});
+ D.fonti=F;
+ const seen=new Set(STORICO0.map(x=>x.ts).filter(Boolean));
+ D.storico=STORICO0.concat(STDB.filter(x=>!seen.has(x.ts)));
+}
+async function connectDb(){
+ const c=window.claude; if(!c||!c.use){dbState='assente';renderAll();return}
+ const timer=setTimeout(()=>{if(dbState==='attesa'){dbState='assente';renderAll()}},10000);
+ try{db=await c.use('db')}catch(e){db=null}
+ clearTimeout(timer);
+ if(!db){dbState='assente';renderAll();return}
+ dbState='ok';
+ db.collection('decisioni').onSnapshot(q=>{DEC=q.docs.map(d=>d.data());applyDb();renderAll()},e=>{});
+ db.collection('storico').onSnapshot(q=>{STDB=q.docs.map(d=>d.data());applyDb();renderAll()},e=>{});
+ db.collection('scelte').onSnapshot(q=>{D.scelte={};q.docs.forEach(d=>{const x=d.data();D.scelte[x.id]=x});renderAll()},e=>{});
+ renderAll();
+}
+loadFiles();
+connectDb();
+}
+</script>
+</body>
+</html>
