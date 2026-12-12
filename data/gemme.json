@@ -1,50 +1,71 @@
 {
- "schema": "gemme/v2",
+ "schema": "gemme/v3",
  "aggiornato": "2026-12-12",
- "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 14:15 (liv. 7), nemico senza resistenze, Fireball aggiunta a liv. 1.",
+ "stima_gioco": false,
+ "origine": "Ricalcolo PoB2 sul tuo export delle 23:27 (liv. 15, scettro Honour Crack), nemico senza resistenze. Piano completo verificato insieme: nessun supporto ripetuto su due abilità.",
  "capacita": {
-  "testo": "Capacità supporti oggi (schermata liv. 11): Forza 1/5, Destrezza 1/1, Intelligenza 2/9. L'unico slot di Destrezza ora è usato dal supporto di Skeletal Arsonist: Lightning Attunement (Destrezza) su Spark non entra finché non sali di Destrezza.",
-  "origine": "screenshot 12/12 sera"
+  "testo": "Supporti con questo piano: Forza 4 (Fire Attunement, Meat Shield, Elemental Armament, Ignite), Destrezza 1 (Lightning Attunement), Intelligenza 4 (Rapid Casting, Controlled Destruction, Concentrated Area, Minion Pact). Al liv. 11 la capacità era Forza 5, Destrezza 1, Intelligenza 9: controlla in gioco che ci stia ancora."
  },
+ "avviso": null,
  "consigli": [
+  {
+   "gemma": "Skeletal Arsonist",
+   "ruolo": "Danno (servitore)",
+   "supporti_attuali": [
+    "Multishot I"
+   ],
+   "togli": [
+    "Multishot I"
+   ],
+   "supporti": [
+    "Elemental Armament I"
+   ],
+   "dps_pob2_prima": 13.49,
+   "dps_pob2_dopo": 33.4,
+   "chiave_gioco": "dps:Skeletal Arsonist",
+   "perche": "Multishot dimezza il danno di ogni colpo: senza, l'Arsonist passa da 13,5 a 27,6 DPS. Con Elemental Armament arriva a 33,4 e libera lo slot di Destrezza per Spark.",
+   "costo": "Spirito invariato",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": []
+  },
   {
    "gemma": "Spark",
    "ruolo": "Attacco di tutti i giorni",
-   "supporti_attuali": [],
-   "togli": [],
-   "supporti": [
-    "Lightning Attunement",
+   "supporti_attuali": [
     "Rapid Casting I"
    ],
-   "dps_pob2_prima": 13.24,
-   "dps_pob2_dopo": 19.7,
+   "togli": [],
+   "supporti": [
+    "Lightning Attunement"
+   ],
+   "dps_pob2_prima": 32.02,
+   "dps_pob2_dopo": 40.26,
    "chiave_gioco": "dps:Spark",
-   "perche": "Più danno da fulmine e lanci più veloci; tiene il suo 9% di critico.",
-   "costo": "6 mana a lancio, nessuno Spirito",
+   "perche": "Con lo slot di Destrezza libero, Lightning Attunement dà +26%. Unleash (Intelligenza) darebbe +20% ma costa 4 mana in più.",
+   "costo": "8 mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": [],
-   "nota": "Lightning Attunement richiede lo slot di Destrezza, oggi occupato da Arsonist: in alternativa tieni Rapid Casting e aspetta il ricalcolo."
+   "fonti": []
   },
   {
    "gemma": "Fireball",
    "ruolo": "Boss e situazioni difficili",
-   "supporti_attuali": [],
-   "togli": [],
-   "supporti": [
+   "supporti_attuali": [
     "Controlled Destruction",
     "Fire Attunement"
    ],
-   "dps_pob2_prima": 15.25,
-   "dps_pob2_dopo": 23.1,
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 53.91,
+   "dps_pob2_dopo": 53.91,
    "chiave_gioco": "dps:Fireball",
-   "perche": "Colpi grossi e lenti: Controlled Destruction rende di più qui. Il critico è solo 7% e i supporti di critico sono di livello 3-4.",
-   "costo": "10 mana a lancio, nessuno Spirito",
+   "perche": "Già a posto: è la tua abilità che fa più danno. Il passo che conta è alzare la gemma: liv. 5 = 90,7 DPS (+68%).",
+   "costo": "14 mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": null,
-   "nota": "Fatto: Fireball è già a liv. 3 (28,2 DPS in gioco)."
+   "prossimo_passo": "Fireball liv. 5 con una gemma grezza liv. 5: 53,9 → 90,7 DPS PoB2."
   },
   {
    "gemma": "Flame Wall",
@@ -59,15 +80,15 @@
     "Ignite I",
     "Concentrated Area"
    ],
-   "dps_pob2_prima": 5.11,
-   "dps_pob2_dopo": 6.82,
+   "dps_pob2_prima": 10.05,
+   "dps_pob2_dopo": 13.87,
    "chiave_gioco": "dps:Flame Wall",
-   "perche": "Prolonged Duration allunga il muro (da 4,6 a 6 s) ma non aumenta il danno e costa 2 mana in più. Ignite + Concentrated Area danno +33%. Swift Affliction renderebbe simile ma l'unico slot di Destrezza va a Spark.",
-   "costo": "14 mana a lancio",
+   "perche": "Prolonged Duration non aumenta il danno. Ignite + Concentrated Area danno +38% e costano 3 mana in meno.",
+   "costo": "da 20 a 20 mana",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "nota": "PoB2 non torna con il gioco su Flame Wall (5,1 contro 12,1): la stima in gioco è meno affidabile."
+   "nota": "Al liv. 7 PoB2 dava a Flame Wall meno della metà del valore in gioco: verifica con uno screenshot."
   },
   {
    "gemma": "Unearth",
@@ -77,33 +98,27 @@
    "supporti": [
     "Minion Pact I"
    ],
-   "dps_pob2_prima": 5.71,
-   "dps_pob2_dopo": 8.04,
+   "dps_pob2_prima": 18.07,
+   "dps_pob2_dopo": 25.33,
    "chiave_gioco": "dps:Unearth",
-   "perche": "+41% al danno dell'incantesimo, consumando vita di un tuo servitore a ogni lancio (funziona solo se ne ha abbastanza).",
-   "costo": "7 mana a lancio",
+   "perche": "+40% al danno dell'incantesimo, consumando vita di un tuo servitore a ogni lancio.",
+   "costo": "12 mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": [],
-   "sostituire": "Hai già Skeletal Arsonist: Unearth resta come carne da macello.",
-   "sostituire_affidabilita": "DA GUIDA",
-   "sostituire_fonti": [
-    "mobalytics-aaron-levelling",
-    "maxroll-minion-army-leveling"
-   ]
+   "fonti": []
   },
   {
    "gemma": "Skeletal Warrior",
-   "ruolo": "Tank (dallo scettro)",
-   "supporti_attuali": [],
-   "togli": [],
-   "supporti": [
+   "ruolo": "Tank (scettro Honour Crack)",
+   "supporti_attuali": [
     "Meat Shield I"
    ],
-   "dps_pob2_prima": 5.88,
-   "dps_pob2_dopo": 3.4,
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 13.92,
+   "dps_pob2_dopo": 13.92,
    "chiave_gioco": "dps:Skeletal Warrior",
-   "perche": "Facoltativo: il guerriero subisce meno danni e tiene i nemici lontano da te, ma fa meno danno. Usa l'ultimo slot di Forza.",
+   "perche": "Già a posto con Meat Shield: fa da scudo. Honour Crack gli dà +36% danno (aura dello scettro).",
    "costo": "nessun costo",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -111,7 +126,5 @@
    "difensivo": true
   }
  ],
- "nota": "Nessuna guida validata usa questa combinazione di supporti: è un calcolo PoB2, da verificare in gioco. Finché non arriva un nuovo export, la stima in gioco non si mostra: i tuoi valori in gioco del liv. 11 includono già alcuni supporti.",
- "avviso": "Consigli calcolati sul build del liv. 7 (export 14:15). Al liv. 11 hai Spark, Flame Wall, Fireball e Unearth a liv. 3 e Skeletal Arsonist liv. 4: con un nuovo export PoB2 li ricalcolo.",
- "stima_gioco": false
+ "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco. Con un nuovo screenshot delle gemme aggiungo i valori in gioco."
 }

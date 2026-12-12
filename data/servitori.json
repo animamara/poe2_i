@@ -3,10 +3,10 @@
  "aggiornato": "2026-12-12",
  "spirito": {
   "totale": 132,
-  "totale_origine": "screenshot 12/12 sera",
-  "usato": null,
-  "libero": 11,
-  "nota": "Barra in gioco: Spirito 11/132; il pannello abilità mostra 26 Spirito. Quale sia il libero è DA VERIFICARE."
+  "totale_origine": "PoB2 export 23:27 (scettro Honour Crack)",
+  "usato": 47,
+  "libero": 85,
+  "nota": "Da PoB2: Skeletal Arsonist riserva 47 Spirito. DA VERIFICARE in gioco."
  },
  "fonti_spirito": [
   {
@@ -78,8 +78,8 @@
    "nome": "Skeletal Arsonist",
    "tipo": "gemma",
    "ruolo": "danno",
-   "spirito": 65,
-   "spirito_origine": "PoB2 v0.25 (gemma liv. 2)",
+   "spirito": 47,
+   "spirito_origine": "PoB2 export 23:27 (gemma liv. 4)",
    "livello": "in uso (liv. 4)",
    "dove": "gemma",
    "note": "Ce l'hai: gemma liv. 4 con un supporto di Destrezza.",
@@ -98,11 +98,11 @@
    "nome": "Raging Spirits",
    "tipo": "gemma / Volcano",
    "ruolo": "danno",
-   "spirito": null,
-   "spirito_origine": null,
-   "livello": "dopo The King in the Mists",
+   "spirito": 30,
+   "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
+   "livello": "subito (gemma grezza liv. 4)",
    "dove": "gemma",
-   "note": "Maxroll (pre-1.0) da gemma; Outputlag (1.0) li evoca con Volcano.",
+   "note": "Gemma: fino a 10 spiriti per 5 s, 70% fisico convertito in fuoco (tooltip in gioco). PoB2 liv. 4: 39,9 DPS per singolo spirito, con Honour Crack.",
    "fonti": [
     "maxroll-minion-army-leveling",
     "outputlag-best-minion-1.0"
@@ -110,7 +110,25 @@
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": true,
    "in_uso": false,
-   "consigliato_fase": "atto1"
+   "consigliato_fase": "atto1",
+   "dps_pob2": 39.94
+  },
+  {
+   "id": "spirits-of-solerai",
+   "nome": "Spirits of Solerai",
+   "tipo": "gemma",
+   "ruolo": "danno di fuoco a cono",
+   "spirito": 30,
+   "spirito_origine": "tooltip in gioco (da Giuseppe)",
+   "livello": "dato mancante",
+   "dove": "gemma",
+   "note": "Fino a 6 spiriti per 12 s, Spiritfire 4-6 danno da fuoco a cono di 1,8 m (tooltip in gioco). Non è nei dati di PoB2: DPS dato mancante, confronto con Raging Spirits non calcolabile.",
+   "fonti": [],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto1",
+   "dps_pob2": null
   },
   {
    "id": "infernal-hound",

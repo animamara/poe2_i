@@ -1,0 +1,111 @@
+{
+ "schema": "equipaggiamento/v1",
+ "aggiornato": "2026-12-12",
+ "priorita": [
+  {
+   "testo": "Resistenza al freddo prima del boss dell'Atto 1 (oggi 0%)",
+   "perche": "Il boss dell'Atto 1 fa danni da freddo",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false
+  },
+  {
+   "testo": "Resistenza al fulmine prima del boss dell'Atto 2 (oggi 7%)",
+   "perche": "Il boss dell'Atto 2 fa danni da fulmine",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false
+  },
+  {
+   "testo": "Vita massima su ogni pezzo che la può avere",
+   "perche": "Il tuo punto debole è la difesa",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true
+  },
+  {
+   "testo": "Controlla il venditore a ogni livello",
+   "perche": "Basi e resistenze economiche durante la campagna",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true
+  }
+ ],
+ "per_slot": [
+  {
+   "slot": "Scettro",
+   "attuale": "Beryl Rattling Sceptre (Skeletal Warrior liv. 2, +23% vita servitori)",
+   "cerca": "+ livello delle gemme servitore, % Spirito aumentato, danno dei servitori",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "mobalytics-aaron-levelling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Focus / scudo",
+   "attuale": "Twig Focus (+5 Int, 12 ES)",
+   "cerca": "Energy Shield e resistenze; uno scudo dà anche blocco",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Elmo",
+   "attuale": "Iron Crown (+18 vita)",
+   "cerca": "+ livello dei servitori, vita, resistenze",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "pre_1_0": false
+  },
+  {
+   "slot": "Corazza",
+   "attuale": "Rift Carapace (+7% res. fulmine, armatura)",
+   "cerca": "Armatura + Energy Shield, vita, resistenze; runa di resistenza se ha uno slot",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Guanti",
+   "attuale": "Rope Cuffs (+14 mana, +6 Int)",
+   "cerca": "Vita e resistenze",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Stivali",
+   "attuale": "Kraken Road (armatura, +8 For)",
+   "cerca": "Velocità di movimento, vita, resistenze",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Amuleto e anelli",
+   "attuale": "vuoti",
+   "cerca": "Resistenze e vita: sono gli slot più facili per chiudere le resistenze; amuleto con + livello servitori",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  }
+ ],
+ "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno."
+}

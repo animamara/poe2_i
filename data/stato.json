@@ -5,7 +5,7 @@
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "None",
-  "livello": 11,
+  "livello": 15,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -394,22 +394,22 @@
   }
  ],
  "difese_effettive": {
-  "vita": 258,
-  "scudo_energia": 156,
-  "mana": 207,
-  "armatura": 170,
-  "riduzione_fisica_pct": 52,
-  "res_fuoco": 0,
-  "res_freddo": 0,
-  "res_fulmine": 7,
+  "vita": 267,
+  "scudo_energia": 220,
+  "mana": null,
+  "armatura": 46,
+  "riduzione_fisica_pct": null,
+  "res_fuoco": 51,
+  "res_freddo": 36,
+  "res_fulmine": 0,
   "res_caos": 0,
   "res_max": 75,
-  "origine": "screenshot 12/12 sera (resistenze del 12/12 14:15)"
+  "origine": "PoB2 export 12/12 23:27 (DA VERIFICARE con screenshot: al liv. 7 le resistenze PoB2 tornavano con il gioco)"
  },
  "posizione": {
-  "atto": 1,
-  "zona": "Hunting Grounds",
-  "origine": "screenshot 12/12 sera"
+  "atto": null,
+  "zona": "dato mancante",
+  "origine": "export PoB2 12/12 23:27 (zona non nell'export)"
  },
  "dps": [
   {
@@ -469,14 +469,17 @@
  ],
  "aggiornato": "2026-12-12",
  "ricalcolo_pob2": {
-  "data": "2026-12-12 14:15",
-  "config": "Atto 1, nemico normale senza resistenze (come il DPS in gioco)",
+  "data": "2026-12-12 23:27",
+  "config": "Atto 1, nemico senza resistenze",
   "dps": {
-   "Spark": 13.24,
-   "Flame Wall": 5.11,
-   "Unearth": 5.71,
-   "Skeletal Warrior": 5.88
-  }
+   "Skeletal Warrior": 13.92,
+   "Skeletal Arsonist": 13.49,
+   "Spark": 32.02,
+   "Fireball": 53.91,
+   "Flame Wall": 10.05,
+   "Unearth": 18.07
+  },
+  "nota": "Dall'export sono stati tolti 6 gruppi gemme duplicati di un import precedente."
  },
  "dps_gioco": {
   "Spark": 13.2,
@@ -513,5 +516,6 @@
    "int": "2/9"
   },
   "resistenze": "non visibili negli ultimi screenshot: restano quelle del 12/12 14:15 (0/0/7/0), DA VERIFICARE"
- }
+ },
+ "scettro": "Honour Crack (Rattling Sceptre rara): Skeletal Warrior liv. 4, Spirito 132 (+32%), alleati nella Presenza +36% danno e 3-5 freddo agli attacchi"
 }

@@ -143,7 +143,7 @@ const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 const D={};
 let fascia=ls.get('fascia',0), sel=ls.get('sel',null);
 
-const DPS=[['dps:Spark','Spark'],['dps:Fireball','Fireball'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
+const DPS=[['dps:Spark','Spark'],['dps:Fireball','Fireball'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Raging Spirits','Raging Spirits'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
 const DEF=[['vita','Vita'],['es','Energy Shield'],['res_fuoco','Res. fuoco %'],['res_freddo','Res. freddo %'],['res_fulmine','Res. fulmine %'],['res_caos','Res. caos %'],['spirito_libero','Spirito libero']];
 const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
 const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
@@ -164,24 +164,24 @@ function gain(o){const a=D.up.attuale;let best=null;
  for(const [k,l] of DEF){const d=(o.dopo[k]??0)-(a[k]??0);if(Math.abs(d)>0.005)return `${l} ${fmt(a[k],0)} → ${fmt(o.dopo[k],0)}`}
  return null}
 
-function rows(list,a,b,dec){return list.map(([k,l])=>{
+function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,v])=>k.startsWith('dps:')&&v!=null);return list.map(([k,l])=>{
  const x=a?.[k], y=b?b[k]:undefined;
  if(x==null&&y==null&&!b&&D.up?.gioco&&(k in D.up.gioco)&&D.up.gioco[k]==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">serve nuovo export</span><span class="d"></span></div>`;
  if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">non nel build</span><span class="d"></span></div>`;
- if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
+ if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS&&hasG?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS&&hasG?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
  const g=list===DPS?D.up?.gioco?.[k]:null, est=g!=null&&x>0&&y!=null;
  const X=est?g:x, Y=est?g*y/x:y, dd=est?1:dec;
  const d=X==null?null:Y-X;
  const cls=d==null?'up':Math.abs(d)<0.005?'eq':d>0?'up':'dn';
  const max=Math.max(X||0,Y||0)||1;
  const pct=x>0&&y!=null?(y-x)/x*100:null;
- const sub=list!==DPS||(est&&!(pct!=null&&Math.abs(pct)>=0.5))?'':est?`<span class="small mut" style="grid-column:1/-1">PoB2 ${esc(fmt(x))} → ${esc(fmt(y))}${pct!=null&&Math.abs(pct)>=0.5?` (${pct>0?'+':'−'}${esc(fmt(Math.abs(pct),0))}%)`:''} → stessa % sul valore in gioco</span>`:`<span class="small mut" style="grid-column:1/-1">solo PoB2${x==null?', non in gioco oggi':''}</span>`;
- const grey=list===DPS&&!est?' style="color:var(--mut)"':'';
+ const sub=list!==DPS||(!est&&!hasG)||(est&&!(pct!=null&&Math.abs(pct)>=0.5))?'':est?`<span class="small mut" style="grid-column:1/-1">PoB2 ${esc(fmt(x))} → ${esc(fmt(y))}${pct!=null&&Math.abs(pct)>=0.5?` (${pct>0?'+':'−'}${esc(fmt(Math.abs(pct),0))}%)`:''} → stessa % sul valore in gioco</span>`:`<span class="small mut" style="grid-column:1/-1">solo PoB2${x==null?', non in gioco oggi':''}</span>`;
+ const grey=list===DPS&&!est&&hasG?' style="color:var(--mut)"':'';
  return `<div class="row"><span>${esc(l)}</span><span class="a">${X==null?'—':esc(fmt(X,dd))}</span><span class="b"${grey}>${est&&Math.abs(d)>=0.05?'≈ ':''}${esc(fmt(Y,dd))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dd))}</span>${sub}${dec&&(X||Y)?`<span class="bar"><i style="width:${(Math.min(X||0,Y)||0)/max*100}%"></i>${Y>(X||0)?`<i style="width:${(Y-(X||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
 function panelHtml(){
  const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
- return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark in gioco</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
- <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap">· ${o?'in gioco stimato dalla % di PoB2':'in gioco, in grigio PoB2'}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
+ return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark ${D.up?.gioco?.['dps:Spark']!=null?'in gioco':'(PoB2)'}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
+ <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap">· ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
  <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}%</span></h3>${resBlock(a,b)}
  <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
  ${o?`<button class="btn" data-clr="1" style="margin-top:12px;width:100%">Torna ai valori di oggi</button>`:''}`;
@@ -231,7 +231,7 @@ function renderServ(){
  const S=D.serv; if(!S){$('#serv').hidden=true;return}
  const sp=S.spirito||{}, a=D.up?.attuale||{};
  const cur=S.servitori.filter(m=>m.in_uso), rec=S.servitori.filter(m=>!m.in_uso);
- const dps=m=>{const v=a['dps:'+m.nome];return v==null?'':`<b style="color:var(--fire2)">${esc(fmt(v))}</b> <span class="mut">DPS</span>`};
+ const dps=m=>{const v=a['dps:'+m.nome]??m.dps_pob2;return v==null?'':`<b style="color:var(--fire2)">${esc(fmt(v))}</b> <span class="mut">DPS</span>`};
  const cost=m=>m.spirito==null?'<span class="mut">Spirito: dato mancante</span>':`<b>${esc(m.spirito)}</b> <span class="mut">Spirito</span>${m.spirito>(sp.libero??0)?' <span class="chip c-verif">non basta</span>':''}`;
  const flag=m=>`<span class="chip ${affChip(m.affidabilita)}">${esc(m.affidabilita)}</span>${m.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
  const tot=sp.totale||0, used=sp.usato??(tot&&sp.libero!=null?tot-sp.libero:0);
@@ -268,7 +268,7 @@ function renderGemme(){
 }
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
- $('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(p.livello??'?')} · Atto ${esc(pos.atto??'?')}</span>`;
+ $('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(p.livello??'?')}${pos.atto!=null?' · Atto '+esc(pos.atto):''}</span>`;
  renderTl();renderUp();renderGemme();renderServ();renderAtti();renderEquip();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}.`;
 }

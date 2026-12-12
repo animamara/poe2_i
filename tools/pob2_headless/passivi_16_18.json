@@ -1,0 +1,945 @@
+[
+ {
+  "livello": 16,
+  "base": {
+   "vita": 267.0,
+   "es": 220.0,
+   "res_fuoco": 51.0,
+   "res_freddo": 36.0,
+   "res_fulmine": 0.0,
+   "res_caos": 0.0,
+   "spirito": 132.0,
+   "spark": 53.9105,
+   "minion": 13.4888,
+   "armatura": 46.0
+  },
+  "consigliato": {
+   "id": 15408,
+   "path": [
+    15408
+   ],
+   "nome": "Energy Shield",
+   "tipo": "Normal",
+   "stats": "15% increased maximum Energy Shield",
+   "vita": 267.0,
+   "es": 240.0,
+   "res_fuoco": 51.0,
+   "res_freddo": 36.0,
+   "res_fulmine": 0.0,
+   "res_caos": 0.0,
+   "spirito": 132.0,
+   "spark": 53.9105,
+   "flame": 0,
+   "minion": 13.4888,
+   "armatura": 46.0,
+   "score": {
+    "difesa": 0.04106776180698152,
+    "danno": 0.0,
+    "servitori": 0.0,
+    "totale": 0.04106776180698152
+   }
+  },
+  "alternative": {
+   "difesa": {
+    "id": 15408,
+    "path": [
+     15408
+    ],
+    "nome": "Energy Shield",
+    "tipo": "Normal",
+    "stats": "15% increased maximum Energy Shield",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 13.4888,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.04106776180698152,
+     "danno": 0.0,
+     "servitori": 0.0,
+     "totale": 0.04106776180698152
+    }
+   },
+   "danno": {
+    "id": 1755,
+    "path": [
+     1755
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 220.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   "servitori": {
+    "id": 3823,
+    "path": [
+     3823,
+     22821
+    ],
+    "nome": "Power of the Dead",
+    "tipo": "Notable",
+    "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+    "vita": 267.0,
+    "es": 220.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 16.7965,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.12260912757250468,
+     "totale": 0.0367827382717514
+    }
+   }
+  },
+  "migliori": [
+   {
+    "id": 15408,
+    "path": [
+     15408
+    ],
+    "nome": "Energy Shield",
+    "tipo": "Normal",
+    "stats": "15% increased maximum Energy Shield",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 13.4888,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.04106776180698152,
+     "danno": 0.0,
+     "servitori": 0.0,
+     "totale": 0.04106776180698152
+    }
+   },
+   {
+    "id": 34006,
+    "path": [
+     34006
+    ],
+    "nome": "Energy Shield",
+    "tipo": "Normal",
+    "stats": "15% increased maximum Energy Shield",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 13.4888,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.04106776180698152,
+     "danno": 0.0,
+     "servitori": 0.0,
+     "totale": 0.04106776180698152
+    }
+   },
+   {
+    "id": 3823,
+    "path": [
+     3823,
+     22821
+    ],
+    "nome": "Power of the Dead",
+    "tipo": "Notable",
+    "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+    "vita": 267.0,
+    "es": 220.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 16.7965,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.12260912757250468,
+     "totale": 0.0367827382717514
+    }
+   },
+   {
+    "id": 1755,
+    "path": [
+     1755
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 220.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   {
+    "id": 41965,
+    "path": [
+     41965
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 220.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   {
+    "id": 10192,
+    "path": [
+     10192,
+     3823,
+     22821
+    ],
+    "nome": "Minion Damage",
+    "tipo": "Normal",
+    "stats": "Minions deal 10% increased Damage",
+    "vita": 267.0,
+    "es": 220.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 17.332,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.09497261925943502,
+     "totale": 0.02849178577783051
+    }
+   }
+  ],
+  "nomi": {
+   "517": "Stun and Ailment Threshold from Energy Shield",
+   "1755": "Spell and Minion Damage",
+   "1826": "Attribute",
+   "3041": "Attribute",
+   "3823": "Power of the Dead",
+   "4203": "Attribute",
+   "6686": "Minion Life",
+   "9485": "Attribute",
+   "10192": "Minion Damage",
+   "11672": "Attribute",
+   "15408": "Energy Shield",
+   "18407": "Attribute",
+   "22290": "Spell Damage if Critically Hit recently",
+   "22419": "Attribute",
+   "22691": "Minion Life",
+   "22821": "Minion Damage",
+   "29502": "Cast Speed",
+   "34006": "Energy Shield",
+   "36302": "Practiced Signs",
+   "39037": "Attribute",
+   "39886": "Attribute",
+   "41965": "Spell and Minion Damage",
+   "42736": "Attribute",
+   "45522": "Chaos Damage",
+   "47307": "Cast Speed",
+   "47555": "Attribute",
+   "51335": "Jagged Shards",
+   "51968": "Physical Damage",
+   "53697": "Attribute",
+   "55807": "Minion Life",
+   "55909": "Chaos Damage",
+   "56216": "Attribute",
+   "56935": "Attribute",
+   "57710": "Attribute",
+   "58362": "Physical Damage",
+   "60685": "Attribute",
+   "61027": "Mana Blessing",
+   "64046": "Entropy"
+  }
+ },
+ {
+  "livello": 17,
+  "base": {
+   "vita": 267.0,
+   "es": 240.0,
+   "res_fuoco": 51.0,
+   "res_freddo": 36.0,
+   "res_fulmine": 0.0,
+   "res_caos": 0.0,
+   "spirito": 132.0,
+   "spark": 53.9105,
+   "minion": 13.4888,
+   "armatura": 46.0
+  },
+  "consigliato": {
+   "id": 34006,
+   "path": [
+    34006
+   ],
+   "nome": "Energy Shield",
+   "tipo": "Normal",
+   "stats": "15% increased maximum Energy Shield",
+   "vita": 267.0,
+   "es": 261.0,
+   "res_fuoco": 51.0,
+   "res_freddo": 36.0,
+   "res_fulmine": 0.0,
+   "res_caos": 0.0,
+   "spirito": 132.0,
+   "spark": 53.9105,
+   "flame": 0,
+   "minion": 13.4888,
+   "armatura": 46.0,
+   "score": {
+    "difesa": 0.04142011834319527,
+    "danno": 0.0,
+    "servitori": 0.0,
+    "totale": 0.04142011834319527
+   }
+  },
+  "alternative": {
+   "difesa": {
+    "id": 34006,
+    "path": [
+     34006
+    ],
+    "nome": "Energy Shield",
+    "tipo": "Normal",
+    "stats": "15% increased maximum Energy Shield",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 13.4888,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.04142011834319527,
+     "danno": 0.0,
+     "servitori": 0.0,
+     "totale": 0.04142011834319527
+    }
+   },
+   "danno": {
+    "id": 1755,
+    "path": [
+     1755
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   "servitori": {
+    "id": 3823,
+    "path": [
+     3823,
+     22821
+    ],
+    "nome": "Power of the Dead",
+    "tipo": "Notable",
+    "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 16.7965,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.12260912757250468,
+     "totale": 0.0367827382717514
+    }
+   }
+  },
+  "migliori": [
+   {
+    "id": 34006,
+    "path": [
+     34006
+    ],
+    "nome": "Energy Shield",
+    "tipo": "Normal",
+    "stats": "15% increased maximum Energy Shield",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 13.4888,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.04142011834319527,
+     "danno": 0.0,
+     "servitori": 0.0,
+     "totale": 0.04142011834319527
+    }
+   },
+   {
+    "id": 3823,
+    "path": [
+     3823,
+     22821
+    ],
+    "nome": "Power of the Dead",
+    "tipo": "Notable",
+    "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 16.7965,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.12260912757250468,
+     "totale": 0.0367827382717514
+    }
+   },
+   {
+    "id": 1755,
+    "path": [
+     1755
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   {
+    "id": 41965,
+    "path": [
+     41965
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   {
+    "id": 10192,
+    "path": [
+     10192,
+     3823,
+     22821
+    ],
+    "nome": "Minion Damage",
+    "tipo": "Normal",
+    "stats": "Minions deal 10% increased Damage",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 17.332,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.09497261925943502,
+     "totale": 0.02849178577783051
+    }
+   },
+   {
+    "id": 22821,
+    "path": [
+     22821
+    ],
+    "nome": "Minion Damage",
+    "tipo": "Normal",
+    "stats": "Minions deal 10% increased Damage",
+    "vita": 267.0,
+    "es": 240.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.0682714548366053,
+     "totale": 0.020481436450981588
+    }
+   }
+  ],
+  "nomi": {
+   "517": "Stun and Ailment Threshold from Energy Shield",
+   "1755": "Spell and Minion Damage",
+   "1826": "Attribute",
+   "3041": "Attribute",
+   "3823": "Power of the Dead",
+   "4203": "Attribute",
+   "6686": "Minion Life",
+   "9485": "Attribute",
+   "10192": "Minion Damage",
+   "11672": "Attribute",
+   "18407": "Attribute",
+   "22290": "Spell Damage if Critically Hit recently",
+   "22419": "Attribute",
+   "22691": "Minion Life",
+   "22821": "Minion Damage",
+   "29502": "Cast Speed",
+   "34006": "Energy Shield",
+   "36302": "Practiced Signs",
+   "39037": "Attribute",
+   "39886": "Attribute",
+   "41965": "Spell and Minion Damage",
+   "42736": "Attribute",
+   "45522": "Chaos Damage",
+   "47307": "Cast Speed",
+   "47555": "Attribute",
+   "51335": "Jagged Shards",
+   "51968": "Physical Damage",
+   "53697": "Attribute",
+   "55807": "Minion Life",
+   "55909": "Chaos Damage",
+   "56216": "Attribute",
+   "56935": "Attribute",
+   "57710": "Attribute",
+   "58362": "Physical Damage",
+   "60685": "Attribute",
+   "61027": "Mana Blessing",
+   "64046": "Entropy"
+  }
+ },
+ {
+  "livello": 18,
+  "base": {
+   "vita": 267.0,
+   "es": 261.0,
+   "res_fuoco": 51.0,
+   "res_freddo": 36.0,
+   "res_fulmine": 0.0,
+   "res_caos": 0.0,
+   "spirito": 132.0,
+   "spark": 53.9105,
+   "minion": 13.4888,
+   "armatura": 46.0
+  },
+  "consigliato": {
+   "id": 3823,
+   "path": [
+    3823,
+    22821
+   ],
+   "nome": "Power of the Dead",
+   "tipo": "Notable",
+   "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+   "vita": 267.0,
+   "es": 261.0,
+   "res_fuoco": 51.0,
+   "res_freddo": 36.0,
+   "res_fulmine": 0.0,
+   "res_caos": 0.0,
+   "spirito": 132.0,
+   "spark": 53.9105,
+   "flame": 0,
+   "minion": 16.7965,
+   "armatura": 46.0,
+   "score": {
+    "difesa": 0.0,
+    "danno": 0.0,
+    "servitori": 0.12260912757250468,
+    "totale": 0.0367827382717514
+   }
+  },
+  "alternative": {
+   "difesa": null,
+   "danno": {
+    "id": 1755,
+    "path": [
+     1755
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   "servitori": {
+    "id": 3823,
+    "path": [
+     3823,
+     22821
+    ],
+    "nome": "Power of the Dead",
+    "tipo": "Notable",
+    "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 16.7965,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.12260912757250468,
+     "totale": 0.0367827382717514
+    }
+   }
+  },
+  "migliori": [
+   {
+    "id": 3823,
+    "path": [
+     3823,
+     22821
+    ],
+    "nome": "Power of the Dead",
+    "tipo": "Notable",
+    "stats": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 16.7965,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.12260912757250468,
+     "totale": 0.0367827382717514
+    }
+   },
+   {
+    "id": 1755,
+    "path": [
+     1755
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   {
+    "id": 41965,
+    "path": [
+     41965
+    ],
+    "nome": "Spell and Minion Damage",
+    "tipo": "Normal",
+    "stats": "8% increased Spell Damage · Minions deal 8% increased Damage",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 56.573,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.04938741061574278,
+     "servitori": 0.0682714548366053,
+     "totale": 0.03529765963570442
+    }
+   },
+   {
+    "id": 10192,
+    "path": [
+     10192,
+     3823,
+     22821
+    ],
+    "nome": "Minion Damage",
+    "tipo": "Normal",
+    "stats": "Minions deal 10% increased Damage",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 17.332,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.09497261925943502,
+     "totale": 0.02849178577783051
+    }
+   },
+   {
+    "id": 22821,
+    "path": [
+     22821
+    ],
+    "nome": "Minion Damage",
+    "tipo": "Normal",
+    "stats": "Minions deal 10% increased Damage",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 53.9105,
+    "flame": 0,
+    "minion": 14.4097,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.0,
+     "servitori": 0.0682714548366053,
+     "totale": 0.020481436450981588
+    }
+   },
+   {
+    "id": 36302,
+    "path": [
+     36302,
+     47307
+    ],
+    "nome": "Practiced Signs",
+    "tipo": "Notable",
+    "stats": "8% increased Cast Speed",
+    "vita": 267.0,
+    "es": 261.0,
+    "res_fuoco": 51.0,
+    "res_freddo": 36.0,
+    "res_fulmine": 0.0,
+    "res_caos": 0.0,
+    "spirito": 132.0,
+    "spark": 58.8194,
+    "flame": 0,
+    "minion": 13.4888,
+    "armatura": 46.0,
+    "score": {
+     "difesa": 0.0,
+     "danno": 0.045528236614388685,
+     "servitori": 0.0,
+     "totale": 0.013658470984316605
+    }
+   }
+  ],
+  "nomi": {
+   "517": "Stun and Ailment Threshold from Energy Shield",
+   "1755": "Spell and Minion Damage",
+   "1826": "Attribute",
+   "3041": "Attribute",
+   "3823": "Power of the Dead",
+   "4203": "Attribute",
+   "6686": "Minion Life",
+   "9485": "Attribute",
+   "10192": "Minion Damage",
+   "11672": "Attribute",
+   "18407": "Attribute",
+   "22290": "Spell Damage if Critically Hit recently",
+   "22419": "Attribute",
+   "22691": "Minion Life",
+   "22821": "Minion Damage",
+   "29502": "Cast Speed",
+   "36302": "Practiced Signs",
+   "39037": "Attribute",
+   "39886": "Attribute",
+   "41965": "Spell and Minion Damage",
+   "42736": "Attribute",
+   "45522": "Chaos Damage",
+   "47307": "Cast Speed",
+   "47555": "Attribute",
+   "51335": "Jagged Shards",
+   "51968": "Physical Damage",
+   "53697": "Attribute",
+   "55807": "Minion Life",
+   "55909": "Chaos Damage",
+   "56216": "Attribute",
+   "56935": "Attribute",
+   "57710": "Attribute",
+   "58362": "Physical Damage",
+   "60685": "Attribute",
+   "61027": "Mana Blessing",
+   "64046": "Entropy"
+  }
+ }
+]
