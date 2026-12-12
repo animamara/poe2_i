@@ -62,12 +62,29 @@ td,tbody th{padding:8px;border-bottom:1px solid var(--line2);vertical-align:top}
 tbody th{color:var(--ink);font-weight:600}
 tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
 .foot{font-size:12px;color:#8a847a}
+/* linea atti */
+.tl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative;padding:4px 0}
+.tl::before{content:"";position:absolute;left:8%;right:8%;top:19px;height:3px;background:var(--line)}
+.tl .tbar{position:absolute;left:8%;top:19px;height:3px;background:var(--fire)}
+.tl a{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;text-decoration:none;color:var(--mut);font-size:14px;text-align:center;min-height:44px}
+.tl a:hover{color:var(--ink)}
+.dot{width:32px;height:32px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;background:#2a2825;color:var(--mut)}
+.tl .done .dot{background:var(--fire);color:#1a0d04}
+.tl .cur .dot{background:var(--bg);border:3px solid var(--fire);color:var(--fire)}
+.tl .cur{color:var(--ink);font-weight:700}
+details.fase.hl{animation:hl 1.2s ease-out}
+@keyframes hl{from{background:rgba(255,122,47,.18)}to{background:transparent}}
 .inl{display:none}
 @media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr) 320px}}
 @media(max-width:760px){
  .wrap{padding:12px 12px 32px;gap:14px}
  header h1{font-size:24px}
  .cols{display:block}
+ .tl{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px}
+ .tl::before,.tl .tbar{display:none}
+ .tl a{flex:none;flex-direction:row;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--box);scroll-snap-align:start}
+ .tl .dot{width:auto;height:auto;background:none!important;border:none!important;color:inherit!important}
+ .tl .cur{border-color:var(--fire);background:#221a14}
  aside{display:none}
  .inl.on{display:block;margin-top:12px}
  .opts{grid-template-columns:minmax(0,1fr)}
@@ -85,6 +102,7 @@ tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
   <span class="sp"></span>
   <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
  </header>
+ <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
  <div class="cols">
   <main>
    <section class="box" id="upgrade" aria-labelledby="upH"></section>
@@ -150,7 +168,7 @@ function renderUp(){
 function renderAtti(){
  const P=D.piano; if(!P)return;
  $('#atti').innerHTML=`<div class="sec-h"><h2>Consigli per atto</h2><span class="small mut">Dalle guide validate</span></div>
- ${P.fasi.map(f=>`<details class="fase" ${f.stato==='corrente'?'open':''}><summary>${esc(f.nome)}${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''} <span class="small mut" style="font-weight:400">${esc(f.obiettivo||'')}</span></summary>
+ ${P.fasi.map(f=>`<details class="fase" id="fase-${esc(f.id)}" ${f.stato==='corrente'?'open':''}><summary>${esc(f.nome)}${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''} <span class="small mut" style="font-weight:400">${esc(f.obiettivo||'')}</span></summary>
  ${f.passi.map(p=>`<div class="step"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}
  ${(f.scelte||[]).map(sc=>`<div class="step"><div class="t"><b>${esc(sc.titolo)}</b>: ${sc.opzioni.map(o=>esc(o.nome)).join(' · ')}<div class="small mut">${esc(sc.perche||'')}</div></div><div class="tags"><span class="chip c-verif">da scegliere</span></div></div>`).join('')}
  </details>`).join('')}`;
@@ -167,13 +185,25 @@ function renderEquip(){
  </tbody></table>
  <p class="small mut">${esc(E.nota)}</p>`;
 }
+function renderTl(){
+ const fasi=D.piano?.fasi||[]; const tl=$('#tl'); if(!fasi.length){tl.hidden=true;return}
+ const ci=Math.max(0,fasi.findIndex(f=>f.stato==='corrente'));
+ tl.style.setProperty('--n',fasi.length);
+ const pct=fasi.length>1?(ci/(fasi.length-1))*84:0;
+ tl.innerHTML=`<div class="tbar" style="width:${pct}%"></div>`+fasi.map((f,i)=>{const c=i<ci?'done':i===ci?'cur':'';const lab=f.nome.replace('Atto ','');
+  return `<a href="#fase-${esc(f.id)}" data-fase="${esc(f.id)}" class="${c}"${i===ci?' aria-current="step"':''}><span class="dot">${i<ci?'✓':esc(/^\d+$/.test(lab)?lab:lab[0])}</span><span>${esc(f.nome)}${i===ci?' · sei qui':''}</span></a>`}).join('');
+}
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  $('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(p.livello??'?')} · Atto ${esc(pos.atto??'?')}</span>`;
- renderUp();renderAtti();renderEquip();
+ renderTl();renderUp();renderAtti();renderEquip();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}.`;
 }
-document.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[data-fase]');
+ if(a){ev.preventDefault();const d=document.getElementById('fase-'+a.dataset.fase);if(!d)return;
+  document.querySelectorAll('details.fase').forEach(x=>x.open=x===d);d.classList.remove('hl');void d.offsetWidth;d.classList.add('hl');
+  d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary').focus({preventScroll:true});return}
+ const t=ev.target.closest('button');if(!t)return;
  if(t.dataset.f!=null){fascia=+t.dataset.f;sel=null;ls.set('fascia',fascia);ls.set('sel',sel);renderUp()}
  else if(t.dataset.o){sel=sel===t.dataset.o?null:t.dataset.o;ls.set('sel',sel);
   document.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===sel));renderPanel();
