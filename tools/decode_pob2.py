@@ -39,7 +39,7 @@ def parse(xml, source=None):
     main = int(b.get("mainSocketGroup") or 1)
     return {
         "schema": "stato/v1",
-        "fonte": source, "decodificato_il": datetime.datetime.utcnow().isoformat() + "Z",
+        "fonte": source, "decodificato_il": datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None).isoformat() + "Z",
         "personaggio": {"classe": b.get("className"), "ascendenza": b.get("ascendClassName"),
                         "livello": int(b.get("level") or 0), "versione_albero": spec.get("treeVersion") if spec is not None else None},
         "abilita_principale": skills[main - 1] if 0 < main <= len(skills) else None,

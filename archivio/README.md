@@ -6,3 +6,4 @@
 - `v2_20261212_1505/`: Consigli gemme per ogni gemma del build (Spark, Fireball, Flame Wall, Unearth, Skeletal Warrior) con sostituzioni e capacità supporti, 12/12 15:05.
 - `v2_20261212_2220/`: stato aggiornato al liv. 11 dagli screenshot della sera (PoB2 ancora al liv. 7).
 - `v2_20261213_0035/`: liv. 15 dal nuovo export PoB2 (Honour Crack), upgrade per fasce 15-25, consigli gemme ricalcolati, Raging Spirits vs Spirits of Solerai.
+- `v2_20261213_1110/`: export 13/12 con Minion Pact (Raging Spirits + Elemental Armament, Flame Wall + Ignite): gruppi duplicati tolti, upgrade e consigli gemme ricalcolati, confronto Minion Pact su ogni abilità, avviso Concentrated Area/spiriti.

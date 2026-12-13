@@ -1,22 +1,23 @@
 {
  "schema": "upgrade/v2",
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-13",
  "attuale": {
   "dps:Skeletal Warrior": 13.92,
   "dps:Skeletal Arsonist": 13.49,
+  "dps:Flame Wall": 11.32,
+  "dps:Raging Spirits": 47.41,
+  "dps:Fireball": 71.52,
+  "dps:Unearth": 25.33,
   "dps:Spark": 32.02,
-  "dps:Fireball": 53.91,
-  "dps:Flame Wall": 10.05,
-  "dps:Unearth": 18.07,
-  "vita": 267.0,
+  "vita": 277.0,
   "es": 220.0,
   "res_fuoco": 51.0,
   "res_freddo": 36.0,
   "res_fulmine": 0.0,
   "res_caos": 0.0,
-  "spirito_libero": 85.0
+  "spirito_libero": 55.0
  },
- "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export delle 23:27 (liv. 15, scettro Honour Crack), nemico senza resistenze, penalità resistenze Atto 1. Ogni opzione è calcolata da sola rispetto al build attuale.",
+ "origine": "Ricalcolo PoB2 (dev 12/12, albero 1.0) sul tuo export del 13/12 (code_minionpact.txt, liv. 15), tolti 11 gruppi gemme duplicati, nemico senza resistenze, penalità resistenze Atto 1. Ogni opzione è calcolata da sola rispetto al build attuale.",
  "nota": "Le fasce indicano da quale livello del personaggio una gemma può salire; le gemme si trovano esplorando. Il DPS dei servitori è per un singolo servitore.",
  "gioco": {
   "origine": "nessuno screenshot al liv. 15",
@@ -31,26 +32,51 @@
    "sottotitolo": "Le gemme possono salire fino a liv. 5 (richiede liv. 14): ce l'hai già",
    "opzioni": [
     {
-     "id": "fireball5",
-     "tipo": "gemma",
-     "titolo": "Fireball a liv. 5",
-     "descrizione": "Alza Fireball a liv. 5 (oggi 3)",
+     "id": "ars_senza_multishot",
+     "tipo": "supporto",
+     "titolo": "Arsonist senza Multishot",
+     "descrizione": "Togli Multishot I dagli Arsonist (Elemental Armament ora è su Raging Spirits)",
      "fonti": [],
-     "nota": null,
+     "nota": "Multishot dimezza il danno di ogni colpo in PoB2.",
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
-      "dps:Skeletal Arsonist": 13.49,
+      "dps:Skeletal Arsonist": 27.6,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 90.69,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
+     }
+    },
+    {
+     "id": "fireball5",
+     "tipo": "gemma",
+     "titolo": "Fireball a liv. 5",
+     "descrizione": "Alza Fireball a liv. 5 (oggi 4)",
+     "fonti": [],
+     "nota": null,
+     "dopo": {
+      "dps:Skeletal Warrior": 13.92,
+      "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 90.69,
+      "dps:Unearth": 25.33,
+      "dps:Spark": 32.02,
+      "vita": 277.0,
+      "es": 220.0,
+      "res_fuoco": 51.0,
+      "res_freddo": 36.0,
+      "res_fulmine": 0.0,
+      "res_caos": 0.0,
+      "spirito_libero": 55.0
      }
     },
     {
@@ -63,24 +89,53 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 39.34,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
+    },
+    {
+     "id": "rs5",
+     "tipo": "gemma",
+     "titolo": "Raging Spirits a liv. 5",
+     "descrizione": "Alza Raging Spirits a liv. 5 (oggi 4)",
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "outputlag-best-minion-1.0"
+     ],
+     "nota": "DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi",
+     "dopo": {
+      "dps:Skeletal Warrior": 13.92,
+      "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 57.21,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
+      "dps:Spark": 32.02,
+      "vita": 277.0,
+      "es": 220.0,
+      "res_fuoco": 51.0,
+      "res_freddo": 36.0,
+      "res_fulmine": 0.0,
+      "res_caos": 0.0,
+      "spirito_libero": 55.0
+     },
+     "pre_1_0": true
     },
     {
      "id": "arsonist5",
      "tipo": "gemma",
      "titolo": "Skeletal Arsonist a liv. 5",
-     "descrizione": "Alza Arsonist a liv. 5",
+     "descrizione": "Alza Skeletal Arsonist a liv. 5 (oggi 4)",
      "fonti": [
       "mobalytics-aaron-levelling",
       "maxroll-minion-army-leveling"
@@ -89,120 +144,91 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 16.66,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
      "id": "unearth5",
      "tipo": "gemma",
      "titolo": "Unearth a liv. 5",
-     "descrizione": "Alza Unearth a liv. 5",
+     "descrizione": "Alza Unearth a liv. 5 (oggi 3)",
      "fonti": [],
      "nota": null,
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 41.32,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 30.84,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
      "id": "wall5",
      "tipo": "gemma",
      "titolo": "Flame Wall a liv. 5",
-     "descrizione": "Alza Flame Wall a liv. 5",
+     "descrizione": "Alza Flame Wall a liv. 5 (oggi 4)",
      "fonti": [],
      "nota": null,
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 14.54,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 12.88,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
-     "id": "rs5",
-     "tipo": "nuova gemma",
-     "titolo": "Raging Spirits liv. 5",
-     "descrizione": "Nuovo servitore di danno, 30 Spirito (DPS per singolo spirito)",
-     "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
-     ],
-     "nota": "Le fonti su Raging Spirits sono pre-1.0 o da verificare",
+     "id": "fw_ignite_ca",
+     "tipo": "supporto",
+     "titolo": "Flame Wall: Concentrated Area al posto di Prolonged Duration",
+     "descrizione": "Tieni Ignite I, togli Prolonged Duration I, metti Concentrated Area",
+     "fonti": [],
+     "nota": "Concentrated Area dimezza l'area. Raging Spirits evoca 1 spirito ogni 1,5 m di raggio dell'incantesimo, massimo 2 per lancio (dati di gioco in PoB2): con il muro più corto potresti evocare meno spiriti. PoB2 non calcola il numero di spiriti: DA VERIFICARE in gioco contando i teschi per lancio.",
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 13.87,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "dps:Raging Spirits": 47.94,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
       "spirito_libero": 55.0
-     },
-     "pre_1_0": true
-    },
-    {
-     "id": "rs4",
-     "tipo": "nuova gemma",
-     "titolo": "Raging Spirits liv. 4",
-     "descrizione": "Subito, con una gemma grezza liv. 4: 30 Spirito",
-     "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
-     ],
-     "nota": "Le fonti su Raging Spirits sono pre-1.0 o da verificare",
-     "dopo": {
-      "dps:Skeletal Warrior": 13.92,
-      "dps:Skeletal Arsonist": 13.49,
-      "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "dps:Raging Spirits": 39.94,
-      "vita": 267.0,
-      "es": 220.0,
-      "res_fuoco": 51.0,
-      "res_freddo": 36.0,
-      "res_fulmine": 0.0,
-      "res_caos": 0.0,
-      "spirito_libero": 55.0
-     },
-     "pre_1_0": true
+     }
     },
     {
      "id": "p-es",
@@ -214,17 +240,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 240.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
@@ -237,17 +264,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 15.42,
       "dps:Skeletal Arsonist": 14.41,
+      "dps:Flame Wall": 11.83,
+      "dps:Raging Spirits": 49.74,
+      "dps:Fireball": 75.81,
+      "dps:Unearth": 26.55,
       "dps:Spark": 33.85,
-      "dps:Fireball": 56.57,
-      "dps:Flame Wall": 10.47,
-      "dps:Unearth": 19.27,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
@@ -260,17 +288,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 18.12,
       "dps:Skeletal Arsonist": 16.8,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 56.75,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     }
    ]
@@ -292,17 +321,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
-      "dps:Spark": 32.02,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
       "dps:Fireball": 111.5,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "dps:Unearth": 25.33,
+      "dps:Spark": 32.02,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
@@ -315,24 +345,53 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 49.41,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
+    },
+    {
+     "id": "rs6",
+     "tipo": "gemma",
+     "titolo": "Raging Spirits a liv. 6",
+     "descrizione": "Alza Raging Spirits a liv. 6",
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "outputlag-best-minion-1.0"
+     ],
+     "nota": "DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi",
+     "dopo": {
+      "dps:Skeletal Warrior": 13.92,
+      "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 72.51,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
+      "dps:Spark": 32.02,
+      "vita": 277.0,
+      "es": 220.0,
+      "res_fuoco": 51.0,
+      "res_freddo": 36.0,
+      "res_fulmine": 0.0,
+      "res_caos": 0.0,
+      "spirito_libero": 55.0
+     },
+     "pre_1_0": true
     },
     {
      "id": "arsonist6",
      "tipo": "gemma",
      "titolo": "Skeletal Arsonist a liv. 6",
-     "descrizione": "Alza Arsonist a liv. 6",
+     "descrizione": "Alza Skeletal Arsonist a liv. 6",
      "fonti": [
       "mobalytics-aaron-levelling",
       "maxroll-minion-army-leveling"
@@ -341,17 +400,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 21.39,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 88.0
+      "spirito_libero": 58.0
      }
     },
     {
@@ -364,17 +424,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 51.85,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 38.85,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
@@ -387,46 +448,19 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 18.84,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 16.63,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
-      "es": 220.0,
-      "res_fuoco": 51.0,
-      "res_freddo": 36.0,
-      "res_fulmine": 0.0,
-      "res_caos": 0.0,
-      "spirito_libero": 85.0
-     }
-    },
-    {
-     "id": "rs6",
-     "tipo": "nuova gemma",
-     "titolo": "Raging Spirits liv. 6",
-     "descrizione": "Nuovo servitore di danno, 30 Spirito (DPS per singolo spirito)",
-     "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
-     ],
-     "nota": "Le fonti su Raging Spirits sono pre-1.0 o da verificare",
-     "dopo": {
-      "dps:Skeletal Warrior": 13.92,
-      "dps:Skeletal Arsonist": 13.49,
-      "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "dps:Raging Spirits": 61.43,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
       "spirito_libero": 55.0
-     },
-     "pre_1_0": true
+     }
     },
     {
      "id": "p-es2",
@@ -438,17 +472,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 261.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     }
    ]
@@ -470,17 +505,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
-      "dps:Spark": 32.02,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
       "dps:Fireball": 135.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "dps:Unearth": 25.33,
+      "dps:Spark": 32.02,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
@@ -493,24 +529,53 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 57.64,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
+    },
+    {
+     "id": "rs7",
+     "tipo": "gemma",
+     "titolo": "Raging Spirits a liv. 7",
+     "descrizione": "Alza Raging Spirits a liv. 7",
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "outputlag-best-minion-1.0"
+     ],
+     "nota": "DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi",
+     "dopo": {
+      "dps:Skeletal Warrior": 13.92,
+      "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 86.84,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
+      "dps:Spark": 32.02,
+      "vita": 277.0,
+      "es": 220.0,
+      "res_fuoco": 51.0,
+      "res_freddo": 36.0,
+      "res_fulmine": 0.0,
+      "res_caos": 0.0,
+      "spirito_libero": 55.0
+     },
+     "pre_1_0": true
     },
     {
      "id": "arsonist7",
      "tipo": "gemma",
      "titolo": "Skeletal Arsonist a liv. 7",
-     "descrizione": "Alza Arsonist a liv. 7",
+     "descrizione": "Alza Skeletal Arsonist a liv. 7",
      "fonti": [
       "mobalytics-aaron-levelling",
       "maxroll-minion-army-leveling"
@@ -519,17 +584,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 26.37,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 88.0
+      "spirito_libero": 58.0
      }
     },
     {
@@ -542,17 +608,18 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 11.32,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 61.8,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 46.27,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
-      "spirito_libero": 85.0
+      "spirito_libero": 55.0
      }
     },
     {
@@ -565,46 +632,19 @@
      "dopo": {
       "dps:Skeletal Warrior": 13.92,
       "dps:Skeletal Arsonist": 13.49,
+      "dps:Flame Wall": 23.63,
+      "dps:Raging Spirits": 47.41,
+      "dps:Fireball": 71.52,
+      "dps:Unearth": 25.33,
       "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 20.81,
-      "dps:Unearth": 18.07,
-      "vita": 267.0,
-      "es": 220.0,
-      "res_fuoco": 51.0,
-      "res_freddo": 36.0,
-      "res_fulmine": 0.0,
-      "res_caos": 0.0,
-      "spirito_libero": 85.0
-     }
-    },
-    {
-     "id": "rs7",
-     "tipo": "nuova gemma",
-     "titolo": "Raging Spirits liv. 7",
-     "descrizione": "Nuovo servitore di danno, 30 Spirito (DPS per singolo spirito)",
-     "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
-     ],
-     "nota": "Le fonti su Raging Spirits sono pre-1.0 o da verificare",
-     "dopo": {
-      "dps:Skeletal Warrior": 13.92,
-      "dps:Skeletal Arsonist": 13.49,
-      "dps:Spark": 32.02,
-      "dps:Fireball": 53.91,
-      "dps:Flame Wall": 10.05,
-      "dps:Unearth": 18.07,
-      "dps:Raging Spirits": 73.92,
-      "vita": 267.0,
+      "vita": 277.0,
       "es": 220.0,
       "res_fuoco": 51.0,
       "res_freddo": 36.0,
       "res_fulmine": 0.0,
       "res_caos": 0.0,
       "spirito_libero": 55.0
-     },
-     "pre_1_0": true
+     }
     }
    ]
   }

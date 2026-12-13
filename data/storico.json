@@ -78,6 +78,14 @@
     "mobalytics-aaron-levelling",
     "maxroll-minion-army-leveling"
    ]
+  },
+  {
+   "id": "2026-12-13-minionpact",
+   "data": "2026-12-13",
+   "sezione": "gemme",
+   "cosa": "Nuovo export (code_minionpact.txt): Raging Spirits + Elemental Armament, Unearth + Minion Pact, Flame Wall + Ignite, Fireball liv. 4, Spirito libero 55. Ricalcolo PoB2 di upgrade e consigli gemme; confronto Minion Pact su ogni abilità; Concentrated Area su Flame Wall con avviso sugli spiriti.",
+   "perche": "Nuove gemme equipaggiate da Giuseppe; dubbio di Giuseppe su Minion Pact su Unearth",
+   "fonti": []
   }
  ]
 }

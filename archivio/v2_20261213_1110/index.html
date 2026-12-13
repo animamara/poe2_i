@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="it" data-bg="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliha · Infernalist</title>
+<meta name="claude:search" content="Companion personale per una build Witch Infernalist di Path of Exile 2: upgrade di gemme e passivi per fasce di livello con l'effetto sul DPS prima e dopo, consigli per atto e suggerimenti di equipaggiamento. Tema scuro pietra e bronzo con accenti di fuoco, vista notebook e smartphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121110;--box:rgba(28,27,25,.66);--box2:rgba(34,26,20,.7);--line:#33302b;--line2:#2a2825;--ink:#eeeae3;--mut:#a39d93;--fire:#ff7a2f;--fire2:#ff8a3d;--fire3:#ffa463;--ok:#3fa35a;--okt:#7fd18b;--bad:#d9534a;--badt:#ff7b70;--warn:#f0cf6b;--blue:#9cc8f5}
+html[data-bg=on]{--box:rgba(28,27,25,.42);--box2:rgba(34,26,20,.52)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+html[data-bg=on] body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,17,16,.10) 0%,rgba(18,17,16,.30) 35%,rgba(18,17,16,.52) 75%),url(img/bg_notebook.jpg) center 35%/cover no-repeat;background-color:var(--bg)}
+@media(max-width:760px){html[data-bg=on] body::before{background:linear-gradient(180deg,rgba(18,17,16,.10) 0,rgba(18,17,16,.30) 300px,rgba(18,17,16,.58) 700px),url(img/bg_phone.jpg) center top/100% auto no-repeat;background-color:var(--bg)}}
+a{color:var(--fire3)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;line-height:1.15}
+h2{font-size:22px}h3{font-size:17px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--fire3);outline-offset:2px}
+.box{background:var(--box);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:12px;padding:18px}
+.mut{color:var(--mut)}.small{font-size:13px}
+.chip{display:inline-block;padding:3px 9px;border-radius:12px;font-size:12px;font-weight:700;white-space:nowrap;vertical-align:middle}
+.c-guida{background:#1d3a5c;color:var(--blue)}.c-verif{background:#4a3a10;color:var(--warn)}.c-pre{color:#e0b48a;border:1px solid #8a5a32}
+.c-off{background:#2a2825;color:var(--mut)}.c-fire{background:#4a2410;color:#ffb27a}
+.btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--box);color:var(--ink);font-size:14px}
+.wrap{max-width:1400px;margin:0 auto;padding:20px 28px 40px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{font-size:30px}header h1 span{color:var(--mut);font-weight:500}
+.sp{flex:1}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
+main{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:20px}
+aside{grid-column:2;grid-row:1;position:sticky;top:16px}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tab{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
+.tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.opt{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:12px;border-radius:10px;background:var(--box);border:1px solid var(--line);min-height:110px}
+.opt[aria-pressed=true]{background:var(--box2);border:2px solid var(--fire)}
+.opt b{font-size:15px}.opt .s{font-size:13px;color:var(--mut)}
+.opt .gain{font-size:13px;font-weight:700;color:var(--okt);margin-top:auto}
+.opt .gain.z{color:var(--mut);font-weight:500}
+.big{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;color:var(--fire2);line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:4px 10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line2);font-size:14px}
+.row:last-child{border-bottom:none}
+.row .a{color:var(--mut);text-align:right}.row .b{font-weight:700;text-align:right}.row .d{font-weight:700;text-align:right;min-width:52px}
+.up{color:var(--okt)}.dn{color:var(--badt)}.eq{color:var(--mut)}
+.bar{grid-column:1/-1;height:6px;border-radius:3px;background:#2a2825;overflow:hidden;display:flex}
+.bar i{display:block;height:6px;background:#8a5a32}.bar i+i{background:var(--fire)}
+.cap{font-size:13px;color:var(--mut);font-weight:600}
+.resv{color:var(--badt)}.resv.ok{color:var(--okt)}
+details.fase{border-top:1px solid var(--line2)}
+details.fase summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;font-weight:600;flex-wrap:wrap}
+.step{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line2);font-size:15px}
+.step:last-child{border-bottom:none}.step .t{flex:1}.step .tags{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.src{font-size:12px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mut);padding:7px 8px;border-bottom:1px solid var(--line)}
+td,tbody th{padding:8px;border-bottom:1px solid var(--line2);vertical-align:top}
+tbody th{color:var(--ink);font-weight:600}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
+.foot{font-size:12px;color:#8a847a}
+/* linea atti */
+.tl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative;padding:4px 0}
+.tl::before{content:"";position:absolute;left:8%;right:8%;top:19px;height:3px;background:var(--line)}
+.tl .tbar{position:absolute;left:8%;top:19px;height:3px;background:var(--fire)}
+.tl a{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;text-decoration:none;color:var(--mut);font-size:14px;text-align:center;min-height:44px}
+.tl a:hover{color:var(--ink)}
+.dot{width:32px;height:32px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;background:#2a2825;color:var(--mut)}
+.tl .done .dot{background:var(--fire);color:#1a0d04}
+.tl .cur .dot{background:var(--bg);border:3px solid var(--fire);color:var(--fire)}
+.tl .cur{color:var(--ink);font-weight:700}
+details.fase.hl{animation:hl 1.2s ease-out}
+@keyframes hl{from{background:rgba(255,122,47,.18)}to{background:transparent}}
+.res{display:flex;align-items:center;gap:10px;font-size:14px;padding:4px 0}
+.res span:first-child{width:62px}
+.rb{flex:1;height:12px;background:#2a2825;border-radius:6px;overflow:hidden;position:relative}
+.rb div{height:12px;border-radius:6px;position:absolute;left:0;top:0}
+.rb .ghost{opacity:.35}
+.res b{min-width:44px;text-align:right}.res .dd{min-width:40px;text-align:right;font-weight:700;font-size:13px}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mrow{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line2);font-size:14px;flex-wrap:wrap}
+.mrow:last-child{border-bottom:none}.mrow .n{font-weight:600}.mrow .r{text-align:right;white-space:nowrap}
+.r{text-align:right}
+.stack td[colspan]{padding-inline-start:0!important}
+.stack td[colspan]::before{content:none}
+.spbar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:#2e4a36;margin:4px 0 12px}
+@media(max-width:760px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.gcard{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--box)}
+.ggrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gnum{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:8px 0}
+.gnum .n{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;color:var(--fire2)}
+@media(max-width:760px){.ggrid{grid-template-columns:minmax(0,1fr)}}
+.inl{display:none}
+@media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr) 320px}}
+@media(max-width:760px){
+ .wrap{padding:12px 12px 32px;gap:14px}
+ header h1{font-size:24px}
+ .cols{display:block}
+ .tl{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px}
+ .tl::before,.tl .tbar{display:none}
+ .tl a{flex:none;flex-direction:row;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--box);scroll-snap-align:start}
+ .tl .dot{width:auto;height:auto;background:none!important;border:none!important;color:inherit!important}
+ .tl .cur{border-color:var(--fire);background:#221a14}
+ aside{display:none}
+ .inl.on{display:block;margin-top:12px}
+ .opts{grid-template-columns:minmax(0,1fr)}
+ .opt{min-height:64px}
+ .stack thead{display:none}.stack .r{text-align:left}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}
+ .stack td,.stack tbody th{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}
+ .stack td::before,.stack tbody th::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-weight:600}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header>
+  <h1 id="title">Eliha <span>· caricamento…</span></h1>
+  <span class="sp"></span>
+  <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
+ </header>
+ <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
+ <div class="cols">
+  <main>
+   <section class="box" id="upgrade" aria-labelledby="upH"></section>
+   <section class="box" id="gemme"></section>
+   <section class="box" id="serv"></section>
+   <section class="box" id="atti"></section>
+   <section class="box" id="equip"></section>
+   <div class="foot" id="foot"></div>
+  </main>
+  <aside class="box" id="panel" aria-live="polite"></aside>
+ </div>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=2)=>n==null?'–':Number(n).toLocaleString('it-IT',{maximumFractionDigits:d});
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const D={};
+let fascia=ls.get('fascia',0), sel=ls.get('sel',null);
+
+const DPS=[['dps:Spark','Spark'],['dps:Fireball','Fireball'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Raging Spirits','Raging Spirits'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
+const DEF=[['vita','Vita'],['es','Energy Shield'],['res_fuoco','Res. fuoco %'],['res_freddo','Res. freddo %'],['res_fulmine','Res. fulmine %'],['res_caos','Res. caos %'],['spirito_libero','Spirito libero']];
+const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
+const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
+const resMax=()=>D.stato?.difese_effettive?.res_max||75;
+function resBlock(a,b){const rm=resMax();return RES.map(([k,n])=>{const x=a?.[k],y=b?b[k]:x;const ok=y!=null&&y>=rm;const w=v=>v==null?0:Math.max(2,Math.min(100,v/rm*100));const d=b&&x!=null&&y!=null?y-x:0;
+ return `<div class="res"><span>${n}</span><div class="rb"><div style="width:${w(y)}%;background:${ok?'var(--ok)':'var(--bad)'}"></div></div><b style="color:${y==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${b&&d!==0?`<span class="mut" style="font-weight:400">${esc(fmt(x,0))} → </span>`:''}${y==null?'–':esc(fmt(y,0))}%</b>${b?`<span class="dd ${d>0?'up':d<0?'dn':'eq'}">${d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),0))}</span>`:''}</div>`}).join('')}
+const affChip=a=>({'DA GUIDA':'c-guida','DA VERIFICARE':'c-verif'}[a]||'c-off');
+const srcName=id=>{const f=D.fonti?.[id];if(!f)return esc(id);const n=f.autore&&!/^non /.test(f.autore)?f.autore:f.sito;return /^https:\/\//.test(f.link||'')?`<a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n)};
+const srcLine=ids=>ids&&ids.length?`<span class="src">Fonti: ${ids.map(srcName).join(', ')}</span>`:'';
+const tags=it=>`<span class="chip ${affChip(it.affidabilita)}">${esc(it.affidabilita)}</span>${it.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
+function opt(){const f=D.up?.fasce[fascia];return f&&f.opzioni.find(o=>o.id===sel)||null}
+function gain(o){const a=D.up.attuale;let best=null;
+ for(const [k,l] of DPS){const b=a[k],c=o.dopo[k];if(c==null)continue;
+  if(b==null){best={t:`${l}: nuovo, ${fmt(c)} DPS (PoB2)`};break}
+  const g=D.up.gioco?.[k], p=b>0?(c-b)/b:0;
+  const d=c-b;if(d>0.005&&(!best||p>best.p))best={d,p,t:g!=null?`${l} ${fmt(g,1)} → ≈${fmt(g*(1+p),1)} DPS (+${fmt(p*100,0)}%)`:`${l} ${fmt(b)} → ${fmt(c)} DPS (PoB2, +${fmt(p*100,0)}%)`}}
+ if(best)return best.t;
+ for(const [k,l] of DEF){const d=(o.dopo[k]??0)-(a[k]??0);if(Math.abs(d)>0.005)return `${l} ${fmt(a[k],0)} → ${fmt(o.dopo[k],0)}`}
+ return null}
+
+function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,v])=>k.startsWith('dps:')&&v!=null);return list.map(([k,l])=>{
+ const x=a?.[k], y=b?b[k]:undefined;
+ if(x==null&&y==null&&!b&&D.up?.gioco&&(k in D.up.gioco)&&D.up.gioco[k]==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">serve nuovo export</span><span class="d"></span></div>`;
+ if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">non nel build</span><span class="d"></span></div>`;
+ if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS&&hasG?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS&&hasG?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
+ const g=list===DPS?D.up?.gioco?.[k]:null, est=g!=null&&x>0&&y!=null;
+ const X=est?g:x, Y=est?g*y/x:y, dd=est?1:dec;
+ const d=X==null?null:Y-X;
+ const cls=d==null?'up':Math.abs(d)<0.005?'eq':d>0?'up':'dn';
+ const max=Math.max(X||0,Y||0)||1;
+ const pct=x>0&&y!=null?(y-x)/x*100:null;
+ const sub=list!==DPS||(!est&&!hasG)||(est&&!(pct!=null&&Math.abs(pct)>=0.5))?'':est?`<span class="small mut" style="grid-column:1/-1">PoB2 ${esc(fmt(x))} → ${esc(fmt(y))}${pct!=null&&Math.abs(pct)>=0.5?` (${pct>0?'+':'−'}${esc(fmt(Math.abs(pct),0))}%)`:''} → stessa % sul valore in gioco</span>`:`<span class="small mut" style="grid-column:1/-1">solo PoB2${x==null?', non in gioco oggi':''}</span>`;
+ const grey=list===DPS&&!est&&hasG?' style="color:var(--mut)"':'';
+ return `<div class="row"><span>${esc(l)}</span><span class="a">${X==null?'—':esc(fmt(X,dd))}</span><span class="b"${grey}>${est&&Math.abs(d)>=0.05?'≈ ':''}${esc(fmt(Y,dd))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dd))}</span>${sub}${dec&&(X||Y)?`<span class="bar"><i style="width:${(Math.min(X||0,Y)||0)/max*100}%"></i>${Y>(X||0)?`<i style="width:${(Y-(X||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
+function panelHtml(){
+ const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
+ return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark ${D.up?.gioco?.['dps:Spark']!=null?'in gioco':'(PoB2)'}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
+ <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap">· ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
+ <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}%</span></h3>${resBlock(a,b)}
+ <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
+ ${o?`<button class="btn" data-clr="1" style="margin-top:12px;width:100%">Torna ai valori di oggi</button>`:''}`;
+}
+function renderPanel(){$('#panel').innerHTML=panelHtml();const i=$('#inl');if(i){i.innerHTML=opt()?panelHtml():'';i.classList.toggle('on',!!opt())}}
+
+function renderUp(){
+ const U=D.up; if(!U){$('#upgrade').innerHTML='<h2 id="upH">Cosa migliorare</h2><p class="mut">Dati non disponibili.</p>';return}
+ const f=U.fasce[fascia]||U.fasce[0];
+ $('#upgrade').innerHTML=`<div class="sec-h"><h2 id="upH">Cosa migliorare</h2><span class="small mut">Dal tuo build attuale: gemme, supporti, passivi</span></div>
+ <div class="tabs" role="tablist">${U.fasce.map((x,i)=>`<button class="tab" role="tab" aria-selected="${i===fascia}" data-f="${i}">Liv. ${esc(x.livelli)}</button>`).join('')}</div>
+ ${U.avviso?`<p class="small" style="margin:0 0 10px;color:var(--warn)">${esc(U.avviso)}</p>`:''}<p class="small" style="margin:0 0 10px">${esc(f.sottotitolo)}</p>
+ <div class="opts">${f.opzioni.map(o=>{const g=gain(o);return `<button class="opt" aria-pressed="${o.id===sel}" data-o="${esc(o.id)}"><span><span class="chip ${o.tipo==='passivo'?'c-off':o.tipo==='gemma'?'c-fire':'c-guida'}">${esc(o.tipo)}</span></span><b>${esc(o.titolo)}</b><span class="s">${esc(o.descrizione)}</span>${o.nota?`<span class="s" style="color:var(--warn)">${esc(o.nota)}</span>`:''}<span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button>`}).join('')}</div>
+ <div class="inl box" id="inl" style="padding:14px"></div>
+ <p class="small mut" style="margin:12px 0 0">${esc(U.origine)} ${esc(U.nota)}</p>`;
+ renderPanel();
+}
+function renderAtti(){
+ const P=D.piano; if(!P)return;
+ $('#atti').innerHTML=`<div class="sec-h"><h2>Consigli per atto</h2><span class="small mut">Dalle guide validate</span></div>
+ ${P.fasi.map(f=>`<details class="fase" id="fase-${esc(f.id)}" ${f.stato==='corrente'?'open':''}><summary>${esc(f.nome)}${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''} <span class="small mut" style="font-weight:400">${esc(f.obiettivo||'')}</span></summary>
+ ${f.passi.map(p=>`<div class="step"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}
+ ${(f.scelte||[]).map(sc=>`<div class="step"><div class="t"><b>${esc(sc.titolo)}</b>: ${sc.opzioni.map(o=>esc(o.nome)).join(' · ')}<div class="small mut">${esc(sc.perche||'')}</div></div><div class="tags"><span class="chip c-verif">da scegliere</span></div></div>`).join('')}
+ </details>`).join('')}`;
+}
+function renderEquip(){
+ const E=D.eq; if(!E)return; const e=D.stato?.difese_effettive||{}; const rm=e.res_max||75;
+ const res=[['Fuoco',e.res_fuoco],['Freddo',e.res_freddo],['Fulmine',e.res_fulmine],['Caos',e.res_caos]];
+ $('#equip').innerHTML=`<div class="sec-h"><h2>Equipaggiamento</h2><span class="small">Resistenze oggi: ${res.map(([n,v])=>`${esc(n)} <b class="resv ${v>=rm?'ok':''}">${esc(v??'–')}%</b>`).join(' · ')} · limite ${esc(rm)}%</span></div>
+ <h3 style="font-size:15px">Priorità</h3>
+ ${E.priorita.map(p=>`<div class="step"><div class="t">${esc(p.testo)}<div class="small mut">${esc(p.perche)}</div><div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')}
+ <h3 style="font-size:15px;margin-top:14px">Slot per slot</h3>
+ <table class="stack"><thead><tr><th scope="col">Slot</th><th scope="col">Hai</th><th scope="col">Cerca</th></tr></thead><tbody>
+ ${E.per_slot.map(s=>`<tr><th scope="row" data-l="Slot">${esc(s.slot)}</th><td data-l="Hai">${esc(s.attuale)}</td><td data-l="Cerca">${esc(s.cerca)}${s.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}<div>${srcLine(s.fonti)}</div></td></tr>`).join('')}
+ </tbody></table>
+ <p class="small mut">${esc(E.nota)}</p>`;
+}
+function renderTl(){
+ const fasi=D.piano?.fasi||[]; const tl=$('#tl'); if(!fasi.length){tl.hidden=true;return}
+ const ci=Math.max(0,fasi.findIndex(f=>f.stato==='corrente'));
+ tl.style.setProperty('--n',fasi.length);
+ const pct=fasi.length>1?(ci/(fasi.length-1))*84:0;
+ tl.innerHTML=`<div class="tbar" style="width:${pct}%"></div>`+fasi.map((f,i)=>{const c=i<ci?'done':i===ci?'cur':'';const lab=f.nome.replace('Atto ','');
+  return `<a href="#fase-${esc(f.id)}" data-fase="${esc(f.id)}" class="${c}"${i===ci?' aria-current="step"':''}><span class="dot">${i<ci?'✓':esc(/^\d+$/.test(lab)?lab:lab[0])}</span><span>${esc(f.nome)}${i===ci?' · sei qui':''}</span></a>`}).join('');
+}
+function renderServ(){
+ const S=D.serv; if(!S){$('#serv').hidden=true;return}
+ const sp=S.spirito||{}, a=D.up?.attuale||{};
+ const cur=S.servitori.filter(m=>m.in_uso), rec=S.servitori.filter(m=>!m.in_uso);
+ const dps=m=>{const v=a['dps:'+m.nome]??m.dps_pob2;return v==null?'':`<b style="color:var(--fire2)">${esc(fmt(v))}</b> <span class="mut">DPS</span>`};
+ const cost=m=>m.spirito==null?'<span class="mut">Spirito: dato mancante</span>':`<b>${esc(m.spirito)}</b> <span class="mut">Spirito</span>${m.spirito>(sp.libero??0)?' <span class="chip c-verif">non basta</span>':''}`;
+ const flag=m=>`<span class="chip ${affChip(m.affidabilita)}">${esc(m.affidabilita)}</span>${m.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
+ const tot=sp.totale||0, used=sp.usato??(tot&&sp.libero!=null?tot-sp.libero:0);
+ const fase=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
+ const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
+ const now=rec.filter(m=>m.consigliato_fase===fase), later=rec.filter(m=>m.consigliato_fase!==fase);
+ $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">Spirito <b>${esc(sp.usato??(tot&&sp.libero!=null?tot-sp.libero:'–'))}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:var(--okt)">${esc(sp.libero??'–')}</b> libero</span></div>
+ ${tot?`<div class="spbar" role="img" aria-label="Spirito usato ${esc(used)} su ${esc(tot)}"><div style="width:${Math.min(100,used/tot*100)}%;background:var(--fire)"></div></div>`:''}
+ <table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col">Ruolo</th><th scope="col">Quando</th><th scope="col" class="r">Spirito</th><th scope="col" class="r">DPS</th><th scope="col">Affidabilità</th></tr></thead><tbody>
+ ${cur.map(row).join('')}
+ ${now.length?`<tr><td colspan="6" class="cap" style="padding-top:14px">Consigliati adesso</td></tr>${now.map(row).join('')}`:''}
+ </tbody></table>
+ ${later.length?`<details class="fase"><summary><span>Più avanti (${later.length}) <span class="small mut" style="font-weight:400">${later.map(m=>esc(m.nome)).join(', ')}</span></span></summary><table class="stack"><tbody>${later.map(row).join('')}</tbody></table></details>`:''}
+ <p class="small mut" style="margin:10px 0 0">${esc(sp.nota||'')} DPS per singolo servitore, da PoB2.</p>`;
+}
+function renderGemme(){
+ const G=D.gemme; if(!G){$('#gemme').hidden=true;return}
+ const card=c=>{const g=G.stima_gioco===false?null:D.up?.gioco?.[c.chiave_gioco];const r=c.dps_pob2_dopo/c.dps_pob2_prima;const pct=(r-1)*100;const up=pct>=0;
+  const main=g!=null?`<span class="mut">${esc(fmt(g,1))} →</span> <span class="n">≈${esc(fmt(g*r,1))}</span> <span class="mut">DPS in gioco</span>`:`<span class="mut">${esc(fmt(c.dps_pob2_prima))} →</span> <span class="n" style="color:var(--mut)">${esc(fmt(c.dps_pob2_dopo))}</span> <span class="mut">DPS, solo PoB2</span>`;
+  return `<div class="gcard"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3>${esc(c.gemma)}</h3><span class="small mut">${esc(c.ruolo)}</span></div>
+  <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">${c.togli.map(x=>`<span class="chip" style="background:#4a1a16;color:var(--badt)">− ${esc(x)}</span>`).join('')}${c.supporti.map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}${c.supporti_attuali.filter(x=>!c.togli.includes(x)).map(x=>`<span class="chip c-off">tieni ${esc(x)}</span>`).join('')}</div>
+  <div class="gnum">${main} <b class="${up?'up':'dn'}">${up?'+':'−'}${esc(fmt(Math.abs(pct),0))}%</b>${c.difensivo?' <span class="chip c-guida">difesa</span>':''}</div>
+  ${g!=null?`<div class="small mut">PoB2 ${esc(fmt(c.dps_pob2_prima))} → ${esc(fmt(c.dps_pob2_dopo))}</div>`:''}
+  <p class="small" style="margin:8px 0 4px">${esc(c.perche)}</p>
+  ${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}
+  ${c.prossimo_passo?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(c.prossimo_passo)}</p>`:''}
+  ${c.sostituire?`<p class="small" style="margin:4px 0;color:var(--warn)">Da sostituire: ${esc(c.sostituire)} <span class="chip ${affChip(c.sostituire_affidabilita)}">${esc(c.sostituire_affidabilita)}</span> ${srcLine(c.sostituire_fonti)}</p>`:''}
+  <div class="small mut">${esc(c.costo)}</div>
+  <div style="margin-top:6px">${tags(c)}</div></div>`};
+ $('#gemme').innerHTML=`<div class="sec-h"><h2>Consigli gemme</h2><span class="small mut">Ogni gemma del tuo build</span></div>
+ ${G.avviso?`<p class="small" style="margin:0 0 8px;color:var(--warn)">${esc(G.avviso)}</p>`:''}<p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
+ <div class="ggrid">${G.consigli.map(card).join('')}</div>
+ ${G.minion_pact?`<h3 style="margin:16px 0 6px">${esc(G.minion_pact.testo)}</h3><table class="stack"><thead><tr><th scope="col">Abilità</th><th scope="col" class="r">Senza</th><th scope="col" class="r">Con Minion Pact</th><th scope="col" class="r">Guadagno</th></tr></thead><tbody>${[...G.minion_pact.righe].sort((a,b)=>(b.con-b.senza)-(a.con-a.senza)).map(r=>`<tr><th scope="row" data-l="Abilità">${esc(r.abilita)}</th><td data-l="Senza" class="r">${esc(fmt(r.senza))}</td><td data-l="Con Minion Pact" class="r"><b style="color:var(--fire2)">${esc(fmt(r.con))}</b></td><td data-l="Guadagno" class="r">${r.con>r.senza?'+'+esc(fmt(r.con-r.senza))+' DPS':'<span class="mut">nessuno</span>'}</td></tr>`).join('')}</tbody></table>`:''}
+ <p class="small mut" style="margin:10px 0 0">${esc(G.origine)} ${esc(G.nota)}</p>`;
+}
+function renderAll(){
+ const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
+ $('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(p.livello??'?')}${pos.atto!=null?' · Atto '+esc(pos.atto):''}</span>`;
+ renderTl();renderUp();renderGemme();renderServ();renderAtti();renderEquip();
+ $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}.`;
+}
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[data-fase]');
+ if(a){ev.preventDefault();const d=document.getElementById('fase-'+a.dataset.fase);if(!d)return;
+  document.querySelectorAll('details.fase').forEach(x=>x.open=x===d);d.classList.remove('hl');void d.offsetWidth;d.classList.add('hl');
+  d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary').focus({preventScroll:true});return}
+ const t=ev.target.closest('button');if(!t)return;
+ if(t.dataset.f!=null){fascia=+t.dataset.f;sel=null;ls.set('fascia',fascia);ls.set('sel',sel);renderUp()}
+ else if(t.dataset.o){sel=sel===t.dataset.o?null:t.dataset.o;ls.set('sel',sel);
+  document.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===sel));renderPanel();
+  if(sel&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
+ else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.opt').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel()}
+ else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
+function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn').textContent='Sfondo: '+(on?'sì':'no');$('#bgBtn').setAttribute('aria-pressed',on);ls.set('bg',on)}
+setBg(ls.get('bg',true));
+(async()=>{
+ const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
+ const [st,up,pi,eq,fo,sv,ge]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme'].map(get));D.serv=sv;D.gemme=ge;
+ D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
+ if(up&&fascia>=up.fasce.length)fascia=0;
+ renderAll();
+})();
+}
+</script>
+</body>
+</html>

@@ -264,6 +264,7 @@ function renderGemme(){
  $('#gemme').innerHTML=`<div class="sec-h"><h2>Consigli gemme</h2><span class="small mut">Ogni gemma del tuo build</span></div>
  ${G.avviso?`<p class="small" style="margin:0 0 8px;color:var(--warn)">${esc(G.avviso)}</p>`:''}<p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
  <div class="ggrid">${G.consigli.map(card).join('')}</div>
+ ${G.minion_pact?`<h3 style="margin:16px 0 6px">${esc(G.minion_pact.testo)}</h3><table class="stack"><thead><tr><th scope="col">Abilità</th><th scope="col" class="r">Senza</th><th scope="col" class="r">Con Minion Pact</th><th scope="col" class="r">Guadagno</th></tr></thead><tbody>${[...G.minion_pact.righe].sort((a,b)=>(b.con-b.senza)-(a.con-a.senza)).map(r=>`<tr><th scope="row" data-l="Abilità">${esc(r.abilita)}</th><td data-l="Senza" class="r">${esc(fmt(r.senza))}</td><td data-l="Con Minion Pact" class="r"><b style="color:var(--fire2)">${esc(fmt(r.con))}</b></td><td data-l="Guadagno" class="r">${r.con>r.senza?'+'+esc(fmt(r.con-r.senza))+' DPS':'<span class="mut">nessuno</span>'}</td></tr>`).join('')}</tbody></table>`:''}
  <p class="small mut" style="margin:10px 0 0">${esc(G.origine)} ${esc(G.nota)}</p>`;
 }
 function renderAll(){

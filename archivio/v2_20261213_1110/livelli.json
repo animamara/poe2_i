@@ -1,0 +1,1658 @@
+{
+ "schema": "livelli/v1",
+ "aggiornato": "2026-12-12",
+ "livello_attuale": 7,
+ "metodo": {
+  "passivi": "PoB2 v0.25 senza interfaccia sul tuo albero: per ogni livello valuta i nodi raggiungibili entro 3 punti e misura vita+ES, resistenze, armatura, DPS di Spark e del servitore Skeletal Warrior. Il consigliato pesa la difesa 1 e danno e servitori 0,3 ciascuno, perché la difesa è il tuo punto debole. Ogni livello parte dall'albero con il consigliato del livello prima.",
+  "gemme": "Requisiti di livello delle gemme dai dati di gioco in PoB2. Per alzare una gemma serve una Uncut Skill Gem del livello giusto.",
+  "guida": "Le guide validate non indicano il livello esatto: i consigli sono collocati al primo livello utile della fascia."
+ },
+ "avvisi": [
+  "I nodi suggeriti sono calcolati, non presi da una guida: affidabilità DA VERIFICARE finché una fonte validata non li conferma.",
+  "Non considerano le ricompense di missione che danno punti passivi extra."
+ ],
+ "livelli": [
+  {
+   "livello": 8,
+   "base": {
+    "vita": 148.0,
+    "es": 51.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 5.84,
+    "dps_warrior": 1.31,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 2254,
+     "nome": "Pure Energy",
+     "tipo": "Notable",
+     "effetto": "30% increased maximum Energy Shield · +10 to Intelligence",
+     "punti": 1,
+     "percorso": [
+      2254
+     ],
+     "primo_nodo": 2254,
+     "primo_nodo_nome": "Pure Energy",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 5.84,
+      "dps_warrior": 1.31,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0754,
+      "danno": 0.0,
+      "servitori": 0.0,
+      "totale": 0.0754
+     }
+    },
+    "alternative": [
+     {
+      "id": 18845,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "10% increased Spell Damage · Minions deal 10% increased Damage",
+      "punti": 1,
+      "percorso": [
+       18845
+      ],
+      "primo_nodo": 18845,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 51.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 6.62,
+       "dps_warrior": 1.44,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.1333,
+       "servitori": 0.1,
+       "totale": 0.07
+      }
+     },
+     {
+      "id": 1755,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+      "punti": 2,
+      "percorso": [
+       1755,
+       18845
+      ],
+      "primo_nodo": 18845,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "alternativa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 51.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 7.01,
+       "dps_warrior": 1.57,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.1,
+       "servitori": 0.1,
+       "totale": 0.06
+      }
+     }
+    ]
+   },
+   "gemme": [
+    {
+     "testo": "Oggi hai Spark liv. 2, Flame Wall liv. 2, Unearth liv. 1. Al liv. 8 ogni gemma può salire fino a liv. 3 (richiede liv. 6).",
+     "affidabilita": "DA VERIFICARE",
+     "origine": "dati PoB2 v0.25",
+     "dettaglio": null
+    },
+    {
+     "testo": "Ricalcolo PoB2 con Spark, Flame Wall e Unearth a liv. 3",
+     "affidabilita": "DA VERIFICARE",
+     "origine": "dati PoB2 v0.25",
+     "dettaglio": {
+      "Spark": [
+       5.84,
+       7.79
+      ],
+      "Flame Wall": [
+       1.18,
+       1.61
+      ],
+      "Unearth (servitore)": [
+       0.62,
+       1.98
+      ]
+     }
+    },
+    {
+     "testo": "Skeletal Warrior resta a liv. 2: è concesso dallo scettro, sale solo cambiando scettro.",
+     "affidabilita": "DA VERIFICARE",
+     "origine": "dati PoB2 v0.25",
+     "dettaglio": null
+    }
+   ],
+   "guida": [
+    {
+     "testo": "Ricompensa di Clearfell: +10% res. al freddo (prima del boss dell'Atto 1)",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "pre_1_0": false,
+     "tipo": "difesa"
+    },
+    {
+     "testo": "Freythorn: +30 Spirito, poi Skeletal Arsonist",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "pre_1_0": false,
+     "tipo": "servitori"
+    },
+    {
+     "testo": "Elemental Weakness sui boss (la maledizione alza il DPS di Spark e Flame Wall)",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "pre_1_0": false,
+     "tipo": "gemma"
+    },
+    {
+     "testo": "Controlla il venditore a ogni livello: res. freddo e fulmine, vita",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "mobalytics-aaron-levelling"
+     ],
+     "pre_1_0": true,
+     "tipo": "equipaggiamento"
+    }
+   ]
+  },
+  {
+   "livello": 9,
+   "base": {
+    "vita": 148.0,
+    "es": 66.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 5.84,
+    "dps_warrior": 1.31,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 18845,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Normal",
+     "effetto": "10% increased Spell Damage · Minions deal 10% increased Damage",
+     "punti": 1,
+     "percorso": [
+      18845
+     ],
+     "primo_nodo": 18845,
+     "primo_nodo_nome": "Spell and Minion Damage",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 6.62,
+      "dps_warrior": 1.44,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.1333,
+      "servitori": 0.1,
+      "totale": 0.07
+     }
+    },
+    "alternative": [
+     {
+      "id": 15408,
+      "nome": "Energy Shield",
+      "tipo": "Normal",
+      "effetto": "15% increased maximum Energy Shield",
+      "punti": 1,
+      "percorso": [
+       15408
+      ],
+      "primo_nodo": 15408,
+      "primo_nodo_nome": "Energy Shield",
+      "categoria": "difesa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 74.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 5.84,
+       "dps_warrior": 1.31,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0374,
+       "danno": 0.0,
+       "servitori": 0.0,
+       "totale": 0.0374
+      }
+     },
+     {
+      "id": 1755,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+      "punti": 2,
+      "percorso": [
+       1755,
+       18845
+      ],
+      "primo_nodo": 18845,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "alternativa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 66.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 7.01,
+       "dps_warrior": 1.57,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.1,
+       "servitori": 0.1,
+       "totale": 0.06
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": [
+    {
+     "testo": "Ogham Manor: +20 vita massima",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "pre_1_0": false,
+     "tipo": "difesa"
+    },
+    {
+     "testo": "Pain Offering (buff all'esercito)",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "pre_1_0": false,
+     "tipo": "gemma"
+    }
+   ]
+  },
+  {
+   "livello": 10,
+   "base": {
+    "vita": 148.0,
+    "es": 66.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 6.62,
+    "dps_warrior": 1.44,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 1755,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Normal",
+     "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+     "punti": 1,
+     "percorso": [
+      1755
+     ],
+     "primo_nodo": 1755,
+     "primo_nodo_nome": "Spell and Minion Damage",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 7.01,
+      "dps_warrior": 1.57,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.0588,
+      "servitori": 0.0909,
+      "totale": 0.0449
+     }
+    },
+    "alternative": [
+     {
+      "id": 15408,
+      "nome": "Energy Shield",
+      "tipo": "Normal",
+      "effetto": "15% increased maximum Energy Shield",
+      "punti": 1,
+      "percorso": [
+       15408
+      ],
+      "primo_nodo": 15408,
+      "primo_nodo_nome": "Energy Shield",
+      "categoria": "difesa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 74.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 6.62,
+       "dps_warrior": 1.44,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0374,
+       "danno": 0.0,
+       "servitori": 0.0,
+       "totale": 0.0374
+      }
+     },
+     {
+      "id": 41965,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+      "punti": 2,
+      "percorso": [
+       41965,
+       1755
+      ],
+      "primo_nodo": 1755,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 66.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 7.4,
+       "dps_warrior": 1.57,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0588,
+       "servitori": 0.0454,
+       "totale": 0.0313
+      }
+     }
+    ]
+   },
+   "gemme": [
+    {
+     "testo": "Da questo livello le gemme possono salire a liv. 4.",
+     "affidabilita": "DA VERIFICARE",
+     "origine": "dati PoB2 v0.25",
+     "dettaglio": null
+    }
+   ],
+   "guida": [
+    {
+     "testo": "Dopo The King in the Mists (circa liv. 10-13): Raging Spirits",
+     "affidabilita": "DA VERIFICARE",
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "pre_1_0": true,
+     "tipo": "gemma"
+    },
+    {
+     "testo": "Hunting Grounds e Ogham Farmlands: punti passivi per il set di armi",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "pre_1_0": false,
+     "tipo": "passivi"
+    }
+   ]
+  },
+  {
+   "livello": 11,
+   "base": {
+    "vita": 148.0,
+    "es": 66.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 7.01,
+    "dps_warrior": 1.57,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 51184,
+     "nome": "Raw Destruction",
+     "tipo": "Notable",
+     "effetto": "16% increased Spell Damage · Minions deal 16% increased Damage · +10 to Intelligence",
+     "punti": 2,
+     "percorso": [
+      51184,
+      41965
+     ],
+     "primo_nodo": 41965,
+     "primo_nodo_nome": "Spell and Minion Damage",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.56,
+      "dps_warrior": 1.84,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.1111,
+      "servitori": 0.0833,
+      "totale": 0.0583
+     }
+    },
+    "alternative": [
+     {
+      "id": 15408,
+      "nome": "Energy Shield",
+      "tipo": "Normal",
+      "effetto": "15% increased maximum Energy Shield",
+      "punti": 1,
+      "percorso": [
+       15408
+      ],
+      "primo_nodo": 15408,
+      "primo_nodo_nome": "Energy Shield",
+      "categoria": "difesa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 74.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 7.01,
+       "dps_warrior": 1.57,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0374,
+       "danno": 0.0,
+       "servitori": 0.0,
+       "totale": 0.0374
+      }
+     },
+     {
+      "id": 22314,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+      "punti": 3,
+      "percorso": [
+       22314,
+       51184,
+       41965
+      ],
+      "primo_nodo": 41965,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "servitori",
+      "dopo": {
+       "vita": 148.0,
+       "es": 66.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 1.97,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0926,
+       "servitori": 0.0833,
+       "totale": 0.0528
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  },
+  {
+   "livello": 12,
+   "base": {
+    "vita": 148.0,
+    "es": 66.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 7.4,
+    "dps_warrior": 1.57,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 51184,
+     "nome": "Raw Destruction",
+     "tipo": "Notable",
+     "effetto": "16% increased Spell Damage · Minions deal 16% increased Damage · +10 to Intelligence",
+     "punti": 1,
+     "percorso": [
+      51184
+     ],
+     "primo_nodo": 51184,
+     "primo_nodo_nome": "Raw Destruction",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 66.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.56,
+      "dps_warrior": 1.84,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.1579,
+      "servitori": 0.1667,
+      "totale": 0.0974
+     }
+    },
+    "alternative": [
+     {
+      "id": 15408,
+      "nome": "Energy Shield",
+      "tipo": "Normal",
+      "effetto": "15% increased maximum Energy Shield",
+      "punti": 1,
+      "percorso": [
+       15408
+      ],
+      "primo_nodo": 15408,
+      "primo_nodo_nome": "Energy Shield",
+      "categoria": "difesa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 74.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 7.4,
+       "dps_warrior": 1.57,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0374,
+       "danno": 0.0,
+       "servitori": 0.0,
+       "totale": 0.0374
+      }
+     },
+     {
+      "id": 22314,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+      "punti": 2,
+      "percorso": [
+       22314,
+       51184
+      ],
+      "primo_nodo": 51184,
+      "primo_nodo_nome": "Raw Destruction",
+      "categoria": "alternativa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 66.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 1.97,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.1053,
+       "servitori": 0.125,
+       "totale": 0.0691
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  },
+  {
+   "livello": 13,
+   "base": {
+    "vita": 148.0,
+    "es": 66.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.56,
+    "dps_warrior": 1.84,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 15408,
+     "nome": "Energy Shield",
+     "tipo": "Normal",
+     "effetto": "15% increased maximum Energy Shield",
+     "punti": 1,
+     "percorso": [
+      15408
+     ],
+     "primo_nodo": 15408,
+     "primo_nodo_nome": "Energy Shield",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 74.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.56,
+      "dps_warrior": 1.84,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0374,
+      "danno": 0.0,
+      "servitori": 0.0,
+      "totale": 0.0374
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       29502
+      ],
+      "primo_nodo": 29502,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 66.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.51,
+       "dps_warrior": 1.84,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 3823,
+      "nome": "Power of the Dead",
+      "tipo": "Notable",
+      "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+      "punti": 3,
+      "percorso": [
+       3823,
+       22821,
+       22314
+      ],
+      "primo_nodo": 22314,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "servitori",
+      "dopo": {
+       "vita": 148.0,
+       "es": 66.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.32,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0152,
+       "servitori": 0.0876,
+       "totale": 0.0308
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": [
+    {
+     "testo": "Fine Atto 1 circa (King in the Mists liv. 10-13 secondo Maxroll): res. al fulmine per il boss dell'Atto 2",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "pre_1_0": true,
+     "tipo": "equipaggiamento"
+    }
+   ]
+  },
+  {
+   "livello": 14,
+   "base": {
+    "vita": 148.0,
+    "es": 74.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.56,
+    "dps_warrior": 1.84,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 34006,
+     "nome": "Energy Shield",
+     "tipo": "Normal",
+     "effetto": "15% increased maximum Energy Shield",
+     "punti": 1,
+     "percorso": [
+      34006
+     ],
+     "primo_nodo": 34006,
+     "primo_nodo_nome": "Energy Shield",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 82.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.56,
+      "dps_warrior": 1.84,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.036,
+      "danno": 0.0,
+      "servitori": 0.0,
+      "totale": 0.036
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       29502
+      ],
+      "primo_nodo": 29502,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 74.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.51,
+       "dps_warrior": 1.84,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 3823,
+      "nome": "Power of the Dead",
+      "tipo": "Notable",
+      "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+      "punti": 3,
+      "percorso": [
+       3823,
+       22821,
+       22314
+      ],
+      "primo_nodo": 22314,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "servitori",
+      "dopo": {
+       "vita": 148.0,
+       "es": 74.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.32,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0152,
+       "servitori": 0.0876,
+       "totale": 0.0308
+      }
+     }
+    ]
+   },
+   "gemme": [
+    {
+     "testo": "Da questo livello le gemme possono salire a liv. 5.",
+     "affidabilita": "DA VERIFICARE",
+     "origine": "dati PoB2 v0.25",
+     "dettaglio": null
+    }
+   ],
+   "guida": [
+    {
+     "testo": "Atto 2: Spires of Deshar +10% res. al fulmine; Trial of the Sekhemas per i primi punti ascendenza",
+     "affidabilita": "DA GUIDA",
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "maxroll-minion-army-leveling"
+     ],
+     "pre_1_0": false,
+     "tipo": "difesa"
+    }
+   ]
+  },
+  {
+   "livello": 15,
+   "base": {
+    "vita": 148.0,
+    "es": 82.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.56,
+    "dps_warrior": 1.84,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 22314,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Normal",
+     "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+     "punti": 1,
+     "percorso": [
+      22314
+     ],
+     "primo_nodo": 22314,
+     "primo_nodo_nome": "Spell and Minion Damage",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 82.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.95,
+      "dps_warrior": 1.97,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.0455,
+      "servitori": 0.0715,
+      "totale": 0.0351
+     }
+    },
+    "alternative": [
+     {
+      "id": 9642,
+      "nome": "Dampening Shield",
+      "tipo": "Notable",
+      "effetto": "28% increased maximum Energy Shield · Add 12% of maximum Energy Shield to your Stun Threshold · Add 12% of maximum Energy Shield to your Ailment Threshold",
+      "punti": 2,
+      "percorso": [
+       9642,
+       14666
+      ],
+      "primo_nodo": 14666,
+      "primo_nodo_nome": "Stun and Ailment Threshold from Energy Shield",
+      "categoria": "difesa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.56,
+       "dps_warrior": 1.84,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0304,
+       "danno": 0.0,
+       "servitori": 0.0,
+       "totale": 0.0304
+      }
+     },
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       47307
+      ],
+      "primo_nodo": 47307,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 82.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.51,
+       "dps_warrior": 1.84,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 3823,
+      "nome": "Power of the Dead",
+      "tipo": "Notable",
+      "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+      "punti": 3,
+      "percorso": [
+       3823,
+       22821,
+       22314
+      ],
+      "primo_nodo": 22314,
+      "primo_nodo_nome": "Spell and Minion Damage",
+      "categoria": "servitori",
+      "dopo": {
+       "vita": 148.0,
+       "es": 82.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.32,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0152,
+       "servitori": 0.0876,
+       "totale": 0.0308
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  },
+  {
+   "livello": 16,
+   "base": {
+    "vita": 148.0,
+    "es": 82.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.95,
+    "dps_warrior": 1.97,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 9642,
+     "nome": "Dampening Shield",
+     "tipo": "Notable",
+     "effetto": "28% increased maximum Energy Shield · Add 12% of maximum Energy Shield to your Stun Threshold · Add 12% of maximum Energy Shield to your Ailment Threshold",
+     "punti": 2,
+     "percorso": [
+      9642,
+      14666
+     ],
+     "primo_nodo": 14666,
+     "primo_nodo_nome": "Stun and Ailment Threshold from Energy Shield",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 96.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.95,
+      "dps_warrior": 1.97,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0304,
+      "danno": 0.0,
+      "servitori": 0.0,
+      "totale": 0.0304
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       47307
+      ],
+      "primo_nodo": 47307,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 82.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.94,
+       "dps_warrior": 1.97,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 3823,
+      "nome": "Power of the Dead",
+      "tipo": "Notable",
+      "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+      "punti": 2,
+      "percorso": [
+       3823,
+       22821
+      ],
+      "primo_nodo": 22821,
+      "primo_nodo_nome": "Minion Damage",
+      "categoria": "servitori",
+      "dopo": {
+       "vita": 148.0,
+       "es": 82.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.32,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0,
+       "servitori": 0.0893,
+       "totale": 0.0268
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  },
+  {
+   "livello": 17,
+   "base": {
+    "vita": 148.0,
+    "es": 82.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.95,
+    "dps_warrior": 1.97,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 9642,
+     "nome": "Dampening Shield",
+     "tipo": "Notable",
+     "effetto": "28% increased maximum Energy Shield · Add 12% of maximum Energy Shield to your Stun Threshold · Add 12% of maximum Energy Shield to your Ailment Threshold",
+     "punti": 1,
+     "percorso": [
+      9642
+     ],
+     "primo_nodo": 9642,
+     "primo_nodo_nome": "Dampening Shield",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 96.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.95,
+      "dps_warrior": 1.97,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0609,
+      "danno": 0.0,
+      "servitori": 0.0,
+      "totale": 0.0609
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       47307
+      ],
+      "primo_nodo": 47307,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 82.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.94,
+       "dps_warrior": 1.97,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 3823,
+      "nome": "Power of the Dead",
+      "tipo": "Notable",
+      "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+      "punti": 2,
+      "percorso": [
+       3823,
+       22821
+      ],
+      "primo_nodo": 22821,
+      "primo_nodo_nome": "Minion Damage",
+      "categoria": "servitori",
+      "dopo": {
+       "vita": 148.0,
+       "es": 82.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.32,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0,
+       "servitori": 0.0893,
+       "totale": 0.0268
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  },
+  {
+   "livello": 18,
+   "base": {
+    "vita": 148.0,
+    "es": 96.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.95,
+    "dps_warrior": 1.97,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 3823,
+     "nome": "Power of the Dead",
+     "tipo": "Notable",
+     "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+     "punti": 2,
+     "percorso": [
+      3823,
+      22821
+     ],
+     "primo_nodo": 22821,
+     "primo_nodo_nome": "Minion Damage",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 96.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.95,
+      "dps_warrior": 2.32,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.0,
+      "servitori": 0.0893,
+      "totale": 0.0268
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       47307
+      ],
+      "primo_nodo": 47307,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.94,
+       "dps_warrior": 1.97,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 10192,
+      "nome": "Minion Damage",
+      "tipo": "Normal",
+      "effetto": "Minions deal 10% increased Damage",
+      "punti": 3,
+      "percorso": [
+       10192,
+       3823,
+       22821
+      ],
+      "primo_nodo": 22821,
+      "primo_nodo_nome": "Minion Damage",
+      "categoria": "alternativa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.46,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0,
+       "servitori": 0.0827,
+       "totale": 0.0248
+      }
+     }
+    ]
+   },
+   "gemme": [
+    {
+     "testo": "Da questo livello le gemme possono salire a liv. 6.",
+     "affidabilita": "DA VERIFICARE",
+     "origine": "dati PoB2 v0.25",
+     "dettaglio": null
+    }
+   ],
+   "guida": []
+  },
+  {
+   "livello": 19,
+   "base": {
+    "vita": 148.0,
+    "es": 96.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.95,
+    "dps_warrior": 1.97,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 3823,
+     "nome": "Power of the Dead",
+     "tipo": "Notable",
+     "effetto": "Minions deal 20% increased Damage · Minions have 4% increased Attack and Cast Speed",
+     "punti": 1,
+     "percorso": [
+      3823
+     ],
+     "primo_nodo": 3823,
+     "primo_nodo_nome": "Power of the Dead",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 96.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.95,
+      "dps_warrior": 2.32,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.0,
+      "servitori": 0.1786,
+      "totale": 0.0536
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       47307
+      ],
+      "primo_nodo": 47307,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.94,
+       "dps_warrior": 1.97,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 10192,
+      "nome": "Minion Damage",
+      "tipo": "Normal",
+      "effetto": "Minions deal 10% increased Damage",
+      "punti": 2,
+      "percorso": [
+       10192,
+       3823
+      ],
+      "primo_nodo": 3823,
+      "primo_nodo_nome": "Power of the Dead",
+      "categoria": "alternativa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 8.95,
+       "dps_warrior": 2.46,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0,
+       "servitori": 0.124,
+       "totale": 0.0372
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  },
+  {
+   "livello": 20,
+   "base": {
+    "vita": 148.0,
+    "es": 96.0,
+    "res_fuoco": 0.0,
+    "res_freddo": 0.0,
+    "res_fulmine": 7.0,
+    "res_caos": 0.0,
+    "dps_spark": 8.95,
+    "dps_warrior": 2.32,
+    "armatura": 170.0
+   },
+   "passivi": {
+    "consigliato": {
+     "id": 10192,
+     "nome": "Minion Damage",
+     "tipo": "Normal",
+     "effetto": "Minions deal 10% increased Damage",
+     "punti": 1,
+     "percorso": [
+      10192
+     ],
+     "primo_nodo": 10192,
+     "primo_nodo_nome": "Minion Damage",
+     "categoria": "consigliato",
+     "dopo": {
+      "vita": 148.0,
+      "es": 96.0,
+      "res_fuoco": 0.0,
+      "res_freddo": 0.0,
+      "res_fulmine": 7.0,
+      "res_caos": 0.0,
+      "dps_spark": 8.95,
+      "dps_warrior": 2.46,
+      "armatura": 170.0
+     },
+     "punteggio": {
+      "difesa": 0.0,
+      "danno": 0.0,
+      "servitori": 0.0588,
+      "totale": 0.0176
+     }
+    },
+    "alternative": [
+     {
+      "id": 36302,
+      "nome": "Practiced Signs",
+      "tipo": "Notable",
+      "effetto": "8% increased Cast Speed",
+      "punti": 2,
+      "percorso": [
+       36302,
+       47307
+      ],
+      "primo_nodo": 47307,
+      "primo_nodo_nome": "Cast Speed",
+      "categoria": "danno",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.94,
+       "dps_warrior": 2.32,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.055,
+       "servitori": 0.0,
+       "totale": 0.0165
+      }
+     },
+     {
+      "id": 60230,
+      "nome": "Spell and Minion Damage",
+      "tipo": "Normal",
+      "effetto": "8% increased Spell Damage · Minions deal 8% increased Damage",
+      "punti": 2,
+      "percorso": [
+       60230,
+       10192
+      ],
+      "primo_nodo": 10192,
+      "primo_nodo_nome": "Minion Damage",
+      "categoria": "alternativa",
+      "dopo": {
+       "vita": 148.0,
+       "es": 96.0,
+       "res_fuoco": 0.0,
+       "res_freddo": 0.0,
+       "res_fulmine": 7.0,
+       "res_caos": 0.0,
+       "dps_spark": 9.34,
+       "dps_warrior": 2.46,
+       "armatura": 170.0
+      },
+      "punteggio": {
+       "difesa": 0.0,
+       "danno": 0.0217,
+       "servitori": 0.0294,
+       "totale": 0.0153
+      }
+     }
+    ]
+   },
+   "gemme": [],
+   "guida": []
+  }
+ ]
+}

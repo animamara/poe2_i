@@ -1,12 +1,12 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-13",
  "spirito": {
   "totale": 132,
-  "totale_origine": "PoB2 export 23:27 (scettro Honour Crack)",
-  "usato": 47,
-  "libero": 85,
-  "nota": "Da PoB2: Skeletal Arsonist riserva 47 Spirito. DA VERIFICARE in gioco."
+  "totale_origine": "PoB2 export 13/12 (scettro Honour Crack)",
+  "usato": 77,
+  "libero": 55,
+  "nota": "Da PoB2: Skeletal Arsonist 47 + Raging Spirits 30. DA VERIFICARE in gioco."
  },
  "fonti_spirito": [
   {
@@ -100,18 +100,18 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "subito (gemma grezza liv. 4)",
+   "livello": "in uso (liv. 4)",
    "dove": "gemma",
-   "note": "Gemma: fino a 10 spiriti per 5 s, 70% fisico convertito in fuoco (tooltip in gioco). PoB2 liv. 4: 39,9 DPS per singolo spirito, con Honour Crack.",
+   "note": "Con Elemental Armament I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco (1 ogni 1,5 m di raggio, max 2 per lancio). PoB2: 47,4 DPS per singolo spirito.",
    "fonti": [
     "maxroll-minion-army-leveling",
     "outputlag-best-minion-1.0"
    ],
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": true,
-   "in_uso": false,
+   "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 39.94
+   "dps_pob2": 47.41
   },
   {
    "id": "spirits-of-solerai",

@@ -1,7 +1,7 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt",
- "decodificato_il": "2026-12-12T10:47:49.369688Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_minionpact.txt",
+ "decodificato_il": "2026-12-13T10:45:44.508423Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "None",
@@ -49,13 +49,13 @@
   "ehp_totale": 123.09627276612
  },
  "spirito": {
-  "totale": 100.0,
-  "libero": 100.0
+  "totale": 132.0,
+  "libero": 55.0
  },
  "attributi": {
-  "for": 15.0,
+  "for": 29.0,
   "des": 7.0,
-  "int": 26.0
+  "int": 42.0
  },
  "gruppi_abilita": [
   {
@@ -65,10 +65,17 @@
    "gemme": [
     {
      "nome": "Skeletal Warrior",
-     "livello": 2,
+     "livello": 4,
      "qualita": 0,
      "attiva": true,
      "supporto": false
+    },
+    {
+     "nome": "Meat Shield I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     }
    ]
   },
@@ -78,11 +85,18 @@
    "attivo": true,
    "gemme": [
     {
-     "nome": "Spark",
-     "livello": 2,
+     "nome": "Skeletal Arsonist",
+     "livello": 4,
      "qualita": 0,
      "attiva": true,
      "supporto": false
+    },
+    {
+     "nome": "Multishot I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     }
    ]
   },
@@ -93,10 +107,17 @@
    "gemme": [
     {
      "nome": "Flame Wall",
-     "livello": 2,
+     "livello": 4,
      "qualita": 0,
      "attiva": true,
      "supporto": false
+    },
+    {
+     "nome": "Ignite I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     },
     {
      "nome": "Prolonged Duration I",
@@ -113,11 +134,88 @@
    "attivo": true,
    "gemme": [
     {
-     "nome": "Unearth",
-     "livello": 1,
+     "nome": "Raging Spirits",
+     "livello": 4,
      "qualita": 0,
      "attiva": true,
      "supporto": false
+    },
+    {
+     "nome": "Elemental Armament I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Fireball",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Controlled Destruction",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Fire Attunement",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Unearth",
+     "livello": 3,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Minion Pact I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spark",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Rapid Casting I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     }
    ]
   }
@@ -225,14 +323,27 @@
   ]
  },
  "passivi": {
-  "numero_nodi": 6,
+  "numero_nodi": 19,
   "nodi": [
+   "2254",
+   "3242",
    "4739",
+   "4748",
+   "9642",
+   "13769",
+   "14666",
+   "17973",
+   "18845",
+   "22314",
+   "22691",
    "29695",
    "30346",
    "43736",
    "44871",
-   "54447"
+   "47555",
+   "51184",
+   "54447",
+   "59636"
   ]
  },
  "stats_grezze": {
@@ -394,7 +505,7 @@
   }
  ],
  "difese_effettive": {
-  "vita": 267,
+  "vita": 277,
   "scudo_energia": 220,
   "mana": null,
   "armatura": 46,
@@ -404,7 +515,7 @@
   "res_fulmine": 0,
   "res_caos": 0,
   "res_max": 75,
-  "origine": "PoB2 export 12/12 23:27 (DA VERIFICARE con screenshot: al liv. 7 le resistenze PoB2 tornavano con il gioco)"
+  "origine": "PoB2 export 13/12 (code_minionpact.txt), DA VERIFICARE con screenshot"
  },
  "posizione": {
   "atto": null,
@@ -467,19 +578,20 @@
    "nota": "Non nel build"
   }
  ],
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-13",
  "ricalcolo_pob2": {
-  "data": "2026-12-12 23:27",
+  "data": "2026-12-13 export code_minionpact.txt",
   "config": "Atto 1, nemico senza resistenze",
   "dps": {
    "Skeletal Warrior": 13.92,
    "Skeletal Arsonist": 13.49,
-   "Spark": 32.02,
-   "Fireball": 53.91,
-   "Flame Wall": 10.05,
-   "Unearth": 18.07
+   "Flame Wall": 11.32,
+   "Raging Spirits": 47.41,
+   "Fireball": 71.52,
+   "Unearth": 25.33,
+   "Spark": 32.02
   },
-  "nota": "Dall'export sono stati tolti 6 gruppi gemme duplicati di un import precedente."
+  "nota": "Dall'export sono stati tolti 11 gruppi gemme duplicati di import precedenti (restano i 7 con gli slot attuali)."
  },
  "dps_gioco": {
   "Spark": 13.2,
