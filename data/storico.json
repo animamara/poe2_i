@@ -86,6 +86,14 @@
    "cosa": "Nuovo export (code_minionpact.txt): Raging Spirits + Elemental Armament, Unearth + Minion Pact, Flame Wall + Ignite, Fireball liv. 4, Spirito libero 55. Ricalcolo PoB2 di upgrade e consigli gemme; confronto Minion Pact su ogni abilità; Concentrated Area su Flame Wall con avviso sugli spiriti.",
    "perche": "Nuove gemme equipaggiate da Giuseppe; dubbio di Giuseppe su Minion Pact su Unearth",
    "fonti": []
+  },
+  {
+   "id": "2026-12-13-minion-instability",
+   "data": "2026-12-13",
+   "sezione": "gemme",
+   "cosa": "Unearth: Minion Instability al posto di Minion Pact (spostato su Fireball). Esplosione 38 danni per servitore in PoB2; numero di esplosioni non calcolato.",
+   "perche": "Proposta di Giuseppe: i servitori di Unearth sono volatili",
+   "fonti": []
   }
  ]
 }

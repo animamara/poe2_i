@@ -4,7 +4,7 @@
  "stima_gioco": false,
  "origine": "Ricalcolo PoB2 sul tuo export del 13/12 (code_minionpact.txt, liv. 15), nemico senza resistenze. Nessun supporto ripetuto su due abilità.",
  "capacita": {
-  "testo": "Supporti con questo piano: Forza 3 (Fire Attunement, Meat Shield, Elemental Armament) + Ignite su Flame Wall, Intelligenza 4 (Rapid Casting, Controlled Destruction, Concentrated Area, Minion Pact). Multishot (Destrezza) esce. Controlla in gioco la capacità."
+  "testo": "Supporti con questo piano: Forza 3 (Fire Attunement, Meat Shield, Elemental Armament) + Ignite su Flame Wall, Intelligenza 5 (Rapid Casting, Controlled Destruction, Concentrated Area, Minion Pact, Minion Instability). Multishot (Destrezza) esce. Controlla in gioco la capacità."
  },
  "avviso": null,
  "consigli": [
@@ -39,15 +39,18 @@
    "togli": [
     "Minion Pact I"
    ],
-   "supporti": [],
+   "supporti": [
+    "Minion Instability"
+   ],
    "dps_pob2_prima": 25.33,
    "dps_pob2_dopo": 18.07,
    "chiave_gioco": "dps:Unearth",
-   "perche": "Minion Pact qui dà +40%, ma su un'abilità che fa poco danno: spostalo su Fireball (o Spark). Unearth resta per i cadaveri e i servitori usa e getta.",
-   "costo": "12 mana a lancio",
+   "perche": "Sposta Minion Pact su Fireball (lì rende +22 DPS, qui +7). Al suo posto Minion Instability: quando un servitore di Unearth scende a vita bassa esplode e fa 38 danni da fuoco (PoB2), circa il doppio del DPS dell'incantesimo per ogni esplosione. I servitori di Unearth sono usa e getta, quindi è il supporto giusto.",
+   "costo": "12 mana a lancio, un supporto di Intelligenza",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": []
+   "fonti": [],
+   "nota": "Il DPS in tabella è quello dell'incantesimo Unearth. PoB2 calcola il colpo della singola esplosione (38), non quante esplosioni fai: dipende da quanti servitori vengono colpiti fino a vita bassa (scadendo per durata non esplodono). DA VERIFICARE in gioco. Requisito: supporto di Intelligenza, livello 2 di tier."
   },
   {
    "gemma": "Raging Spirits",
@@ -175,6 +178,28 @@
     "abilita": "Raging Spirits",
     "senza": 47.41,
     "con": 47.41
+   }
+  ]
+ },
+ "minion_instability": {
+  "testo": "Minion Instability: colpo di ogni esplosione (PoB2, 15% della vita del servitore)",
+  "righe": [
+   {
+    "servitore": "Unearth",
+    "vita": 142,
+    "esplosione": 38
+   },
+   {
+    "servitore": "Skeletal Arsonist",
+    "vita": 255,
+    "esplosione": 69,
+    "nota": "ha già Explosive Demise"
+   },
+   {
+    "servitore": "Skeletal Warrior",
+    "vita": 454,
+    "esplosione": 80,
+    "nota": "è il tank: esplodere vuol dire perderlo"
    }
   ]
  }

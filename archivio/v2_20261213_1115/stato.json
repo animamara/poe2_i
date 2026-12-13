@@ -1,0 +1,633 @@
+{
+ "schema": "stato/v1",
+ "fonte": "C:\\progetti\\POE2_I\\code_minionpact.txt",
+ "decodificato_il": "2026-12-13T10:45:44.508423Z",
+ "personaggio": {
+  "classe": "Witch",
+  "ascendenza": "None",
+  "livello": 15,
+  "versione_albero": "1_0",
+  "nome": "Eliha",
+  "lega": "Conquerors of Wraeclast"
+ },
+ "abilita_principale": {
+  "etichetta": "",
+  "slot": null,
+  "attivo": true,
+  "gemme": [
+   {
+    "nome": "Flame Wall",
+    "livello": 2,
+    "qualita": 0,
+    "attiva": true,
+    "supporto": false
+   },
+   {
+    "nome": "Prolonged Duration I",
+    "livello": 1,
+    "qualita": 0,
+    "attiva": true,
+    "supporto": true
+   }
+  ]
+ },
+ "dps_abilita_principale": {
+  "TotalDPS": 0.0,
+  "CombinedDPS": 1.1759949090501,
+  "FullDPS": 0.0
+ },
+ "difese": {
+  "vita": 148.0,
+  "scudo_energia": 51.0,
+  "mana": 138.0,
+  "armatura": 170.0,
+  "evasione": 7.0,
+  "res_fuoco": 0.0,
+  "res_freddo": 0.0,
+  "res_fulmine": 7.0,
+  "res_caos": 0.0,
+  "ehp_totale": 123.09627276612
+ },
+ "spirito": {
+  "totale": 132.0,
+  "libero": 55.0
+ },
+ "attributi": {
+  "for": 29.0,
+  "des": 7.0,
+  "int": 42.0
+ },
+ "gruppi_abilita": [
+  {
+   "etichetta": "",
+   "slot": "Weapon 1",
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Skeletal Warrior",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Meat Shield I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Skeletal Arsonist",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Multishot I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Flame Wall",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Ignite I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Prolonged Duration I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Raging Spirits",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Elemental Armament I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Fireball",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Controlled Destruction",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Fire Attunement",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Unearth",
+     "livello": 3,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Minion Pact I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spark",
+     "livello": 4,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Rapid Casting I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  }
+ ],
+ "equipaggiamento": {
+  "Weapon 1": [
+   "Rarity: MAGIC",
+   "Beryl Rattling Sceptre of the Mentor",
+   "Spirit: 100",
+   "Unique ID: c05c6f196539e2a5a151817a411cea4dbbf582c05461064263d49dad92d713c0",
+   "Item Level: 4",
+   "Quality: 0",
+   "LevelReq: 0",
+   "Implicits: 1",
+   "Grants Skill: Level 2 Skeletal Warrior Minion",
+   "+14 to maximum Mana",
+   "Minions have 23% increased maximum Life"
+  ],
+  "Weapon 2": [
+   "Rarity: MAGIC",
+   "Twig Focus of the Pupil",
+   "Energy Shield: 12",
+   "Unique ID: 5ab78e48510067f5ef8fc9a3093cf4005584cef715b158b59f495d1690c0d753",
+   "Item Level: 2",
+   "Quality: 0",
+   "LevelReq: 0",
+   "Implicits: 0",
+   "+5 to Intelligence"
+  ],
+  "Helmet": [
+   "Rarity: MAGIC",
+   "Hale Iron Crown of Plunder",
+   "Armour: 26",
+   "Energy Shield: 13",
+   "Unique ID: 8e2290a645e873325ad60d574a93984a5d8996706acdadbf84bbf6474d207da0",
+   "Item Level: 5",
+   "Quality: 0",
+   "LevelReq: 5",
+   "Implicits: 0",
+   "+18 to maximum Life",
+   "9% increased Rarity of Items found"
+  ],
+  "Body Armour": [
+   "Rarity: RARE",
+   "Rift Carapace",
+   "Fur Plate",
+   "Armour: 81",
+   "Unique ID: f56512b6ede74bfcc0fa6dc8395d857a41741d1fe270852cf993e27efc00d966",
+   "Item Level: 5",
+   "Quality: 0",
+   "LevelReq: 4",
+   "Implicits: 0",
+   "22% increased Armour",
+   "+7% to Lightning Resistance",
+   "2.2 Life Regeneration per second",
+   "+7 to Stun Threshold"
+  ],
+  "Gloves": [
+   "Rarity: MAGIC",
+   "Beryl Rope Cuffs of the Pupil",
+   "Armour: 13",
+   "Energy Shield: 6",
+   "Unique ID: 52d49b96c533d3740dd6c927e1f5dc35fbf9f049107a0ab8a63e0f3b8c571893",
+   "Item Level: 6",
+   "Quality: 0",
+   "LevelReq: 5",
+   "Implicits: 0",
+   "+14 to maximum Mana",
+   "+6 to Intelligence"
+  ],
+  "Boots": [
+   "Rarity: RARE",
+   "Kraken Road",
+   "Rough Greaves",
+   "Armour: 50",
+   "Unique ID: 49f5b2adef548d6392a8c6a7db58109c82613724bcb59fcce16ec185617bf6ef",
+   "Item Level: 4",
+   "Quality: 0",
+   "LevelReq: 0",
+   "Implicits: 0",
+   "+20 to Armour",
+   "19% increased Armour",
+   "+8 to Strength",
+   "+11 to Stun Threshold"
+  ],
+  "Flask 1": [
+   "Rarity: NORMAL",
+   "Medium Life Flask",
+   "Unique ID: c85038a10290ab547458462693173480d356312b13f742bc7211da9138a22491",
+   "Item Level: 4",
+   "Quality: 0",
+   "LevelReq: 4",
+   "Implicits: 0"
+  ],
+  "Flask 2": [
+   "Rarity: MAGIC",
+   "Sustained Lesser Mana Flask of the Wide",
+   "Unique ID: 69e267421ec0d7785fb7ba3b2ff73bebf79104180060df4bbf3363f7162be86e",
+   "Item Level: 4",
+   "Quality: 0",
+   "LevelReq: 0",
+   "Implicits: 0",
+   "55% more Recovery if used while on Low Mana",
+   "27% increased maximum Charges"
+  ]
+ },
+ "passivi": {
+  "numero_nodi": 19,
+  "nodi": [
+   "2254",
+   "3242",
+   "4739",
+   "4748",
+   "9642",
+   "13769",
+   "14666",
+   "17973",
+   "18845",
+   "22314",
+   "22691",
+   "29695",
+   "30346",
+   "43736",
+   "44871",
+   "47555",
+   "51184",
+   "54447",
+   "59636"
+  ]
+ },
+ "stats_grezze": {
+  "AverageHit": 0.0,
+  "AverageBurstDamage": 0.0,
+  "Speed": 1.0,
+  "PreEffectiveCritChance": 5.0,
+  "CritChance": 5.0,
+  "CritMultiplier": 2.0,
+  "HitChance": 100.0,
+  "TotalDPS": 0.0,
+  "TotalDot": 1.175,
+  "WithDotDPS": 1.175,
+  "WithBleedDPS": 0.0,
+  "IgniteDPS": 0.00099490905011009,
+  "WithIgniteDPS": 0.00099490905011009,
+  "WithPoisonDPS": 0.0,
+  "TotalDotDPS": 1.1759949090501,
+  "CullingDPS": 0.0,
+  "ReservationDPS": 0.0,
+  "CombinedDPS": 1.1759949090501,
+  "ManaCost": 14.0,
+  "ManaPercentCost": 0.0,
+  "ManaPerSecondCost": 14.0,
+  "ManaPercentPerSecondCost": 0.0,
+  "LifeCost": 0.0,
+  "LifePercentCost": 0.0,
+  "LifePerSecondCost": 0.0,
+  "LifePercentPerSecondCost": 0.0,
+  "ESCost": 0.0,
+  "ESPerSecondCost": 0.0,
+  "ESPercentPerSecondCost": 0.0,
+  "WardCost": 0.0,
+  "WardPercentCost": 0.0,
+  "WardPerSecondCost": 0.0,
+  "RageCost": 0.0,
+  "SoulCost": 0.0,
+  "Str": 15.0,
+  "ReqStr": 10.0,
+  "Dex": 7.0,
+  "Int": 26.0,
+  "ReqInt": 9.0,
+  "Devotion": 0.0,
+  "Tribute": 0.0,
+  "TotalEHP": 123.09627276612,
+  "PhysicalMaximumHitTaken": 214.0,
+  "LightningMaximumHitTaken": 130.0,
+  "FireMaximumHitTaken": 124.0,
+  "ColdMaximumHitTaken": 124.0,
+  "ChaosMaximumHitTaken": 174.0,
+  "Darkness": 0.0,
+  "ReservedDarkness": 0.0,
+  "Spirit": 100.0,
+  "SpiritUnreserved": 100.0,
+  "SpiritUnreservedPercent": 100.0,
+  "Life": 148.0,
+  "Spec:LifeInc": 0.0,
+  "LifeUnreserved": 148.0,
+  "LifeRecoverable": 148.0,
+  "LifeUnreservedPercent": 100.0,
+  "LifeRegenRecovery": 2.2,
+  "LifeLeechGainRate": 0.0,
+  "LifeLeechAmountTotal": 0.0,
+  "LifeLeechDuration": 1.0,
+  "Mana": 138.0,
+  "Spec:ManaInc": 0.0,
+  "ManaUnreserved": 138.0,
+  "ManaUnreservedPercent": 100.0,
+  "ManaRegenRecovery": 6.6,
+  "ManaLeechGainRate": 0.0,
+  "ManaLeechAmountTotal": 0.0,
+  "ManaLeechDuration": 1.0,
+  "EnergyShield": 51.0,
+  "EnergyShieldRecoveryCap": 51.0,
+  "Spec:EnergyShieldInc": 0.0,
+  "EnergyShieldRegenRecovery": 0.0,
+  "EnergyShieldLeechGainRate": 0.0,
+  "EnergyShieldLeechAmountTotal": 0.0,
+  "EnergyShieldLeechDuration": 1.0,
+  "Ward": 0.0,
+  "WardRegenRecovery": 0.0,
+  "RageRegenRecovery": 0.0,
+  "Evasion": 7.0,
+  "Spec:EvasionInc": 0.0,
+  "EvadeChance": 0.0,
+  "MeleeEvadeChance": 0.0,
+  "ProjectileEvadeChance": 0.0,
+  "SpellEvadeChance": 0.0,
+  "SpellProjectileEvadeChance": 0.0,
+  "DeflectionRating": 0.0,
+  "DeflectChance": 0.0,
+  "Armour": 170.0,
+  "Spec:ArmourInc": 0.0,
+  "PhysicalDamageReduction": 2.0,
+  "EffectiveBlockChance": 0.0,
+  "EffectiveSpellBlockChance": 0.0,
+  "AttackDodgeChance": 0.0,
+  "SpellDodgeChance": 0.0,
+  "EffectiveSpellSuppressionChance": 0.0,
+  "FireResist": -60.0,
+  "FireResistOverCap": 0.0,
+  "ColdResist": -60.0,
+  "ColdResistOverCap": 0.0,
+  "LightningResist": -53.0,
+  "LightningResistOverCap": 0.0,
+  "ChaosResist": 0.0,
+  "ChaosResistOverCap": 0.0,
+  "EffectiveMovementSpeedMod": 0.95,
+  "MovementSpeedWhileUsingSkill": 0.285,
+  "PresenceRadiusMetres": 4.0,
+  "FullDPS": 0.0,
+  "FullDotDPS": 0.0,
+  "PowerCharges": 0.0,
+  "PowerChargesMax": 3.0,
+  "FrenzyCharges": 0.0,
+  "FrenzyChargesMax": 3.0,
+  "EnduranceCharges": 0.0,
+  "EnduranceChargesMax": 3.0
+ },
+ "schermata_gioco": {
+  "fonte": "screenshot schermata Personaggio, 12/12/2026 12:04 (Clearfell Encampment)",
+  "priorita": "questi valori prevalgono su PoB2",
+  "valori": {
+   "vita": 148,
+   "scudo_energia": 51,
+   "mana": 138,
+   "spirito_max": 100,
+   "armatura": 170,
+   "riduzione_fisica_pct": 52,
+   "evasione": 7,
+   "prob_evasione_pct": 3,
+   "blocco_pct": 0,
+   "res_fuoco": 0,
+   "res_freddo": 0,
+   "res_fulmine": 7,
+   "res_caos": 0,
+   "res_max": 75,
+   "des": 7,
+   "int": 26,
+   "for": 15,
+   "regen_mana": 6.6
+  },
+  "mancanti": [
+   "Spirito riservato/libero (la schermata mostra solo il massimo)"
+  ]
+ },
+ "discrepanze_pob2": [
+  {
+   "campo": "riduzione_fisica_pct",
+   "pob2": 2,
+   "gioco": 52,
+   "nota": "Vale il valore di gioco"
+  },
+  {
+   "campo": "resistenze",
+   "pob2": "0 / 0 / 7 / 0 con penalità Atto 1",
+   "gioco": "0 / 0 / 7 / 0",
+   "nota": "Allineate: il -60 di prima veniva dalla penalità Endgame di default in PoB2"
+  }
+ ],
+ "difese_effettive": {
+  "vita": 277,
+  "scudo_energia": 220,
+  "mana": null,
+  "armatura": 46,
+  "riduzione_fisica_pct": null,
+  "res_fuoco": 51,
+  "res_freddo": 36,
+  "res_fulmine": 0,
+  "res_caos": 0,
+  "res_max": 75,
+  "origine": "PoB2 export 13/12 (code_minionpact.txt), DA VERIFICARE con screenshot"
+ },
+ "posizione": {
+  "atto": null,
+  "zona": "dato mancante",
+  "origine": "export PoB2 12/12 23:27 (zona non nell'export)"
+ },
+ "dps": [
+  {
+   "nome": "Spark",
+   "tipo": "abilità",
+   "valore": 5.84,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": null
+  },
+  {
+   "nome": "Flame Wall",
+   "tipo": "abilità",
+   "valore": 1.18,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS da bruciatura a terra"
+  },
+  {
+   "nome": "Incinerate",
+   "tipo": "abilità",
+   "valore": null,
+   "origine": null,
+   "nota": "Non ancora nel build"
+  },
+  {
+   "nome": "Skeletal Warrior",
+   "tipo": "servitore",
+   "valore": 1.31,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS del servitore"
+  },
+  {
+   "nome": "Unearth",
+   "tipo": "servitore",
+   "valore": 0.62,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS del servitore"
+  },
+  {
+   "nome": "Skeletal Arsonist",
+   "tipo": "servitore",
+   "valore": null,
+   "origine": null,
+   "nota": "Non ancora nel build"
+  }
+ ],
+ "effetti": [
+  {
+   "nome": "Fire Exposure",
+   "attivo": false,
+   "nota": "Non nel build"
+  },
+  {
+   "nome": "Elemental Weakness",
+   "attivo": false,
+   "nota": "Non nel build"
+  }
+ ],
+ "aggiornato": "2026-12-13",
+ "ricalcolo_pob2": {
+  "data": "2026-12-13 export code_minionpact.txt",
+  "config": "Atto 1, nemico senza resistenze",
+  "dps": {
+   "Skeletal Warrior": 13.92,
+   "Skeletal Arsonist": 13.49,
+   "Flame Wall": 11.32,
+   "Raging Spirits": 47.41,
+   "Fireball": 71.52,
+   "Unearth": 25.33,
+   "Spark": 32.02
+  },
+  "nota": "Dall'export sono stati tolti 11 gruppi gemme duplicati di import precedenti (restano i 7 con gli slot attuali)."
+ },
+ "dps_gioco": {
+  "Spark": 13.2,
+  "Flame Wall": 12.1,
+  "Unearth": 7.2,
+  "origine": "screenshot 12/12 14:15"
+ },
+ "schermata_gioco_ultima": {
+  "data": "2026-12-12 sera",
+  "livello": 11,
+  "vita": 258,
+  "scudo_energia": 156,
+  "mana": 207,
+  "spirito_hud": "11/132",
+  "spirito_nota": "La barra in basso mostra Spirito 11/132; il pannello abilità mostra 26 Spirito. Non è chiaro quale sia il libero: DA VERIFICARE.",
+  "gemme": {
+   "Skeletal Warrior": 4,
+   "Unearth": 3,
+   "Spark": 3,
+   "Flame Wall": 3,
+   "Skeletal Arsonist": 4,
+   "Fireball": 3
+  },
+  "dps_gioco": {
+   "Unearth": 14,
+   "Spark": 21,
+   "Flame Wall": 17.5,
+   "Fireball": 28.2
+  },
+  "supporti_visibili": "Spark 1 supporto (Int), Fireball 1 supporto (Int), Flame Wall 1 supporto (Str, probabilmente ancora Prolonged Duration), Skeletal Arsonist 1 supporto (Dex). Nomi non leggibili: DA VERIFICARE.",
+  "capacita_supporti": {
+   "str": "1/5",
+   "dex": "1/1",
+   "int": "2/9"
+  },
+  "resistenze": "non visibili negli ultimi screenshot: restano quelle del 12/12 14:15 (0/0/7/0), DA VERIFICARE"
+ },
+ "scettro": "Honour Crack (Rattling Sceptre rara): Skeletal Warrior liv. 4, Spirito 132 (+32%), alleati nella Presenza +36% danno e 3-5 freddo agli attacchi"
+}
