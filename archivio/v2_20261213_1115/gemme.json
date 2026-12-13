@@ -45,7 +45,7 @@
    "dps_pob2_prima": 25.33,
    "dps_pob2_dopo": 18.07,
    "chiave_gioco": "dps:Unearth",
-   "perche": "Sposta Minion Pact su Fireball (lì rende +22 DPS, qui +7). Al suo posto Minion Instability: quando un servitore di Unearth scende a vita bassa esplode e fa 38 danni da fuoco (PoB2), circa il doppio del DPS dell'incantesimo per ogni esplosione. I servitori di Unearth sono usa e getta, quindi è il supporto giusto.",
+   "perche": "Sposta Minion Pact su Fireball (lì rende +22 DPS, qui +7). Al suo posto Minion Instability: quando un servitore di Unearth scende a vita bassa esplode e fa 38 danni da fuoco (PoB2). I servitori di Unearth sono usa e getta, quindi è il supporto giusto.",
    "costo": "12 mana a lancio, un supporto di Intelligenza",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
