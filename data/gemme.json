@@ -1,13 +1,51 @@
 {
  "schema": "gemme/v3",
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-14",
  "stima_gioco": false,
- "origine": "Ricalcolo PoB2 sul tuo export del 13/12 (code_minionpact.txt, liv. 15), nemico senza resistenze. Nessun supporto ripetuto su due abilità.",
+ "origine": "Ricalcolo PoB2 sul tuo export del 14/12 (liv. 17) con i livelli gemme della schermata di gioco, nemico senza resistenze.",
  "capacita": {
-  "testo": "Supporti con questo piano: Forza 3 (Fire Attunement, Meat Shield, Elemental Armament) + Ignite su Flame Wall, Intelligenza 5 (Rapid Casting, Controlled Destruction, Concentrated Area, Minion Pact, Minion Instability). Multishot (Destrezza) esce. Controlla in gioco la capacità."
+  "testo": "In gioco oggi: Forza 7/7 (piena), Destrezza 1/1, Intelligenza 3/8 (5 posti liberi). Un nuovo supporto di Forza richiede di toglierne un altro; quelli di Intelligenza entrano subito."
  },
  "avviso": null,
  "consigli": [
+  {
+   "gemma": "Unearth",
+   "ruolo": "Carne da macello e danno fisico",
+   "supporti_attuali": [],
+   "togli": [],
+   "supporti": [
+    "Minion Instability"
+   ],
+   "dps_pob2_prima": 24.42,
+   "dps_pob2_dopo": 24.42,
+   "chiave_gioco": "dps:Unearth",
+   "perche": "Non ha supporti e hai 5 posti di Intelligenza liberi. Minion Instability: quando un servitore scende a vita bassa esplode, 51 danni da fuoco per esplosione (PoB2). Alternativa: Minion Pact anche qui (+8,5 DPS, 24,4 → 32,9), ma non puoi avere due Minion Pact.",
+   "costo": "12 mana a lancio, un supporto di Intelligenza",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Unearth liv. 5: 24,4 → 29,9 DPS PoB2.",
+   "nota": "PoB2 calcola il colpo della singola esplosione, non quante esplosioni fai. DA VERIFICARE in gioco."
+  },
+  {
+   "gemma": "Spark",
+   "ruolo": "Attacco di tutti i giorni",
+   "supporti_attuali": [
+    "Rapid Casting I",
+    "Minion Pact I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 51.24,
+   "dps_pob2_dopo": 51.24,
+   "chiave_gioco": "dps:Spark",
+   "perche": "A posto. Minion Pact gli dà +30% (39,3 → 51,2 in PoB2): il pannello in gioco mostra 39,3 perché NON conta Minion Pact (vale solo con un servitore vicino). Su Fireball darebbe 75,5 → 98,4.",
+   "costo": "8 mana a lancio + vita di un servitore",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spark liv. 6 (da liv. 18): 51,2 → 64,0 DPS PoB2."
+  },
   {
    "gemma": "Fireball",
    "ruolo": "Boss e situazioni difficili",
@@ -16,41 +54,36 @@
     "Fire Attunement"
    ],
    "togli": [],
-   "supporti": [
-    "Minion Pact I"
-   ],
-   "dps_pob2_prima": 71.52,
-   "dps_pob2_dopo": 93.47,
+   "supporti": [],
+   "dps_pob2_prima": 75.45,
+   "dps_pob2_dopo": 75.45,
    "chiave_gioco": "dps:Fireball",
-   "perche": "Minion Pact rende di più qui che su Unearth: +22,0 DPS contro +7,3 su Unearth. Fireball lo lanci meno spesso di Spark, quindi consuma meno vita ai servitori.",
-   "costo": "14 mana a lancio + vita di un servitore",
+   "perche": "A posto. Il DPS PoB2 include la bruciatura (Ignite): il colpo da solo è 60,0, come il 59,8 in gioco.",
+   "costo": "14 mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Fireball liv. 5: 71,5 → 90,7 DPS PoB2.",
-   "nota": "Se Fireball non ha un terzo slot di supporto libero, metti Minion Pact su Spark (+29%)."
+   "prossimo_passo": "Fireball liv. 5: 75,5 → 95,6 DPS PoB2."
   },
   {
-   "gemma": "Unearth",
-   "ruolo": "Carne da macello e danno fisico",
+   "gemma": "Skeletal Arsonist",
+   "ruolo": "Danno (servitore, 2 evocati)",
    "supporti_attuali": [
-    "Minion Pact I"
+    "Multishot I",
+    "Elemental Armament I"
    ],
    "togli": [
-    "Minion Pact I"
+    "Multishot I"
    ],
-   "supporti": [
-    "Minion Instability"
-   ],
-   "dps_pob2_prima": 25.33,
-   "dps_pob2_dopo": 18.07,
-   "chiave_gioco": "dps:Unearth",
-   "perche": "Sposta Minion Pact su Fireball (lì rende +22 DPS, qui +7). Al suo posto Minion Instability: quando un servitore di Unearth scende a vita bassa esplode e fa 38 danni da fuoco (PoB2). I servitori di Unearth sono usa e getta, quindi è il supporto giusto.",
-   "costo": "12 mana a lancio, un supporto di Intelligenza",
+   "supporti": [],
+   "dps_pob2_prima": 20.47,
+   "dps_pob2_dopo": 43.56,
+   "chiave_gioco": "dps:Skeletal Arsonist",
+   "perche": "Multishot dimezza il danno di ogni colpo: senza, ogni Arsonist passa da 20,5 a 43,6. Elemental Armament dà +16,9%.",
+   "costo": "47 Spirito ciascuno (94 in gioco per 2)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": [],
-   "nota": "Il DPS in tabella è quello dell'incantesimo Unearth. PoB2 calcola il colpo della singola esplosione (38), non quante esplosioni fai: dipende da quanti servitori vengono colpiti fino a vita bassa (scadendo per durata non esplodono). DA VERIFICARE in gioco. Requisito: supporto di Intelligenza, livello 2 di tier."
+   "fonti": []
   },
   {
    "gemma": "Raging Spirits",
@@ -60,35 +93,16 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 47.41,
-   "dps_pob2_dopo": 47.41,
+   "dps_pob2_prima": 59.22,
+   "dps_pob2_dopo": 59.22,
    "chiave_gioco": "dps:Raging Spirits",
-   "perche": "Elemental Armament gli dà +18,7% (39,9 → 47,4 per spirito). Minion Pact non si applica (abilità persistente). Gli altri supporti provati (Brutality, Infernal Legion, Minion Splash, Elemental Army, Rage) in PoB2 non cambiano il DPS.",
+   "perche": "A posto con Elemental Armament. Il secondo posto è libero: i supporti provati in PoB2 (Brutality, Infernal Legion, Minion Splash, Elemental Army, Rage) non cambiano il DPS. Minion Pact non si applica.",
    "costo": "30 Spirito",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Raging Spirits liv. 5: 47,4 → 57,2 DPS per spirito.",
-   "nota": "Gli spiriti nascono dai tuoi incantesimi di fuoco (Fireball, Flame Wall): PoB2 non calcola quanti ne evochi, il DPS è per singolo spirito."
-  },
-  {
-   "gemma": "Skeletal Arsonist",
-   "ruolo": "Danno (servitore)",
-   "supporti_attuali": [
-    "Multishot I"
-   ],
-   "togli": [
-    "Multishot I"
-   ],
-   "supporti": [],
-   "dps_pob2_prima": 13.49,
-   "dps_pob2_dopo": 27.6,
-   "chiave_gioco": "dps:Skeletal Arsonist",
-   "perche": "Multishot dimezza il danno di ogni colpo: senza, l'Arsonist passa da 13,5 a 27,6. Elemental Armament ora è su Raging Spirits; gli altri supporti provati in PoB2 non aggiungono danno.",
-   "costo": "47 Spirito, invariato",
-   "affidabilita": "DA VERIFICARE",
-   "pre_1_0": false,
-   "fonti": []
+   "prossimo_passo": "Raging Spirits liv. 6 (da liv. 18): 59,2 → 75,4 DPS per spirito.",
+   "nota": "PoB2 non calcola quanti spiriti evochi: il DPS è per singolo spirito."
   },
   {
    "gemma": "Flame Wall",
@@ -103,47 +117,30 @@
    "supporti": [
     "Concentrated Area"
    ],
-   "dps_pob2_prima": 11.32,
-   "dps_pob2_dopo": 13.87,
+   "dps_pob2_prima": 11.79,
+   "dps_pob2_dopo": 14.21,
    "chiave_gioco": "dps:Flame Wall",
-   "perche": "Ignite c'è già. Concentrated Area al posto di Prolonged Duration dà +23% al danno del muro.",
+   "perche": "Concentrated Area al posto di Prolonged Duration: +20% al danno del muro in PoB2 e libera un posto di Forza.",
    "costo": "invariato",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "nota": "Concentrated Area dimezza l'area. Raging Spirits evoca 1 spirito ogni 1,5 m di raggio dell'incantesimo, massimo 2 per lancio (dati di gioco in PoB2): con il muro più corto potresti evocare meno spiriti. PoB2 non calcola il numero di spiriti: DA VERIFICARE in gioco contando i teschi per lancio. Se gli spiriti calano, tieni Prolonged Duration."
-  },
-  {
-   "gemma": "Spark",
-   "ruolo": "Attacco di tutti i giorni",
-   "supporti_attuali": [
-    "Rapid Casting I"
-   ],
-   "togli": [],
-   "supporti": [],
-   "dps_pob2_prima": 32.02,
-   "dps_pob2_dopo": 32.02,
-   "chiave_gioco": "dps:Spark",
-   "perche": "Già a posto. Alternativa: Minion Pact qui invece che su Fireball dà 32,0 → 41,2, ma Spark lo lanci di continuo e consuma più vita ai servitori.",
-   "costo": "8 mana a lancio",
-   "affidabilita": "DA VERIFICARE",
-   "pre_1_0": false,
-   "fonti": [],
-   "prossimo_passo": "Spark liv. 5: 32,0 → 39,3 DPS PoB2."
+   "nota": "Concentrated Area dimezza l'area: con il muro più corto Raging Spirits può evocare meno spiriti (1 ogni 1,5 m di raggio, max 2 per lancio). DA VERIFICARE in gioco. PoB2 dà per Flame Wall un DPS molto più basso del gioco (11,8 contro 28,7): la percentuale è indicativa."
   },
   {
    "gemma": "Skeletal Warrior",
-   "ruolo": "Tank (scettro Honour Crack)",
+   "ruolo": "Tank (3 guerrieri, scettro Honour Crack)",
    "supporti_attuali": [
-    "Meat Shield I"
+    "Meat Shield I",
+    "Rage I"
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 13.92,
-   "dps_pob2_dopo": 13.92,
+   "dps_pob2_prima": 14.75,
+   "dps_pob2_dopo": 14.75,
    "chiave_gioco": "dps:Skeletal Warrior",
-   "perche": "Già a posto con Meat Shield: fa da scudo. Honour Crack gli dà +36% danno.",
-   "costo": "nessun costo",
+   "perche": "A posto: fa da scudo. Rage I in PoB2 non cambia il DPS (dipende dalla Rabbia accumulata).",
+   "costo": "25 Spirito in gioco (PoB2 non lo conta)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
@@ -152,54 +149,37 @@
  ],
  "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco.",
  "minion_pact": {
-  "testo": "Dove rende di più Minion Pact (PoB2, stesso build, spostando solo il supporto)",
+  "testo": "Dove rende Minion Pact (PoB2, stesso build, spostando solo il supporto)",
   "righe": [
    {
-    "abilita": "Unearth",
-    "senza": 18.07,
-    "con": 25.33
+    "abilita": "Spark",
+    "senza": 39.34,
+    "con": 51.24
    },
    {
     "abilita": "Fireball",
-    "senza": 71.52,
-    "con": 93.47
+    "senza": 75.45,
+    "con": 98.4
    },
    {
-    "abilita": "Spark",
-    "senza": 32.02,
-    "con": 41.17
+    "abilita": "Unearth",
+    "senza": 24.42,
+    "con": 32.93
    },
    {
     "abilita": "Flame Wall",
-    "senza": 11.32,
-    "con": 15.13
-   },
-   {
-    "abilita": "Raging Spirits",
-    "senza": 47.41,
-    "con": 47.41
+    "senza": 11.79,
+    "con": 15.57
    }
   ]
  },
  "minion_instability": {
-  "testo": "Minion Instability: colpo di ogni esplosione (PoB2, 15% della vita del servitore)",
+  "testo": "Minion Instability: colpo di ogni esplosione (PoB2)",
   "righe": [
    {
     "servitore": "Unearth",
-    "vita": 142,
-    "esplosione": 38
-   },
-   {
-    "servitore": "Skeletal Arsonist",
-    "vita": 255,
-    "esplosione": 69,
-    "nota": "ha già Explosive Demise"
-   },
-   {
-    "servitore": "Skeletal Warrior",
-    "vita": 454,
-    "esplosione": 80,
-    "nota": "è il tank: esplodere vuol dire perderlo"
+    "vita": 180,
+    "esplosione": 51
    }
   ]
  }

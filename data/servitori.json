@@ -1,12 +1,12 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-14",
  "spirito": {
-  "totale": 132,
-  "totale_origine": "PoB2 export 13/12 (scettro Honour Crack)",
-  "usato": 77,
-  "libero": 55,
-  "nota": "Da PoB2: Skeletal Arsonist 47 + Raging Spirits 30. DA VERIFICARE in gioco."
+  "totale": 162,
+  "totale_origine": "schermata di gioco 14/12 (scettro Honour Crack + ricompensa Freythorn)",
+  "usato": 149,
+  "libero": 13,
+  "nota": "In gioco: Raging Spirits 30 + Skeletal Arsonist 94 (2) + Skeletal Warrior 25 (3) = 149, liberi 13."
  },
  "fonti_spirito": [
   {
@@ -41,18 +41,19 @@
    "nome": "Skeletal Warrior",
    "tipo": "gemma (dallo scettro)",
    "ruolo": "tank",
-   "spirito": null,
-   "spirito_origine": null,
-   "livello": "in uso (liv. 4)",
-   "dove": "Beryl Rattling Sceptre",
-   "note": "Ce l'hai: concesso dallo scettro a livello 2.",
+   "spirito": 25,
+   "spirito_origine": "schermata di gioco 14/12",
+   "livello": "in uso (liv. 5, 3 evocati)",
+   "dove": "scettro Honour Crack",
+   "note": "Con Meat Shield I e Rage I. Fa da tank.",
    "fonti": [
     "mobalytics-aaron-levelling"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
    "in_uso": true,
-   "consigliato_fase": "atto1"
+   "consigliato_fase": "atto1",
+   "dps_pob2": 14.75
   },
   {
    "id": "unearth",
@@ -61,7 +62,7 @@
    "ruolo": "carne da macello",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso (liv. 3)",
+   "livello": "in uso (liv. 4)",
    "dove": "gemma",
    "note": "In 1.0 i servitori di Unearth hanno 30% di danno ridotto (prima 50%).",
    "fonti": [
@@ -71,7 +72,8 @@
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
    "in_uso": true,
-   "consigliato_fase": "atto1"
+   "consigliato_fase": "atto1",
+   "dps_pob2": 24.42
   },
   {
    "id": "skeletal-arsonist",
@@ -79,10 +81,10 @@
    "tipo": "gemma",
    "ruolo": "danno",
    "spirito": 47,
-   "spirito_origine": "PoB2 export 23:27 (gemma liv. 4)",
-   "livello": "in uso (liv. 4)",
+   "spirito_origine": "schermata di gioco 14/12 (94 per 2)",
+   "livello": "in uso (liv. 5, 2 evocati)",
    "dove": "gemma",
-   "note": "Ce l'hai: gemma liv. 4 con un supporto di Destrezza.",
+   "note": "Con Multishot I ed Elemental Armament I.",
    "fonti": [
     "mobalytics-aaron-levelling",
     "maxroll-minion-army-leveling",
@@ -91,7 +93,8 @@
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
    "in_uso": true,
-   "consigliato_fase": "atto1"
+   "consigliato_fase": "atto1",
+   "dps_pob2": 20.47
   },
   {
    "id": "raging-spirits",
@@ -100,9 +103,9 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 4)",
+   "livello": "in uso (liv. 5)",
    "dove": "gemma",
-   "note": "Con Elemental Armament I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco (1 ogni 1,5 m di raggio, max 2 per lancio). PoB2: 47,4 DPS per singolo spirito.",
+   "note": "Con Elemental Armament I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco. PoB2: 59,2 DPS per singolo spirito.",
    "fonti": [
     "maxroll-minion-army-leveling",
     "outputlag-best-minion-1.0"
@@ -111,7 +114,7 @@
    "pre_1_0": true,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 47.41
+   "dps_pob2": 59.22
   },
   {
    "id": "spirits-of-solerai",

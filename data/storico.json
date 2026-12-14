@@ -94,6 +94,14 @@
    "cosa": "Unearth: Minion Instability al posto di Minion Pact (spostato su Fireball). Esplosione 38 danni per servitore in PoB2; numero di esplosioni non calcolato.",
    "perche": "Proposta di Giuseppe: i servitori di Unearth sono volatili",
    "fonti": []
+  },
+  {
+   "id": "2026-12-14-liv17",
+   "data": "2026-12-14",
+   "sezione": "stato",
+   "cosa": "Liv. 17 (Ogham Manor): export PoB2 pulito + screenshot. Stato, difese e Spirito dalla schermata di gioco; ricalcolo PoB2 con livelli gemme di gioco e ricompense Freythorn/Ogham Manor; nuove fasce di upgrade; consigli gemme (Minion Pact ora su Spark, Unearth senza supporti).",
+   "perche": "Giuseppe ha segnalato incoerenze: erano duplicati di import, configurazione nemico/penalità mancante, ricompense di missione e livelli gemme non aggiornati nell'export",
+   "fonti": []
   }
  ]
 }

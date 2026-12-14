@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_minionpact.txt",
- "decodificato_il": "2026-12-13T10:45:44.508423Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (14/12 01:10)",
+ "decodificato_il": "2026-12-14T00:19:59.623078Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "None",
-  "livello": 15,
+  "livello": 17,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -33,27 +33,27 @@
  },
  "dps_abilita_principale": {
   "TotalDPS": 0.0,
-  "CombinedDPS": 1.1759949090501,
+  "CombinedDPS": 0.0,
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 148.0,
-  "scudo_energia": 51.0,
-  "mana": 138.0,
-  "armatura": 170.0,
+  "vita": 320.0,
+  "scudo_energia": 240.0,
+  "mana": 216.0,
+  "armatura": 69.0,
   "evasione": 7.0,
-  "res_fuoco": 0.0,
-  "res_freddo": 0.0,
-  "res_fulmine": 7.0,
+  "res_fuoco": 55.0,
+  "res_freddo": 36.0,
+  "res_fulmine": 25.0,
   "res_caos": 0.0,
-  "ehp_totale": 123.09627276612
+  "ehp_totale": 761.4676353791
  },
  "spirito": {
-  "totale": 132.0,
-  "libero": 55.0
+  "totale": 162.0,
+  "libero": 13.0
  },
  "attributi": {
-  "for": 29.0,
+  "for": 39.0,
   "des": 7.0,
   "int": 42.0
  },
@@ -65,13 +65,20 @@
    "gemme": [
     {
      "nome": "Skeletal Warrior",
-     "livello": 4,
+     "livello": 5,
      "qualita": 0,
      "attiva": true,
      "supporto": false
     },
     {
      "nome": "Meat Shield I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Rage I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -86,13 +93,20 @@
    "gemme": [
     {
      "nome": "Skeletal Arsonist",
-     "livello": 4,
+     "livello": 5,
      "qualita": 0,
      "attiva": true,
      "supporto": false
     },
     {
      "nome": "Multishot I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Armament I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -135,7 +149,7 @@
    "gemme": [
     {
      "nome": "Raging Spirits",
-     "livello": 4,
+     "livello": 5,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -184,17 +198,10 @@
    "gemme": [
     {
      "nome": "Unearth",
-     "livello": 3,
+     "livello": 4,
      "qualita": 0,
      "attiva": true,
      "supporto": false
-    },
-    {
-     "nome": "Minion Pact I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
     }
    ]
   },
@@ -205,7 +212,7 @@
    "gemme": [
     {
      "nome": "Spark",
-     "livello": 4,
+     "livello": 5,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -216,114 +223,198 @@
      "qualita": 0,
      "attiva": true,
      "supporto": true
+    },
+    {
+     "nome": "Minion Pact I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     }
    ]
   }
  ],
  "equipaggiamento": {
   "Weapon 1": [
-   "Rarity: MAGIC",
-   "Beryl Rattling Sceptre of the Mentor",
-   "Spirit: 100",
-   "Unique ID: c05c6f196539e2a5a151817a411cea4dbbf582c05461064263d49dad92d713c0",
-   "Item Level: 4",
+   "Rarity: RARE",
+   "Honour Crack",
+   "Rattling Sceptre",
+   "Spirit: 132",
+   "Unique ID: e579241991896124d24d582f090d15ebca68bdfe1398df1c6f5787a0c0525dc5",
+   "Item Level: 13",
    "Quality: 0",
    "LevelReq: 0",
    "Implicits: 1",
-   "Grants Skill: Level 2 Skeletal Warrior Minion",
-   "+14 to maximum Mana",
-   "Minions have 23% increased maximum Life"
+   "Grants Skill: Level 4 Skeletal Warrior Minion",
+   "32% increased Spirit",
+   "Allies in your Presence deal 36% increased Damage",
+   "Allies in your Presence deal 3 to 5 added Attack Cold Damage",
+   "+6 to Strength"
   ],
   "Weapon 2": [
-   "Rarity: MAGIC",
-   "Twig Focus of the Pupil",
-   "Energy Shield: 12",
-   "Unique ID: 5ab78e48510067f5ef8fc9a3093cf4005584cef715b158b59f495d1690c0d753",
-   "Item Level: 2",
+   "Rarity: RARE",
+   "Loath Charm",
+   "Woven Focus",
+   "Energy Shield: 17",
+   "Unique ID: c3e4a2e62369efe7cb8fe3becc91dd61803ddd8666544cb136ff91af70c33c27",
+   "Item Level: 9",
    "Quality: 0",
-   "LevelReq: 0",
+   "LevelReq: 6",
    "Implicits: 0",
-   "+5 to Intelligence"
+   "12% increased Energy Shield",
+   "10% more Spell Damage",
+   "+6 to maximum Mana",
+   "12% increased Critical Spell Damage Bonus",
+   "15% increased Mana Regeneration Rate"
   ],
   "Helmet": [
-   "Rarity: MAGIC",
-   "Hale Iron Crown of Plunder",
-   "Armour: 26",
-   "Energy Shield: 13",
-   "Unique ID: 8e2290a645e873325ad60d574a93984a5d8996706acdadbf84bbf6474d207da0",
-   "Item Level: 5",
+   "Rarity: RARE",
+   "Agony Salvation",
+   "Twig Circlet",
+   "Energy Shield: 23",
+   "Unique ID: e6d42a2a797c6df733afc67e405dd24fefd9c07828697996e8a98be355fad5e8",
+   "Item Level: 10",
    "Quality: 0",
-   "LevelReq: 5",
-   "Implicits: 0",
-   "+18 to maximum Life",
-   "9% increased Rarity of Items found"
+   "Sockets: S",
+   "Rune: Lesser Storm Rune",
+   "LevelReq: 0",
+   "Implicits: 3",
+   "{enchant}{rune}Bonded: +20 to maximum Life",
+   "{enchant}{rune}Bonded: +20 to maximum Mana",
+   "{enchant}{rune}+10% to Lightning Resistance",
+   "19% increased Energy Shield",
+   "+9 to maximum Life",
+   "+6 to maximum Mana",
+   "+1 to Level of all Minion Skills",
+   "+8% to Fire Resistance"
   ],
   "Body Armour": [
    "Rarity: RARE",
-   "Rift Carapace",
-   "Fur Plate",
-   "Armour: 81",
-   "Unique ID: f56512b6ede74bfcc0fa6dc8395d857a41741d1fe270852cf993e27efc00d966",
-   "Item Level: 5",
+   "Onslaught Shell",
+   "Hexer's Robe",
+   "Energy Shield: 68",
+   "Unique ID: b035f49fc2f1e143fcbfa2f37c651cacba4cf15e9f1cd100ae573cd539017872",
+   "Item Level: 12",
+   "Quality: 0",
+   "LevelReq: 11",
+   "Implicits: 0",
+   "+17 to maximum Energy Shield",
+   "9% increased Energy Shield",
+   "+13% to Fire Resistance",
+   "+9% to Cold Resistance"
+  ],
+  "Gloves": [
+   "Rarity: RARE",
+   "Rift Claw",
+   "Torn Gloves",
+   "Energy Shield: 11",
+   "Unique ID: 114a2869a6d34907ec4b89f3d3167b378c55c5082b88d70b13b280588c377329",
+   "Item Level: 6",
    "Quality: 0",
    "LevelReq: 4",
    "Implicits: 0",
-   "22% increased Armour",
-   "+7% to Lightning Resistance",
-   "2.2 Life Regeneration per second",
-   "+7 to Stun Threshold"
-  ],
-  "Gloves": [
-   "Rarity: MAGIC",
-   "Beryl Rope Cuffs of the Pupil",
-   "Armour: 13",
-   "Energy Shield: 6",
-   "Unique ID: 52d49b96c533d3740dd6c927e1f5dc35fbf9f049107a0ab8a63e0f3b8c571893",
-   "Item Level: 6",
-   "Quality: 0",
-   "LevelReq: 5",
-   "Implicits: 0",
-   "+14 to maximum Mana",
-   "+6 to Intelligence"
+   "20% increased Energy Shield",
+   "+22 to maximum Mana",
+   "13% increased Critical Hit Chance",
+   "+7 to Intelligence",
+   "+8% to Fire Resistance"
   ],
   "Boots": [
    "Rarity: RARE",
-   "Kraken Road",
-   "Rough Greaves",
-   "Armour: 50",
-   "Unique ID: 49f5b2adef548d6392a8c6a7db58109c82613724bcb59fcce16ec185617bf6ef",
-   "Item Level: 4",
+   "Brimstone March",
+   "Iron Greaves",
+   "Armour: 57",
+   "Unique ID: cd3421aa767bd05ccfea8178f144952ac36a7fb6492299eb4ee9d91530ede3f0",
+   "Item Level: 13",
    "Quality: 0",
-   "LevelReq: 0",
+   "LevelReq: 11",
    "Implicits: 0",
-   "+20 to Armour",
-   "19% increased Armour",
-   "+8 to Strength",
-   "+11 to Stun Threshold"
+   "10% increased Movement Speed",
+   "+13 to maximum Life",
+   "+15% to Lightning Resistance",
+   "2.8 Life Regeneration per second"
+  ],
+  "Amulet": [
+   "Rarity: MAGIC",
+   "Crimson Amulet of the Wrestler",
+   "Unique ID: 2729f9d0e64216051e3683b76d7b7f50b09e40a64ccea6e90b69fa1cb7acc339",
+   "Item Level: 11",
+   "LevelReq: 8",
+   "Implicits: 1",
+   "2.6 Life Regeneration per second",
+   "+11 to Strength"
+  ],
+  "Ring 1": [
+   "Rarity: MAGIC",
+   "Frosted Ruby Ring of the Newt",
+   "Unique ID: 4ad7785082c610cf0af600acf8619a471467e76b70a6d5a7950b4b3c1538098c",
+   "Item Level: 13",
+   "LevelReq: 8",
+   "Implicits: 1",
+   "+26% to Fire Resistance",
+   "Adds 1 to 3 Cold damage to Attacks",
+   "1.8 Life Regeneration per second"
+  ],
+  "Ring 2": [
+   "Rarity: MAGIC",
+   "Searing Sapphire Ring of the Wrestler",
+   "Unique ID: 996b750d19eae46d07c68345a42072daac5160ca125340ee4bec1ae8bfb7bcf1",
+   "Item Level: 12",
+   "LevelReq: 12",
+   "Implicits: 1",
+   "+27% to Cold Resistance",
+   "8% increased Fire Damage",
+   "+10 to Strength"
+  ],
+  "Belt": [
+   "Rarity: MAGIC",
+   "Lacquered Rawhide Belt of Austerity",
+   "Charm Slots: 1",
+   "Unique ID: 955ed8c36130892b7273cd8afe0469d0f767f66651c7b77ba28304ba6babe341",
+   "Item Level: 13",
+   "LevelReq: 2",
+   "Implicits: 2",
+   "Has 1 Charm Slot",
+   "37% increased Life Recovery from Flasks",
+   "+12 to Armour",
+   "9% reduced Charm Charges used"
+  ],
+  "Charm 1": [
+   "Rarity: NORMAL",
+   "Thawing Charm",
+   "Unique ID: 9938f171e08fd1a4c35c59143d04ea194071800964055fe1590ff94a2c4155a8",
+   "Item Level: 13",
+   "Quality: 0",
+   "LevelReq: 12",
+   "Implicits: 1",
+   "Used when you become Frozen"
   ],
   "Flask 1": [
-   "Rarity: NORMAL",
-   "Medium Life Flask",
-   "Unique ID: c85038a10290ab547458462693173480d356312b13f742bc7211da9138a22491",
-   "Item Level: 4",
+   "Rarity: MAGIC",
+   "Prudent Greater Life Flask of the Foliage",
+   "Unique ID: d5f9a6cba608738ef56aef34417080554de4a995c34a6dd4835b3fb9b8802f89",
+   "Item Level: 15",
    "Quality: 0",
-   "LevelReq: 4",
-   "Implicits: 0"
+   "LevelReq: 10",
+   "Implicits: 0",
+   "Gains 0.15 Charges per Second",
+   "56% more Recovery if used while on Low Life"
   ],
   "Flask 2": [
    "Rarity: MAGIC",
-   "Sustained Lesser Mana Flask of the Wide",
-   "Unique ID: 69e267421ec0d7785fb7ba3b2ff73bebf79104180060df4bbf3363f7162be86e",
-   "Item Level: 4",
+   "Aged Greater Mana Flask of the Foliage",
+   "Unique ID: 5dbc6aef97127d8cb7b5fe32559f7e585478b8c67c955a7d313727be0c04f637",
+   "Item Level: 13",
    "Quality: 0",
-   "LevelReq: 0",
+   "LevelReq: 10",
    "Implicits: 0",
-   "55% more Recovery if used while on Low Mana",
-   "27% increased maximum Charges"
+   "Gains 0.15 Charges per Second",
+   "68% increased Mana Recovered",
+   "Removes 15% of Mana Recovered from Life when used"
   ]
  },
  "passivi": {
-  "numero_nodi": 19,
+  "numero_nodi": 21,
   "nodi": [
    "2254",
    "3242",
@@ -332,10 +423,12 @@
    "9642",
    "13769",
    "14666",
+   "15408",
    "17973",
    "18845",
    "22314",
    "22691",
+   "22821",
    "29695",
    "30346",
    "43736",
@@ -464,63 +557,113 @@
   "EnduranceChargesMax": 3.0
  },
  "schermata_gioco": {
-  "fonte": "screenshot schermata Personaggio, 12/12/2026 12:04 (Clearfell Encampment)",
+  "fonte": "screenshot schermata Personaggio e pannello gemme, 14/12/2026 (liv. 17, Ogham Manor)",
   "priorita": "questi valori prevalgono su PoB2",
   "valori": {
-   "vita": 148,
-   "scudo_energia": 51,
-   "mana": 138,
-   "spirito_max": 100,
-   "armatura": 170,
-   "riduzione_fisica_pct": 52,
+   "vita": 340,
+   "scudo_energia": 240,
+   "mana": 216,
+   "spirito_max": 162,
+   "spirito_libero": 13,
+   "armatura": 69,
+   "riduzione_fisica_pct": 18,
    "evasione": 7,
-   "prob_evasione_pct": 3,
+   "prob_evasione_pct": 1,
    "blocco_pct": 0,
-   "res_fuoco": 0,
-   "res_freddo": 0,
-   "res_fulmine": 7,
+   "res_fuoco": 55,
+   "res_freddo": 36,
+   "res_fulmine": 25,
    "res_caos": 0,
    "res_max": 75,
    "des": 7,
-   "int": 26,
-   "for": 15,
-   "regen_mana": 6.6
+   "int": 42,
+   "for": 39,
+   "regen_vita": 7.1,
+   "regen_mana": 15.6,
+   "velocita_movimento_pct": 7
   },
-  "mancanti": [
-   "Spirito riservato/libero (la schermata mostra solo il massimo)"
-  ]
+  "spirito_assegnato": {
+   "Raging Spirits": 30,
+   "Skeletal Arsonist (2)": 94,
+   "Skeletal Warrior (3)": 25
+  },
+  "capacita_supporti": {
+   "for": "7/7",
+   "des": "1/1",
+   "int": "3/8"
+  },
+  "gemme": {
+   "Skeletal Warrior": 5,
+   "Unearth": 4,
+   "Spark": 5,
+   "Flame Wall": 4,
+   "Skeletal Arsonist": 5,
+   "Fireball": 4,
+   "Raging Spirits": 5
+  },
+  "mancanti": []
  },
  "discrepanze_pob2": [
   {
    "campo": "riduzione_fisica_pct",
-   "pob2": 2,
-   "gioco": 52,
+   "pob2": 38,
+   "gioco": 18,
    "nota": "Vale il valore di gioco"
   },
   {
-   "campo": "resistenze",
-   "pob2": "0 / 0 / 7 / 0 con penalità Atto 1",
-   "gioco": "0 / 0 / 7 / 0",
-   "nota": "Allineate: il -60 di prima veniva dalla penalità Endgame di default in PoB2"
+   "campo": "spirito_libero",
+   "pob2": 38,
+   "gioco": 13,
+   "nota": "PoB2 non conta i 25 Spirito dei Skeletal Warrior dello scettro"
+  },
+  {
+   "campo": "dps:Flame Wall",
+   "pob2": 11.8,
+   "gioco": 28.7,
+   "nota": "PoB2 non allineato alla 1.0"
+  },
+  {
+   "campo": "dps:Unearth",
+   "pob2": 24.4,
+   "gioco": 22.5,
+   "nota": "Vicini; vale il gioco"
+  },
+  {
+   "campo": "dps:Spark",
+   "pob2": 51.2,
+   "gioco": 39.3,
+   "nota": "Il gioco non conta Minion Pact; PoB2 senza Minion Pact = 39,3"
+  },
+  {
+   "campo": "livelli gemme",
+   "pob2": "Unearth 3, Arsonist 4, Raging Spirits 4, Warrior 4",
+   "gioco": "Unearth 4, Arsonist 5, Raging Spirits 5, Warrior 5",
+   "nota": "Nel ricalcolo usati i livelli di gioco"
+  },
+  {
+   "campo": "ricompense missione",
+   "pob2": "Freythorn e Ogham Manor disattivate nell export",
+   "gioco": "Spirito 162 e vita 340",
+   "nota": "Nel ricalcolo attivate"
   }
  ],
  "difese_effettive": {
-  "vita": 277,
-  "scudo_energia": 220,
-  "mana": null,
-  "armatura": 46,
-  "riduzione_fisica_pct": null,
-  "res_fuoco": 51,
+  "vita": 340,
+  "scudo_energia": 240,
+  "mana": 216,
+  "armatura": 69,
+  "riduzione_fisica_pct": 18,
+  "res_fuoco": 55,
   "res_freddo": 36,
-  "res_fulmine": 0,
+  "res_fulmine": 25,
   "res_caos": 0,
   "res_max": 75,
-  "origine": "PoB2 export 13/12 (code_minionpact.txt), DA VERIFICARE con screenshot"
+  "origine": "screenshot in gioco 14/12 (coincide con PoB2 tranne la riduzione fisica: PoB2 38%, gioco 18%)"
  },
  "posizione": {
-  "atto": null,
-  "zona": "dato mancante",
-  "origine": "export PoB2 12/12 23:27 (zona non nell'export)"
+  "atto": 1,
+  "zona": "Ogham Manor",
+  "origine": "screenshot 14/12"
  },
  "dps": [
   {
@@ -578,26 +721,27 @@
    "nota": "Non nel build"
   }
  ],
- "aggiornato": "2026-12-13",
+ "aggiornato": "2026-12-14",
  "ricalcolo_pob2": {
-  "data": "2026-12-13 export code_minionpact.txt",
-  "config": "Atto 1, nemico senza resistenze",
+  "data": "2026-12-14 export code_12122026.txt",
+  "config": "Atto 1, nemico senza resistenze, ricompense Freythorn e Ogham Manor, livelli gemme dal gioco",
   "dps": {
-   "Skeletal Warrior": 13.92,
-   "Skeletal Arsonist": 13.49,
-   "Flame Wall": 11.32,
-   "Raging Spirits": 47.41,
-   "Fireball": 71.52,
-   "Unearth": 25.33,
-   "Spark": 32.02
+   "Skeletal Warrior": 14.75,
+   "Skeletal Arsonist": 20.47,
+   "Flame Wall": 11.79,
+   "Raging Spirits": 59.22,
+   "Fireball": 75.45,
+   "Unearth": 24.42,
+   "Spark": 51.24
   },
-  "nota": "Dall'export sono stati tolti 11 gruppi gemme duplicati di import precedenti (restano i 7 con gli slot attuali)."
+  "nota": "Export pulito (7 gruppi, nessun duplicato)."
  },
  "dps_gioco": {
-  "Spark": 13.2,
-  "Flame Wall": 12.1,
-  "Unearth": 7.2,
-  "origine": "screenshot 12/12 14:15"
+  "dps:Unearth": 22.5,
+  "dps:Spark": 39.3,
+  "dps:Flame Wall": 28.7,
+  "dps:Fireball": 59.8,
+  "origine": "screenshot pannello gemme 14/12"
  },
  "schermata_gioco_ultima": {
   "data": "2026-12-12 sera",

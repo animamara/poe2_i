@@ -1,7 +1,7 @@
 local f = io.open(arg[1]) local xml = f:read("*a") f:close()
 dofile("HeadlessWrapper.lua")
 loadBuildFromXML(xml, "eliha")
-build.configTab.varControls["resistancePenalty"]:SetSel(1)
+build.configTab.varControls["resistancePenalty"]:SetSel(tonumber(os.getenv("ATTO") or "1"))
 build.configTab.varControls["enemyIsBoss"]:SetSel(1) -- nemico normale senza resistenze, come il DPS mostrato in gioco
 runCallback("OnFrame")
 -- arg[2] facoltativo: id dei passivi da prendere (separati da virgola), con il percorso più corto
