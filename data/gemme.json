@@ -72,18 +72,38 @@
     "Multishot I",
     "Elemental Armament I"
    ],
-   "togli": [
-    "Multishot I"
-   ],
+   "togli": [],
    "supporti": [],
    "dps_pob2_prima": 20.47,
-   "dps_pob2_dopo": 43.56,
+   "dps_pob2_dopo": 20.47,
    "chiave_gioco": "dps:Skeletal Arsonist",
-   "perche": "Multishot dimezza il danno di ogni colpo: senza, ogni Arsonist passa da 20,5 a 43,6. Elemental Armament dà +16,9%.",
+   "perche": "Dipende da quante bombe colpiscono lo stesso nemico. Il DPS di PoB2 è per UNA bomba: con Multishot 20,5, senza 43,6. Con Multishot ogni Arsonist lancia 3 bombe: supera il 'senza' solo se almeno 2-3 bombe su 3 colpiscono lo stesso bersaglio. Sui gruppi tienilo (più area), sui boss toglierlo può rendere di più. Elemental Armament dà +16,9%.",
    "costo": "47 Spirito ciascuno (94 in gioco per 2)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": []
+   "fonti": [],
+   "nota": "PoB2 calcola UNA bomba che colpisce. Multishot: +2 bombe, 35% meno danno e 20% meno velocità. Per 2 Arsonist su un bersaglio solo: senza Multishot 2×43,6 = 87,2; con Multishot 2×20,5 = 40,9 se colpisce 1 bomba, 81,9 se 2, 122,8 se tutte 3. Conviene toglierlo solo se di solito colpisce al boss 1-2 bombe su 3. Sui gruppi Multishot copre più area (3 esplosioni): lì può convenire tenerlo. DA VERIFICARE in gioco.",
+   "multishot": {
+    "testo": "2 Arsonist, bersaglio singolo (PoB2 × numero di bombe che colpiscono)",
+    "righe": [
+     {
+      "caso": "Senza Multishot (1 bomba)",
+      "dps": 87.1
+     },
+     {
+      "caso": "Multishot, colpisce 1 bomba su 3",
+      "dps": 40.9
+     },
+     {
+      "caso": "Multishot, colpiscono 2 bombe",
+      "dps": 81.9
+     },
+     {
+      "caso": "Multishot, colpiscono 3 bombe",
+      "dps": 122.8
+     }
+    ]
+   }
   },
   {
    "gemma": "Raging Spirits",

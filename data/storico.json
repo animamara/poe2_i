@@ -102,6 +102,14 @@
    "cosa": "Liv. 17 (Ogham Manor): export PoB2 pulito + screenshot. Stato, difese e Spirito dalla schermata di gioco; ricalcolo PoB2 con livelli gemme di gioco e ricompense Freythorn/Ogham Manor; nuove fasce di upgrade; consigli gemme (Minion Pact ora su Spark, Unearth senza supporti).",
    "perche": "Giuseppe ha segnalato incoerenze: erano duplicati di import, configurazione nemico/penalità mancante, ricompense di missione e livelli gemme non aggiornati nell'export",
    "fonti": []
+  },
+  {
+   "id": "2026-12-14-multishot",
+   "data": "2026-12-14",
+   "sezione": "gemme",
+   "cosa": "Arsonist: il consiglio 'togli Multishot' diventa condizionale. PoB2 calcola una sola bomba; con Multishot ne partono 3 (35% meno danno, 20% meno velocità). Tabella 2 Arsonist per 1/2/3 bombe a segno.",
+   "perche": "Obiezione di Giuseppe: con Multishot ogni Arsonist lancia 3 bombe",
+   "fonti": []
   }
  ]
 }

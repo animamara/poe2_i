@@ -38,10 +38,10 @@
     {
      "id": "ars_senza_multishot",
      "tipo": "supporto",
-     "titolo": "Arsonist senza Multishot",
-     "descrizione": "Togli Multishot I dagli Arsonist (libera il supporto di Destrezza)",
+     "titolo": "Arsonist senza Multishot (contro i boss)",
+     "descrizione": "Togli Multishot I: 1 bomba per lancio invece di 3, ma ognuna fa più del doppio",
      "fonti": [],
-     "nota": "Multishot dimezza il danno di ogni colpo in PoB2.",
+     "nota": "PoB2 calcola UNA bomba che colpisce. Multishot: +2 bombe, 35% meno danno e 20% meno velocità. Per 2 Arsonist su un bersaglio solo: senza Multishot 2×43,6 = 87,2; con Multishot 2×20,5 = 40,9 se colpisce 1 bomba, 81,9 se 2, 122,8 se tutte 3. Conviene toglierlo solo se di solito colpisce al boss 1-2 bombe su 3. Sui gruppi Multishot copre più area (3 esplosioni): lì può convenire tenerlo. DA VERIFICARE in gioco.",
      "dopo": {
       "dps:Skeletal Warrior": 14.75,
       "dps:Skeletal Arsonist": 43.56,

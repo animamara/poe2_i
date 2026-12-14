@@ -31,10 +31,13 @@ def gem(L):
         out.append(o(f'{k}{L}','gemma',f'{n} a liv. {L}',f'Alza {n} a liv. {L} (oggi {OGGI[n]})',f,
           'DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi' if k=='rs' else ('Il costo in Spirito cambia con il livello (PoB2): verifica in gioco' if k=='arsonist' else None), pre=(k=='rs')))
     return out
+MS_NOTA=("PoB2 calcola UNA bomba che colpisce. Multishot: +2 bombe, 35% meno danno e 20% meno velocità. "
+ "Per 2 Arsonist su un bersaglio solo: senza Multishot 2×43,6 = 87,2; con Multishot 2×20,5 = 40,9 se colpisce 1 bomba, 81,9 se 2, 122,8 se tutte 3. "
+ "Conviene toglierlo solo se di solito colpisce al boss 1-2 bombe su 3. Sui gruppi Multishot copre più area (3 esplosioni): lì può convenire tenerlo. DA VERIFICARE in gioco.")
 CA_NOTA="Concentrated Area dimezza l'area: con il muro più corto Raging Spirits può evocare meno spiriti (1 ogni 1,5 m di raggio, max 2 per lancio). DA VERIFICARE in gioco."
 fasce=[
  {'id':'f17','livelli':'17','gemme_max':5,'titolo':'Livello 17 (adesso)','sottotitolo':"Le gemme possono salire fino a liv. 5",'opzioni':
-   [o('ars_senza_multishot','supporto','Arsonist senza Multishot','Togli Multishot I dagli Arsonist (libera il supporto di Destrezza)',[],"Multishot dimezza il danno di ogni colpo in PoB2.")]+gem(5)+[
+   [o('ars_senza_multishot','supporto','Arsonist senza Multishot (contro i boss)','Togli Multishot I: 1 bomba per lancio invece di 3, ma ognuna fa più del doppio',[],MS_NOTA)]+gem(5)+[
    o('fw_ignite_ca','supporto','Flame Wall: Concentrated Area al posto di Prolonged Duration','Tieni Ignite I, togli Prolonged Duration I (libera 1 Forza), metti Concentrated Area (1 Intelligenza)',[],CA_NOTA),
    o('mp_fireball','supporto','Minion Pact su Fireball invece che su Spark','Sposta Minion Pact I da Spark a Fireball',[],"Stessa percentuale (+30%), ma Fireball fa più danno per colpo. Spark lo lanci più spesso: consuma più vita ai servitori."),
    o('p-es2','passivo','Passivo Energy Shield','1 punto: +15% Energy Shield massimo'),
@@ -47,6 +50,10 @@ up.update({'schema':'upgrade/v2','aggiornato':'2026-12-14','attuale':A,'origine'
  'gioco':dict(GIOCO,origine='screenshot pannello gemme 14/12 (liv. 17, Ogham Manor)',
    nota="DPS in gioco dal pannello gemme. Fireball e Spark coincidono con PoB2 (Spark in gioco non conta Minion Pact: PoB2 senza 39,3, con 51,2). Unearth PoB2 24,4 contro 22,5. Flame Wall PoB2 11,8 contro 28,7: PoB2 non allineato alla 1.0."),
  'nota':"Le fasce indicano da quale livello del personaggio una gemma può salire. Il DPS dei servitori è per un singolo servitore."})
+up['attuale']['spirito_libero']=13.0
+for f in fasce:
+    for x in f['opzioni']: x['dopo']['spirito_libero']=round(x['dopo']['spirito_libero']-25,2)
+up['origine']+=" Spirito libero corretto sul valore di gioco (PoB2 non conta i 25 Spirito dei Warrior)."
 json.dump(up,open(D+'upgrade.json','w'),ensure_ascii=False,indent=1)
 
 MP={'Spark':(d('spark_senza_mp','Spark'),A['dps:Spark']),'Fireball':(A['dps:Fireball'],d('mp_fireball','Fireball')),
@@ -72,9 +79,14 @@ G.update({'schema':'gemme/v3','aggiornato':'2026-12-14','stima_gioco':False,
   c('Fireball','Boss e situazioni difficili',['Controlled Destruction','Fire Attunement'],[],[],A['dps:Fireball'],A['dps:Fireball'],
     "A posto. Il DPS PoB2 include la bruciatura (Ignite): il colpo da solo è 60,0, come il 59,8 in gioco.","14 mana a lancio",
     prossimo_passo=f"Fireball liv. 5: {fmt(A['dps:Fireball'])} → {fmt(d('fireball5','Fireball'))} DPS PoB2."),
-  c('Skeletal Arsonist','Danno (servitore, 2 evocati)',['Multishot I','Elemental Armament I'],['Multishot I'],[],A['dps:Skeletal Arsonist'],d('ars_senza_multishot','Skeletal Arsonist'),
-    f"Multishot dimezza il danno di ogni colpo: senza, ogni Arsonist passa da {fmt(A['dps:Skeletal Arsonist'])} a {fmt(d('ars_senza_multishot','Skeletal Arsonist'))}. Elemental Armament dà +{fmt((A['dps:Skeletal Arsonist']/d('ars_senza_ea','Skeletal Arsonist')-1)*100)}%.",
-    "47 Spirito ciascuno (94 in gioco per 2)"),
+  c('Skeletal Arsonist','Danno (servitore, 2 evocati)',['Multishot I','Elemental Armament I'],[],[],A['dps:Skeletal Arsonist'],A['dps:Skeletal Arsonist'],
+    f"Dipende da quante bombe colpiscono lo stesso nemico. Il DPS di PoB2 è per UNA bomba: con Multishot {fmt(A['dps:Skeletal Arsonist'])}, senza {fmt(d('ars_senza_multishot','Skeletal Arsonist'))}. Con Multishot ogni Arsonist lancia 3 bombe: supera il 'senza' solo se almeno 2-3 bombe su 3 colpiscono lo stesso bersaglio. Sui gruppi tienilo (più area), sui boss toglierlo può rendere di più. Elemental Armament dà +{fmt((A['dps:Skeletal Arsonist']/d('ars_senza_ea','Skeletal Arsonist')-1)*100)}%.",
+    "47 Spirito ciascuno (94 in gioco per 2)",nota=MS_NOTA,
+    multishot={'testo':'2 Arsonist, bersaglio singolo (PoB2 × numero di bombe che colpiscono)','righe':[
+      {'caso':'Senza Multishot (1 bomba)','dps':round(2*d('ars_senza_multishot','Skeletal Arsonist'),1)},
+      {'caso':'Multishot, colpisce 1 bomba su 3','dps':round(2*A['dps:Skeletal Arsonist'],1)},
+      {'caso':'Multishot, colpiscono 2 bombe','dps':round(4*A['dps:Skeletal Arsonist'],1)},
+      {'caso':'Multishot, colpiscono 3 bombe','dps':round(6*A['dps:Skeletal Arsonist'],1)}]}),
   c('Raging Spirits','Danno (servitori a tempo)',['Elemental Armament I'],[],[],A['dps:Raging Spirits'],A['dps:Raging Spirits'],
     "A posto con Elemental Armament. Il secondo posto è libero: i supporti provati in PoB2 (Brutality, Infernal Legion, Minion Splash, Elemental Army, Rage) non cambiano il DPS. Minion Pact non si applica.",
     "30 Spirito",prossimo_passo=f"Raging Spirits liv. 6 (da liv. 18): {fmt(A['dps:Raging Spirits'])} → {fmt(d('rs6','Raging Spirits'))} DPS per spirito.",
