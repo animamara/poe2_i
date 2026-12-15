@@ -84,6 +84,13 @@
       "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
       "data": "2026-12-12",
       "canale": "chat"
+    },
+    {
+      "id_fonte": "ggg-patch-1.0.0b",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-15",
+      "canale": "regola"
     }
   ]
 }

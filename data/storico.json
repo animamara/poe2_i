@@ -110,6 +110,31 @@
    "cosa": "Arsonist: il consiglio 'togli Multishot' diventa condizionale. PoB2 calcola una sola bomba; con Multishot ne partono 3 (35% meno danno, 20% meno velocità). Tabella 2 Arsonist per 1/2/3 bombe a segno.",
    "perche": "Obiezione di Giuseppe: con Multishot ogni Arsonist lancia 3 bombe",
    "fonti": []
+  },
+  {
+   "id": "2026-12-15-fonti",
+   "data": "2026-12-15",
+   "sezione": "fonti",
+   "cosa": "Aggiunte 1.0.0b (ufficiale, VALIDATA di default) e 2 guide IN ATTESA (ConquestCapped Minion Infernalist 1.0, CFNBoost Witch Infernalist 1.0). Riverificate poe-vault hotfix tracker, Mobalytics AaronActionRPG (aggiornata 14/12), Maxroll leveling (ancora pre-1.0). Nessuna fonte scaduta.",
+   "perche": "Attività pianificata del martedì",
+   "fonti": [
+    "ggg-patch-1.0.0b",
+    "conquestcapped-minion-infernalist-1.0",
+    "cfnboost-witch-infernalist-1.0",
+    "poevault-hotfix-tracker",
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling"
+   ]
+  },
+  {
+   "id": "2026-12-15-prossimo-livello",
+   "data": "2026-12-15",
+   "sezione": "piano",
+   "cosa": "prossimo_livello portato da 8 a 18 (stato al liv. 17); le scelte del liv. 8 spostate in archivio. Nessun consiglio cambiato: la patch 1.0.0b non tocca la build.",
+   "perche": "Regola prossimo_livello = livello attuale + 1",
+   "fonti": [
+    "ggg-patch-1.0.0b"
+   ]
   }
  ]
 }

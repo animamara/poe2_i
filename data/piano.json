@@ -1,356 +1,13 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-12",
- "livello_riferimento": 7,
+ "aggiornato": "2026-12-15",
+ "livello_riferimento": 17,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
  "prossimo_livello": {
-  "livello": 8,
-  "scelte": [
-   {
-    "id": "l8-res-freddo",
-    "titolo": "Chiudere la resistenza al freddo prima del boss dell'Atto 1",
-    "perche": "Il boss dell'Atto 1 fa danni da freddo e la tua resistenza al freddo è 0%. La difesa è il tuo punto debole storico.",
-    "categoria": "difesa",
-    "opzioni": [
-     {
-      "id": "clearfell",
-      "nome": "Ricompensa di Clearfell",
-      "sotto": "missione · +10% res. freddo permanente",
-      "pro": [
-       "Gratis e permanente",
-       "Non occupa slot di equipaggiamento"
-      ],
-      "contro": [
-       "Solo +10%: da sola non basta"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": false,
-      "fonti": [
-       "mobalytics-aaron-levelling"
-      ],
-      "effetto_dichiarato": "+10% resistenza al freddo (dichiarato dalla guida)",
-      "nota_adattamento": "Dalla schermata la res. al freddo è 0%: probabilmente la ricompensa non è ancora presa.",
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: questAct 1ClearfellBeira attivata",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 5.84,
-        "dps:Flame Wall": 1.18,
-        "dps:Unearth": 0.62,
-        "res_fuoco": 0.0,
-        "res_freddo": 10.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 100.0
-       },
-       "motivo_mancante": null
-      }
-     },
-     {
-      "id": "vendor-res",
-      "nome": "Oggetto con res. freddo",
-      "sotto": "venditore o drop · cambia uno slot",
-      "pro": [
-       "Può dare più del +10%",
-       "Puoi unire vita e resistenza sullo stesso pezzo"
-      ],
-      "contro": [
-       "Costa oro o un orb",
-       "Rischi di perdere altri modificatori del pezzo che togli"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": true,
-      "fonti": [
-       "maxroll-minion-army-leveling"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": null,
-       "data": null,
-       "valori": null,
-       "motivo_mancante": "Serve un oggetto preciso: dimmi o fammi vedere quale pezzo trovi e lo ricalcolo."
-      }
-     },
-     {
-      "id": "runa-res",
-      "nome": "Runa di resistenza",
-      "sotto": "runa su armatura · non sugli scettri",
-      "pro": [
-       "Non sostituisce l'oggetto",
-       "Si cambia facilmente"
-      ],
-      "contro": [
-       "Serve un oggetto con slot runa libero e la runa giusta"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": true,
-      "fonti": [
-       "maxroll-minion-army-leveling"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": null,
-       "data": null,
-       "valori": null,
-       "motivo_mancante": "Nessuno dei tuoi oggetti ha uno slot runa libero nel codice PoB2: il ricalcolo non è possibile."
-      }
-     }
-    ]
-   },
-   {
-    "id": "l8-secondo-servitore",
-    "titolo": "Secondo servitore con lo Spirito",
-    "perche": "Hai 100 di Spirito e un solo Skeletal Warrior attivo (dallo scettro). Le guide 1.0 puntano sugli Skeletal Arsonist presto.",
-    "categoria": "servitori",
-    "opzioni": [
-     {
-      "id": "freythorn",
-      "nome": "Freythorn (+30 Spirito) poi Arsonist",
-      "sotto": "missione Atto 1 · poi gemma Skeletal Arsonist",
-      "pro": [
-       "Tieni il Warrior come tank e aggiungi danno",
-       "+30 Spirito permanenti"
-      ],
-      "contro": [
-       "Devi completare Freythorn prima"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": false,
-      "fonti": [
-       "mobalytics-aaron-levelling"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: ricompensa Freythorn attivata + gemma Skeletal Arsonist liv. 2 aggiunta",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 5.84,
-        "dps:Flame Wall": 1.18,
-        "dps:Unearth": 0.62,
-        "dps:Skeletal Arsonist": 2.23,
-        "res_fuoco": 0.0,
-        "res_freddo": 0.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 65.0
-       },
-       "motivo_mancante": null
-      }
-     },
-     {
-      "id": "arsonist-subito",
-      "nome": "Skeletal Arsonist subito",
-      "sotto": "gemma · prende Spirito libero se basta",
-      "pro": [
-       "Danno di fuoco a distanza subito, in linea con le guide 1.0"
-      ],
-      "contro": [
-       "Riserva 65 Spirito (PoB2): restano 35 liberi"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": false,
-      "fonti": [
-       "mobalytics-aaron-levelling",
-       "maxroll-minion-army-leveling"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: gemma Skeletal Arsonist liv. 2 aggiunta",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 5.84,
-        "dps:Flame Wall": 1.18,
-        "dps:Unearth": 0.62,
-        "dps:Skeletal Arsonist": 2.23,
-        "res_fuoco": 0.0,
-        "res_freddo": 0.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 35.0
-       },
-       "motivo_mancante": null
-      }
-     },
-     {
-      "id": "unearth",
-      "nome": "Più Unearth",
-      "sotto": "già in tuo possesso · nessuno Spirito",
-      "pro": [
-       "Nessun costo in Spirito",
-       "Distrae i nemici"
-      ],
-      "contro": [
-       "In 1.0 i servitori di Unearth hanno 30% di danno ridotto"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": false,
-      "fonti": [
-       "poevault-patch-classi",
-       "maxroll-minion-army-leveling"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: nessuna modifica al build: usare di più Unearth non cambia i valori calcolati",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 5.84,
-        "dps:Flame Wall": 1.18,
-        "dps:Unearth": 0.62,
-        "res_fuoco": 0.0,
-        "res_freddo": 0.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 100.0
-       },
-       "motivo_mancante": null
-      }
-     }
-    ]
-   },
-   {
-    "id": "l8-danno",
-    "titolo": "Danno principale per l'Atto 1",
-    "perche": "Oggi il tuo danno più alto secondo PoB2 è Spark (5,84 DPS). Incinerate è il tuo obiettivo, ma nessuna guida validata lo usa.",
-    "categoria": "danno",
-    "opzioni": [
-     {
-      "id": "flamewall-supporti",
-      "nome": "Supporti su Flame Wall",
-      "sotto": "Faster Cast I · Wall Fortress · Mobility",
-      "pro": [
-       "Rinforza l'abilità che hai già",
-       "Flame Wall potenzia anche i servitori di fuoco"
-      ],
-      "contro": [
-       "Con Fortress I PoB2 calcola meno DPS di Flame Wall (da 1,18 a 0,71)",
-       "Flame Wall resta un danno lento contro i boss"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": false,
-      "fonti": [
-       "mobalytics-aaron-levelling"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": "Hai già Prolonged Duration I su Flame Wall: la guida usa altri supporti, tieni il tuo se ti trovi bene.",
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: supporto Fortress I (Wall Fortress) aggiunto a Flame Wall. Faster Cast I non esiste nei dati PoB2 1.0 e Mobility non cambia il DPS",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 5.84,
-        "dps:Flame Wall": 0.71,
-        "dps:Unearth": 0.62,
-        "res_fuoco": 0.0,
-        "res_freddo": 0.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 100.0
-       },
-       "motivo_mancante": null
-      },
-      "nota_ricalcolo": "PoB2 calcola meno DPS con Fortress I: il supporto rende il muro più resistente, non più dannoso."
-     },
-     {
-      "id": "incinerate",
-      "nome": "Incinerate appena disponibile",
-      "sotto": "gemma · danno principale della tua build",
-      "pro": [
-       "È il cuore della build che vuoi",
-       "Incinerate è tra gli incantesimi potenziati in 1.0"
-      ],
-      "contro": [
-       "Nessuna guida validata lo usa con i servitori",
-       "A gemma liv. 2 PoB2 lo dà sotto Spark (3,98 contro 5,84 DPS)"
-      ],
-      "affidabilita": "DA VERIFICARE",
-      "pre_1_0": false,
-      "fonti": [
-       "conquestcapped-patch-1.0"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: gemma Incinerate liv. 2 aggiunta (DPS da bruciatura)",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 5.84,
-        "dps:Flame Wall": 1.18,
-        "dps:Unearth": 0.62,
-        "dps:Incinerate": 3.98,
-        "res_fuoco": 0.0,
-        "res_freddo": 0.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 100.0
-       },
-       "motivo_mancante": null
-      }
-     },
-     {
-      "id": "elemental-weakness",
-      "nome": "Elemental Weakness sui boss",
-      "sotto": "maledizione · Faster Cast I · Heightened Curse · Efficiency I",
-      "pro": [
-       "Spark da 5,84 a 8,29 DPS e Flame Wall da 1,18 a 1,67 (PoB2)",
-       "Già prevista dalla tua build"
-      ],
-      "contro": [
-       "Non è danno diretto: utile soprattutto sui boss"
-      ],
-      "affidabilita": "DA GUIDA",
-      "pre_1_0": false,
-      "fonti": [
-       "mobalytics-aaron-levelling",
-       "outputlag-best-minion-1.0"
-      ],
-      "effetto_dichiarato": null,
-      "nota_adattamento": null,
-      "dopo": {
-       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: gemma Elemental Weakness liv. 2 aggiunta, maledizione applicata al nemico",
-       "data": "2026-12-12",
-       "valori": {
-        "dps:Skeletal Warrior": 1.31,
-        "dps:Spark": 8.29,
-        "dps:Flame Wall": 1.67,
-        "dps:Unearth": 0.62,
-        "res_fuoco": 0.0,
-        "res_freddo": 0.0,
-        "res_fulmine": 7.0,
-        "res_caos": 0.0,
-        "vita": 148.0,
-        "scudo_energia": 51.0,
-        "spirito_libero": 100.0
-       },
-       "motivo_mancante": null
-      }
-     }
-    ]
-   }
-  ],
-  "nota_ricalcolo": "Gemme nuove calcolate a livello 2, come le gemme che hai ora. Il DPS dei servitori è quello di PoB2 per un singolo servitore."
+  "livello": 18,
+  "scelte": [],
+  "nota": "Le opzioni per il liv. 18 sono calcolate da PoB2 in upgrade.json (fascia 18-20) e livelli.json. Le vecchie scelte del liv. 8 sono in archivio_prossimo_livello_8."
  },
  "fasi": [
   {
@@ -838,5 +495,353 @@
    "fonte": "aoeah-minion-1.0",
    "nota": "Fonte IN ATTESA, scritta prima del lancio"
   }
- ]
+ ],
+ "archivio_prossimo_livello_8": {
+  "livello": 8,
+  "scelte": [
+   {
+    "id": "l8-res-freddo",
+    "titolo": "Chiudere la resistenza al freddo prima del boss dell'Atto 1",
+    "perche": "Il boss dell'Atto 1 fa danni da freddo e la tua resistenza al freddo è 0%. La difesa è il tuo punto debole storico.",
+    "categoria": "difesa",
+    "opzioni": [
+     {
+      "id": "clearfell",
+      "nome": "Ricompensa di Clearfell",
+      "sotto": "missione · +10% res. freddo permanente",
+      "pro": [
+       "Gratis e permanente",
+       "Non occupa slot di equipaggiamento"
+      ],
+      "contro": [
+       "Solo +10%: da sola non basta"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling"
+      ],
+      "effetto_dichiarato": "+10% resistenza al freddo (dichiarato dalla guida)",
+      "nota_adattamento": "Dalla schermata la res. al freddo è 0%: probabilmente la ricompensa non è ancora presa.",
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: questAct 1ClearfellBeira attivata",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 5.84,
+        "dps:Flame Wall": 1.18,
+        "dps:Unearth": 0.62,
+        "res_fuoco": 0.0,
+        "res_freddo": 10.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 100.0
+       },
+       "motivo_mancante": null
+      }
+     },
+     {
+      "id": "vendor-res",
+      "nome": "Oggetto con res. freddo",
+      "sotto": "venditore o drop · cambia uno slot",
+      "pro": [
+       "Può dare più del +10%",
+       "Puoi unire vita e resistenza sullo stesso pezzo"
+      ],
+      "contro": [
+       "Costa oro o un orb",
+       "Rischi di perdere altri modificatori del pezzo che togli"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": true,
+      "fonti": [
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Serve un oggetto preciso: dimmi o fammi vedere quale pezzo trovi e lo ricalcolo."
+      }
+     },
+     {
+      "id": "runa-res",
+      "nome": "Runa di resistenza",
+      "sotto": "runa su armatura · non sugli scettri",
+      "pro": [
+       "Non sostituisce l'oggetto",
+       "Si cambia facilmente"
+      ],
+      "contro": [
+       "Serve un oggetto con slot runa libero e la runa giusta"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": true,
+      "fonti": [
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": null,
+       "data": null,
+       "valori": null,
+       "motivo_mancante": "Nessuno dei tuoi oggetti ha uno slot runa libero nel codice PoB2: il ricalcolo non è possibile."
+      }
+     }
+    ]
+   },
+   {
+    "id": "l8-secondo-servitore",
+    "titolo": "Secondo servitore con lo Spirito",
+    "perche": "Hai 100 di Spirito e un solo Skeletal Warrior attivo (dallo scettro). Le guide 1.0 puntano sugli Skeletal Arsonist presto.",
+    "categoria": "servitori",
+    "opzioni": [
+     {
+      "id": "freythorn",
+      "nome": "Freythorn (+30 Spirito) poi Arsonist",
+      "sotto": "missione Atto 1 · poi gemma Skeletal Arsonist",
+      "pro": [
+       "Tieni il Warrior come tank e aggiungi danno",
+       "+30 Spirito permanenti"
+      ],
+      "contro": [
+       "Devi completare Freythorn prima"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: ricompensa Freythorn attivata + gemma Skeletal Arsonist liv. 2 aggiunta",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 5.84,
+        "dps:Flame Wall": 1.18,
+        "dps:Unearth": 0.62,
+        "dps:Skeletal Arsonist": 2.23,
+        "res_fuoco": 0.0,
+        "res_freddo": 0.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 65.0
+       },
+       "motivo_mancante": null
+      }
+     },
+     {
+      "id": "arsonist-subito",
+      "nome": "Skeletal Arsonist subito",
+      "sotto": "gemma · prende Spirito libero se basta",
+      "pro": [
+       "Danno di fuoco a distanza subito, in linea con le guide 1.0"
+      ],
+      "contro": [
+       "Riserva 65 Spirito (PoB2): restano 35 liberi"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling",
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: gemma Skeletal Arsonist liv. 2 aggiunta",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 5.84,
+        "dps:Flame Wall": 1.18,
+        "dps:Unearth": 0.62,
+        "dps:Skeletal Arsonist": 2.23,
+        "res_fuoco": 0.0,
+        "res_freddo": 0.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 35.0
+       },
+       "motivo_mancante": null
+      }
+     },
+     {
+      "id": "unearth",
+      "nome": "Più Unearth",
+      "sotto": "già in tuo possesso · nessuno Spirito",
+      "pro": [
+       "Nessun costo in Spirito",
+       "Distrae i nemici"
+      ],
+      "contro": [
+       "In 1.0 i servitori di Unearth hanno 30% di danno ridotto"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "poevault-patch-classi",
+       "maxroll-minion-army-leveling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: nessuna modifica al build: usare di più Unearth non cambia i valori calcolati",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 5.84,
+        "dps:Flame Wall": 1.18,
+        "dps:Unearth": 0.62,
+        "res_fuoco": 0.0,
+        "res_freddo": 0.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 100.0
+       },
+       "motivo_mancante": null
+      }
+     }
+    ]
+   },
+   {
+    "id": "l8-danno",
+    "titolo": "Danno principale per l'Atto 1",
+    "perche": "Oggi il tuo danno più alto secondo PoB2 è Spark (5,84 DPS). Incinerate è il tuo obiettivo, ma nessuna guida validata lo usa.",
+    "categoria": "danno",
+    "opzioni": [
+     {
+      "id": "flamewall-supporti",
+      "nome": "Supporti su Flame Wall",
+      "sotto": "Faster Cast I · Wall Fortress · Mobility",
+      "pro": [
+       "Rinforza l'abilità che hai già",
+       "Flame Wall potenzia anche i servitori di fuoco"
+      ],
+      "contro": [
+       "Con Fortress I PoB2 calcola meno DPS di Flame Wall (da 1,18 a 0,71)",
+       "Flame Wall resta un danno lento contro i boss"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": "Hai già Prolonged Duration I su Flame Wall: la guida usa altri supporti, tieni il tuo se ti trovi bene.",
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: supporto Fortress I (Wall Fortress) aggiunto a Flame Wall. Faster Cast I non esiste nei dati PoB2 1.0 e Mobility non cambia il DPS",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 5.84,
+        "dps:Flame Wall": 0.71,
+        "dps:Unearth": 0.62,
+        "res_fuoco": 0.0,
+        "res_freddo": 0.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 100.0
+       },
+       "motivo_mancante": null
+      },
+      "nota_ricalcolo": "PoB2 calcola meno DPS con Fortress I: il supporto rende il muro più resistente, non più dannoso."
+     },
+     {
+      "id": "incinerate",
+      "nome": "Incinerate appena disponibile",
+      "sotto": "gemma · danno principale della tua build",
+      "pro": [
+       "È il cuore della build che vuoi",
+       "Incinerate è tra gli incantesimi potenziati in 1.0"
+      ],
+      "contro": [
+       "Nessuna guida validata lo usa con i servitori",
+       "A gemma liv. 2 PoB2 lo dà sotto Spark (3,98 contro 5,84 DPS)"
+      ],
+      "affidabilita": "DA VERIFICARE",
+      "pre_1_0": false,
+      "fonti": [
+       "conquestcapped-patch-1.0"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: gemma Incinerate liv. 2 aggiunta (DPS da bruciatura)",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 5.84,
+        "dps:Flame Wall": 1.18,
+        "dps:Unearth": 0.62,
+        "dps:Incinerate": 3.98,
+        "res_fuoco": 0.0,
+        "res_freddo": 0.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 100.0
+       },
+       "motivo_mancante": null
+      }
+     },
+     {
+      "id": "elemental-weakness",
+      "nome": "Elemental Weakness sui boss",
+      "sotto": "maledizione · Faster Cast I · Heightened Curse · Efficiency I",
+      "pro": [
+       "Spark da 5,84 a 8,29 DPS e Flame Wall da 1,18 a 1,67 (PoB2)",
+       "Già prevista dalla tua build"
+      ],
+      "contro": [
+       "Non è danno diretto: utile soprattutto sui boss"
+      ],
+      "affidabilita": "DA GUIDA",
+      "pre_1_0": false,
+      "fonti": [
+       "mobalytics-aaron-levelling",
+       "outputlag-best-minion-1.0"
+      ],
+      "effetto_dichiarato": null,
+      "nota_adattamento": null,
+      "dopo": {
+       "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1: gemma Elemental Weakness liv. 2 aggiunta, maledizione applicata al nemico",
+       "data": "2026-12-12",
+       "valori": {
+        "dps:Skeletal Warrior": 1.31,
+        "dps:Spark": 8.29,
+        "dps:Flame Wall": 1.67,
+        "dps:Unearth": 0.62,
+        "res_fuoco": 0.0,
+        "res_freddo": 0.0,
+        "res_fulmine": 7.0,
+        "res_caos": 0.0,
+        "vita": 148.0,
+        "scudo_energia": 51.0,
+        "spirito_libero": 100.0
+       },
+       "motivo_mancante": null
+      }
+     }
+    ]
+   }
+  ],
+  "nota_ricalcolo": "Gemme nuove calcolate a livello 2, come le gemme che hai ora. Il DPS dei servitori è quello di PoB2 per un singolo servitore."
+ }
 }

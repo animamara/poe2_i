@@ -1,7 +1,7 @@
 {
   "schema": "fonti/v1",
-  "aggiornato": "2026-12-12",
-  "versione_gioco_corrente": "1.0.0 (lancio 2026-12-11)",
+  "aggiornato": "2026-12-15",
+  "versione_gioco_corrente": "1.0.0b (patch del 2026-12-14)",
   "regole": {
     "scadenza_giorni": 21,
     "stati": [
@@ -126,8 +126,8 @@
       "versione_gioco": "1.0.0",
       "data_pubblicazione": "2026-12-11",
       "ultimo_aggiornamento": null,
-      "ultima_verifica": "2026-12-12",
-      "sintesi": "Tracker non ufficiale degli hotfix e dei problemi noti del lancio, con link alla pagina GGG.",
+      "ultima_verifica": "2026-12-15",
+      "sintesi": "Tracker non ufficiale degli hotfix e dei problemi noti del lancio, con link alla pagina GGG. Ricontrollato il 15/12: ultimo hotfix elencato 12/12; nessuna modifica a servitori, Infernalist o alle abilità della build (solo Igniferis, rigenerazione vita).",
       "alimenta": [
         "storico"
       ],
@@ -269,8 +269,8 @@
       "link": "https://mobalytics.gg/poe-2/builds/aaron-action-rpg-minion-infernalist-levelling",
       "versione_gioco": "1.0 (Conquerors of Wraeclast)",
       "data_pubblicazione": null,
-      "ultimo_aggiornamento": "2026-12-11",
-      "ultima_verifica": "2026-12-12",
+      "ultimo_aggiornamento": "2026-12-14",
+      "ultima_verifica": "2026-12-15",
       "sintesi": "Livellamento 1.0 (WIP) su esercito di Arsonists: Skeletal Warrior, Arsonist, Contagion, Unearth, Flame Wall + Raging Spirits, Elemental Weakness, Frost Bomb, Pain Offering. Spirito solo da ricompense missione (+30, +40). Resistenze freddo/fulmine presto.",
       "alimenta": [
         "percorso",
@@ -282,7 +282,8 @@
       "pertinenza_build": "alta",
       "letta_direttamente": true,
       "avvisi": [
-        "Work in progress. È la più vicina alla tua build (Flame Wall, Elemental Weakness, Arsonists, Warriors) ma non usa Incinerate né spettri."
+        "Work in progress. È la più vicina alla tua build (Flame Wall, Elemental Weakness, Arsonists, Warriors) ma non usa Incinerate né spettri.",
+        "Aggiornata il 14/12 (ancora WIP): esercito di Arsonists perché Gas Arrow degli Sniper è cambiato in 1.0; Flame Wall con Ignite; Raging Spirits con Added Fire + Weapon Elemental. Nessun cambio che tocchi il piano."
       ],
       "pre_1_0": false
     },
@@ -344,7 +345,7 @@
       "versione_gioco": "non indicata (testo da early access)",
       "data_pubblicazione": null,
       "ultimo_aggiornamento": null,
-      "ultima_verifica": "2026-12-12",
+      "ultima_verifica": "2026-12-15",
       "sintesi": "Livellamento per atto: Unearth, Snipers, Contagion, Flame Wall, Essence Drain, Arsonists, Raging Spirits, Flammability, Skeletal Cleric, Grim Feast; resistenze e vita prioritarie, scudo per il blocco.",
       "alimenta": [
         "percorso"
@@ -356,7 +357,8 @@
       "letta_direttamente": true,
       "avvisi": [
         "Copia senza date, probabilmente pre-1.0.",
-        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0."
+        "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0.",
+        "Ricontrollata il 15/12: ancora senza aggiornamento 1.0 (parla di early access). Resta PRE_1.0."
       ],
       "pre_1_0": true
     },
@@ -496,6 +498,89 @@
       "letta_direttamente": false,
       "avvisi": [
         "Contenuto non verificato."
+      ],
+      "pre_1_0": false
+    },
+    {
+      "id": "ggg-patch-1.0.0b",
+      "titolo": "1.0.0b Patch Notes (restartless)",
+      "autore": "Grinding Gear Games",
+      "sito": "pathofexile2.com (letta tramite copia patchbot.io)",
+      "link": "https://pathofexile2.com/community/post/8442/comment/11878",
+      "versione_gioco": "1.0.0b",
+      "data_pubblicazione": "2026-12-14",
+      "ultimo_aggiornamento": "2026-12-14",
+      "ultima_verifica": "2026-12-15",
+      "sintesi": "Patch senza riavvio dei server: 33 correzioni (Conquerors of Wraeclast, crash, progressione) e un solo cambio di bilanciamento (Festering Wounds 4 → 8 s). Nessuna voce su servitori, Infernalist, Witch, Spirito o sulle abilità della build. Ravenous Swarm: corretto bug con +livello gemma sull'arma.",
+      "alimenta": [
+        "storico"
+      ],
+      "stato": "VALIDATA",
+      "ufficiale": true,
+      "tipo": "note di patch",
+      "pertinenza_build": "bassa",
+      "letta_direttamente": false,
+      "avvisi": [
+        "pathofexile2.com non raggiungibile dal cloud: letta tramite copie (patchbot.io, titanquisitor.com)."
+      ],
+      "pre_1_0": false,
+      "ultima_decisione": {
+        "stato": "VALIDATA",
+        "motivo": "Fonte ufficiale: validata di default",
+        "ts": "2026-12-15T07:40:00Z",
+        "canale": "regola"
+      }
+    },
+    {
+      "id": "conquestcapped-minion-infernalist-1.0",
+      "titolo": "PoE 2 Minion Infernalist Build (1.0): Spectres and Swarm",
+      "autore": "Dmitro",
+      "sito": "conquestcapped.com",
+      "link": "https://conquestcapped.com/guides/path-of-exile-2/minion-infernalist-build/",
+      "versione_gioco": "1.0",
+      "data_pubblicazione": "2026-12-14",
+      "ultimo_aggiornamento": "2026-12-14",
+      "ultima_verifica": "2026-12-15",
+      "sintesi": "Guida 1.0 a spettri (Vaal Guard 32 Spirito in campagna, poi Forgotten Cloven 58, Plague Harvester/Gargantuan Wasp 84) + Ravenous Swarm e Raging Spirits via Living Bomb, Demon Magus di supporto. Atto 2 Flame Wall per i Raging Spirits; Atto 3 chiudere la res. fuoco per Altered Flesh. Ascendenza: Vassal of K'Tash, Altered Flesh, Beidat's Will, Beidat's Hand (o Loyal Hellhound con equip debole). Priorità equip: res. fuoco, vita ed ES, livelli servitori sullo scettro.",
+      "alimenta": [
+        "percorso",
+        "servitori",
+        "ascendenza",
+        "equipaggiamento"
+      ],
+      "stato": "IN ATTESA",
+      "ufficiale": false,
+      "tipo": "guida build",
+      "pertinenza_build": "media",
+      "letta_direttamente": true,
+      "avvisi": [
+        "Non usa Incinerate, Priest of the Sun, Adorned Miscreation né Arsonists. Utile per spettri da campagna (Vaal Guard) e ordine ascendenza."
+      ],
+      "pre_1_0": false
+    },
+    {
+      "id": "cfnboost-witch-infernalist-1.0",
+      "titolo": "PoE 2 Witch Build Guide: Infernalist Minions for 1.0",
+      "autore": "CFNBoost",
+      "sito": "cfnboost.com",
+      "link": "https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-witch-build-guide",
+      "versione_gioco": "1.0",
+      "data_pubblicazione": "2026-12-13",
+      "ultimo_aggiornamento": null,
+      "ultima_verifica": "2026-12-15",
+      "sintesi": "Esercito di scheletri (Brutes, Frost Mages, Snipers), Infernal Hound, Demon Magus; supporti Muster, Crazed Minions, Bone Offering. Ascendenza: Loyal Hellhound, Vassal of K'Tash, Loyal Pack, Infernal Covenant. Resistenze alte per Atti 5-6, charm contro congelamento e stordimento.",
+      "alimenta": [
+        "percorso",
+        "ascendenza",
+        "equipaggiamento"
+      ],
+      "stato": "IN ATTESA",
+      "ufficiale": false,
+      "tipo": "guida build",
+      "pertinenza_build": "bassa",
+      "letta_direttamente": true,
+      "avvisi": [
+        "Sito di boosting; si dichiara 'piano di partenza, non build meta testata'. Nessuna delle tue abilità principali."
       ],
       "pre_1_0": false
     }
