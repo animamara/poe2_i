@@ -135,6 +135,30 @@
    "fonti": [
     "ggg-patch-1.0.0b"
    ]
+  },
+  {
+   "id": "2026-12-18-fonti",
+   "data": "2026-12-18",
+   "sezione": "fonti",
+   "cosa": "Aggiunta 1.0.0c (ufficiale, VALIDATA di default; include 1.0.0b Hotfix 3). Nuove IN ATTESA: Luxthos Infernalist Leveling 1.0, Outputlag Witch Guide 1.0. Riverificati poe-vault hotfix tracker e Maxroll leveling (ancora testo early access). Nessuna fonte scaduta (le validate più vecchie hanno 6 giorni).",
+   "perche": "Attività pianificata del venerdì",
+   "fonti": [
+    "ggg-patch-1.0.0c",
+    "luxthos-infernalist-leveling-1.0",
+    "outputlag-witch-class-1.0",
+    "poevault-hotfix-tracker",
+    "maxroll-minion-army-leveling"
+   ]
+  },
+  {
+   "id": "2026-12-18-magus",
+   "data": "2026-12-18",
+   "sezione": "piano",
+   "cosa": "Demon Magus (ascendenza e servitori): aggiunta la sinergia 1.0.0c, i suoi incantesimi di fuoco creano spiriti di Raging Spirits/Spirits of Solerai. Affidabilità della scelta resta DA VERIFICARE; nessun valore stimato. prossimo_livello resta 18 (nessun nuovo export).",
+   "perche": "Patch 1.0.0c",
+   "fonti": [
+    "ggg-patch-1.0.0c"
+   ]
   }
  ]
 }

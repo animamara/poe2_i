@@ -91,6 +91,13 @@
       "motivo": "Fonte ufficiale: validata di default",
       "data": "2026-12-15",
       "canale": "regola"
+    },
+    {
+      "id_fonte": "ggg-patch-1.0.0c",
+      "stato": "VALIDATA",
+      "motivo": "Fonte ufficiale: validata di default",
+      "data": "2026-12-18",
+      "canale": "regola"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-18",
  "livello_riferimento": 17,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
@@ -247,7 +247,8 @@
        "nome": "Demon Magus (Vassal of K'Tash)",
        "sotto": "nuovo in 1.0",
        "pro": [
-        "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag"
+        "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag",
+        "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)"
        ],
        "contro": [
         "Meccanica nuova, pochi dati"
@@ -256,7 +257,8 @@
        "pre_1_0": false,
        "fonti": [
         "outputlag-best-minion-1.0",
-        "poevault-patch-classi"
+        "poevault-patch-classi",
+        "ggg-patch-1.0.0c"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,

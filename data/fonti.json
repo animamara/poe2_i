@@ -1,7 +1,7 @@
 {
   "schema": "fonti/v1",
-  "aggiornato": "2026-12-15",
-  "versione_gioco_corrente": "1.0.0b (patch del 2026-12-14)",
+  "aggiornato": "2026-12-18",
+  "versione_gioco_corrente": "1.0.0c",
   "regole": {
     "scadenza_giorni": 21,
     "stati": [
@@ -126,7 +126,7 @@
       "versione_gioco": "1.0.0",
       "data_pubblicazione": "2026-12-11",
       "ultimo_aggiornamento": null,
-      "ultima_verifica": "2026-12-15",
+      "ultima_verifica": "2026-12-18",
       "sintesi": "Tracker non ufficiale degli hotfix e dei problemi noti del lancio, con link alla pagina GGG. Ricontrollato il 15/12: ultimo hotfix elencato 12/12; nessuna modifica a servitori, Infernalist o alle abilità della build (solo Igniferis, rigenerazione vita).",
       "alimenta": [
         "storico"
@@ -345,7 +345,7 @@
       "versione_gioco": "non indicata (testo da early access)",
       "data_pubblicazione": null,
       "ultimo_aggiornamento": null,
-      "ultima_verifica": "2026-12-15",
+      "ultima_verifica": "2026-12-18",
       "sintesi": "Livellamento per atto: Unearth, Snipers, Contagion, Flame Wall, Essence Drain, Arsonists, Raging Spirits, Flammability, Skeletal Cleric, Grim Feast; resistenze e vita prioritarie, scudo per il blocco.",
       "alimenta": [
         "percorso"
@@ -581,6 +581,90 @@
       "letta_direttamente": true,
       "avvisi": [
         "Sito di boosting; si dichiara 'piano di partenza, non build meta testata'. Nessuna delle tue abilità principali."
+      ],
+      "pre_1_0": false
+    },
+    {
+      "id": "ggg-patch-1.0.0c",
+      "titolo": "1.0.0c Patch Notes (+ 1.0.0b Hotfix 3 e hotfix del 16/12)",
+      "autore": "Grinding Gear Games",
+      "sito": "pathofexile2.com (letta tramite copie pathofexile.gg e Outputlag)",
+      "link": "https://pathofexile2.com/community/post/12865",
+      "versione_gioco": "1.0.0c",
+      "data_pubblicazione": "2026-12-16",
+      "ultimo_aggiornamento": "2026-12-16",
+      "ultima_verifica": "2026-12-18",
+      "sintesi": "Conquerors (costi truppe dimezzati, truppe Veteran/Elite, metalli rinominati Sanguar), 10 mappe endgame, boss Atto 6 più difficile, Shroud/Igniferis/Volcano corretti, 70+ bug. Per la build: 'Fire spells cast by your Demon Magus can now create spirits from Raging Spirits and Spirits of Solerai'. Nessun cambio a servitori, Infernalist, Witch, Incinerate, Flame Wall, Spark, Unearth, Spirito. 1.0.0b Hotfix 3 (15/12): solo Burning Monolith.",
+      "alimenta": [
+        "ascendenza",
+        "servitori",
+        "storico"
+      ],
+      "stato": "VALIDATA",
+      "ufficiale": true,
+      "tipo": "note di patch",
+      "pertinenza_build": "media",
+      "letta_direttamente": false,
+      "avvisi": [
+        "pathofexile2.com non raggiungibile dal cloud: letta tramite copie (pathofexile.gg, outputlag.com)."
+      ],
+      "pre_1_0": false,
+      "ultima_decisione": {
+        "stato": "VALIDATA",
+        "motivo": "Fonte ufficiale: validata di default",
+        "ts": "2026-12-18T07:40:00Z",
+        "canale": "regola"
+      }
+    },
+    {
+      "id": "luxthos-infernalist-leveling-1.0",
+      "titolo": "Infernalist Leveling Guide (PoE 2 1.0)",
+      "autore": "Luxthos",
+      "sito": "luxthos.com",
+      "link": "https://luxthos.com/guides/path-of-exile-2/builds/infernalist-leveling-guide",
+      "versione_gioco": "1.0",
+      "data_pubblicazione": "2026-12-11",
+      "ultimo_aggiornamento": "2026-12-15",
+      "ultima_verifica": "2026-12-18",
+      "sintesi": "Livellamento fino al 60 in due fasi: prima Skeletal Arsonist (Multishot, Elemental Armament, Rapid Attacks) con Essence Drain/Contagion; dopo la prima ascendenza Demon Magus + Raging Spirits, con Flame Wall e Spark collegati al Magus. Warrior con Last Gasp/Culling Strike/Sacrificial Lamb. Equip al 60 con fonti di resistenze, nessun obiettivo per atto.",
+      "alimenta": [
+        "percorso",
+        "ascendenza",
+        "servitori"
+      ],
+      "stato": "IN ATTESA",
+      "ufficiale": false,
+      "tipo": "guida livellamento",
+      "pertinenza_build": "alta",
+      "letta_direttamente": true,
+      "avvisi": [
+        "Nessun piano per atto né priorità passivi; non usa Incinerate né Priest of the Sun."
+      ],
+      "pre_1_0": false
+    },
+    {
+      "id": "outputlag-witch-class-1.0",
+      "titolo": "PoE2 1.0 Witch Guide: Lich, Infernalist, Blood Mage",
+      "autore": "Steven Mills (Outputlag)",
+      "sito": "outputlag.com",
+      "link": "https://outputlag.com/guides/path-of-exile-2-witch-class-guide-1-0/",
+      "versione_gioco": "1.0 (verificata dall'autore)",
+      "data_pubblicazione": "2026-12-11",
+      "ultimo_aggiornamento": "2026-12-16",
+      "ultima_verifica": "2026-12-18",
+      "sintesi": "Tier list servitori: Skeletal Sniper e Unearth tier 1, Arsonist tier 3, Raise Zombie tier 5, Bind Spectre tier 7 (Vaal Guard Atti 2-3). Spettri da incantesimo molto più deboli dopo una correzione 1.0, spettri da attacco reggono meglio. Infernal Hound ora 3 con Loyal Pack. Combo Demon Magus + Raging Spirits funziona dalla 1.0.0c. Non consigliata in Hardcore.",
+      "alimenta": [
+        "servitori",
+        "ascendenza"
+      ],
+      "stato": "IN ATTESA",
+      "ufficiale": false,
+      "tipo": "guida classe",
+      "pertinenza_build": "media",
+      "letta_direttamente": true,
+      "avvisi": [
+        "Stesso autore della fonte validata outputlag-best-minion-1.0, ma pagina diversa: va validata a parte.",
+        "Se confermato, 'spettri da incantesimo più deboli' tocca Priest of the Sun."
       ],
       "pre_1_0": false
     }

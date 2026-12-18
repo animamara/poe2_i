@@ -1,6 +1,6 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-18",
  "spirito": {
   "totale": 162,
   "totale_origine": "schermata di gioco 14/12 (scettro Honour Crack + ricompensa Freythorn)",
@@ -161,10 +161,11 @@
    "spirito_origine": null,
    "livello": "ascendenza",
    "dove": "Trial of the Sekhemas",
-   "note": "Nuovo in 1.0.",
+   "note": "Nuovo in 1.0. Lancia i tuoi incantesimi; dalla 1.0.0c quelli di fuoco creano anche spiriti di Raging Spirits / Spirits of Solerai.",
    "fonti": [
     "poevault-patch-classi",
-    "outputlag-best-minion-1.0"
+    "outputlag-best-minion-1.0",
+    "ggg-patch-1.0.0c"
    ],
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
