@@ -3,10 +3,10 @@
  "aggiornato": "2026-12-18",
  "spirito": {
   "totale": 162,
-  "totale_origine": "schermata di gioco 14/12 (scettro Honour Crack + ricompensa Freythorn)",
+  "totale_origine": "schermata di gioco 18/12 (scettro Honour Crack + ricompensa Freythorn)",
   "usato": 149,
   "libero": 13,
-  "nota": "In gioco: Raging Spirits 30 + Skeletal Arsonist 94 (2) + Skeletal Warrior 25 (3) = 149, liberi 13."
+  "nota": "In gioco 18/12: 162 totale, 13 libero (invariato dal 14/12: Raging Spirits 30 + Skeletal Arsonist 94 per 2 + Skeletal Warrior 25 per 3)."
  },
  "fonti_spirito": [
   {
@@ -53,7 +53,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 14.75
+   "dps_pob2": 14.47
   },
   {
    "id": "unearth",
@@ -62,7 +62,7 @@
    "ruolo": "carne da macello",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso (liv. 4)",
+   "livello": "in uso (liv. 6)",
    "dove": "gemma",
    "note": "In 1.0 i servitori di Unearth hanno 30% di danno ridotto (prima 50%).",
    "fonti": [
@@ -74,7 +74,8 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 24.42
+   "dps_pob2": 37.37,
+   "dps_gioco": 44.0
   },
   {
    "id": "skeletal-arsonist",
@@ -82,8 +83,8 @@
    "tipo": "gemma",
    "ruolo": "danno",
    "spirito": 47,
-   "spirito_origine": "schermata di gioco 14/12 (94 per 2)",
-   "livello": "in uso (liv. 5, 2 evocati) · gemma tier 3",
+   "spirito_origine": "schermata di gioco 14/12 (94 per 2), totale invariato al 18/12",
+   "livello": "in uso (liv. 6, 2 evocati)",
    "dove": "gemma",
    "note": "Con Multishot I ed Elemental Armament I.",
    "fonti": [
@@ -96,7 +97,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 20.47
+   "dps_pob2": 26.59
   },
   {
    "id": "raging-spirits",
@@ -105,9 +106,9 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 5) · gemma tier 4",
+   "livello": "in uso (liv. 5)",
    "dove": "gemma",
-   "note": "Con Elemental Armament I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco. PoB2: 59,2 DPS per singolo spirito.",
+   "note": "Con Elemental Armament I e Prolonged Duration I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco. PoB2: 58,8 DPS per singolo spirito.",
    "fonti": [
     "maxroll-minion-army-leveling",
     "outputlag-best-minion-1.0",
@@ -117,7 +118,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 59.22
+   "dps_pob2": 58.81
   },
   {
    "id": "spirits-of-solerai",

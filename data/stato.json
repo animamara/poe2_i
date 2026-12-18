@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (14/12 01:10)",
- "decodificato_il": "2026-12-14T00:19:59.623078Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (18/12 23:51, fermo al liv. 17) + screenshot 18/12",
+ "decodificato_il": "2026-12-18T23:34:07.162482Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "None",
-  "livello": 17,
+  "livello": 18,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -93,7 +93,7 @@
    "gemme": [
     {
      "nome": "Skeletal Arsonist",
-     "livello": 5,
+     "livello": 6,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -121,7 +121,7 @@
    "gemme": [
     {
      "nome": "Flame Wall",
-     "livello": 4,
+     "livello": 5,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -160,6 +160,14 @@
      "qualita": 0,
      "attiva": true,
      "supporto": true
+    },
+    {
+     "nome": "Prolonged Duration I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true,
+     "origine": "schermata di gioco (icona), DA VERIFICARE"
     }
    ]
   },
@@ -170,7 +178,7 @@
    "gemme": [
     {
      "nome": "Fireball",
-     "livello": 4,
+     "livello": 5,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -198,10 +206,26 @@
    "gemme": [
     {
      "nome": "Unearth",
-     "livello": 4,
+     "livello": 6,
      "qualita": 0,
      "attiva": true,
      "supporto": false
+    },
+    {
+     "nome": "Supporto di Intelligenza (nome da confermare)",
+     "livello": null,
+     "qualita": null,
+     "attiva": true,
+     "supporto": true,
+     "origine": "schermata di gioco, non nell export"
+    },
+    {
+     "nome": "Supporto di Forza (nome da confermare)",
+     "livello": null,
+     "qualita": null,
+     "attiva": true,
+     "supporto": true,
+     "origine": "schermata di gioco, non nell export"
     }
    ]
   },
@@ -557,76 +581,97 @@
   "EnduranceChargesMax": 3.0
  },
  "schermata_gioco": {
-  "fonte": "screenshot schermata Personaggio e pannello gemme, 14/12/2026 (liv. 17, Ogham Manor)",
+  "fonte": "screenshot schermata Personaggio e pannello gemme, 18/12/2026 (liv. 18, Mausoleo del Pretore)",
   "priorita": "questi valori prevalgono su PoB2",
   "valori": {
-   "vita": 340,
+   "vita": 393,
    "scudo_energia": 240,
-   "mana": 216,
+   "mana": 220,
    "spirito_max": 162,
    "spirito_libero": 13,
-   "armatura": 69,
-   "riduzione_fisica_pct": 18,
+   "armatura": 57,
+   "riduzione_fisica_pct": 15,
    "evasione": 7,
    "prob_evasione_pct": 1,
    "blocco_pct": 0,
    "res_fuoco": 55,
-   "res_freddo": 36,
-   "res_fulmine": 25,
+   "res_freddo": 46,
+   "res_fulmine": 35,
    "res_caos": 0,
    "res_max": 75,
    "des": 7,
    "int": 42,
-   "for": 39,
-   "regen_vita": 7.1,
-   "regen_mana": 15.6,
-   "velocita_movimento_pct": 7
+   "for": 46,
+   "regen_vita": 6.5,
+   "regen_mana": 15.8,
+   "velocita_movimento_pct": 7,
+   "soglia_alterazioni": 245,
+   "ricarica_es": 30
   },
   "spirito_assegnato": {
-   "Raging Spirits": 30,
-   "Skeletal Arsonist (2)": 94,
-   "Skeletal Warrior (3)": 25
+   "nota": "162 totale, 13 libero (149 in uso). Il dettaglio per gemma non è nelle schermate del 18/12."
   },
   "capacita_supporti": {
-   "for": "7/7",
+   "for": "9/9",
    "des": "1/1",
-   "int": "3/8"
+   "int": "4/8"
   },
   "gemme": {
    "Skeletal Warrior": 5,
-   "Unearth": 4,
+   "Unearth": 6,
    "Spark": 5,
-   "Flame Wall": 4,
-   "Skeletal Arsonist": 5,
-   "Fireball": 4,
+   "Flame Wall": 5,
+   "Skeletal Arsonist": 6,
+   "Fireball": 5,
    "Raging Spirits": 5
   },
-  "mancanti": []
+  "mancanti": [
+   "nomi dei 2 supporti nuovi di Unearth",
+   "amuleto nuovo (non nell export)"
+  ]
  },
  "discrepanze_pob2": [
   {
+   "campo": "export",
+   "pob2": "liv. 17, gemme vecchie (Unearth 3, Arsonist 4, Warrior 4, Fireball 4, Flame Wall 4, Raging Spirits 4), amuleto Crimson Amulet",
+   "gioco": "liv. 18, Unearth 6, Arsonist 6, Fireball 5, Flame Wall 5, amuleto nuovo",
+   "nota": "L export non riflette il personaggio: nel ricalcolo usati livello e gemme del gioco; l amuleto nuovo manca"
+  },
+  {
+   "campo": "vita",
+   "pob2": 352,
+   "gioco": 393,
+   "nota": "Differenza dovuta all amuleto nuovo (non nell export); vale il gioco"
+  },
+  {
+   "campo": "res_freddo / res_fulmine",
+   "pob2": "36 / 25",
+   "gioco": "46 / 35",
+   "nota": "Amuleto nuovo; vale il gioco"
+  },
+  {
    "campo": "riduzione_fisica_pct",
    "pob2": 38,
-   "gioco": 18,
+   "gioco": 15,
    "nota": "Vale il valore di gioco"
   },
   {
    "campo": "spirito_libero",
-   "pob2": 38,
+   "pob2": 44,
    "gioco": 13,
-   "nota": "PoB2 non conta i 25 Spirito dei Skeletal Warrior dello scettro"
+   "nota": "PoB2 non conta i Skeletal Warrior dello scettro"
   },
   {
    "campo": "dps:Flame Wall",
-   "pob2": 11.8,
-   "gioco": 28.7,
+   "pob2": 14.9,
+   "gioco": 35.6,
    "nota": "PoB2 non allineato alla 1.0"
   },
   {
    "campo": "dps:Unearth",
-   "pob2": 24.4,
-   "gioco": 22.5,
-   "nota": "Vicini; vale il gioco"
+   "pob2": 37.4,
+   "gioco": 44.0,
+   "nota": "Nell export mancano i 2 supporti nuovi di Unearth"
   },
   {
    "campo": "dps:Spark",
@@ -635,35 +680,29 @@
    "nota": "Il gioco non conta Minion Pact; PoB2 senza Minion Pact = 39,3"
   },
   {
-   "campo": "livelli gemme",
-   "pob2": "Unearth 3, Arsonist 4, Raging Spirits 4, Warrior 4",
-   "gioco": "Unearth 4, Arsonist 5, Raging Spirits 5, Warrior 5",
-   "nota": "Nel ricalcolo usati i livelli di gioco"
-  },
-  {
-   "campo": "ricompense missione",
-   "pob2": "Freythorn e Ogham Manor disattivate nell export",
-   "gioco": "Spirito 162 e vita 340",
-   "nota": "Nel ricalcolo attivate"
+   "campo": "dps:Fireball",
+   "pob2": 95.5,
+   "gioco": 75.5,
+   "nota": "PoB2 include la bruciatura; colpo PoB2 75,8"
   }
  ],
  "difese_effettive": {
-  "vita": 340,
+  "vita": 393,
   "scudo_energia": 240,
-  "mana": 216,
-  "armatura": 69,
-  "riduzione_fisica_pct": 18,
+  "mana": 220,
+  "armatura": 57,
+  "riduzione_fisica_pct": 15,
   "res_fuoco": 55,
-  "res_freddo": 36,
-  "res_fulmine": 25,
+  "res_freddo": 46,
+  "res_fulmine": 35,
   "res_caos": 0,
   "res_max": 75,
-  "origine": "screenshot in gioco 14/12 (coincide con PoB2 tranne la riduzione fisica: PoB2 38%, gioco 18%)"
+  "origine": "screenshot in gioco 18/12"
  },
  "posizione": {
   "atto": 1,
-  "zona": "Ogham Manor",
-  "origine": "screenshot 14/12"
+  "zona": "Mausoleo del Pretore",
+  "origine": "screenshot 18/12"
  },
  "dps": [
   {
@@ -721,27 +760,27 @@
    "nota": "Non nel build"
   }
  ],
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-18",
  "ricalcolo_pob2": {
-  "data": "2026-12-14 export code_12122026.txt",
-  "config": "Atto 1, nemico senza resistenze, ricompense Freythorn e Ogham Manor, livelli gemme dal gioco",
+  "data": "2026-12-18 export code_12122026.txt",
+  "config": "PoB2 0.26, Atto 1, nemico senza resistenze, ricompense Freythorn e Ogham Manor, liv. 18 e livelli gemme dal gioco, Raging Spirits + Prolonged Duration I",
   "dps": {
-   "Skeletal Warrior": 14.75,
-   "Skeletal Arsonist": 20.47,
-   "Flame Wall": 11.79,
-   "Raging Spirits": 59.22,
-   "Fireball": 75.45,
-   "Unearth": 24.42,
+   "Skeletal Warrior": 14.47,
+   "Skeletal Arsonist": 26.59,
+   "Flame Wall": 14.89,
+   "Raging Spirits": 58.81,
+   "Fireball": 95.46,
+   "Unearth": 37.37,
    "Spark": 51.24
   },
-  "nota": "Export pulito (7 gruppi, nessun duplicato)."
+  "nota": "Export pulito (7 gruppi) ma fermo al liv. 17."
  },
  "dps_gioco": {
-  "dps:Unearth": 22.5,
+  "dps:Unearth": 44.0,
   "dps:Spark": 39.3,
-  "dps:Flame Wall": 28.7,
-  "dps:Fireball": 59.8,
-  "origine": "screenshot pannello gemme 14/12"
+  "dps:Flame Wall": 35.6,
+  "dps:Fireball": 75.5,
+  "origine": "screenshot pannello gemme 18/12"
  },
  "schermata_gioco_ultima": {
   "data": "2026-12-12 sera",
@@ -773,5 +812,58 @@
   },
   "resistenze": "non visibili negli ultimi screenshot: restano quelle del 12/12 14:15 (0/0/7/0), DA VERIFICARE"
  },
- "scettro": "Honour Crack (Rattling Sceptre rara): Skeletal Warrior liv. 4, Spirito 132 (+32%), alleati nella Presenza +36% danno e 3-5 freddo agli attacchi"
+ "scettro": "Honour Crack (Rattling Sceptre rara): Skeletal Warrior liv. 4, Spirito 132 (+32%), alleati nella Presenza +36% danno e 3-5 freddo agli attacchi",
+ "punti_passivi_liberi": {
+  "valore": 1,
+  "origine": "schermata di gioco 18/12 (indicatore +1 sulla scheda passivi)"
+ },
+ "confronto_precedente": {
+  "data_prima": "2026-12-14",
+  "prima": {
+   "livello": 17,
+   "difese": {
+    "vita": 340,
+    "scudo_energia": 240,
+    "mana": 216,
+    "armatura": 69,
+    "riduzione_fisica_pct": 18,
+    "res_fuoco": 55,
+    "res_freddo": 36,
+    "res_fulmine": 25,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "screenshot in gioco 14/12 (coincide con PoB2 tranne la riduzione fisica: PoB2 38%, gioco 18%)"
+   },
+   "dps": {
+    "dps:Unearth": 22.5,
+    "dps:Spark": 39.3,
+    "dps:Flame Wall": 28.7,
+    "dps:Fireball": 59.8,
+    "origine": "screenshot pannello gemme 14/12"
+   }
+  },
+  "dopo": {
+   "livello": 18,
+   "difese": {
+    "vita": 393,
+    "scudo_energia": 240,
+    "mana": 220,
+    "armatura": 57,
+    "riduzione_fisica_pct": 15,
+    "res_fuoco": 55,
+    "res_freddo": 46,
+    "res_fulmine": 35,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "screenshot in gioco 18/12"
+   },
+   "dps": {
+    "dps:Unearth": 44.0,
+    "dps:Spark": 39.3,
+    "dps:Flame Wall": 35.6,
+    "dps:Fireball": 75.5,
+    "origine": "screenshot pannello gemme 18/12"
+   }
+  }
+ }
 }

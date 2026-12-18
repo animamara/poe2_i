@@ -190,6 +190,14 @@
    "fonti": [
     "luxthos-infernalist-leveling-1.0"
    ]
+  },
+  {
+   "id": "2026-12-18-liv18",
+   "data": "2026-12-18",
+   "sezione": "stato",
+   "cosa": "Liv. 18 (Mausoleo del Pretore): vita 340→393, res freddo 36→46 e fulmine 25→35 (amuleto nuovo), Spirito invariato (13 libero). DPS in gioco: Fireball 59,8→75,5, Unearth 22,5→44, Flame Wall 28,7→35,6, Spark 39,3 invariato. Ricalcolo PoB2 0.26 con livelli di gioco; nuove fasce di upgrade 18-21, 22-25, 26-29; 1 punto passivo da spendere.",
+   "perche": "Nuovo export e screenshot di Giuseppe. L'export era fermo al liv. 17 (gemme e amuleto vecchi): valgono le schermate di gioco.",
+   "fonti": []
   }
  ]
 }
