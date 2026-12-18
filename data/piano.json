@@ -131,15 +131,16 @@
     },
     {
      "id": "a1-raging",
-     "testo": "Dopo The King in the Mists: Raging Spirits",
-     "affidabilita": "DA VERIFICARE",
-     "pre_1_0": true,
+     "testo": "Raging Spirits (gemma) appena hai Spirito libero",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
      "fonti": [
       "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
+      "outputlag-best-minion-1.0",
+      "outputlag-witch-class-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Maxroll (pre-1.0) li prende da gemma; Outputlag (1.0) li evoca con Volcano: fonti in conflitto."
+     "nota": "Outputlag Witch Guide 1.0: gemma tier 4, da prendere quando hai Spirito. Conflitto con Volcano risolto: la guida di classe dello stesso autore (16/12) la usa come gemma. Ce l'hai già."
     },
     {
      "id": "a1-vendor",
@@ -231,7 +232,8 @@
        "pre_1_0": true,
        "fonti": [
         "maxroll-minion-army-leveling",
-        "poevault-patch-classi"
+        "poevault-patch-classi",
+        "outputlag-witch-class-1.0"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -258,7 +260,8 @@
        "fonti": [
         "outputlag-best-minion-1.0",
         "poevault-patch-classi",
-        "ggg-patch-1.0.0c"
+        "ggg-patch-1.0.0c",
+        "outputlag-witch-class-1.0"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -345,21 +348,23 @@
      "affidabilita": "DA VERIFICARE",
      "pre_1_0": true,
      "fonti": [
-      "poe2db-priest-of-the-sun"
+      "poe2db-priest-of-the-sun",
+      "outputlag-witch-class-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Costo 84 Spirito pre-1.0; in 1.0 Bind Spectre costa fino al 35% in meno e gli spettri fanno ~55% di danno in meno a gemma 20."
+     "nota": "Costo 84 Spirito pre-1.0; in 1.0 Bind Spectre costa fino al 35% in meno sui mostri deboli. Outputlag 1.0: gli spettri che lanciano incantesimi fanno circa -25% di danno a gemma 10 e -55% a gemma 20; Priest of the Sun lancia incantesimi, quindi è toccato. Provalo in gioco prima di spenderci Spirito."
     },
     {
      "id": "a3-vaal",
-     "testo": "Alternativa: Vaal Guard come spettri da fine Atto 3 (Utzaal)",
+     "testo": "Alternativa: Vaal Guard come spettri negli Atti 2-3 (spettri d'attacco, meno colpiti dalla correzione 1.0)",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "outputlag-best-minion-1.0"
+      "outputlag-best-minion-1.0",
+      "outputlag-witch-class-1.0"
      ],
      "tipo": "servitore",
-     "nota": null
+     "nota": "Outputlag: gli spettri d'attacco recuperano danno grazie al danno fisso aggiuntivo; quelli da incantesimo no."
     },
     {
      "id": "a3-jeweller",
@@ -398,10 +403,22 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": true,
      "fonti": [
-      "maxroll-minion-army-leveling"
+      "maxroll-minion-army-leveling",
+      "outputlag-witch-class-1.0"
      ],
      "tipo": "ascendenza",
-     "nota": "In 1.0 i nodi Beidat riservano il 33% della vita (prima 25%)."
+     "nota": "In 1.0 i nodi Beidat riservano il 33% della vita (prima 25%): confermato anche da Outputlag Witch Guide 1.0."
+    },
+    {
+     "id": "a4-covenant",
+     "testo": "Infernal Covenant: tre varianti. K'Tash dà più danno ai servitori (drena Energy Shield), Beidat più danno agli incantesimi (drena Mana, sacrifica i non morti), Ghorr più danno nel tempo (drena Vita)",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": false,
+     "fonti": [
+      "outputlag-witch-class-1.0"
+     ],
+     "tipo": "ascendenza",
+     "nota": "La guida descrive le varianti senza consigliarne una per la tua build. Per servitori + fuoco K'Tash o Beidat sono le candidate: da provare."
     }
    ]
   },
@@ -845,5 +862,47 @@
    }
   ],
   "nota_ricalcolo": "Gemme nuove calcolate a livello 2, come le gemme che hai ora. Il DPS dei servitori è quello di PoB2 per un singolo servitore."
- }
+ },
+ "strade_alternative": [
+  {
+   "id": "luxthos",
+   "fonte": "luxthos-infernalist-leveling-1.0",
+   "titolo": "Luxthos: Arsonist, poi Demon Magus su Spark",
+   "perche": "Guida 1.0 validata da te il 18/12 come alternativa: non è focalizzata sul fuoco, quindi non entra nel percorso principale. Utile se vuoi provare il Demon Magus come motore.",
+   "differenze": "Rispetto al tuo piano: niente Incinerate né Priest of the Sun; il Demon Magus lancia Spark (fulmine); usa Essence Drain e Contagion (caos) nella prima fase.",
+   "fasi": [
+    {
+     "nome": "Fase 1 · prima dell'ascendenza (gemme a liv. 6)",
+     "passi": [
+      "Skeletal Arsonist: Multishot I, Elemental Armament I, Rapid Attacks I",
+      "Skeletal Warrior: Last Gasp, Culling Strike I, Sacrificial Lamb I",
+      "Unearth: Rapid Casting I, Prolonged Duration I, Mobility",
+      "Essence Drain: Swift Affliction I, Chain I, Zenith I",
+      "Contagion: Rapid Casting I, Prolonged Duration I, Magnified Area I",
+      "Flame Wall: Rapid Casting I, Fortress I, Mobility",
+      "Raging Spirits: Elemental Armament I, Fire Attunement, Feeding Frenzy I"
+     ]
+    },
+    {
+     "nome": "Fase 2 · dopo la prima ascendenza (gemme a liv. 12)",
+     "passi": [
+      "Demon Magus (Vassal of K'Tash) con Spark: Rapid Casting II, Projectile Acceleration II, Feeding Frenzy I, Elemental Focus",
+      "Restano Arsonist, Warrior, Flame Wall e Raging Spirits come in fase 1",
+      "Frost Bomb: Magnified Area I, Potent Exposure, Efficiency I",
+      "Pain Offering: Efficiency I, Prolonged Duration I, Magnified Area I",
+      "Elemental Weakness: Rapid Casting I, Heightened Curse, Efficiency I"
+     ]
+    },
+    {
+     "nome": "Equipaggiamento al liv. 60",
+     "passi": [
+      "Resistenze dagli oggetti: fuoco circa 62%, freddo circa 64%, fulmine circa 49% (senza albero)",
+      "La guida non dà obiettivi per atto né l'ordine dei punti ascendenza"
+     ]
+    }
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false
+  }
+ ]
 }

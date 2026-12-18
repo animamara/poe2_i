@@ -11,7 +11,8 @@
       "SCADUTA"
     ],
     "ufficiali_validate_di_default": true,
-    "flag_pre_1_0": "Ogni consiglio che deriva da una fonte con pre_1_0=true porta il flag PRE_1.0, visibile in app accanto al livello di affidabilità (CONFERMATO / DA GUIDA / DA VERIFICARE). Il flag si toglie solo quando il dato è riconfermato da una fonte 1.0."
+    "flag_pre_1_0": "Ogni consiglio che deriva da una fonte con pre_1_0=true porta il flag PRE_1.0, visibile in app accanto al livello di affidabilità (CONFERMATO / DA GUIDA / DA VERIFICARE). Il flag si toglie solo quando il dato è riconfermato da una fonte 1.0.",
+    "uso_alternativa": "Una fonte VALIDATA con uso='alternativa' compare solo nella sezione 'Strada alternativa' e non alimenta il percorso principale."
   },
   "note_ricerca": [
     "Nessuna guida trovata usa Incinerate come danno principale con Priest of the Sun e Adorned Miscreation: il piano dovrà adattare guide a base Arsonists/Raging Spirits.",
@@ -628,19 +629,25 @@
       "ultima_verifica": "2026-12-18",
       "sintesi": "Livellamento fino al 60 in due fasi: prima Skeletal Arsonist (Multishot, Elemental Armament, Rapid Attacks) con Essence Drain/Contagion; dopo la prima ascendenza Demon Magus + Raging Spirits, con Flame Wall e Spark collegati al Magus. Warrior con Last Gasp/Culling Strike/Sacrificial Lamb. Equip al 60 con fonti di resistenze, nessun obiettivo per atto.",
       "alimenta": [
-        "percorso",
-        "ascendenza",
-        "servitori"
+        "strada_alternativa"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "guida livellamento",
       "pertinenza_build": "alta",
       "letta_direttamente": true,
       "avvisi": [
+        "Validata come STRADA ALTERNATIVA (decisione di Giuseppe 18/12): la guida non è focalizzata sul fuoco (Demon Magus su Spark, Essence Drain/Contagion), quindi non alimenta il percorso principale ma solo la sezione 'Strada alternativa'.",
         "Nessun piano per atto né priorità passivi; non usa Incinerate né Priest of the Sun."
       ],
-      "pre_1_0": false
+      "pre_1_0": false,
+      "uso": "alternativa",
+      "ultima_decisione": {
+        "ts": "2026-12-18T22:40:20Z",
+        "stato": "VALIDATA",
+        "motivo": "Confermata da Giuseppe in chat come strada alternativa: non focalizzata sul fuoco, che preferisce.",
+        "canale": "chat"
+      }
     },
     {
       "id": "outputlag-witch-class-1.0",
@@ -652,21 +659,29 @@
       "data_pubblicazione": "2026-12-11",
       "ultimo_aggiornamento": "2026-12-16",
       "ultima_verifica": "2026-12-18",
-      "sintesi": "Tier list servitori: Skeletal Sniper e Unearth tier 1, Arsonist tier 3, Raise Zombie tier 5, Bind Spectre tier 7 (Vaal Guard Atti 2-3). Spettri da incantesimo molto più deboli dopo una correzione 1.0, spettri da attacco reggono meglio. Infernal Hound ora 3 con Loyal Pack. Combo Demon Magus + Raging Spirits funziona dalla 1.0.0c. Non consigliata in Hardcore.",
+      "sintesi": "Guida di classe 1.0 (aggiornata 16/12). I 'tier' citati sono i livelli delle gemme (disponibilità), non una classifica di forza: Skeletal Sniper e Unearth dal liv. 1, Skeletal Arsonist gemma tier 3, Raging Spirits tier 4 appena hai Spirito, Raise Zombie tier 5; Bind Spectre su Vaal Guard negli Atti 2-3. Spettri che lanciano incantesimi: circa -25% di danno a gemma 10 e -55% a gemma 20 dopo una correzione 1.0; gli spettri d'attacco reggono meglio. Bind Spectre costa fino al 35% in meno di Spirito sui mostri deboli. Infernal Hound non più Companion (Loyal Pack +2). Demon Magus + Raging Spirits funziona dalla 1.0.0c. Beidat riserva il 33% della vita; Infernal Covenant con 3 varianti (Beidat, Ghorr, K'Tash).",
       "alimenta": [
         "servitori",
-        "ascendenza"
+        "ascendenza",
+        "percorso"
       ],
-      "stato": "IN ATTESA",
+      "stato": "VALIDATA",
       "ufficiale": false,
       "tipo": "guida classe",
       "pertinenza_build": "media",
       "letta_direttamente": true,
       "avvisi": [
-        "Stesso autore della fonte validata outputlag-best-minion-1.0, ma pagina diversa: va validata a parte.",
-        "Se confermato, 'spettri da incantesimo più deboli' tocca Priest of the Sun."
+        "Stesso autore di outputlag-best-minion-1.0. Correzione 18/12: la sintesi precedente leggeva i tier come classifica di forza; sono livelli delle gemme.",
+        "'Spettri da incantesimo più deboli' tocca Priest of the Sun: resta DA VERIFICARE in gioco."
       ],
-      "pre_1_0": false
+      "pre_1_0": false,
+      "uso": "principale",
+      "ultima_decisione": {
+        "ts": "2026-12-18T22:40:20Z",
+        "stato": "VALIDATA",
+        "motivo": "Confermata da Giuseppe in chat: alimenta il piano principale (servitori, ascendenza).",
+        "canale": "chat"
+      }
     }
   ]
 }

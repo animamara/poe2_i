@@ -159,6 +159,37 @@
    "fonti": [
     "ggg-patch-1.0.0c"
    ]
+  },
+  {
+   "id": "2026-12-18-validazione",
+   "data": "2026-12-18",
+   "sezione": "fonti",
+   "cosa": "Outputlag Witch Guide 1.0 VALIDATA (piano principale). Luxthos Infernalist Leveling 1.0 VALIDATA solo come strada alternativa. Corretta la sintesi Outputlag: i 'tier' sono livelli delle gemme, non una classifica.",
+   "perche": "Decisione di Giuseppe in chat: Luxthos non è focalizzata sul fuoco",
+   "fonti": [
+    "outputlag-witch-class-1.0",
+    "luxthos-infernalist-leveling-1.0"
+   ]
+  },
+  {
+   "id": "2026-12-18-piano-outputlag",
+   "data": "2026-12-18",
+   "sezione": "piano",
+   "cosa": "Raging Spirits da gemma ora DA GUIDA senza PRE_1.0 (conflitto con Volcano risolto). Priest of the Sun: aggiunto il calo di danno degli spettri da incantesimo (-25% a gemma 10, -55% a gemma 20), resta DA VERIFICARE. Vaal Guard spostato agli Atti 2-3. Nuovo passo Atto 4 Infernal Covenant (DA VERIFICARE). Servitori: Skeletal Sniper aggiunto, tier gemme per Arsonist e Raging Spirits.",
+   "perche": "Nuova fonte validata",
+   "fonti": [
+    "outputlag-witch-class-1.0"
+   ]
+  },
+  {
+   "id": "2026-12-18-alternativa",
+   "data": "2026-12-18",
+   "sezione": "piano",
+   "cosa": "Nuova sezione 'Strada alternativa' con la guida Luxthos (Arsonist, poi Demon Magus su Spark), separata dai consigli per atto.",
+   "perche": "Decisione di Giuseppe: alternativa, non percorso principale",
+   "fonti": [
+    "luxthos-infernalist-leveling-1.0"
+   ]
   }
  ]
 }

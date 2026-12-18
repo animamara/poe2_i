@@ -98,6 +98,21 @@
       "motivo": "Fonte ufficiale: validata di default",
       "data": "2026-12-18",
       "canale": "regola"
+    },
+    {
+      "id_fonte": "outputlag-witch-class-1.0",
+      "stato": "VALIDATA",
+      "motivo": "Confermata da Giuseppe in chat: alimenta il piano principale (servitori, ascendenza)",
+      "data": "2026-12-18",
+      "canale": "chat"
+    },
+    {
+      "id_fonte": "luxthos-infernalist-leveling-1.0",
+      "stato": "VALIDATA",
+      "uso": "alternativa",
+      "motivo": "Confermata da Giuseppe in chat come strada alternativa: non è focalizzata sul fuoco, che preferisce",
+      "data": "2026-12-18",
+      "canale": "chat"
     }
   ]
 }

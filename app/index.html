@@ -22,7 +22,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .box{background:var(--box);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:12px;padding:18px}
 .mut{color:var(--mut)}.small{font-size:13px}
 .chip{display:inline-block;padding:3px 9px;border-radius:12px;font-size:12px;font-weight:700;white-space:nowrap;vertical-align:middle}
-.c-guida{background:#1d3a5c;color:var(--blue)}.c-verif{background:#4a3a10;color:var(--warn)}.c-pre{color:#e0b48a;border:1px solid #8a5a32}
+.c-guida{background:#1d3a5c;color:var(--blue)}.c-verif{background:#4a3a10;color:var(--warn)}.c-pre{color:#e0b48a;border:1px solid #8a5a32}.c-alt{background:#2e2440;color:#c9b3f0}details.alt{border-left:3px solid #6b5596}
 .c-off{background:#2a2825;color:var(--mut)}.c-fire{background:#4a2410;color:#ffb27a}
 .btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--box);color:var(--ink);font-size:14px}
 .wrap{max-width:1400px;margin:0 auto;padding:20px 28px 40px;display:flex;flex-direction:column;gap:20px}
@@ -205,7 +205,11 @@ function renderAtti(){
  ${P.fasi.map(f=>`<details class="fase" id="fase-${esc(f.id)}" ${f.stato==='corrente'?'open':''}><summary>${esc(f.nome)}${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''} <span class="small mut" style="font-weight:400">${esc(f.obiettivo||'')}</span></summary>
  ${f.passi.map(p=>`<div class="step"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}
  ${(f.scelte||[]).map(sc=>`<div class="step"><div class="t"><b>${esc(sc.titolo)}</b>: ${sc.opzioni.map(o=>esc(o.nome)).join(' · ')}<div class="small mut">${esc(sc.perche||'')}</div></div><div class="tags"><span class="chip c-verif">da scegliere</span></div></div>`).join('')}
- </details>`).join('')}`;
+ </details>`).join('')}
+ ${(P.strade_alternative||[]).map(a=>`<details class="fase alt" id="alt-${esc(a.id)}"><summary><span class="chip c-alt">strada alternativa</span> ${esc(a.titolo)} <span class="small mut" style="font-weight:400">non fa parte del percorso principale</span></summary>
+ <p class="small" style="margin:6px 0">${esc(a.perche)}</p><p class="small mut" style="margin:0 0 8px">${esc(a.differenze||'')}</p>
+ ${a.fasi.map(f=>`<h3 style="font-size:15px;margin:10px 0 4px">${esc(f.nome)}</h3>${f.passi.map(t=>`<div class="step"><div class="t">${esc(t)}</div></div>`).join('')}`).join('')}
+ <div style="margin-top:8px">${srcLine([a.fonte])} ${tags(a)}</div></details>`).join('')}`;
 }
 function renderEquip(){
  const E=D.eq; if(!E)return; const e=D.stato?.difese_effettive||{}; const rm=e.res_max||75;

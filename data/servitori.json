@@ -67,7 +67,8 @@
    "note": "In 1.0 i servitori di Unearth hanno 30% di danno ridotto (prima 50%).",
    "fonti": [
     "poevault-patch-classi",
-    "maxroll-minion-army-leveling"
+    "maxroll-minion-army-leveling",
+    "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
@@ -82,13 +83,14 @@
    "ruolo": "danno",
    "spirito": 47,
    "spirito_origine": "schermata di gioco 14/12 (94 per 2)",
-   "livello": "in uso (liv. 5, 2 evocati)",
+   "livello": "in uso (liv. 5, 2 evocati) · gemma tier 3",
    "dove": "gemma",
    "note": "Con Multishot I ed Elemental Armament I.",
    "fonti": [
     "mobalytics-aaron-levelling",
     "maxroll-minion-army-leveling",
-    "maxroll-bombarding"
+    "maxroll-bombarding",
+    "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
@@ -103,15 +105,16 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 5)",
+   "livello": "in uso (liv. 5) · gemma tier 4",
    "dove": "gemma",
    "note": "Con Elemental Armament I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco. PoB2: 59,2 DPS per singolo spirito.",
    "fonti": [
     "maxroll-minion-army-leveling",
-    "outputlag-best-minion-1.0"
+    "outputlag-best-minion-1.0",
+    "outputlag-witch-class-1.0"
    ],
-   "affidabilita": "DA VERIFICARE",
-   "pre_1_0": true,
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
    "dps_pob2": 59.22
@@ -145,7 +148,8 @@
    "note": "In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
    "fonti": [
     "poevault-patch-classi",
-    "ggg-patch-1.0.0"
+    "ggg-patch-1.0.0",
+    "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
@@ -165,7 +169,8 @@
    "fonti": [
     "poevault-patch-classi",
     "outputlag-best-minion-1.0",
-    "ggg-patch-1.0.0c"
+    "ggg-patch-1.0.0c",
+    "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -181,10 +186,11 @@
    "spirito_origine": "poe2db pre-1.0",
    "livello": "Atto 3",
    "dove": "Temple of Kopec, The Ziggurat Refuge",
-   "note": "Proiettile di fuoco, raggio (cd 20 s), minisole (cd 15 s). In 1.0 Bind Spectre costa fino al 35% in meno e gli spettri fanno ~55% di danno in meno.",
+   "note": "Proiettile di fuoco, raggio (cd 20 s), minisole (cd 15 s). In 1.0 Bind Spectre costa fino al 35% in meno; Outputlag 1.0: spettri da incantesimo circa -25% danno a gemma 10, -55% a gemma 20 (Priest è uno di questi).",
    "fonti": [
     "poe2db-priest-of-the-sun",
-    "conquestcapped-patch-1.0"
+    "conquestcapped-patch-1.0",
+    "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": true,
@@ -198,11 +204,12 @@
    "ruolo": "danno (bombe)",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "fine Atto 3",
+   "livello": "Atti 2-3",
    "dove": "Utzaal",
-   "note": "Spettro consigliato da Outputlag per la campagna.",
+   "note": "Spettro d'attacco: regge meglio la correzione 1.0 rispetto agli spettri da incantesimo (Outputlag).",
    "fonti": [
-    "outputlag-best-minion-1.0"
+    "outputlag-best-minion-1.0",
+    "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
@@ -260,6 +267,25 @@
    "note": "Il tuo tank previsto: non verificato su poe2db né citato dalle fonti validate.",
    "fonti": [],
    "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": null
+  },
+  {
+   "id": "skeletal-sniper",
+   "nome": "Skeletal Sniper",
+   "tipo": "gemma",
+   "ruolo": "danno a distanza",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dal liv. 1",
+   "dove": "gemma",
+   "note": "Non nel tuo build. Outputlag lo indica dal liv. 1; Mobalytics è passata agli Arsonist perché Gas Arrow è cambiato in 1.0.",
+   "fonti": [
+    "outputlag-witch-class-1.0",
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
    "pre_1_0": false,
    "in_uso": false,
    "consigliato_fase": null
