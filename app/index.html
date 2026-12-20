@@ -209,6 +209,15 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
  .pcard{grid-template-columns:44px minmax(0,1fr)}.pcard>img,.pcard>span:first-child{grid-row:auto;width:44px;height:44px}
  .pcard b{align-self:center}.pcard .stats,.pcard .gain{grid-column:1/-1}.pcard .side{grid-row:auto;grid-column:1/-1;text-align:left}
 }
+.ochip{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:8px;font-size:10px;font-weight:700;letter-spacing:.02em;vertical-align:1px}
+.o-g{background:#1f3a26;color:var(--okt)}.o-p{background:#2a2825;color:var(--mut)}.o-a{background:#4a2410;color:#ffb27a;border:1px dashed #ff8a3d}
+.callout{border:1px solid #3a5a80;border-left:4px solid var(--blue);border-radius:10px;padding:12px 14px;background:rgba(22,38,58,.55);font-size:14px;margin:6px 0 10px}
+.callout b{font-family:'Space Grotesk',sans-serif}.callout ol{margin:6px 0 6px 18px;padding:0}.callout li{margin:3px 0}
+.presoRow{display:flex;justify-content:flex-end;margin:-4px 0 4px}
+.presoRow button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#221f1c;font-size:13px;color:var(--ink)}
+.presoRow button[aria-pressed=true]{border-color:var(--ok);color:var(--okt)}
+.newver{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;border:1px solid var(--fire);border-radius:12px;padding:12px 16px;background:rgba(74,36,16,.75)}
+.newver ul{margin:4px 0 0 18px;padding:0;font-size:14px}.newver .t{flex:1;min-width:220px}
 </style>
 </head>
 <body>
@@ -218,6 +227,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
   <span class="sp"></span>
   <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
  </header>
+ <div id="newver" class="newver" hidden role="status"></div>
  <div class="views" role="tablist" aria-label="Vista"><button type="button" class="vtab" role="tab" data-v="piano">Piano</button><button type="button" class="vtab" role="tab" data-v="conf">Configurazione</button><button type="button" class="vtab" role="tab" data-v="storico">Storico per livello</button></div>
  <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
  <div class="cols">
@@ -268,9 +278,9 @@ function gain(o){const a=D.up.attuale;let best=null;
 
 function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,v])=>k.startsWith('dps:')&&v!=null);return list.map(([k,l])=>{
  const x=a?.[k], y=b?b[k]:undefined;
- if(x==null&&y==null&&!b&&D.up?.gioco&&(k in D.up.gioco)&&D.up.gioco[k]==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">serve nuovo export</span><span class="d"></span></div>`;
- if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">${k==='spirito_libero'?'manca lo Spirito totale':'non nel build'}</span><span class="d"></span></div>`;
- if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS&&hasG?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS&&hasG?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
+ if(x==null&&y==null&&!b&&D.up?.gioco&&(k in D.up.gioco)&&D.up.gioco[k]==null)return `<div class="row"><span>${esc(l)}${list===DPS?origChip(k):''}</span><span class="a"></span><span class="b mut" style="font-weight:500">serve nuovo export</span><span class="d"></span></div>`;
+ if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}${list===DPS?origChip(k):''}</span><span class="a"></span><span class="b mut" style="font-weight:500">${k==='spirito_libero'?'manca lo Spirito totale':'non nel build'}</span><span class="d"></span></div>`;
+ if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}${list===DPS?origChip(k):''}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS&&hasG?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS&&hasG?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
  const g=list===DPS?D.up?.gioco?.[k]:null, est=g!=null&&x>0&&y!=null;
  const X=est?g:x, Y=est?g*y/x:y, dd=est?1:dec;
  const d=X==null?null:Y-X;
@@ -279,11 +289,11 @@ function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,
  const pct=x>0&&y!=null?(y-x)/x*100:null;
  const sub=list!==DPS||(!est&&!hasG)||(est&&!(pct!=null&&Math.abs(pct)>=0.5))?'':est?`<span class="small mut" style="grid-column:1/-1">PoB2 ${esc(fmt(x))} → ${esc(fmt(y))}${pct!=null&&Math.abs(pct)>=0.5?` (${pct>0?'+':'−'}${esc(fmt(Math.abs(pct),0))}%)`:''} → stessa % sul valore in gioco</span>`:`<span class="small mut" style="grid-column:1/-1">solo PoB2${x==null?', non in gioco oggi':''}</span>`;
  const grey=list===DPS&&!est&&hasG?' style="color:var(--mut)"':'';
- return `<div class="row"><span>${esc(l)}</span><span class="a">${X==null?'—':esc(fmt(X,dd))}</span><span class="b"${grey}>${est&&Math.abs(d)>=0.05?'≈ ':''}${esc(fmt(Y,dd))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dd))}</span>${sub}${dec&&(X||Y)?`<span class="bar"><i style="width:${(Math.min(X||0,Y)||0)/max*100}%"></i>${Y>(X||0)?`<i style="width:${(Y-(X||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
+ return `<div class="row"><span>${esc(l)}${list===DPS?origChip(k):''}</span><span class="a">${X==null?'—':esc(fmt(X,dd))}</span><span class="b"${grey}>${est&&Math.abs(d)>=0.05?'≈ ':''}${esc(fmt(Y,dd))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dd))}</span>${sub}${dec&&(X||Y)?`<span class="bar"><i style="width:${(Math.min(X||0,Y)||0)/max*100}%"></i>${Y>(X||0)?`<i style="width:${(Y-(X||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
 function panelHtml(){
  const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
- return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-bottom:8px">${esc(o.nota)}</div>`:''}`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark ${D.up?.gioco?.['dps:Spark']!=null?'in gioco':'(PoB2)'}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
- <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap">· ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
+ return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-bottom:8px">${esc(o.nota)}</div>`:''}`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark${origChip('dps:Spark')}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
+ <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap" title="IN GIOCO = scritto da te · PoB2 = calcolo sull'export · APP = stima del motore dell'app, DA VERIFICARE">ⓘ · ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
  <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}%</span></h3>${resBlock(a,b)}
  <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
  ${o?`<button class="btn" data-clr="1" style="margin-top:12px;width:100%">Torna ai valori di oggi</button>`:''}`;
@@ -402,7 +412,7 @@ function applyCfg(){if(!D.up0)return;const a0=D.up0.attuale,a={...a0};
  for(const [k,ck] of [['vita','vita'],['es','es']])if(CFG[ck]!=null)a[k]=CFG[ck];
  for(const [k] of RK)if(CFG.res?.[k]!=null)a['res_'+k]=CFG.res[k];
  const sp=spiritoLibero();a.spirito_libero=sp.libero;
- const g={...(D.up0.gioco||{})};gemList().forEach(x=>{if(x.dps!=null)g['dps:'+x.nome]=x.dps});
+ const g={...(D.up0.gioco||{})};const O=dpsOggi();for(const k in ORIG)delete ORIG[k];for(const [k,v] of Object.entries(O)){ORIG[k]=v;if(v.o!=='pob2')g[k]=v.v}
  D.up.attuale=a;D.up.gioco=g;
  const shift=d=>{const o={...d};for(const k of ['vita','es','res_fuoco','res_freddo','res_fulmine','res_caos'])if(o[k]!=null&&a0[k]!=null)o[k]=o[k]-a0[k]+a[k];o.spirito_libero=a.spirito_libero;return o};
  D.up.fasce.forEach((f,i)=>f.opzioni.forEach((o,j)=>o.dopo=shift(D.up0.fasce[i].opzioni[j].dopo)))}
@@ -418,7 +428,7 @@ function refreshAll(){applyCfg();renderPanel();renderUp();renderGemme();renderSe
 const stepper=(id,v,ph,dec)=>`<div class="num"><button type="button" data-st="${id}" data-d="-1" aria-label="meno">−</button><input id="${id}" inputmode="${dec?'decimal':'numeric'}" value="${v??''}" placeholder="${esc(ph??'')}"><button type="button" data-st="${id}" data-d="1" aria-label="più">+</button></div>`;
 function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effettive||{},sp=spiritoLibero();const rm=resMax();
  const fld=(id,l,v,ph,note)=>`<div class="fld"><label for="${id}">${l}</label>${stepper(id,v,ph)}<span class="pob">${note||'&nbsp;'}</span></div>`;
- $('#config').innerHTML=`<div class="sec-h"><h2 id="cfgH">Configurazione</h2><span class="saved" id="cfgSaved">${CFG.ts?'Salvato · '+esc(new Date(CFG.ts).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):'Valori dell\'ultimo export PoB2'}</span></div>
+ $('#config').innerHTML=`<div class="sec-h"><h2 id="cfgH">Configurazione</h2><span class="saved" id="cfgSaved" title="${esc(D.bk?.ultimo?'Ultimo backup '+new Date(D.bk.ultimo).toLocaleDateString('it-IT'):'')}">${CFG.ts?'Salvato · '+esc(new Date(CFG.ts).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):'Valori dell\'ultimo export PoB2'}</span></div>
  <p class="small mut" style="margin:-6px 0 14px">Copia i numeri dal gioco (pannello personaggio e pannello gemme). Si salvano da soli: li leggo anche io, senza screenshot. Un campo vuoto usa il valore di PoB2, scritto in grigio.</p>
  <div class="cfg-top">${fld('c_liv','Livello',CFG.liv,p.livello,`Export: ${esc(p.livello??'–')}`)}${fld('c_atto','Atto',CFG.atto,st.posizione?.atto,'Cambia fasce e consigli')}${fld('c_vita','Vita',CFG.vita,d.vita,`PoB2 ${esc(d.vita??'–')}`)}${fld('c_es','Energy Shield',CFG.es,d.scudo_energia,`PoB2 ${esc(d.scudo_energia??'–')}`)}${fld('c_sptot','Spirito totale',CFG.spTot,st.spirito?.totale,`PoB2 ${esc(st.spirito?.totale??'–')}`)}${fld('c_punti','Punti passivi liberi',CFG.punti,'','')}
  <div class="fld"><span class="lab">Spirito libero</span><div class="spl" id="spLib" style="color:${sp.libero==null?'var(--mut)':sp.libero<0?'var(--badt)':'var(--okt)'}">${sp.libero??'–'}</div><span class="pob" id="spVoci">${sp.voci.map(v=>`${esc(v.nome)} ${v.costo}`).join(' · ')||'manca il totale'}</span></div></div>
@@ -427,21 +437,28 @@ function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effet
  <h3 style="margin-bottom:8px">Gemme <span class="cap">· livello e DPS dal pannello gemme</span></h3>
  <div class="gems">${gemList().map(g=>`<div class="gem">${gemIcon(g.id,56)}<div><div class="nm">${esc(g.nome)}</div><div class="sup">${esc(g.sup.join(' · '))}</div></div>
   <div class="ins"><div><label for="gl_${g.id}">Livello gemma</label>${stepper('gl_'+g.id,CFG.gemme?.[g.id]?.liv,g.liv_export)}</div><div><label for="gd_${g.id}">DPS in gioco</label><div class="num"><input id="gd_${g.id}" inputmode="decimal" placeholder="scrivi qui" value="${g.dps??''}"></div></div></div>
-  <div class="dps2"><span>PoB2 <b>${esc(fmt(g.pob))}</b></span><span>In gioco <b id="gv_${g.id}">${g.dps!=null?esc(fmt(g.dps)):'–'}</b></span><span id="gs_${g.id}">${g.dps!=null&&g.pob?'in gioco = PoB2 ×'+esc(fmt(g.dps/g.pob,2)):'vuoto: uso PoB2'}</span></div></div>`).join('')}</div>
+  <div class="dps2"><span>PoB2 <b>${esc(fmt(g.pob))}</b></span><span>In gioco <b id="gv_${g.id}">${g.dps!=null?esc(fmt(g.dps)):'–'}</b></span><span id="gs_${g.id}">${esc(gsText(g))}</span></div></div>`).join('')}</div>
  <h3 class="sub">Salva, sposta, riparti</h3>
  <div class="io"><button type="button" class="btn" id="bExp">Esporta (copia)</button><button type="button" class="btn" id="bImp">Importa</button><button type="button" class="btn" id="bReset">Reset ai valori PoB2</button></div><div id="ioBox"></div>
+ <div class="callout" role="note"><b>Come non perdere i dati</b><ol>
+ <li><b>Copia principale</b>: il database di questa pagina, sui server di claude.ai e legato al tuo account. Resta quando aggiorno l'app e la vedi da PC e telefono.</li>
+ <li><b>Copia sul dispositivo</b>: la memoria del browser, solo per quando manca la rete. Non è un backup.</li>
+ <li><b>Backup automatico</b>: a ogni giro dell'attività pianificata e a ogni aggiornamento dell'app copio configurazione, storico per livello e decisioni sulle guide nel repo (cartella backup) e su Drive (POE2 Infernalist), insieme alla versione dell'app.</li>
+ <li><b>Tu</b>: «Esporta» prima dei cambi grossi (nuova ascendenza, nuovo export). Il testo si può incollare in chat.</li></ol>
+ <span class="small">Ultimo backup: <b>${esc(D.bk?.ultimo?new Date(D.bk.ultimo).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):'nessuno ancora')}</b>${D.bk?.dove?' · '+esc(D.bk.dove.join(', ')):''}</span></div>
  <h3 class="sub">Guide <span class="cap">· solo le validate alimentano il piano</span></h3><div class="glist" id="glist"></div>
  <form class="addg" id="addg"><input id="ng_nome" placeholder="Nome della guida" aria-label="Nome della guida"><input id="ng_link" placeholder="Link (https://…)" aria-label="Link della guida"><button class="btn">Aggiungi</button></form>
  <p class="small mut" style="margin:6px 0 0">Una guida aggiunta entra IN ATTESA: la leggo al prossimo giro dell'attività pianificata (o quando me lo chiedi) e scrivo il riassunto.</p>`;
  renderGuide()}
+function gsText(g){const o=ORIG['dps:'+g.nome];if(o?.o==='app')return `APP ≈ ${fmt(o.v,1)} a liv. ${g.liv} (stima, da ${o.da==='gioco'?'valore in gioco':'PoB2'})`;if(o?.nota)return o.nota;return g.dps!=null&&g.pob?'in gioco = PoB2 ×'+fmt(g.dps/g.pob,2):'vuoto: uso PoB2'}
 function updCfgLive(){const d=D.stato?.difese_effettive||{},rm=resMax();
  for(const [k] of RK){const v=CFG.res?.[k]??d['res_'+k],ok=v>=rm,el=$('#rf_'+k);if(!el)continue;el.classList.toggle('ok',ok);el.querySelector('.st').textContent=v==null?'':ok?'al limite':`mancano ${rm-v}%`}
- gemList().forEach(g=>{const v=$('#gv_'+g.id),s=$('#gs_'+g.id);if(v)v.textContent=g.dps!=null?fmt(g.dps):'–';if(s)s.textContent=g.dps!=null&&g.pob?'in gioco = PoB2 ×'+fmt(g.dps/g.pob,2):'vuoto: uso PoB2'});
+ gemList().forEach(g=>{const v=$('#gv_'+g.id),s=$('#gs_'+g.id);if(v)v.textContent=g.dps!=null?fmt(g.dps):'–';if(s)s.textContent=gsText(g)});
  const sp=spiritoLibero(),e=$('#spLib');if(e){e.textContent=sp.libero??'–';e.style.color=sp.libero==null?'var(--mut)':sp.libero<0?'var(--badt)':'var(--okt)';$('#spVoci').textContent=sp.voci.map(v=>`${v.nome} ${v.costo}`).join(' · ')}}
 function readField(id){const v=num($('#'+id)?.value);
  if(id==='c_liv')CFG.liv=v;else if(id==='c_atto'){CFG.atto=v;if(v>=1&&v<=6){attoSel=v;renderTl();renderUp();renderAtti()}}else if(id==='c_vita')CFG.vita=v;else if(id==='c_es')CFG.es=v;else if(id==='c_sptot')CFG.spTot=v;else if(id==='c_punti')CFG.punti=v;
  else if(id.startsWith('r_')){CFG.res={...CFG.res,[id.slice(2)]:v}}
- else if(id.startsWith('gl_')||id.startsWith('gd_')){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id.startsWith('gl_')?'liv':'dps']:v}}}
+ else if(id.startsWith('gl_')||id.startsWith('gd_')){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id.startsWith('gl_')?'liv':'dps']:v}};if(id.startsWith('gd_'))CFG.gemme[g].rif={liv:livelliCorrenti(),presi:[...(CFG.presi||[])]}}
  saveCfg();updCfgLive();renderPanel();renderEquip()}
 
 /* ---------- Guide ---------- */
@@ -462,8 +479,8 @@ const nodeImg=(n,sz)=>n?.icona?`<img src="${esc(n.icona)}" alt="" width="${sz}" 
 function renderPas(){const P=D.pas;const el=$('#passivi');if(!P){el.hidden=true;return}
  const opzById=id=>{for(const f of D.up?.fasce||[])for(const o of f.opzioni)if(o.id===id)return o;return null};
  const body=ptab==='cons'?`<p class="small mut" style="margin:0 0 12px">Per i prossimi punti, calcolati con PoB2 sul tuo albero. Tocca una scheda per il prima → dopo. <span class="chip c-verif">DA VERIFICARE</span></p><div class="plist">${P.consigliati.map(c=>{const o=opzById(c.opzione);const g=o?gain(o):null;const last=c.nodi[c.nodi.length-1];
-  return `<button type="button" class="pcard" aria-pressed="${sel===c.opzione}" data-o="${esc(c.opzione)}">${nodeImg(last,52)}<b>${esc(c.titolo)}</b><span class="side"><span class="small mut">${c.punti?esc(c.punti)+' punt'+(c.punti>1?'i':'o'):''}</span></span><span class="stats">${esc((last?.stats||[]).join(' · ')||c.descrizione)}${c.nodi.length>1?`<br><span class="mut">Percorso: ${esc(c.nodi.map(n=>n.nome).join(' → '))}</span>`:''}</span><span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button>${sel===c.opzione?'<div class="box pp" style="padding:12px"></div>':''}`}).join('')}</div>`
- :`<p class="small mut" style="margin:0 0 6px">Raggruppati per effetto, con il totale del gruppo. Bordo spesso = Notable, verde = ricompensa missione.</p>${P.gruppi.map((g,i)=>`<details class="grp"${i<2?' open':''}><summary>${nodeImg(g.nodi[0],30)}${esc(g.nome)} <span class="chip c-off">${g.nodi.length}</span><span class="tot">${esc(g.totale.join(' · '))}</span></summary>${g.nodi.map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span>${n.tipo==='Notable'?'<span class="chip c-fire">Notable</span>':n.tipo==='missione'?'<span class="chip c-ok">missione</span>':''}</div>`).join('')}</details>`).join('')}`;
+  return `<button type="button" class="pcard" aria-pressed="${sel===c.opzione}" data-o="${esc(c.opzione)}">${nodeImg(last,52)}<b>${esc(c.titolo)}</b><span class="side"><span class="small mut">${c.punti?esc(c.punti)+' punt'+(c.punti>1?'i':'o'):''}</span></span><span class="stats">${esc((last?.stats||[]).join(' · ')||c.descrizione)}${c.nodi.length>1?`<br><span class="mut">Percorso: ${esc(c.nodi.map(n=>n.nome).join(' → '))}</span>`:''}</span><span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button><div class="presoRow"><button type="button" data-preso="${esc(c.opzione)}" aria-pressed="${(CFG.presi||[]).includes(c.opzione)}">${(CFG.presi||[]).includes(c.opzione)?'Preso in gioco ✓ (tocca per togliere)':'Segna come preso'}</button></div>${sel===c.opzione?'<div class="box pp" style="padding:12px"></div>':''}`}).join('')}</div>`
+ :`<p class="small mut" style="margin:0 0 6px">Raggruppati per effetto, con il totale del gruppo. Bordo spesso = Notable, verde = ricompensa missione.</p>${(CFG.presi||[]).length?`<details class="grp" open><summary>${nodeImg(presiNodi(CFG.presi).slice(-1)[0],30)}Presi in gioco, non ancora nell'export <span class="chip o-a">${presiNodi(CFG.presi).length}</span><span class="tot">il motore dell'app li conta nei DPS (APP)</span></summary>${presiNodi(CFG.presi).map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span><span class="chip o-a">APP</span></div>`).join('')}</details>`:''}${P.gruppi.map((g,i)=>`<details class="grp"${i<2?' open':''}><summary>${nodeImg(g.nodi[0],30)}${esc(g.nome)} <span class="chip c-off">${g.nodi.length}</span><span class="tot">${esc(g.totale.join(' · '))}</span></summary>${g.nodi.map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span>${n.tipo==='Notable'?'<span class="chip c-fire">Notable</span>':n.tipo==='missione'?'<span class="chip c-ok">missione</span>':''}</div>`).join('')}</details>`).join('')}`;
  el.innerHTML=`<div class="sec-h"><h2 id="pasH">Passivi</h2><span class="small mut">${esc(P.presi)} presi${CFG.punti!=null?` · ${esc(CFG.punti)} da spendere`:''}</span></div>
  <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="${ptab==='cons'}" data-pt="cons">Consigliati</button><button type="button" class="tab" role="tab" aria-selected="${ptab==='presi'}" data-pt="presi">Presi (${esc(P.presi)})</button></div>${body}
  <p class="small mut" style="margin:10px 0 0">${esc(P.origine)}</p>`;
@@ -527,11 +544,40 @@ async function initDb(){try{if(!window.claude?.use)return;const db=await window.
  const G=await db.collection('guide_nuove').get();guideNuove=G.docs.map(d=>d.data());renderGuide();
 }catch(e){}}
 
+/* ===== Motore dell'app (v4): DPS stimato da livello gemme e passivi presi, tarato su PoB2 (data/motore.json) ===== */
+const ORIG={};
+const CAT=[[/Minions deal (\d+)% increased Damage/i,'minion',1],[/Minions have (\d+)% increased Attack and Cast Speed/i,'minion_speed',1],[/(\d+)% increased Spell Damage/i,'spell',1],
+ [/(\d+)% increased Fire Damage/i,'fire',1],[/(\d+)% increased Lightning Damage/i,'lightning',1],[/(\d+)% increased Cold Damage/i,'cold',1],[/(\d+)% increased Elemental Damage/i,'elemental',1],
+ [/(\d+)% increased Physical Damage/i,'physical',1],[/^(\d+)% increased Damage/i,'damage',1],[/(\d+)% increased Cast Speed/i,'cast',1],[/(\d+)% reduced Cast Speed/i,'cast',-1]];
+function statsCat(stats){const o={};for(const s of stats||[])for(const [re,k,sg] of CAT){const m=String(s).match(re);if(m){o[k]=(o[k]||0)+sg*Number(m[1])/100;break}}return o}
+function presiNodi(ids){const P=D.pas?.consigliati||[];return (ids||[]).flatMap(id=>(P.find(c=>c.opzione===id)?.nodi)||[])}
+/* fattore per l'abilità n: livelli gemme (lv) rispetto a rif, passivi presi in più rispetto a rif */
+function fattore(n,lv,rif,presi,presiRif){const M=D.mot;if(!M)return 1;let f=1;
+ for(const [g,tab] of Object.entries(M.per_livello||{})){const a=lv[g],r=rif[g];if(a==null||r==null||a===r)continue;const A=tab[String(a)]?.[n],R=tab[String(r)]?.[n];if(A==null||R==null||!R)return null;f*=A/R}
+ const nuovi=(presi||[]).filter(x=>!(presiRif||[]).includes(x));if(nuovi.length){const X=statsCat(presiNodi(nuovi).flatMap(x=>x.stats));const pools={};
+  for(const [k,x] of Object.entries(X)){const I=M.pool?.[n]?.[k];if(I==null){const s=M.aumenti?.[k]?.[n];if(s&&Math.abs(s)>0.002)f*=1+s*x/0.1;continue}const key=(k==='cast'||k==='minion_speed'?'v':'d')+I.toFixed(2);(pools[key]=pools[key]||{I,x:0}).x+=x}
+  for(const p of Object.values(pools))f*=(1+p.I+p.x)/(1+p.I)}
+ return f}
+function livelliCorrenti(){const o={};gemList().forEach(g=>o[g.nome]=g.liv);return o}
+function livelliExport(){const o={};gemList().forEach(g=>o[g.nome]=g.liv_export);return o}
+/* valore «oggi» di ogni abilità con la sua origine */
+function dpsOggi(){const lv=livelliCorrenti(),out={};
+ for(const g of gemList()){const k='dps:'+g.nome,c=CFG.gemme?.[g.id]||{};
+  if(c.dps!=null){const f=fattore(g.nome,lv,c.rif?.liv||lv,CFG.presi,c.rif?.presi||CFG.presi);out[k]=f==null?{v:c.dps,o:'gioco',nota:'oltre la tabella del motore'}:Math.abs(f-1)<0.001?{v:c.dps,o:'gioco'}:{v:c.dps*f,o:'app',da:'gioco',f}}
+  else if(g.pob!=null){const f=fattore(g.nome,lv,livelliExport(),CFG.presi,[]);out[k]=f==null?{v:g.pob,o:'pob2',nota:'livello oltre la tabella del motore: serve un export'}:Math.abs(f-1)<0.001?{v:g.pob,o:'pob2'}:{v:g.pob*f,o:'app',da:'pob2',f}}}
+ return out}
+const ORIGC={gioco:['IN GIOCO','o-g'],pob2:['PoB2','o-p'],app:['APP','o-a']};
+const origChip=k=>{const o=ORIG[k];if(!o)return '';const [t,c]=ORIGC[o.o];return ` <span class="ochip ${c}" title="${esc(o.o==='app'?`Stima del motore dell'app (×${fmt(o.f,3)} su ${o.da==='gioco'?'valore in gioco':'PoB2'}): DA VERIFICARE`:o.nota||t)}">${t}</span>`};
+function setPreso(id,on){const s=new Set(CFG.presi||[]);on?s.add(id):s.delete(id);CFG.presi=[...s];saveCfg();refreshAll()}
+
+function renderVer(){const V=D.ver,el=$('#newver');if(!V||!el)return;const visto=ls.get('verVista',null);
+ if(visto===V.id){el.hidden=true;return}
+ el.innerHTML=`<div class="t"><b>App aggiornata: ${esc(V.versione)}</b> <span class="small mut">I tuoi dati sono al sicuro: si salvano nella pagina e non si perdono con l'aggiornamento.</span><ul>${(V.novita||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div><button type="button" class="btn" id="verOk">Ok, visto</button>`;el.hidden=false}
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  const lv=CFG.liv??p.livello, at=CFG.atto??pos.atto;$('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(lv??'?')}${at!=null?' · Atto '+esc(at):''}</span>`;
- renderTl();renderUp();renderPas();renderGemme();renderServ();renderAtti();renderEquip();renderCfg();renderSto();renderView();
- $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}.`;
+ renderTl();renderUp();renderPas();renderGemme();renderServ();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
+ $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
 function setColl(sec,closed){sec.classList.toggle('collapsed',closed);const b=sec.querySelector(':scope>.sec-h .coll');if(b)b.setAttribute('aria-expanded',!closed);collSt[sec.id]=closed;ls.set('coll',collSt)}
@@ -542,9 +588,11 @@ function addToggles(){document.querySelectorAll('main>section.box').forEach(sec=
  b.innerHTML='<span class="chev" aria-hidden="true">▾</span>';while(t.firstChild)b.appendChild(t.firstChild);t.appendChild(b)})}
 new MutationObserver(addToggles).observe(document.querySelector('main'),{childList:true,subtree:true});
 document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
+ if(q('#verOk')){ls.set('verVista',D.ver?.id);renderVer();return}
  if(x=q('.vtab')){view=x.dataset.v;renderView();scrollTo({top:0});return}
  if(x=q('[data-st]')){const i=$('#'+x.dataset.st);i.value=(num(i.value)??num(i.placeholder)??0)+Number(x.dataset.d);readField(i.id);return}
  if(x=q('[data-pt]')){ptab=x.dataset.pt;renderPas();return}
+ if(x=q('[data-preso]')){const id=x.dataset.preso;setPreso(id,!(CFG.presi||[]).includes(id));return}
  if(x=q('[data-gf]')){gfil=x.dataset.gf||null;renderAtti();return}
  if(x=q('[data-gv]')){decidi(x.dataset.gv,'VALIDATA');return}
  if(x=q('[data-gr]')){decidi(x.dataset.gr,'RIFIUTATA');return}
@@ -580,7 +628,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli'].map(get));D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione'].map(get));D.ver=ve;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;
