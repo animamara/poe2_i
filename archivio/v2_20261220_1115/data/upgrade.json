@@ -17,7 +17,7 @@
   "res_caos": 0.0,
   "spirito_libero": null
  },
- "origine": "Ricalcolo PoB2 0.27 (albero 1.0) sul tuo export del 20/12 (liv. 24): nemico senza resistenze, penalità resistenze Atto 2 (-10%), Spark come abilità principale con i proiettili che attraversano Flame Wall (config che hai impostato tu), ricompense missione come nell'export (Candlemass +20 vita, Winter Wolf +10% freddo, Gembloom Skull +30 Spirito). Bind Spectre non è nei dati PoB2 0.27: lo spettro non è nel calcolo. Ogni opzione è calcolata da sola rispetto al build attuale. Spirito libero: PoB2 dice 123, ma non conta i Skeletal Warrior dello scettro né Bind Spectre; il valore reale manca finché non mandi lo screenshot.",
+ "origine": "Ricalcolo PoB2 0.27 (albero 1.0) sul tuo export del 20/12 (liv. 24): nemico senza resistenze, penalità resistenze Atto 2 (-10%), Spark come abilità principale con i proiettili che attraversano Flame Wall (config che hai impostato tu), ricompense missione come nell'export (Candlemass +20 vita, Winter Wolf +10% freddo, Gembloom Skull +30 Spirito). Ogni opzione è calcolata da sola rispetto al build attuale. Spirito libero: PoB2 dice 123, ma non conta gli Skeletal Warrior dello scettro; il valore reale manca finché non mandi lo screenshot.",
  "nota": "Le fasce indicano da quale livello del personaggio una gemma può salire. Il DPS dei servitori è per un singolo servitore.",
  "gioco": {
   "dps:Unearth": null,

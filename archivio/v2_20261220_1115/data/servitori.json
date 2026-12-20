@@ -6,7 +6,7 @@
   "totale_origine": "PoB2 0.27 (scettro Damnation Grinder +Spirito, corazza +Spirito, Gembloom Skull)",
   "usato": null,
   "libero": null,
-  "nota": "PoB2: 197 totale, 123 libero ma senza Skeletal Warrior e Bind Spectre. Manda la schermata Personaggio per lo Spirito libero reale."
+  "nota": "PoB2: 197 totale, 123 libero, ma senza gli Skeletal Warrior dello scettro (PoB2 non li conta). Non usi spettri. Manda la schermata Personaggio per lo Spirito libero reale."
  },
  "fonti_spirito": [
   {
@@ -291,6 +291,5 @@
    "in_uso": false,
    "consigliato_fase": null
   }
- ],
- "nota_spettro": "Usi Bind Spectre: PoB2 0.27 non lo supporta ancora, quindi lo spettro non ha DPS né costo in Spirito nell'app. Dimmi quale spettro hai legato."
+ ]
 }

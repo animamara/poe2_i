@@ -6,7 +6,7 @@
  "capacita": {
   "testo": "Capacità supporti: l'ultimo dato di gioco è del 18/12 (Forza 9/9, Intelligenza 4/8). Al liv. 24 hai Forza 47 e Intelligenza 53 (PoB2): manda il pannello gemme per il dato aggiornato."
  },
- "avviso": "Bind Spectre non è nei dati di PoB2 0.27: l'import lo toglie, quindi lo spettro e il suo Spirito non sono nei calcoli.",
+ "avviso": null,
  "consigli": [
   {
    "gemma": "Spark",

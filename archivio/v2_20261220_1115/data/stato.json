@@ -51,7 +51,7 @@
  "spirito": {
   "totale": 197.0,
   "libero": null,
-  "nota": "Totale da PoB2. Libero: PoB2 dice 123 ma non conta Skeletal Warrior e Bind Spectre: dato reale mancante."
+  "nota": "Totale da PoB2. Libero: PoB2 dice 123 ma non conta gli Skeletal Warrior: dato reale mancante. Nessuno spettro in uso (Giuseppe, 20/12)."
  },
  "attributi": {
   "for": 47.0,
@@ -697,16 +697,10 @@
  },
  "discrepanze_pob2": [
   {
-   "campo": "Bind Spectre",
-   "pob2": "assente (incompatibile con PoB2 0.27)",
-   "gioco": "in uso",
-   "nota": "Spettro, suo DPS e suo Spirito non calcolati"
-  },
-  {
    "campo": "spirito_libero",
    "pob2": 123,
    "gioco": null,
-   "nota": "PoB2 non conta Skeletal Warrior e Bind Spectre: serve screenshot"
+   "nota": "PoB2 non conta gli Skeletal Warrior dello scettro: serve screenshot"
   },
   {
    "campo": "dps:Flame Wall",
