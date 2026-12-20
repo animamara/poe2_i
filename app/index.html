@@ -217,6 +217,8 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 .presoRow button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:#221f1c;font-size:13px;color:var(--ink)}
 .presoRow button[aria-pressed=true]{border-color:var(--ok);color:var(--okt)}
 .newver{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;border:1px solid var(--fire);border-radius:12px;padding:12px 16px;background:rgba(74,36,16,.75)}
+.newver[hidden]{display:none!important}
+.views .all{margin-left:auto}
 .newver ul{margin:4px 0 0 18px;padding:0;font-size:14px}.newver .t{flex:1;min-width:220px}
 </style>
 </head>
@@ -228,7 +230,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
   <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
  </header>
  <div id="newver" class="newver" hidden role="status"></div>
- <div class="views" role="tablist" aria-label="Vista"><button type="button" class="vtab" role="tab" data-v="piano">Piano</button><button type="button" class="vtab" role="tab" data-v="conf">Configurazione</button><button type="button" class="vtab" role="tab" data-v="storico">Storico per livello</button></div>
+ <div class="views" role="tablist" aria-label="Vista"><button type="button" class="vtab" role="tab" data-v="piano">Piano</button><button type="button" class="vtab" role="tab" data-v="conf">Configurazione</button><button type="button" class="vtab" role="tab" data-v="storico">Storico per livello</button><button type="button" class="vtab all" id="collAll">Comprimi tutto</button></div>
  <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
  <div class="cols">
   <main>
@@ -533,7 +535,7 @@ function renderEquip(){const E=D.eq;if(!E)return;const a=D.up?.attuale||{},rm=re
  const pp=$('#equip .pp');if(pp)pp.innerHTML=panelHtml()}
 
 /* ---------- Viste ---------- */
-function renderView(){document.querySelectorAll('.vtab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view));document.body.dataset.view=view;ls.set('view',view)}
+function renderView(){document.querySelectorAll('.vtab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view));document.body.dataset.view=view;ls.set('view',view);collLbl()}
 function cfgJson(){return JSON.stringify({schema:'config/v1',esportato:new Date().toISOString(),...CFG},null,1)}
 
 async function initDb(){try{if(!window.claude?.use)return;const db=await window.claude.use('db');if(!db)return;DB=db;
@@ -580,7 +582,8 @@ function renderAll(){
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
-function setColl(sec,closed){sec.classList.toggle('collapsed',closed);const b=sec.querySelector(':scope>.sec-h .coll');if(b)b.setAttribute('aria-expanded',!closed);collSt[sec.id]=closed;ls.set('coll',collSt)}
+function setColl(sec,closed){sec.classList.toggle('collapsed',closed);const b=sec.querySelector(':scope>.sec-h .coll');if(b)b.setAttribute('aria-expanded',!closed);collSt[sec.id]=closed;ls.set('coll',collSt);collLbl()}
+function collLbl(){const b=$('#collAll');if(!b)return;const secs=[...document.querySelectorAll('main>section.box')].filter(x=>x.offsetParent);b.textContent=secs.length&&secs.every(x=>x.classList.contains('collapsed'))?'Espandi tutto':'Comprimi tutto'}
 function addToggles(){document.querySelectorAll('main>section.box').forEach(sec=>{
  if(collSt[sec.id])sec.classList.add('collapsed');
  const h=sec.querySelector(':scope>.sec-h');if(!h||h.querySelector('.coll'))return;const t=h.querySelector('h2');if(!t)return;
@@ -588,7 +591,8 @@ function addToggles(){document.querySelectorAll('main>section.box').forEach(sec=
  b.innerHTML='<span class="chev" aria-hidden="true">▾</span>';while(t.firstChild)b.appendChild(t.firstChild);t.appendChild(b)})}
 new MutationObserver(addToggles).observe(document.querySelector('main'),{childList:true,subtree:true});
 document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
- if(q('#verOk')){ls.set('verVista',D.ver?.id);renderVer();return}
+ if(q('#verOk')){ls.set('verVista',D.ver?.id);$('#newver').hidden=true;return}
+ if(q('#collAll')){const secs=[...document.querySelectorAll('main>section.box')].filter(x=>x.offsetParent);const chiudi=secs.some(x=>!x.classList.contains('collapsed'));secs.forEach(x=>setColl(x,chiudi));collLbl();return}
  if(x=q('.vtab')){view=x.dataset.v;renderView();scrollTo({top:0});return}
  if(x=q('[data-st]')){const i=$('#'+x.dataset.st);i.value=(num(i.value)??num(i.placeholder)??0)+Number(x.dataset.d);readField(i.id);return}
  if(x=q('[data-pt]')){ptab=x.dataset.pt;renderPas();return}

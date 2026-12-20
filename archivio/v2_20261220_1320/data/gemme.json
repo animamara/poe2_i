@@ -1,0 +1,194 @@
+{
+ "schema": "gemme/v3",
+ "aggiornato": "2026-12-20",
+ "stima_gioco": false,
+ "origine": "Ricalcolo PoB2 0.27 sul tuo export del 20/12 (liv. 24), Atto 2, nemico senza resistenze, Spark attraverso Flame Wall.",
+ "capacita": {
+  "testo": "Capacità supporti: l'ultimo dato di gioco è del 18/12 (Forza 9/9, Intelligenza 4/8). Al liv. 24 hai Forza 47 e Intelligenza 53 (PoB2): manda il pannello gemme per il dato aggiornato."
+ },
+ "avviso": null,
+ "consigli": [
+  {
+   "gemma": "Spark",
+   "ruolo": "Abilità principale (attraverso Flame Wall)",
+   "supporti_attuali": [
+    "Rapid Casting I",
+    "Minion Pact I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 170.07,
+   "dps_pob2_dopo": 170.07,
+   "chiave_gioco": "dps:Spark",
+   "perche": "A posto. Passare attraverso Flame Wall lo porta da 88,2 a 170,1 DPS (PoB2): lancialo sempre attraverso il muro. Minion Pact vale +31,1% (129,7 → 170,1).",
+   "costo": "mana a lancio + vita di un servitore (Minion Pact)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spark liv. 7 (adesso): 170,1 → 185,1 DPS PoB2."
+  },
+  {
+   "gemma": "Flame Wall",
+   "ruolo": "Muro: rinforza Spark e Fireball, evoca spiriti",
+   "supporti_attuali": [
+    "Ignite I",
+    "Prolonged Duration I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 23.74,
+   "dps_pob2_dopo": 23.74,
+   "chiave_gioco": "dps:Flame Wall",
+   "perche": "Il valore del muro sta soprattutto nel danno che aggiunge ai proiettili. Flame Wall liv. 7 porta Spark a 186,3 e Fireball a 216,0, quasi come alzare Spark stesso (185,1).",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Flame Wall liv. 7 (adesso): muro 23,7 → 28,9, Spark 170,1 → 186,3 DPS PoB2.",
+   "nota": "Concentrated Area dimezza l'area del muro: è più facile mancarlo con i proiettili e Raging Spirits può evocare meno spiriti (1 ogni 1,5 m di raggio, max 2 per lancio). PoB2 non cambia il bonus ai proiettili. DA VERIFICARE in gioco."
+  },
+  {
+   "gemma": "Fireball",
+   "ruolo": "Boss e situazioni difficili",
+   "supporti_attuali": [
+    "Controlled Destruction",
+    "Fire Attunement"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 208.75,
+   "dps_pob2_dopo": 208.75,
+   "chiave_gioco": "dps:Fireball",
+   "perche": "A posto. Anche Fireball attraversa il muro (165,5 senza, 208,8 con). Minion Pact qui darebbe 272,2, ma lo toglieresti a Spark.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Fireball liv. 7 (adesso): 208,8 → 240,6 DPS PoB2."
+  },
+  {
+   "gemma": "Unearth",
+   "ruolo": "Carne da macello e danno fisico",
+   "supporti_attuali": [
+    "Minion Instability",
+    "Brutality I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 52.81,
+   "dps_pob2_dopo": 52.81,
+   "chiave_gioco": "dps:Unearth",
+   "perche": "Ora riconosciuti: Minion Instability e Brutality I. Brutality vale +31,5% (40,2 → 52,8).",
+   "costo": "un supporto di Intelligenza e uno di Forza",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Unearth liv. 7 (adesso, è a 5 nell'export): 52,8 → 78,5 DPS PoB2."
+  },
+  {
+   "gemma": "Skeletal Arsonist",
+   "ruolo": "Danno (servitore, 2 evocati)",
+   "supporti_attuali": [
+    "Multishot I",
+    "Elemental Armament I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 21.91,
+   "dps_pob2_dopo": 21.91,
+   "chiave_gioco": "dps:Skeletal Arsonist",
+   "perche": "Dipende da quante bombe colpiscono lo stesso nemico. PoB2 calcola UNA bomba: con Multishot 21,9, senza 47,3. Elemental Armament dà +15,1%.",
+   "costo": "Spirito: verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "nota": "PoB2 calcola UNA bomba che colpisce. Multishot: +2 bombe, 35% meno danno e 20% meno velocità. Per 2 Arsonist su un bersaglio solo: senza Multishot 2×47,3 = 94,6; con Multishot 2×21,9 = 43,8 se colpisce 1 bomba, 87,6 se 2, 131,5 se tutte 3. Conviene toglierlo solo se di solito colpiscono al boss 1-2 bombe su 3. Sui gruppi Multishot copre più area: lì può convenire tenerlo. DA VERIFICARE in gioco.",
+   "multishot": {
+    "testo": "2 Arsonist, bersaglio singolo (PoB2 × numero di bombe che colpiscono)",
+    "righe": [
+     {
+      "caso": "Senza Multishot (1 bomba)",
+      "dps": 94.6
+     },
+     {
+      "caso": "Multishot, colpisce 1 bomba su 3",
+      "dps": 43.8
+     },
+     {
+      "caso": "Multishot, colpiscono 2 bombe",
+      "dps": 87.6
+     },
+     {
+      "caso": "Multishot, colpiscono 3 bombe",
+      "dps": 131.5
+     }
+    ]
+   }
+  },
+  {
+   "gemma": "Raging Spirits",
+   "ruolo": "Danno (servitori a tempo)",
+   "supporti_attuali": [
+    "Elemental Armament I",
+    "Prolonged Duration I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 49.73,
+   "dps_pob2_dopo": 49.73,
+   "chiave_gioco": "dps:Raging Spirits",
+   "perche": "A posto (Prolonged Duration I confermato dall'export). Minion Pact non si applica.",
+   "costo": "30 Spirito",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Raging Spirits liv. 7 (adesso, è a 5 nell'export): 49,7 → 80,4 DPS per spirito.",
+   "nota": "PoB2 non calcola quanti spiriti evochi: il DPS è per singolo spirito."
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "ruolo": "Tank (3 guerrieri, scettro Damnation Grinder)",
+   "supporti_attuali": [
+    "Meat Shield I",
+    "Rage I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 18.86,
+   "dps_pob2_dopo": 18.86,
+   "chiave_gioco": "dps:Skeletal Warrior",
+   "perche": "A posto: fa da scudo. Lo scettro nuovo dà Skeletal Warrior liv. 6.",
+   "costo": "Spirito: verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "difensivo": true
+  }
+ ],
+ "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco.",
+ "minion_pact": {
+  "testo": "Dove rende Minion Pact (PoB2, stesso build, spostando solo il supporto)",
+  "righe": [
+   {
+    "abilita": "Spark",
+    "senza": 129.71,
+    "con": 170.07
+   },
+   {
+    "abilita": "Fireball",
+    "senza": 208.75,
+    "con": 272.16
+   },
+   {
+    "abilita": "Unearth",
+    "senza": 52.81,
+    "con": 72.4
+   },
+   {
+    "abilita": "Flame Wall",
+    "senza": 23.74,
+    "con": 31.92
+   }
+  ]
+ }
+}
