@@ -33,6 +33,12 @@ header h1{font-size:30px}header h1 span{color:var(--mut);font-weight:500}
 main{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:20px}
 aside{grid-column:2;grid-row:1;position:sticky;top:16px}
 .sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.sec-h h2 .coll{display:inline-flex;font-size:inherit;font-weight:inherit;align-items:center;gap:10px;min-height:44px;padding:0;margin:-6px 0;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;font:inherit}
+.sec-h .coll .chev{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);color:var(--mut);font-size:14px;transition:transform .15s}
+.sec-h .coll[aria-expanded=false] .chev{transform:rotate(-90deg)}
+.sec-h .coll:focus-visible{outline:2px solid var(--fire);outline-offset:4px;border-radius:8px}
+main>section.collapsed>*:not(.sec-h){display:none!important}
+main>section.collapsed>.sec-h{margin-bottom:0}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tab{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
 .tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
@@ -278,8 +284,17 @@ function renderAll(){
  renderTl();renderUp();renderGemme();renderServ();renderAtti();renderEquip();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}.`;
 }
+const collSt=ls.get('coll',{});
+function setColl(sec,closed){sec.classList.toggle('collapsed',closed);const b=sec.querySelector(':scope>.sec-h .coll');if(b)b.setAttribute('aria-expanded',!closed);collSt[sec.id]=closed;ls.set('coll',collSt)}
+function addToggles(){document.querySelectorAll('main>section.box').forEach(sec=>{
+ if(collSt[sec.id])sec.classList.add('collapsed');
+ const h=sec.querySelector(':scope>.sec-h');if(!h||h.querySelector('.coll'))return;const t=h.querySelector('h2');if(!t)return;
+ const b=document.createElement('button');b.type='button';b.className='coll';b.dataset.coll=sec.id;b.setAttribute('aria-expanded',!sec.classList.contains('collapsed'));
+ b.innerHTML='<span class="chev" aria-hidden="true">▾</span>';while(t.firstChild)b.appendChild(t.firstChild);t.appendChild(b)})}
+new MutationObserver(addToggles).observe(document.querySelector('main'),{childList:true,subtree:true});
 document.addEventListener('click',ev=>{const a=ev.target.closest('a[data-fase]');
- if(a){ev.preventDefault();const d=document.getElementById('fase-'+a.dataset.fase);if(!d)return;
+ const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
+ if(a){ev.preventDefault();if($('#atti').classList.contains('collapsed'))setColl($('#atti'),false);const d=document.getElementById('fase-'+a.dataset.fase);if(!d)return;
   document.querySelectorAll('details.fase').forEach(x=>x.open=x===d);d.classList.remove('hl');void d.offsetWidth;d.classList.add('hl');
   d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary').focus({preventScroll:true});return}
  const t=ev.target.closest('button');if(!t)return;
