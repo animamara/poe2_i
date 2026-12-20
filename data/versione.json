@@ -1,10 +1,9 @@
 {
  "schema": "versione/v1",
- "versione": "v4.2 · 20/12/2026",
- "id": "2026-12-20-v4.2",
+ "versione": "v4.3 · 20/12/2026",
+ "id": "2026-12-20-v4.3",
  "novita": [
-  "Servitori per gemma modificabili in Configurazione: quanti in tutto e quanti gratis dallo scettro",
-  "Skeletal Warrior: 3 in tutto, 2 dallo scettro (lo Spirito conta solo quelli pagati)",
-  "Nella sezione Servitori compare il numero (×3, ×2)"
+  "Resistenze critiche evidenziate nel riquadro a destra: box rosso e ⚠ se sono più di 20 punti sotto il limite (caos: sotto 0)",
+  "Servitori per gemma modificabili in Configurazione (v4.2)"
  ]
 }

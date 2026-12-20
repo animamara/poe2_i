@@ -1,0 +1,9 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.3 · 20/12/2026",
+ "id": "2026-12-20-v4.3",
+ "novita": [
+  "Resistenze critiche evidenziate nel riquadro a destra: box rosso e ⚠ se sono più di 20 punti sotto il limite (caos: sotto 0)",
+  "Servitori per gemma modificabili in Configurazione (v4.2)"
+ ]
+}

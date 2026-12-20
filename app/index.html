@@ -81,7 +81,9 @@ tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
 details.fase.hl{animation:hl 1.2s ease-out}
 @keyframes hl{from{background:rgba(255,122,47,.18)}to{background:transparent}}
 .res{display:flex;align-items:center;gap:10px;font-size:14px;padding:4px 0}
-.res span:first-child{width:62px}
+.res span:first-child{width:62px;white-space:nowrap}
+.res.crit{border:1.5px solid var(--bad);border-radius:8px;background:rgba(160,30,20,.22);padding:4px 8px;margin:3px -9px}
+.res .alr{font-style:normal;color:#ffb020;font-weight:700;margin-right:4px}
 .rb{flex:1;height:12px;background:#2a2825;border-radius:6px;overflow:hidden;position:relative}
 .rb div{height:12px;border-radius:6px;position:absolute;left:0;top:0}
 .rb .ghost{opacity:.35}
@@ -262,7 +264,8 @@ const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
 const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
 const resMax=()=>D.stato?.difese_effettive?.res_max||75;
 function resBlock(a,b){const rm=resMax();return RES.map(([k,n])=>{const x=a?.[k],y=b?b[k]:x;const ok=y!=null&&y>=rm;const w=v=>v==null?0:Math.max(2,Math.min(100,v/rm*100));const d=b&&x!=null&&y!=null?y-x:0;
- return `<div class="res"><span>${n}</span><div class="rb"><div style="width:${w(y)}%;background:${ok?'var(--ok)':'var(--bad)'}"></div></div><b style="color:${y==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${b&&d!==0?`<span class="mut" style="font-weight:400">${esc(fmt(x,0))} → </span>`:''}${y==null?'–':esc(fmt(y,0))}%</b>${b?`<span class="dd ${d>0?'up':d<0?'dn':'eq'}">${d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),0))}</span>`:''}</div>`}).join('')}
+ const crit=y!=null&&(k==='res_caos'?y<0:y<rm-20);
+ return `<div class="res${crit?' crit':''}"${crit?` title="Critica: ${k==='res_caos'?'caos negativo':`${esc(fmt(rm-y,0))} punti sotto il limite`}"`:''}><span>${crit?'<i class="alr" aria-label="critica">⚠</i>':''}${n}</span><div class="rb"><div style="width:${w(y)}%;background:${ok?'var(--ok)':'var(--bad)'}"></div></div><b style="color:${y==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${b&&d!==0?`<span class="mut" style="font-weight:400">${esc(fmt(x,0))} → </span>`:''}${y==null?'–':esc(fmt(y,0))}%</b>${b?`<span class="dd ${d>0?'up':d<0?'dn':'eq'}">${d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),0))}</span>`:''}</div>`}).join('')}
 const affChip=a=>({'DA GUIDA':'c-guida','DA VERIFICARE':'c-verif'}[a]||'c-off');
 const srcName=id=>{const f=D.fonti?.[id];if(!f)return esc(id);const n=f.autore&&!/^non /.test(f.autore)?f.autore:f.sito;return /^https:\/\//.test(f.link||'')?`<a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(n)}</a>`:esc(n)};
 const srcLine=ids=>ids&&ids.length?`<span class="src">Fonti: ${ids.map(srcName).join(', ')}</span>`:'';
@@ -296,7 +299,7 @@ function panelHtml(){
  const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
  return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-bottom:8px">${esc(o.nota)}</div>`:''}`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark${origChip('dps:Spark')}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
  <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap" title="IN GIOCO = scritto da te · PoB2 = calcolo sull'export · APP = stima del motore dell'app, DA VERIFICARE">ⓘ · ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
- <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}%</span></h3>${resBlock(a,b)}
+ <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}% · ⚠ critica: più di 20 punti sotto (caos: sotto 0)</span></h3>${resBlock(a,b)}
  <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
  ${o?`<button class="btn" data-clr="1" style="margin-top:12px;width:100%">Torna ai valori di oggi</button>`:''}`;
 }
