@@ -358,14 +358,15 @@ function renderTl(){
 }
 function renderServ(){
  const S=D.serv; if(!S){$('#serv').hidden=true;return}
- const sl=spiritoLibero();const sp=sl.tot!=null?{...(S.spirito||{}),totale:sl.tot,usato:sl.usato,libero:sl.libero,nota:'Spirito libero calcolato: totale meno il costo di ogni gemma al suo livello (dati PoB2: '+sl.voci.map(v=>v.nome+' '+v.costo).join(', ')+'). I supporti che cambiano la riserva non sono contati: verifica una volta in gioco.'}:(S.spirito||{}), a=D.up?.attuale||{};
+ const sl=spiritoLibero();const sp=sl.tot!=null?{...(S.spirito||{}),totale:sl.tot,usato:sl.usato,libero:sl.libero,nota:'Spirito libero calcolato: totale meno il costo di ogni gemma al suo livello (dati PoB2: '+sl.voci.map(v=>v.nome+' '+v.costo).join(', ')+'). Costo per servitore pagato (i servitori gratis dello scettro non costano). I supporti che usi oggi non cambiano lo Spirito.'}:(S.spirito||{}), a=D.up?.attuale||{};
  const cur=S.servitori.filter(m=>m.in_uso), rec=S.servitori.filter(m=>!m.in_uso);
  const dps=m=>{const v=a['dps:'+m.nome]??m.dps_pob2;return v==null?'':`<b style="color:var(--fire2)">${esc(fmt(v))}</b> <span class="mut">DPS</span>`};
  const cost=m=>m.spirito==null?'<span class="mut">Spirito: dato mancante</span>':`<b>${esc(m.spirito)}</b> <span class="mut">Spirito</span>${m.spirito>(sp.libero??0)?' <span class="chip c-verif">non basta</span>':''}`;
  const flag=m=>`<span class="chip ${affChip(m.affidabilita)}">${esc(m.affidabilita)}</span>${m.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
  const tot=sp.totale||0, used=sp.usato??(tot&&sp.libero!=null?tot-sp.libero:0);
  const fase=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
- const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
+ const GL=Object.fromEntries(gemList().map(g=>[g.nome,g])),cnt=m=>{const g=GL[m.nome];return m.in_uso&&g&&g.srv?` <span class="mut">×${g.srv}${g.free?`, ${g.free} dallo scettro`:''}</span>`:''};
+ const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}${cnt(m)}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
  const now=rec.filter(m=>m.consigliato_fase===fase), later=rec.filter(m=>m.consigliato_fase!==fase);
  $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">Spirito <b>${esc(sp.usato??(tot&&sp.libero!=null?tot-sp.libero:'–'))}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:var(--okt)">${esc(sp.libero??'–')}</b> libero</span></div>
  ${tot?`<div class="spbar" role="img" aria-label="Spirito usato ${esc(used)} su ${esc(tot)}"><div style="width:${Math.min(100,used/tot*100)}%;background:var(--fire)"></div></div>`:''}
@@ -404,10 +405,12 @@ let CFG=ls.get('cfg',null)||{}; let DB=null; let view=ls.get('view','piano'); le
 const num=v=>v===''||v==null||isNaN(Number(String(v).replace(',','.')))?null:Number(String(v).replace(',','.'));
 const gemIcon=(gid,sz=48)=>{const i=D.pg?.gemme?.[gid]?.icona;return i?`<img src="${esc(i)}" alt="" width="${sz}" height="${sz}" style="border-radius:8px;border:1px solid #2f5b9c;flex:none">`:`<span style="width:${sz}px;height:${sz}px;border-radius:8px;border:1px solid var(--line);background:#1d2740;flex:none;display:inline-block"></span>`};
 /* gemme del build: dall'export, con i valori della configurazione sopra */
+const DEFSRV={arson:[2,0],warrior:[3,2]};/* totale servitori, di cui gratis (scettro): Giuseppe 20/12 */
 function gemList(){return (D.stato?.gruppi_abilita||[]).map(g=>{const m=g.gemme.find(x=>!x.supporto);if(!m||!GID[m.nome])return null;const id=GID[m.nome];const c=CFG.gemme?.[id]||{};
- return {id,nome:m.nome,liv_export:m.livello,liv:c.liv??m.livello,dps:c.dps??null,sup:g.gemme.filter(x=>x.supporto).map(x=>x.nome),pob:D.up0?.attuale?.['dps:'+m.nome]??null}}).filter(Boolean)}
+ const pg=D.pg?.gemme?.[id]||{},dS=DEFSRV[id]||[pg.servitori||0,0];
+ return {id,nome:m.nome,liv_export:m.livello,liv:c.liv??m.livello,srv:c.srv??dS[0],free:c.free??dS[1],srvDef:dS,dps:c.dps??null,sup:g.gemme.filter(x=>x.supporto).map(x=>x.nome),pob:D.up0?.attuale?.['dps:'+m.nome]??null}}).filter(Boolean)}
 function spiritoLibero(){const tot=CFG.spTot??D.stato?.spirito?.totale;if(tot==null)return {tot:null,usato:null,libero:null,voci:[]};
- const voci=gemList().map(g=>{const p=D.pg?.gemme?.[g.id];const c=p?.spirito_per_livello?.[String(g.liv)];return c?{nome:g.nome,costo:c*(p.servitori||1)}:null}).filter(Boolean);
+ const voci=gemList().map(g=>{const p=D.pg?.gemme?.[g.id];const c=p?.spirito_per_livello?.[String(g.liv)];if(!c)return null;const n=p.servitori?Math.max(0,g.srv-g.free):1;return {nome:g.nome+(p.servitori?` ×${g.srv}${g.free?` (${g.free} dallo scettro)`:''}`:''),costo:c*n}}).filter(Boolean);
  const usato=voci.reduce((s,v)=>s+v.costo,0);return {tot,usato,libero:tot-usato,voci}}
 /* applica la configurazione ai valori «oggi» e «dopo» del riquadro */
 function applyCfg(){if(!D.up0)return;const a0=D.up0.attuale,a={...a0};
@@ -438,7 +441,7 @@ function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effet
  <div class="resg">${RK.map(([k,l])=>{const v=CFG.res?.[k]??d['res_'+k];const ok=v>=rm;return `<div class="fld resf ${ok?'ok':''}" id="rf_${k}"><label for="r_${k}">${l} %</label>${stepper('r_'+k,CFG.res?.[k],d['res_'+k])}<span class="st">${v==null?'':ok?'al limite':`mancano ${rm-v}%`}</span></div>`}).join('')}</div>
  <h3 style="margin-bottom:8px">Gemme <span class="cap">· livello e DPS dal pannello gemme</span></h3>
  <div class="gems">${gemList().map(g=>`<div class="gem">${gemIcon(g.id,56)}<div><div class="nm">${esc(g.nome)}</div><div class="sup">${esc(g.sup.join(' · '))}</div></div>
-  <div class="ins"><div><label for="gl_${g.id}">Livello gemma</label>${stepper('gl_'+g.id,CFG.gemme?.[g.id]?.liv,g.liv_export)}</div><div><label for="gd_${g.id}">DPS in gioco</label><div class="num"><input id="gd_${g.id}" inputmode="decimal" placeholder="scrivi qui" value="${g.dps??''}"></div></div></div>
+  <div class="ins"><div><label for="gl_${g.id}">Livello gemma</label>${stepper('gl_'+g.id,CFG.gemme?.[g.id]?.liv,g.liv_export)}</div><div><label for="gd_${g.id}">DPS in gioco</label><div class="num"><input id="gd_${g.id}" inputmode="decimal" placeholder="scrivi qui" value="${g.dps??''}"></div></div>${D.pg?.gemme?.[g.id]?.servitori?`<div><label for="sn_${g.id}">Servitori in tutto</label>${stepper('sn_'+g.id,CFG.gemme?.[g.id]?.srv,g.srvDef[0])}</div><div><label for="sf_${g.id}">Di cui gratis (scettro)</label>${stepper('sf_'+g.id,CFG.gemme?.[g.id]?.free,g.srvDef[1])}</div>`:''}</div>
   <div class="dps2"><span>PoB2 <b>${esc(fmt(g.pob))}</b></span><span>In gioco <b id="gv_${g.id}">${g.dps!=null?esc(fmt(g.dps)):'–'}</b></span><span id="gs_${g.id}">${esc(gsText(g))}</span></div></div>`).join('')}</div>
  <h3 class="sub">Salva, sposta, riparti</h3>
  <div class="io"><button type="button" class="btn" id="bExp">Esporta (copia)</button><button type="button" class="btn" id="bImp">Importa</button><button type="button" class="btn" id="bReset">Reset ai valori PoB2</button></div><div id="ioBox"></div>
@@ -460,8 +463,9 @@ function updCfgLive(){const d=D.stato?.difese_effettive||{},rm=resMax();
 function readField(id){const v=num($('#'+id)?.value);
  if(id==='c_liv')CFG.liv=v;else if(id==='c_atto'){CFG.atto=v;if(v>=1&&v<=6){attoSel=v;renderTl();renderUp();renderAtti()}}else if(id==='c_vita')CFG.vita=v;else if(id==='c_es')CFG.es=v;else if(id==='c_sptot')CFG.spTot=v;else if(id==='c_punti')CFG.punti=v;
  else if(id.startsWith('r_')){CFG.res={...CFG.res,[id.slice(2)]:v}}
+ else if(/^s[nf]_/.test(id)){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id[1]==='n'?'srv':'free']:v}}}
  else if(id.startsWith('gl_')||id.startsWith('gd_')){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id.startsWith('gl_')?'liv':'dps']:v}};if(id.startsWith('gd_'))CFG.gemme[g].rif={liv:livelliCorrenti(),presi:[...(CFG.presi||[])]}}
- saveCfg();updCfgLive();renderPanel();renderEquip()}
+ saveCfg();updCfgLive();renderPanel();renderEquip();if(/^s[nf]_/.test(id))renderServ()}
 
 /* ---------- Guide ---------- */
 const GSTATO={VALIDATA:'c-ok','IN ATTESA':'c-wait',RIFIUTATA:'c-bad',SCADUTA:'c-verif'};
@@ -621,7 +625,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
   if(sel&&t.closest('#upgrade')&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
  else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.opt,.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
  else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
-document.addEventListener('input',ev=>{const t=ev.target;if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_)/.test(t.id))readField(t.id);
+document.addEventListener('input',ev=>{const t=ev.target;if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_)/.test(t.id))readField(t.id);
  if(t.id==='itxt'){itemTxt=t.value;ls.set('itemTxt',itemTxt);const io=itemOpt();$('#itLetto').innerHTML=io?tagsOf(io.nv):'<span class="z">incolla un oggetto</span>';const b=$('#equip [data-o="__item"]');if(b)b.disabled=!io;if(sel==='__item')renderPanel()}});
 document.addEventListener('change',ev=>{const t=ev.target;if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
  if(t.id==='impFile'&&t.files?.[0]){t.files[0].text().then(x=>{$('#impTxt').value=x})}});
