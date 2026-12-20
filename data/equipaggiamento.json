@@ -108,5 +108,107 @@
   }
  ],
  "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno.",
- "nota_stato": "Valori PoB2 del 20/12 (liv. 24, penalità Atto 2 -10%): vita 472, ES 242, res fuoco 70 / freddo 37 / fulmine 27 / caos 0. Nessuno screenshot nuovo."
+ "nota_stato": "Valori PoB2 del 20/12 (liv. 24, penalità Atto 2 -10%): vita 472, ES 242, res fuoco 70 / freddo 37 / fulmine 27 / caos 0. Nessuno screenshot nuovo.",
+ "slot": [
+  {
+   "k": "Weapon 1",
+   "slot": "Scettro",
+   "nome": "Damnation Grinder",
+   "base": "Rattling Sceptre",
+   "valori": {}
+  },
+  {
+   "k": "Weapon 2",
+   "slot": "Focus",
+   "nome": "Loath Charm",
+   "base": "Woven Focus",
+   "valori": {
+    "es_base": 17,
+    "freddo": 10
+   }
+  },
+  {
+   "k": "Helmet",
+   "slot": "Elmo",
+   "nome": "Agony Salvation",
+   "base": "Twig Circlet",
+   "valori": {
+    "es_base": 24,
+    "fulmine": 10,
+    "vita": 9,
+    "fuoco": 8
+   }
+  },
+  {
+   "k": "Body Armour",
+   "slot": "Corazza",
+   "nome": "Behemoth Shelter",
+   "base": "Feathered Robe",
+   "valori": {
+    "es_base": 48,
+    "fuoco": 14,
+    "fulmine": 17,
+    "spirito": 33
+   }
+  },
+  {
+   "k": "Gloves",
+   "slot": "Guanti",
+   "nome": "Rift Claw",
+   "base": "Torn Gloves",
+   "valori": {
+    "es_base": 11,
+    "fuoco": 8
+   }
+  },
+  {
+   "k": "Boots",
+   "slot": "Stivali",
+   "nome": "Victory Pace",
+   "base": "Mail Sabatons",
+   "valori": {
+    "fulmine": 10,
+    "vita": 21,
+    "fuoco": 12
+   }
+  },
+  {
+   "k": "Amulet",
+   "slot": "Amuleto",
+   "nome": "Kraken Pendant",
+   "base": "Crimson Amulet",
+   "valori": {
+    "es": 20,
+    "fuoco": 12
+   }
+  },
+  {
+   "k": "Ring 1",
+   "slot": "Anello 1",
+   "nome": "Frosted Ruby Ring of the Newt",
+   "base": "",
+   "valori": {
+    "fuoco": 26
+   }
+  },
+  {
+   "k": "Ring 2",
+   "slot": "Anello 2",
+   "nome": "Searing Sapphire Ring of the Wrestler",
+   "base": "",
+   "valori": {
+    "freddo": 27
+   }
+  },
+  {
+   "k": "Belt",
+   "slot": "Cintura",
+   "nome": "Healthy Long Belt of the Wrestler",
+   "base": "",
+   "valori": {
+    "vita": 24
+   }
+  }
+ ],
+ "slot_nota": "Valori letti dall'export PoB2, prima della penalità dell'atto. Non contate le righe «Bonded» delle rune."
 }
