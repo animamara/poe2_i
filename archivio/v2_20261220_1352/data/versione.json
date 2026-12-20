@@ -1,0 +1,9 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.4 · 20/12/2026",
+ "id": "2026-12-20-v4.4",
+ "novita": [
+  "Capacità supporti (For/Des/Int, usati / massimo) in Configurazione e nel riquadro a destra, con box ⚠ quando è piena",
+  "Resistenze critiche evidenziate (v4.3)"
+ ]
+}

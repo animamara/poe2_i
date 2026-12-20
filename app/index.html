@@ -263,6 +263,11 @@ const DEF=[['vita','Vita'],['es','Energy Shield'],['res_fuoco','Res. fuoco %'],[
 const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
 const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
 const resMax=()=>D.stato?.difese_effettive?.res_max||75;
+const CAPK=[['str','Forza','For'],['dex','Destrezza','Des'],['int','Intelligenza','Int']];
+const DEFCAP={str:[9,9],dex:[1,1],int:[4,10],liv:24};/* capacità supporti in gioco, Giuseppe 20/12 */
+const capV=k=>[CFG.cap?.[k+'_u']??DEFCAP[k][0],CFG.cap?.[k+'_m']??DEFCAP[k][1]];
+function capBlock(){return `<h3 style="font-size:15px;margin-top:14px">Capacità supporti <span class="cap">· usati / massimo · ⚠ piena: non puoi aggiungere supporti di quel tipo</span></h3>`+CAPK.map(([k,n,sn])=>{const [u,m]=capV(k),full=u>=m;
+ return `<div class="res${full?' crit':''}"${full?` title="Piena: per un supporto in più servono più punti in ${esc(n)}; non togliere oggetti con ${esc(n)}"`:''}><span>${full?'<i class="alr" aria-label="piena">⚠</i>':''}${sn}</span><div class="rb"><div style="width:${m?Math.min(100,u/m*100):0}%;background:${full?'var(--bad)':'var(--ok)'}"></div></div><b style="color:${full?'var(--badt)':'var(--okt)'}">${esc(u)}/${esc(m)}</b></div>`}).join('')}
 function resBlock(a,b){const rm=resMax();return RES.map(([k,n])=>{const x=a?.[k],y=b?b[k]:x;const ok=y!=null&&y>=rm;const w=v=>v==null?0:Math.max(2,Math.min(100,v/rm*100));const d=b&&x!=null&&y!=null?y-x:0;
  const crit=y!=null&&(k==='res_caos'?y<0:y<rm-20);
  return `<div class="res${crit?' crit':''}"${crit?` title="Critica: ${k==='res_caos'?'caos negativo':`${esc(fmt(rm-y,0))} punti sotto il limite`}"`:''}><span>${crit?'<i class="alr" aria-label="critica">⚠</i>':''}${n}</span><div class="rb"><div style="width:${w(y)}%;background:${ok?'var(--ok)':'var(--bad)'}"></div></div><b style="color:${y==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${b&&d!==0?`<span class="mut" style="font-weight:400">${esc(fmt(x,0))} → </span>`:''}${y==null?'–':esc(fmt(y,0))}%</b>${b?`<span class="dd ${d>0?'up':d<0?'dn':'eq'}">${d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),0))}</span>`:''}</div>`}).join('')}
@@ -299,7 +304,7 @@ function panelHtml(){
  const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
  return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-bottom:8px">${esc(o.nota)}</div>`:''}`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark${origChip('dps:Spark')}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
  <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap" title="IN GIOCO = scritto da te · PoB2 = calcolo sull'export · APP = stima del motore dell'app, DA VERIFICARE">ⓘ · ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
- <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}% · ⚠ critica: più di 20 punti sotto (caos: sotto 0)</span></h3>${resBlock(a,b)}
+ <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}% · ⚠ critica: più di 20 punti sotto (caos: sotto 0)</span></h3>${resBlock(a,b)}${capBlock()}
  <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
  ${o?`<button class="btn" data-clr="1" style="margin-top:12px;width:100%">Torna ai valori di oggi</button>`:''}`;
 }
@@ -442,6 +447,8 @@ function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effet
  <div class="fld"><span class="lab">Spirito libero</span><div class="spl" id="spLib" style="color:${sp.libero==null?'var(--mut)':sp.libero<0?'var(--badt)':'var(--okt)'}">${sp.libero??'–'}</div><span class="pob" id="spVoci">${sp.voci.map(v=>`${esc(v.nome)} ${v.costo}`).join(' · ')||'manca il totale'}</span></div></div>
  <h3 style="margin-bottom:8px">Resistenze <span class="cap">· limite ${esc(rm)}%, valori con la penalità dell'atto</span></h3>
  <div class="resg">${RK.map(([k,l])=>{const v=CFG.res?.[k]??d['res_'+k];const ok=v>=rm;return `<div class="fld resf ${ok?'ok':''}" id="rf_${k}"><label for="r_${k}">${l} %</label>${stepper('r_'+k,CFG.res?.[k],d['res_'+k])}<span class="st">${v==null?'':ok?'al limite':`mancano ${rm-v}%`}</span></div>`}).join('')}</div>
+ <h3 style="margin-bottom:8px">Capacità supporti <span class="cap">· dal pannello gemme in gioco: usati / massimo per attributo</span></h3>
+ <div class="resg">${CAPK.map(([k,l])=>{const [u,m]=capV(k);return `<div class="fld resf ${u<m?'ok':''}" id="cf_${k}"><label>${l}</label><span class="small mut">Usati</span>${stepper('cp_'+k+'_u',CFG.cap?.[k+'_u'],DEFCAP[k][0])}<span class="small mut">Massimo</span>${stepper('cp_'+k+'_m',CFG.cap?.[k+'_m'],DEFCAP[k][1])}<span class="st">${u>=m?'⚠ piena':`${m-u} liberi`}</span></div>`}).join('')}</div>
  <h3 style="margin-bottom:8px">Gemme <span class="cap">· livello e DPS dal pannello gemme</span></h3>
  <div class="gems">${gemList().map(g=>`<div class="gem">${gemIcon(g.id,56)}<div><div class="nm">${esc(g.nome)}</div><div class="sup">${esc(g.sup.join(' · '))}</div></div>
   <div class="ins"><div><label for="gl_${g.id}">Livello gemma</label>${stepper('gl_'+g.id,CFG.gemme?.[g.id]?.liv,g.liv_export)}</div><div><label for="gd_${g.id}">DPS in gioco</label><div class="num"><input id="gd_${g.id}" inputmode="decimal" placeholder="scrivi qui" value="${g.dps??''}"></div></div>${D.pg?.gemme?.[g.id]?.servitori?`<div><label for="sn_${g.id}">Servitori in tutto</label>${stepper('sn_'+g.id,CFG.gemme?.[g.id]?.srv,g.srvDef[0])}</div><div><label for="sf_${g.id}">Di cui gratis (scettro)</label>${stepper('sf_'+g.id,CFG.gemme?.[g.id]?.free,g.srvDef[1])}</div>`:''}</div>
@@ -466,6 +473,7 @@ function updCfgLive(){const d=D.stato?.difese_effettive||{},rm=resMax();
 function readField(id){const v=num($('#'+id)?.value);
  if(id==='c_liv')CFG.liv=v;else if(id==='c_atto'){CFG.atto=v;if(v>=1&&v<=6){attoSel=v;renderTl();renderUp();renderAtti()}}else if(id==='c_vita')CFG.vita=v;else if(id==='c_es')CFG.es=v;else if(id==='c_sptot')CFG.spTot=v;else if(id==='c_punti')CFG.punti=v;
  else if(id.startsWith('r_')){CFG.res={...CFG.res,[id.slice(2)]:v}}
+ else if(id.startsWith('cp_')){CFG.cap={...CFG.cap,[id.slice(3)]:v};const k=id.slice(3,6),[u,m]=capV(k),el=$('#cf_'+k);if(el){el.classList.toggle('ok',u<m);el.querySelector('.st').textContent=u>=m?'⚠ piena':`${m-u} liberi`}}
  else if(/^s[nf]_/.test(id)){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id[1]==='n'?'srv':'free']:v}}}
  else if(id.startsWith('gl_')||id.startsWith('gd_')){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id.startsWith('gl_')?'liv':'dps']:v}};if(id.startsWith('gd_'))CFG.gemme[g].rif={liv:livelliCorrenti(),presi:[...(CFG.presi||[])]}}
  saveCfg();updCfgLive();renderPanel();renderEquip();if(/^s[nf]_/.test(id))renderServ()}
@@ -628,7 +636,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
   if(sel&&t.closest('#upgrade')&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
  else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.opt,.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
  else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
-document.addEventListener('input',ev=>{const t=ev.target;if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_)/.test(t.id))readField(t.id);
+document.addEventListener('input',ev=>{const t=ev.target;if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
  if(t.id==='itxt'){itemTxt=t.value;ls.set('itemTxt',itemTxt);const io=itemOpt();$('#itLetto').innerHTML=io?tagsOf(io.nv):'<span class="z">incolla un oggetto</span>';const b=$('#equip [data-o="__item"]');if(b)b.disabled=!io;if(sel==='__item')renderPanel()}});
 document.addEventListener('change',ev=>{const t=ev.target;if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
  if(t.id==='impFile'&&t.files?.[0]){t.files[0].text().then(x=>{$('#impTxt').value=x})}});
