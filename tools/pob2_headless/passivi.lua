@@ -2,7 +2,7 @@ local f = io.open(arg[1]) local xml = f:read("*a") f:close()
 local FROM, TO = tonumber(arg[2]), tonumber(arg[3])
 dofile("HeadlessWrapper.lua")
 loadBuildFromXML(xml, "eliha")
-build.configTab.varControls["resistancePenalty"]:SetSel(1)
+build.configTab.varControls["resistancePenalty"]:SetSel(tonumber(os.getenv("ATTO") or "1"))
 runCallback("OnFrame")
 local spec = build.spec
 local function esc(s) return (tostring(s or ""):gsub('\\','\\\\'):gsub('"','\\"'):gsub('\n',' ')) end
@@ -13,12 +13,12 @@ local function outFor(group)
   build.calcsTab:BuildOutput()
   return build.calcsTab:GetMiscCalculator()
 end
-local SPARK, WARRIOR = 2, 1
+local SPARK, WARRIOR = tonumber(os.getenv("SPARK_GRP") or "2"), 1
 local function cands()
   local l = {}
   for id, node in pairs(spec.nodes) do
     if not node.alloc and node.path and #node.path >= 1 and #node.path <= 3 and not node.ascendancyName
-       and node.type ~= "ClassStart" and node.type ~= "AscendClassStart" and node.type ~= "Mastery" then
+       and node.type ~= "ClassStart" and node.type ~= "AscendClassStart" and node.type ~= "Mastery" and not tostring(node.icon or ""):find("bonusicons") then
       table.insert(l, node)
     end
   end

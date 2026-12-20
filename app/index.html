@@ -167,7 +167,7 @@ function gain(o){const a=D.up.attuale;let best=null;
 function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,v])=>k.startsWith('dps:')&&v!=null);return list.map(([k,l])=>{
  const x=a?.[k], y=b?b[k]:undefined;
  if(x==null&&y==null&&!b&&D.up?.gioco&&(k in D.up.gioco)&&D.up.gioco[k]==null)return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">serve nuovo export</span><span class="d"></span></div>`;
- if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">non nel build</span><span class="d"></span></div>`;
+ if(x==null&&y==null&&(b||D.up?.gioco?.[k]==null))return `<div class="row"><span>${esc(l)}</span><span class="a"></span><span class="b mut" style="font-weight:500">${k==='spirito_libero'?'manca: serve screenshot':'non nel build'}</span><span class="d"></span></div>`;
  if(!b){const g=D.up?.gioco?.[k];return `<div class="row"><span>${esc(l)}</span><span class="a">${g!=null?(x==null?'<span class="small">PoB2: non nel build del liv. 7</span>':`<span class="small" title="Valore PoB2">PoB2 ${esc(fmt(x,dec))}</span>`):list===DPS&&hasG?'<span class="small">solo PoB2</span>':''}</span><span class="b"${g==null&&list===DPS&&hasG?' style="color:var(--mut)"':''}>${esc(fmt(g!=null?g:x,g!=null?1:dec))}</span><span class="d"></span></div>`}
  const g=list===DPS?D.up?.gioco?.[k]:null, est=g!=null&&x>0&&y!=null;
  const X=est?g:x, Y=est?g*y/x:y, dd=est?1:dec;

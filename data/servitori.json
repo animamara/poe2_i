@@ -1,12 +1,12 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-20",
  "spirito": {
-  "totale": 162,
-  "totale_origine": "schermata di gioco 18/12 (scettro Honour Crack + ricompensa Freythorn)",
-  "usato": 149,
-  "libero": 13,
-  "nota": "In gioco 18/12: 162 totale, 13 libero (invariato dal 14/12: Raging Spirits 30 + Skeletal Arsonist 94 per 2 + Skeletal Warrior 25 per 3)."
+  "totale": 197,
+  "totale_origine": "PoB2 0.27 (scettro Damnation Grinder +Spirito, corazza +Spirito, Gembloom Skull)",
+  "usato": null,
+  "libero": null,
+  "nota": "PoB2: 197 totale, 123 libero ma senza Skeletal Warrior e Bind Spectre. Manda la schermata Personaggio per lo Spirito libero reale."
  },
  "fonti_spirito": [
   {
@@ -43,8 +43,8 @@
    "ruolo": "tank",
    "spirito": 25,
    "spirito_origine": "schermata di gioco 14/12",
-   "livello": "in uso (liv. 5, 3 evocati)",
-   "dove": "scettro Honour Crack",
+   "livello": "in uso (liv. 6, 3 evocati)",
+   "dove": "scettro Damnation Grinder",
    "note": "Con Meat Shield I e Rage I. Fa da tank.",
    "fonti": [
     "mobalytics-aaron-levelling"
@@ -53,7 +53,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 14.47
+   "dps_pob2": 18.86
   },
   {
    "id": "unearth",
@@ -62,9 +62,9 @@
    "ruolo": "carne da macello",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso (liv. 6)",
+   "livello": "in uso (liv. 5 nell'export)",
    "dove": "gemma",
-   "note": "In 1.0 i servitori di Unearth hanno 30% di danno ridotto (prima 50%).",
+   "note": "Con Minion Instability e Brutality I.",
    "fonti": [
     "poevault-patch-classi",
     "maxroll-minion-army-leveling",
@@ -74,8 +74,8 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 37.37,
-   "dps_gioco": 44.0
+   "dps_pob2": 52.81,
+   "dps_gioco": null
   },
   {
    "id": "skeletal-arsonist",
@@ -97,7 +97,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 26.59
+   "dps_pob2": 21.91
   },
   {
    "id": "raging-spirits",
@@ -106,9 +106,9 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 5)",
+   "livello": "in uso (liv. 5 nell'export)",
    "dove": "gemma",
-   "note": "Con Elemental Armament I e Prolonged Duration I. Fino a 10 spiriti per 5 s, nascono dai tuoi incantesimi di fuoco. PoB2: 58,8 DPS per singolo spirito.",
+   "note": "Con Elemental Armament I e Prolonged Duration I. PoB2: 49,7 DPS per singolo spirito.",
    "fonti": [
     "maxroll-minion-army-leveling",
     "outputlag-best-minion-1.0",
@@ -118,7 +118,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 58.81
+   "dps_pob2": 49.73
   },
   {
    "id": "spirits-of-solerai",
@@ -291,5 +291,6 @@
    "in_uso": false,
    "consigliato_fase": null
   }
- ]
+ ],
+ "nota_spettro": "Usi Bind Spectre: PoB2 0.27 non lo supporta ancora, quindi lo spettro non ha DPS né costo in Spirito nell'app. Dimmi quale spettro hai legato."
 }

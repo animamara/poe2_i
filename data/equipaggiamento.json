@@ -1,9 +1,9 @@
 {
  "schema": "equipaggiamento/v1",
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-20",
  "priorita": [
   {
-   "testo": "Resistenza al freddo prima del boss dell'Atto 1 (oggi 46%, limite 75%)",
+   "testo": "Resistenza al freddo (oggi 37% con la penalità dell'Atto 2, limite 75%)",
    "perche": "Il boss dell'Atto 1 fa danni da freddo",
    "fonti": [
     "mobalytics-aaron-levelling"
@@ -12,7 +12,7 @@
    "pre_1_0": false
   },
   {
-   "testo": "Resistenza al fulmine prima del boss dell'Atto 2 (oggi 35%, limite 75%)",
+   "testo": "Resistenza al fulmine prima del boss dell'Atto 2 (oggi 27%, limite 75%): è la più bassa",
    "perche": "Il boss dell'Atto 2 fa danni da fulmine",
    "fonti": [
     "mobalytics-aaron-levelling"
@@ -43,7 +43,7 @@
  "per_slot": [
   {
    "slot": "Scettro",
-   "attuale": "Honour Crack, Rattling Sceptre (Spirito 132, +32% Spirito, alleati +36% danno, Skeletal Warrior liv. 4)",
+   "attuale": "Damnation Grinder, Rattling Sceptre (Spirito 134, +Spirito, alleati +46% danno, Skeletal Warrior liv. 6)",
    "cerca": "+ livello delle gemme servitore, % Spirito aumentato, danno dei servitori",
    "fonti": [
     "maxroll-minion-army-leveling",
@@ -53,7 +53,7 @@
   },
   {
    "slot": "Focus / scudo",
-   "attuale": "Loath Charm, Woven Focus (17 ES, +12% ES, +10% danno magie)",
+   "attuale": "Loath Charm, Woven Focus (17 ES, 10% più danno incantesimi, runa +10% res freddo)",
    "cerca": "Energy Shield e resistenze; uno scudo dà anche blocco",
    "fonti": [
     "maxroll-minion-army-leveling"
@@ -62,7 +62,7 @@
   },
   {
    "slot": "Elmo",
-   "attuale": "Agony Salvation, Twig Circlet (23 ES)",
+   "attuale": "Agony Salvation, Twig Circlet (24 ES, +1 livello servitori, res fuoco, runa +10% res fulmine)",
    "cerca": "+ livello dei servitori, vita, resistenze",
    "fonti": [
     "mobalytics-aaron-levelling"
@@ -71,7 +71,7 @@
   },
   {
    "slot": "Corazza",
-   "attuale": "Onslaught Shell, Hexer's Robe (68 ES)",
+   "attuale": "Behemoth Shelter, Feathered Robe (48 ES, +Spirito, rune +14% fuoco e +10% fulmine)",
    "cerca": "Armatura + Energy Shield, vita, resistenze; runa di resistenza se ha uno slot",
    "fonti": [
     "maxroll-minion-army-leveling"
@@ -80,7 +80,7 @@
   },
   {
    "slot": "Guanti",
-   "attuale": "Rift Claw, Torn Gloves (11 ES)",
+   "attuale": "Rift Claw, Torn Gloves (11 ES, mana, res fuoco)",
    "cerca": "Vita e resistenze",
    "fonti": [
     "maxroll-minion-army-leveling"
@@ -89,7 +89,7 @@
   },
   {
    "slot": "Stivali",
-   "attuale": "Brimstone March, Iron Greaves (57 armatura)",
+   "attuale": "Victory Pace, Mail Sabatons (+15% velocità, vita, res fuoco, runa +10% res fulmine)",
    "cerca": "Velocità di movimento, vita, resistenze",
    "fonti": [
     "maxroll-minion-army-leveling"
@@ -98,7 +98,7 @@
   },
   {
    "slot": "Amuleto e anelli",
-   "attuale": "Amuleto NUOVO (non nell'export: in gioco vita 352→393 rispetto a PoB2 e +10% res freddo e fulmine); anelli Frosted Ruby Ring (+26% res fuoco), Searing Sapphire Ring (+27% res freddo)",
+   "attuale": "Kraken Pendant (+1 incantesimi, ES, res fuoco); Frosted Ruby Ring (res fuoco); Searing Sapphire Ring (res freddo, +Forza)",
    "cerca": "Resistenze e vita: sono gli slot più facili per chiudere le resistenze; amuleto con + livello servitori",
    "fonti": [
     "mobalytics-aaron-levelling",
@@ -108,5 +108,5 @@
   }
  ],
  "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno.",
- "nota_stato": "Valori del 18/12 dalla schermata di gioco: vita 393, res fuoco 55 / freddo 46 / fulmine 35 / caos 0. L'amuleto nuovo non è nell'export PoB2."
+ "nota_stato": "Valori PoB2 del 20/12 (liv. 24, penalità Atto 2 -10%): vita 472, ES 242, res fuoco 70 / freddo 37 / fulmine 27 / caos 0. Nessuno screenshot nuovo."
 }

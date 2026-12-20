@@ -1,20 +1,20 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-20",
  "livello_riferimento": 17,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
  "prossimo_livello": {
-  "livello": 19,
+  "livello": 25,
   "scelte": [],
-  "nota": "Sei al liv. 18 con 1 punto passivo da spendere: le opzioni (passivi e gemme a liv. 6) sono calcolate da PoB2 in upgrade.json, fascia 18-21. Le vecchie scelte del liv. 8 sono in archivio_prossimo_livello_8."
+  "nota": "Sei al liv. 24 (Atto 2): le opzioni (passivi e gemme a liv. 7) sono calcolate da PoB2 in upgrade.json, fascia 24-25."
  },
  "fasi": [
   {
    "id": "atto1",
    "nome": "Atto 1",
    "livelli": "1-13 circa",
-   "stato": "corrente",
+   "stato": "fatto",
    "obiettivo": "Arrivare al boss con res. al freddo alta, secondo servitore attivo e Flame Wall rinforzata.",
    "passi": [
     {
@@ -160,7 +160,7 @@
    "id": "atto2",
    "nome": "Atto 2",
    "livelli": "dato mancante",
-   "stato": "futuro",
+   "stato": "corrente",
    "obiettivo": "Prima ascendenza e res. al fulmine per il boss dell'Atto 2.",
    "passi": [
     {
