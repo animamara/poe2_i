@@ -1,9 +1,9 @@
 {
  "schema": "versione/v1",
- "versione": "v4.21 · 22/12/2026",
- "id": "2026-12-22-v4.21",
+ "versione": "v4.22 · 22/12/2026",
+ "id": "2026-12-22-v4.22",
  "novita": [
-  "Servitori: nuovo blocco «Simula lo Spirito». Ogni voce mostra il suo consumo e si può aumentare, diminuire o spegnere (off), e la barra segue. Puoi aggiungere le gemme e gli spettri che hai in borsa: partono da off e restano salvati. La simulazione non cambia la Configurazione",
+  "Servitori: nuovo blocco «Simula lo Spirito». Ogni voce mostra il suo consumo e si può aumentare, diminuire o spegnere (off), e la barra segue. Le gemme che hai in borsa le aggiungo dallo screenshot dell'inventario. La simulazione non cambia la Configurazione",
   "Configurazione: un ! giallo accanto a vita, Energy Shield, Spirito totale e resistenze quando il valore che hai inserito è più vecchio dell'ultimo export (passandoci sopra: «Da aggiornare, valore in game»); sparisce quando scrivi il valore di oggi o svuoti il campo",
   "Configurazione: in alto a destra c'è la versione dell'app",
   "Sezioni compresse: a destra del titolo compare un riassunto (debolezze aperte, numero di consigli gemme e per atto, resistenze e attributi, ultimo livello nello storico); Cosa migliorare e Passivi restano senza testo; sul telefono il riassunto va sotto il titolo",

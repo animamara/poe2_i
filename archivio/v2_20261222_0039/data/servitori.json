@@ -1,0 +1,316 @@
+{
+ "schema": "servitori/v1",
+ "aggiornato": "2026-12-21",
+ "spirito": {
+  "totale": 197,
+  "totale_origine": "PoB2 0.27",
+  "usato": null,
+  "libero": null,
+  "nota": "PoB2: 197 totale, 39 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
+ },
+ "fonti_spirito": [
+  {
+   "nome": "Freythorn (Atto 1)",
+   "valore": 30,
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA"
+  },
+  {
+   "nome": "Azak Bog (Atto 3)",
+   "valore": 30,
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA"
+  },
+  {
+   "nome": "Beidat's Will (ascendenza)",
+   "valore": null,
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true
+  }
+ ],
+ "servitori": [
+  {
+   "id": "plague-harvester",
+   "nome": "Plague Harvester (spettro)",
+   "tipo": "spettro (Bind Spectre)",
+   "ruolo": "prima linea, danno fisico",
+   "spirito": 84,
+   "spirito_origine": "dati PoB2 (Spectres.lua)",
+   "livello": "in uso (gemma liv. 7)",
+   "dove": "Atto 2 (luoghi in PoB2)",
+   "note": "Con Brutality II e Minion Splash I. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
+   "fonti": [
+    "poe2db-plague-harvester",
+    "pob2-spectres-data"
+   ],
+   "affidabilita": "CONFERMATO",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto2",
+   "dps_pob2": 141.82
+  },
+  {
+   "id": "skeletal-warrior",
+   "nome": "Skeletal Warrior",
+   "tipo": "gemma (dallo scettro)",
+   "ruolo": "tank secondario",
+   "spirito": 25,
+   "spirito_origine": "schermata di gioco 14/12",
+   "livello": "in uso (liv. 6, 3 evocati)",
+   "dove": "scettro Damnation Grinder",
+   "note": "Con Meat Shield I e Rage I. La prima linea ora è lo spettro.",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto1",
+   "dps_pob2": 19.3
+  },
+  {
+   "id": "unearth",
+   "nome": "Unearth",
+   "tipo": "gemma",
+   "ruolo": "carne da macello",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "in uso (liv. 6)",
+   "dove": "gemma",
+   "note": "Con Minion Instability e Brutality I.",
+   "fonti": [
+    "poevault-patch-classi",
+    "maxroll-minion-army-leveling",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto1",
+   "dps_pob2": 68.87,
+   "dps_gioco": null
+  },
+  {
+   "id": "skeletal-arsonist",
+   "nome": "Skeletal Arsonist",
+   "tipo": "gemma",
+   "ruolo": "danno",
+   "spirito": 47,
+   "spirito_origine": "schermata di gioco 14/12 (94 per 2), totale invariato al 18/12",
+   "livello": "in uso (liv. 6, 2 evocati)",
+   "dove": "gemma",
+   "note": "Con Multishot I ed Elemental Armament I.",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling",
+    "maxroll-bombarding",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto1",
+   "dps_pob2": 24.57
+  },
+  {
+   "id": "raging-spirits",
+   "nome": "Raging Spirits",
+   "tipo": "gemma / Volcano",
+   "ruolo": "danno",
+   "spirito": 30,
+   "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
+   "livello": "in uso (liv. 6)",
+   "dove": "gemma",
+   "note": "Con Elemental Armament I e Prolonged Duration I. DPS per singolo spirito.",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "outputlag-best-minion-1.0",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto1",
+   "dps_pob2": 73.92
+  },
+  {
+   "id": "spirits-of-solerai",
+   "nome": "Spirits of Solerai",
+   "tipo": "gemma",
+   "ruolo": "danno di fuoco a cono",
+   "spirito": 30,
+   "spirito_origine": "tooltip in gioco (da Giuseppe)",
+   "livello": "dato mancante",
+   "dove": "gemma",
+   "note": "Fino a 6 spiriti per 12 s, Spiritfire 4-6 danno da fuoco a cono di 1,8 m (tooltip in gioco). Non è nei dati di PoB2: DPS dato mancante, confronto con Raging Spirits non calcolabile.",
+   "fonti": [],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto1",
+   "dps_pob2": null
+  },
+  {
+   "id": "infernal-hound",
+   "nome": "Infernal Hound",
+   "tipo": "ascendenza",
+   "ruolo": "danno + esplosione",
+   "spirito": null,
+   "spirito_origine": "PoB2 0.27 non gli assegna un costo: verifica in gioco",
+   "livello": "in uso (liv. 8)",
+   "dove": "Trial of the Sekhemas",
+   "note": "Con Wildfire e Magnified Area I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "fonti": [
+    "poevault-patch-classi",
+    "ggg-patch-1.0.0",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto2",
+   "dps_pob2": 144.92
+  },
+  {
+   "id": "demon-magus",
+   "nome": "Demon Magus",
+   "tipo": "ascendenza (Vassal of K'Tash)",
+   "ruolo": "danno",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "ascendenza",
+   "dove": "Trial of the Sekhemas",
+   "note": "Nuovo in 1.0. Lancia i tuoi incantesimi; dalla 1.0.0c quelli di fuoco creano anche spiriti di Raging Spirits / Spirits of Solerai.",
+   "fonti": [
+    "poevault-patch-classi",
+    "outputlag-best-minion-1.0",
+    "ggg-patch-1.0.0c",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto2"
+  },
+  {
+   "id": "priest-of-the-sun",
+   "nome": "Priest of the Sun",
+   "tipo": "spettro",
+   "ruolo": "danno di fuoco + supporto",
+   "spirito": 84,
+   "spirito_origine": "poe2db pre-1.0",
+   "livello": "Atto 3",
+   "dove": "Temple of Kopec, The Ziggurat Refuge",
+   "note": "Proiettile di fuoco, raggio (cd 20 s), minisole (cd 15 s). In 1.0 Bind Spectre costa fino al 35% in meno; Outputlag 1.0: spettri da incantesimo circa -25% danno a gemma 10, -55% a gemma 20 (Priest è uno di questi).",
+   "fonti": [
+    "poe2db-priest-of-the-sun",
+    "conquestcapped-patch-1.0",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "atto3"
+  },
+  {
+   "id": "vaal-guard",
+   "nome": "Vaal Guard",
+   "tipo": "spettro",
+   "ruolo": "danno (bombe)",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "Atti 2-3",
+   "dove": "Utzaal",
+   "note": "Spettro d'attacco: regge meglio la correzione 1.0 rispetto agli spettri da incantesimo (Outputlag).",
+   "fonti": [
+    "outputlag-best-minion-1.0",
+    "outputlag-witch-class-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto3"
+  },
+  {
+   "id": "skeletal-cleric",
+   "nome": "Skeletal Cleric",
+   "tipo": "gemma",
+   "ruolo": "supporto (cura servitori)",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "gemma liv. 13 (opzionale)",
+   "dove": "gemma",
+   "note": "In 1.0 20% di danno ridotto (prima 40%). Solo se gli Arsonist muoiono spesso.",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "poevault-patch-classi"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "atto3"
+  },
+  {
+   "id": "storm-mage",
+   "nome": "Skeletal Storm Mage",
+   "tipo": "gemma",
+   "ruolo": "danno",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dato mancante",
+   "dove": "gemma",
+   "note": "In 1.0 20% di danno ridotto (prima 30%). Endgame nelle guide Maxroll.",
+   "fonti": [
+    "maxroll-minion-army",
+    "maxroll-bombarding",
+    "poevault-patch-classi"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true,
+   "in_uso": false,
+   "consigliato_fase": "mappe"
+  },
+  {
+   "id": "adorned-miscreation",
+   "nome": "Adorned Miscreation",
+   "tipo": "spettro",
+   "ruolo": "tank",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dato mancante",
+   "dove": "dato mancante",
+   "note": "Il tuo tank previsto: non verificato su poe2db né citato dalle fonti validate.",
+   "fonti": [],
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": null
+  },
+  {
+   "id": "skeletal-sniper",
+   "nome": "Skeletal Sniper",
+   "tipo": "gemma",
+   "ruolo": "danno a distanza",
+   "spirito": null,
+   "spirito_origine": null,
+   "livello": "dal liv. 1",
+   "dove": "gemma",
+   "note": "Non nel tuo build. Outputlag lo indica dal liv. 1; Mobalytics è passata agli Arsonist perché Gas Arrow è cambiato in 1.0.",
+   "fonti": [
+    "outputlag-witch-class-1.0",
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": null
+  }
+ ]
+}

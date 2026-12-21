@@ -131,7 +131,7 @@ details.fase.hl{animation:hl 1.2s ease-out}
 .simr .stp b{min-width:30px;text-align:center}.simr .sub{text-align:right;font-weight:700}
 .simr .x{background:none;border:0;color:var(--mut);cursor:pointer;font-size:15px;min-height:36px}
 .simt{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:8px;border-top:1px solid rgba(255,255,255,.12);font-size:15px}
-.simadd{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.simadd select,.simadd input{min-height:40px;border-radius:8px;border:1px solid #4a443c;background:#1f1d1a;color:var(--ink);padding:0 8px;font:inherit}.simadd select{flex:1 1 220px;min-width:0}.simadd input{width:70px}
+.simadd:empty{display:none}.simadd{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.simadd select,.simadd input{min-height:40px;border-radius:8px;border:1px solid #4a443c;background:#1f1d1a;color:var(--ink);padding:0 8px;font:inherit}.simadd select{flex:1 1 220px;min-width:0}.simadd input{width:70px}
 @container main (max-width:560px){.simr{grid-template-columns:minmax(0,1fr) auto 30px;row-gap:2px}.simr .cu{grid-column:1/2;grid-row:2;font-size:12px}.simr .stp{grid-row:1/3;grid-column:2}.simr .sub{grid-column:1;grid-row:3;text-align:left;font-size:13px}.simr .x{grid-row:1/3;grid-column:3}}
 @media(max-width:760px){.mgrid{grid-template-columns:minmax(0,1fr)}}
 .gcard{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--box)}
@@ -501,8 +501,8 @@ function simHtml(tot,S){const {V,used,lib,diff}=S;
  return `<div class="sim"><h3>Simula lo Spirito <span class="cap">· aumenta, diminuisci o spegni ogni voce: la barra segue. Non cambia la Configurazione.</span></h3>
  ${V.map(row).join('')}
  <div class="simt"><span>Totale <b>${esc(used)}</b> / <b>${esc(tot??'–')}</b></span><span>Libero <b style="color:${lib!=null&&lib<0?'var(--badt)':'var(--okt)'}">${esc(lib??'–')}</b>${diff?` <span class="small mut">(oggi ${esc(spiritoLibero().libero??'–')})</span>`:''}</span></div>
- <div class="simadd"><select id="simAddSel" aria-label="Gemma o spettro che possiedi"><option value="">+ Aggiungi una gemma che possiedi…</option><optgroup label="Servitori">${opt(cat,g=>g.tipo==='servitore'&&!have.has(g.id))}</optgroup><optgroup label="Abilità persistenti">${opt(cat,g=>g.tipo!=='servitore'&&!have.has(g.id))}</optgroup><optgroup label="Spettri (Bind Spectre)">${spn.filter(n=>!have.has('s:'+n)).map(n=>`<option value="s:${esc(n)}">${esc(n)}</option>`).join('')}</optgroup></select><input id="simAddLiv" inputmode="numeric" placeholder="liv." aria-label="Livello della gemma"><button type="button" class="btn" id="simAdd">Aggiungi</button>${diff?'<button type="button" class="btn" id="simReset">Torna ai valori di oggi</button>':''}</div>
- <p class="small mut" style="margin:8px 0 0">Costi da PoB2 al livello della gemma (servitori: per servitore; spettri: Spirito del mostro). Le gemme in borsa partono da off e restano salvate. L'Infernal Hound in PoB2 non ha costo.</p></div>`}
+ <div class="simadd">${diff?'<button type="button" class="btn" id="simReset">Torna ai valori di oggi</button>':''}</div>
+ <p class="small mut" style="margin:8px 0 0">Costi da PoB2 al livello della gemma (servitori: per servitore; spettri: Spirito del mostro). Le gemme «in borsa» (dall'inventario, non nell'export) partono da off. L'Infernal Hound in PoB2 non ha costo.</p></div>`}
 function renderServ(){
  const S=D.serv; if(!S){$('#serv').hidden=true;return}
  const sl=spiritoLibero();const sp=sl.tot!=null?{...(S.spirito||{}),totale:sl.tot,usato:sl.usato,libero:sl.libero,nota:'Spirito libero calcolato: totale meno il costo di ogni gemma al suo livello (dati PoB2: '+sl.voci.map(v=>v.nome+' '+v.costo).join(', ')+'). Costo per servitore pagato (i servitori gratis dello scettro non costano). I supporti che usi oggi non cambiano lo Spirito.'}:(S.spirito||{}), a=D.up?.attuale||{};
