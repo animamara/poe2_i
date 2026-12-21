@@ -354,6 +354,38 @@
       "spirito_libero": null
      }
     }
+   ],
+   "atto": 2,
+   "togli": [
+    {
+     "gemma": "flamewall",
+     "titolo": "Prolonged Duration I → Concentrated Area",
+     "testo": "Su Flame Wall: libera 1 supporto di Forza, ne usa 1 di Intelligenza.",
+     "opzione": "fw_ignite_ca",
+     "fonti": [],
+     "affidabilita": "DA VERIFICARE"
+    },
+    {
+     "gemma": "arson",
+     "titolo": "Multishot I: toglilo solo contro i boss",
+     "testo": "Su Skeletal Arsonist: 1 bomba invece di 3, ma ognuna fa più del doppio. PoB2 misura UNA bomba: conta quante colpiscono.",
+     "opzione": "ars_senza_multishot",
+     "fonti": [],
+     "affidabilita": "DA VERIFICARE"
+    }
+   ],
+   "aggiungi": [
+    {
+     "gemma": null,
+     "titolo": "Flammability (maledizione)",
+     "testo": "Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora.",
+     "opzione": null,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": true
+    }
    ]
   },
   {
@@ -514,7 +546,10 @@
       "spirito_libero": null
      }
     }
-   ]
+   ],
+   "atto": 2,
+   "togli": [],
+   "aggiungi": []
   },
   {
    "id": "f31",
@@ -674,7 +709,42 @@
       "spirito_libero": null
      }
     }
+   ],
+   "atto": 3,
+   "togli": [],
+   "aggiungi": [
+    {
+     "gemma": "rs",
+     "titolo": "Feeding Frenzy su Raging Spirits",
+     "testo": "Terzo slot con un Lesser Jeweller's Orb.",
+     "opzione": null,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "affidabilita": "DA GUIDA"
+    },
+    {
+     "gemma": "arson",
+     "titolo": "Fire Penetration su Skeletal Arsonist",
+     "testo": "Terzo slot con un Lesser Jeweller's Orb.",
+     "opzione": null,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "affidabilita": "DA GUIDA"
+    },
+    {
+     "gemma": "cleric",
+     "titolo": "Skeletal Cleric",
+     "testo": "Solo se gli Arsonist muoiono spesso. Costa Spirito: guarda il libero.",
+     "opzione": null,
+     "fonti": [
+      "maxroll-minion-army-leveling"
+     ],
+     "affidabilita": "DA GUIDA"
+    }
    ]
   }
- ]
+ ],
+ "atto_nota": "Fasce di livello collegate all'atto in base ai livelli tipici delle guide: DA VERIFICARE."
 }

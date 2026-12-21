@@ -1,0 +1,10 @@
+{
+ "schema": "backup_db/v1",
+ "data": "2026-12-20T12:10:44.348268+00:00",
+ "config": null,
+ "livelli": [],
+ "decisioni": [],
+ "guide_nuove": [],
+ "scelte": [],
+ "nota": "Database vuoto: nessun valore inserito ancora dall'app."
+}

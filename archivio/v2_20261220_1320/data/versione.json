@@ -1,0 +1,10 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.1 · 20/12/2026",
+ "id": "2026-12-20-v4.1",
+ "novita": [
+  "Il tasto «Ok, visto» ora chiude davvero questo avviso",
+  "Nuovo tasto «Comprimi tutto / Espandi tutto» accanto alle schede",
+  "Icona dell'app: fulmine"
+ ]
+}

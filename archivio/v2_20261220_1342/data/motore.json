@@ -1,0 +1,657 @@
+{
+ "schema": "motore/v1",
+ "origine": "PoB2 senza interfaccia su build_liv24.xml, atto 2, nemico senza resistenze",
+ "base": {
+  "Skeletal Warrior": 18.8554,
+  "Skeletal Arsonist": 21.9088,
+  "Spark": 170.0696,
+  "Raging Spirits": 49.7329,
+  "Fireball": 208.7461,
+  "Flame Wall": 23.7365,
+  "Unearth": 52.8133
+ },
+ "livello_export": {
+  "Skeletal Warrior": 6,
+  "Skeletal Arsonist": 6,
+  "Spark": 6,
+  "Raging Spirits": 5,
+  "Fireball": 6,
+  "Flame Wall": 6,
+  "Unearth": 5
+ },
+ "per_livello": {
+  "Skeletal Warrior": {
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "12": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   }
+  },
+  "Skeletal Arsonist": {
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 27.9123,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 34.1517,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 41.6541,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 50.8472,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 60.9474,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "12": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 73.5498,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   }
+  },
+  "Spark": {
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 185.1073,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 205.1576,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 223.2028,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 247.2632,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 269.3185,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "12": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 297.3888,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   }
+  },
+  "Raging Spirits": {
+   "5": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 65.8784,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 80.3731,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 99.4637,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 121.5084,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 142.8769,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 168.761,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   }
+  },
+  "Fireball": {
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 240.5736,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 277.4272,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 318.0033,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 364.7903,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 417.7003,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "12": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 476.3642,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   }
+  },
+  "Flame Wall": {
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 186.3133,
+    "Raging Spirits": 49.7329,
+    "Fireball": 216.0377,
+    "Flame Wall": 28.9548,
+    "Unearth": 52.8133
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 199.3121,
+    "Raging Spirits": 49.7329,
+    "Fireball": 223.4356,
+    "Flame Wall": 35.2735,
+    "Unearth": 52.8133
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 210.1494,
+    "Raging Spirits": 49.7329,
+    "Fireball": 228.4086,
+    "Flame Wall": 42.6246,
+    "Unearth": 52.8133
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 228.5645,
+    "Raging Spirits": 49.7329,
+    "Fireball": 238.8161,
+    "Flame Wall": 51.5308,
+    "Unearth": 52.8133
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 245.8999,
+    "Raging Spirits": 49.7329,
+    "Fireball": 247.7269,
+    "Flame Wall": 61.4335,
+    "Unearth": 52.8133
+   },
+   "12": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 263.7597,
+    "Raging Spirits": 49.7329,
+    "Fireball": 256.9146,
+    "Flame Wall": 73.1911,
+    "Unearth": 52.8133
+   }
+  },
+  "Unearth": {
+   "5": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 52.8133
+   },
+   "6": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 64.2631
+   },
+   "7": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 78.5184
+   },
+   "8": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 94.2241
+   },
+   "9": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 112.0551
+   },
+   "10": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 132.6962
+   },
+   "11": {
+    "Skeletal Warrior": 18.8554,
+    "Skeletal Arsonist": 21.9088,
+    "Spark": 170.0696,
+    "Raging Spirits": 49.7329,
+    "Fireball": 208.7461,
+    "Flame Wall": 23.7365,
+    "Unearth": 155.4565
+   }
+  }
+ },
+ "aumenti": {
+  "spell": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.06748295991758657,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.060810716942735654,
+   "Flame Wall": 0.0425547153118615,
+   "Unearth": 0.08903817788322277
+  },
+  "fire": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.02032520803247606,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.058595106687022946,
+   "Flame Wall": 0.07646872959366391,
+   "Unearth": 0.0
+  },
+  "lightning": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.04715775188511051,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.0022156102557124857,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0
+  },
+  "cold": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0
+  },
+  "elemental": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.06748295991758657,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.060810716942735654,
+   "Flame Wall": 0.07646872959366391,
+   "Unearth": 0.0
+  },
+  "physical": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.08903817788322277
+  },
+  "damage": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.06748295991758657,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.060810716942735654,
+   "Flame Wall": 0.07646872959366391,
+   "Unearth": 0.08903817788322277
+  },
+  "minion": {
+   "Skeletal Warrior": 0.050531943103832244,
+   "Skeletal Arsonist": 0.09109581538012113,
+   "Spark": 0.0,
+   "Raging Spirits": 0.07272449424827432,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0
+  },
+  "cast": {
+   "Skeletal Warrior": 0.0,
+   "Skeletal Arsonist": 0.0,
+   "Spark": 0.07810390569508008,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.07572069609923249,
+   "Flame Wall": 0.020542202936405962,
+   "Unearth": 0.09008904953865793
+  },
+  "minion_speed": {
+   "Skeletal Warrior": 0.1000031821122862,
+   "Skeletal Arsonist": 0.1064047323449937,
+   "Spark": 0.0,
+   "Raging Spirits": 0.09256447944921775,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0
+  }
+ },
+ "pool": {
+  "Skeletal Warrior": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.9789,
+   "cast": null,
+   "minion_speed": -0.0
+  },
+  "Skeletal Arsonist": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.0977,
+   "cast": null,
+   "minion_speed": -0.0602
+  },
+  "Spark": {
+   "spell": 0.4819,
+   "fire": 3.92,
+   "lightning": 1.1205,
+   "cold": null,
+   "elemental": 0.4819,
+   "physical": null,
+   "damage": 0.4819,
+   "minion": null,
+   "cast": 0.2803,
+   "minion_speed": null
+  },
+  "Raging Spirits": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.3751,
+   "cast": null,
+   "minion_speed": 0.0803
+  },
+  "Fireball": {
+   "spell": 0.6444,
+   "fire": 0.7066,
+   "lightning": 44.1343,
+   "cold": null,
+   "elemental": 0.6444,
+   "physical": null,
+   "damage": 0.6444,
+   "minion": null,
+   "cast": 0.3206,
+   "minion_speed": null
+  },
+  "Flame Wall": {
+   "spell": 1.3499,
+   "fire": 0.3077,
+   "lightning": null,
+   "cold": null,
+   "elemental": 0.3077,
+   "physical": null,
+   "damage": 0.3077,
+   "minion": null,
+   "cast": 3.868,
+   "minion_speed": null
+  },
+  "Unearth": {
+   "spell": 0.1231,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": 0.1231,
+   "damage": 0.1231,
+   "minion": null,
+   "cast": 0.11,
+   "minion_speed": null
+  }
+ }
+}

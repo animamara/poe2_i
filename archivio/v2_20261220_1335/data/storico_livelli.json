@@ -1,0 +1,10 @@
+{
+ "schema": "storico_livelli/v1",
+ "nota": "Una riga per livello. Righe dal 12/12 al 20/12 ricostruite da screenshot ed export; dalle prossime le salva l'app quando cambi la configurazione.",
+ "righe": [
+  {"livello": 11, "data": "2026-12-12", "origine": "screenshot", "dps": {"Spark": 21, "Fireball": 28.2, "Flame Wall": 17.5, "Unearth": 14}, "vita": 258, "es": 156, "res": {"fuoco": null, "freddo": null, "fulmine": null, "caos": null}},
+  {"livello": 17, "data": "2026-12-14", "origine": "screenshot + export", "dps": {"Spark": 39.3}, "vita": 340, "es": 240, "res": {"fuoco": 55, "freddo": 36, "fulmine": 25, "caos": 0}},
+  {"livello": 18, "data": "2026-12-18", "origine": "screenshot", "dps": {"Spark": 39.3, "Fireball": 75.5, "Flame Wall": 35.6, "Unearth": 44}, "vita": 393, "es": 240, "res": {"fuoco": 55, "freddo": 46, "fulmine": 35, "caos": 0}},
+  {"livello": 24, "data": "2026-12-20", "origine": "export PoB2", "dps": {}, "dps_pob2": {"Spark": 170.07, "Fireball": 208.75, "Flame Wall": 23.74, "Unearth": 52.81}, "vita": 472, "es": 242, "res": {"fuoco": 70, "freddo": 37, "fulmine": 27, "caos": 0}}
+ ]
+}
