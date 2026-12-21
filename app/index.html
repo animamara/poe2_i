@@ -222,6 +222,11 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 .newver[hidden]{display:none!important}
 .views .all{margin-left:auto}
 .newver ul{margin:4px 0 0 18px;padding:0;font-size:14px}.newver .t{flex:1;min-width:220px}
+.spf{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px;align-items:center}.spf .lab{font-size:13px;color:var(--mut);min-width:64px}
+.spf button{min-height:40px;padding:0 12px;border-radius:20px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:13px}
+.spf button[aria-pressed=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
+.dpos{color:var(--okt);font-weight:700}.dneg{color:var(--badt);font-weight:700}
+#spettri details.sd summary{cursor:pointer;font-weight:700}#spettri details.sd ul{margin:6px 0 0;padding-left:18px;font-weight:400;font-size:13px;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -240,6 +245,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
    <section class="box v-piano" id="passivi" aria-labelledby="pasH"></section>
    <section class="box v-piano" id="gemme"></section>
    <section class="box v-piano" id="serv"></section>
+   <section class="box v-piano" id="spettri"></section>
    <section class="box v-piano" id="atti"></section>
    <section class="box v-piano" id="equip"></section>
    <section class="box v-conf" id="config" aria-labelledby="cfgH"></section>
@@ -590,10 +596,38 @@ function setPreso(id,on){const s=new Set(CFG.presi||[]);on?s.add(id):s.delete(id
 function renderVer(){const V=D.ver,el=$('#newver');if(!V||!el)return;const visto=ls.get('verVista',null);
  if(visto===V.id){el.hidden=true;return}
  el.innerHTML=`<div class="t"><b>App aggiornata: ${esc(V.versione)}</b> <span class="small mut">I tuoi dati sono al sicuro: si salvano nella pagina e non si perdono con l'aggiornamento.</span><ul>${(V.novita||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div><button type="button" class="btn" id="verOk">Ok, visto</button>`;el.hidden=false}
+
+/* ===== Spettri: e se (data/spettri.json, da PoB2) ===== */
+let SPF=Object.assign({sp:'le',ruolo:'',danno:'',dove:'camp',ord:'dps'},ls.get('spf',{}));let spN=20;
+const DANNO={physical:'fisico',fire:'fuoco',cold:'freddo',lightning:'fulmine',chaos:'caos'},RUOLO={melee:'mischia',ranged:'distanza',caster:'incantatore'};
+function renderSpettri(){const E=D.spe,el=$('#spettri');if(!E){el.hidden=true;return}
+ const A=E.attuale,at=CFG.atto??D.stato?.posizione?.atto??2;
+ const pct=(v,b)=>{if(v==null||!b)return'<span class="mut">–</span>';const d=(v/b-1)*100;return `<span class="${d>=0?'dpos':'dneg'}">${d>=0?'+':''}${esc(fmt(d,0))}%</span>`};
+ let L=E.spettri.filter(r=>r.id!==A.id&&r.dps);
+ if(SPF.sp==='le')L=L.filter(r=>r.spirito<=A.spirito);
+ if(SPF.ruolo)L=L.filter(r=>r.ruolo.includes(SPF.ruolo));
+ if(SPF.danno)L=L.filter(r=>r.affinita.includes(SPF.danno));
+ if(SPF.dove==='camp')L=L.filter(r=>r.atto_min!=null&&r.atto_min<=at);
+ const key={dps:r=>r.dps,eff:r=>r.dps/r.spirito,vita:r=>r.vita}[SPF.ord];L.sort((a,b)=>key(b)-key(a));
+ const chips=(k,opts)=>opts.map(([v,t])=>`<button type="button" data-spf="${k}:${v}" aria-pressed="${SPF[k]===v}">${esc(t)}</button>`).join('');
+ const dove=r=>r.atto_min!=null?`Atto ${esc(r.atto_min)} <span class="mut">${esc(r.dove.find(d=>d.includes('(Act '+r.atto_min+')'))?.replace(/ \(Act \d\)/,'')||'')}</span>`:(r.mappe?'Mappe':esc(r.dove[0]||''));
+ const tipo=r=>[...r.affinita.map(a=>DANNO[a]||a),...r.ruolo.map(x=>RUOLO[x]||x)].join(' · ');
+ const det=r=>`<details class="sd"><summary>${esc(r.nome)}${r.anomalo?' <span class="chip c-verif">valore anomalo</span>':''}</summary><ul>${r.abilita.map(([n,v])=>`<li>${esc(n)}: ${v==null?'non calcolata':esc(fmt(v,0))+' DPS'}</li>`).join('')}<li>Res: fuoco ${esc(r.res.fuoco)} · freddo ${esc(r.res.freddo)} · fulmine ${esc(r.res.fulmine)} · caos ${esc(r.res.caos)}</li><li>Dove: ${esc(r.dove.join(', '))}</li></ul></details>`;
+ const row=r=>`<tr><th scope="row" data-l="Spettro">${det(r)}<span class="small mut">${esc(tipo(r))}</span></th><td data-l="Dove">${dove(r)}</td><td data-l="Spirito" class="r"><b>${esc(r.spirito)}</b> <span class="small ${r.spirito<=A.spirito?'dpos':'dneg'}">${r.spirito===A.spirito?'=':(r.spirito<A.spirito?'−':'+')+esc(Math.abs(r.spirito-A.spirito))}</span></td><td data-l="DPS" class="r"><b style="color:var(--fire2)">${esc(fmt(r.dps,0))}</b> ${pct(r.dps,A.dps)}<br><span class="small mut">${esc(r.abilita_top||'')}</span></td><td data-l="Vita" class="r">${esc(fmt(r.vita,0))} ${pct(r.vita,A.vita)}</td></tr>`;
+ el.innerHTML=`<div class="sec-h"><h2>Spettri: e se</h2><span class="small">Ora: <b>${esc(A.nome)}</b> · <b style="color:var(--fire2)">${esc(fmt(A.dps,0))}</b> DPS · vita ${esc(fmt(A.vita,0))} · ${esc(A.spirito)} Spirito</span></div>
+ <p class="small mut" style="margin:0 0 10px">Ogni spettro calcolato da PoB2 sul tuo build al posto del ${esc(A.nome)}. Percentuali rispetto a lui. <span class="chip c-verif">DA VERIFICARE</span></p>
+ <div class="spf"><span class="lab">Spirito</span>${chips('sp',[['le','≤ '+A.spirito+' (come ora)'],['all','tutti']])}</div>
+ <div class="spf"><span class="lab">Dove</span>${chips('dove',[['camp','fino all\'Atto '+at],['all','anche mappe']])}</div>
+ <div class="spf"><span class="lab">Ruolo</span>${chips('ruolo',[['','tutti'],['melee','mischia'],['ranged','distanza'],['caster','incantatore']])}</div>
+ <div class="spf"><span class="lab">Danno</span>${chips('danno',[['','tutti'],['physical','fisico'],['fire','fuoco'],['cold','freddo'],['lightning','fulmine'],['chaos','caos']])}</div>
+ <div class="spf"><span class="lab">Ordina</span>${chips('ord',[['dps','DPS'],['eff','DPS per Spirito'],['vita','vita (tank)']])}</div>
+ ${L.length?`<table class="stack"><thead><tr><th scope="col">Spettro</th><th scope="col">Dove</th><th scope="col" class="r">Spirito</th><th scope="col" class="r">DPS</th><th scope="col" class="r">Vita</th></tr></thead><tbody>${L.slice(0,spN).map(row).join('')}</tbody></table>${L.length>spN?`<button type="button" class="btn" id="spMore" style="margin-top:10px">Mostra altri (${L.length-spN})</button>`:''}`:'<p class="mut">Nessuno spettro con questi filtri.</p>'}
+ <p class="small mut" style="margin:10px 0 0">Base: ${esc(E.base.build)}, ${esc(E.base.gemma)}, supporti: ${esc(E.base.supporti)}; nemico ${esc(E.base.nemico)}. DPS = l'abilità più forte del mostro (in gioco alterna più abilità, quindi il valore reale può essere più basso). Lo Spirito in gioco può essere più basso per i mostri deboli (sconto 1.0 fino al 35%): vale quello che vedi in gioco. Fonte: dati spettri di PoB2 (validata 21/12), aggiornati ${esc(E.aggiornato)}.</p>`;
+}
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  const lv=CFG.liv??p.livello, at=CFG.atto??pos.atto;$('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(lv??'?')}${at!=null?' · Atto '+esc(at):''}</span>`;
- renderTl();renderUp();renderPas();renderGemme();renderServ();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
+ renderTl();renderUp();renderPas();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
@@ -611,6 +645,8 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(x=q('.vtab')){view=x.dataset.v;renderView();scrollTo({top:0});return}
  if(x=q('[data-st]')){const i=$('#'+x.dataset.st);i.value=(num(i.value)??num(i.placeholder)??0)+Number(x.dataset.d);readField(i.id);return}
  if(x=q('[data-pt]')){ptab=x.dataset.pt;renderPas();return}
+ if(x=q('[data-spf]')){const [k,v]=x.dataset.spf.split(':');SPF[k]=v;ls.set('spf',SPF);spN=20;renderSpettri();return}
+ if(q('#spMore')){spN+=20;renderSpettri();return}
  if(x=q('[data-preso]')){const id=x.dataset.preso;setPreso(id,!(CFG.presi||[]).includes(id));return}
  if(x=q('[data-gf]')){gfil=x.dataset.gf||null;renderAtti();return}
  if(x=q('[data-gv]')){decidi(x.dataset.gv,'VALIDATA');return}
@@ -647,7 +683,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione'].map(get));D.ver=ve;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri'].map(get));D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;
