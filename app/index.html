@@ -161,6 +161,7 @@ body:not([data-view=piano]) #tl{display:none}
 .fld{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--box)}
 .fld label,.fld .lab{font-size:13px;color:var(--mut);font-weight:600}
 .fld .pob{font-size:12px;color:#8a847a}
+.stl{display:none;margin-left:6px;width:18px;height:18px;border-radius:50%;background:#f0c96a;color:#1c1b19;font-weight:800;font-size:12px;line-height:18px;text-align:center;vertical-align:1px}.fld.vecchio .stl{display:inline-block}.stn{display:none;font-size:12px;color:#f0c96a;line-height:1.35}.fld.vecchio .stn{display:block}
 .spl{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;line-height:44px}
 .num{display:flex;align-items:center;gap:6px}
 .num input{width:100%;min-height:44px;padding:0 6px;border-radius:8px;border:1px solid var(--line);background:#1a1816;color:var(--ink);font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;text-align:center}
@@ -549,14 +550,23 @@ function refreshAll(){applyCfg();renderPanel();renderDeb();renderUp();renderGemm
 
 /* ---------- Configurazione ---------- */
 const stepper=(id,v,ph,dec)=>`<div class="num"><button type="button" data-st="${id}" data-d="-1" aria-label="meno">−</button><input id="${id}" inputmode="${dec?'decimal':'numeric'}" value="${v??''}" placeholder="${esc(ph??'')}"><button type="button" data-st="${id}" data-d="1" aria-label="più">+</button></div>`;
+/* valori inseriti a mano prima dell'ultimo export (Giuseppe 22/12) */
+const STK={c_vita:'vita',c_es:'es',c_sptot:'spTot',r_fuoco:'res_fuoco',r_freddo:'res_freddo',r_fulmine:'res_fulmine',r_caos:'res_caos'};
+function cfgVal(k){return k.startsWith('res_')?CFG.res?.[k.slice(4)]:CFG[k]}
+function expTime(){const t=Date.parse(D.stato?.decodificato_il||'');return isNaN(t)?null:t}
+function vecchio(k){const v=cfgVal(k),E=expTime();if(v==null||E==null)return false;const t=Date.parse(CFG.fts?.[k]||'');return isNaN(t)||t<E}
+function expData(){const t=expTime();return t?new Date(t).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):''}
+const stlHtml=()=>`<span class="stl" aria-hidden="true">!</span>`;
+const stnHtml=()=>`<span class="stn">! Inserito prima dell'ultimo export (${esc(expData())}): l'app usa ancora questo valore. Scrivi quello di oggi in gioco o svuota il campo per usare PoB2.</span>`;
+function updStale(){for(const [id,k] of Object.entries(STK)){const el=$('#'+id)?.closest('.fld');if(el)el.classList.toggle('vecchio',vecchio(k))}}
 function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effettive||{},sp=spiritoLibero();const rm=resMax();
- const fld=(id,l,v,ph,note)=>`<div class="fld"><label for="${id}">${l}</label>${stepper(id,v,ph)}<span class="pob">${note||'&nbsp;'}</span></div>`;
+ const fld=(id,l,v,ph,note)=>`<div class="fld${STK[id]&&vecchio(STK[id])?' vecchio':''}"><label for="${id}">${l}${STK[id]?stlHtml():''}</label>${stepper(id,v,ph)}<span class="pob">${note||'&nbsp;'}</span>${STK[id]?stnHtml():''}</div>`;
  $('#config').innerHTML=`<div class="sec-h"><h2 id="cfgH">Configurazione</h2><span class="cfgv"><span class="small mut">App <b style="color:var(--ink)">${esc(D.ver?.versione||'–')}</b></span><span class="saved" id="cfgSaved" title="${esc(D.bk?.ultimo?'Ultimo backup '+new Date(D.bk.ultimo).toLocaleDateString('it-IT'):'')}">${CFG.ts?'Salvato · '+esc(new Date(CFG.ts).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):'Valori dell\'ultimo export PoB2'}</span></span></div>
  <p class="small mut" style="margin:-6px 0 14px">Copia i numeri dal gioco (pannello personaggio e pannello gemme). Si salvano da soli: li leggo anche io, senza screenshot. Un campo vuoto usa il valore di PoB2, scritto in grigio.</p>
  <div class="cfg-top">${fld('c_liv','Livello',CFG.liv,p.livello,`Export: ${esc(p.livello??'–')}`)}${fld('c_atto','Atto',CFG.atto,st.posizione?.atto,'Cambia fasce e consigli')}${fld('c_vita','Vita',CFG.vita,d.vita,`PoB2 ${esc(d.vita??'–')}`)}${fld('c_es','Energy Shield',CFG.es,d.scudo_energia,`PoB2 ${esc(d.scudo_energia??'–')}`)}${fld('c_sptot','Spirito totale',CFG.spTot,st.spirito?.totale,`PoB2 ${esc(st.spirito?.totale??'–')}`)}${fld('c_punti','Punti passivi liberi',CFG.punti,'','')}
  <div class="fld"><span class="lab">Spirito libero</span><div class="spl" id="spLib" style="color:${sp.libero==null?'var(--mut)':sp.libero<0?'var(--badt)':'var(--okt)'}">${sp.libero??'–'}</div><span class="pob" id="spVoci">${sp.voci.map(v=>`${esc(v.nome)} ${v.costo}`).join(' · ')||'manca il totale'}</span></div></div>
  <h3 style="margin-bottom:8px">Resistenze <span class="cap">· limite ${esc(rm)}%, valori con la penalità dell'atto</span></h3>
- <div class="resg">${RK.map(([k,l])=>{const v=CFG.res?.[k]??d['res_'+k];const ok=v>=rm;return `<div class="fld resf ${ok?'ok':''}" id="rf_${k}"><label for="r_${k}">${l} %</label>${stepper('r_'+k,CFG.res?.[k],d['res_'+k])}<span class="st">${v==null?'':ok?'al limite':`mancano ${rm-v}%`}</span></div>`}).join('')}</div>
+ <div class="resg">${RK.map(([k,l])=>{const v=CFG.res?.[k]??d['res_'+k];const ok=v>=rm;return `<div class="fld resf ${ok?'ok':''}${vecchio('res_'+k)?' vecchio':''}" id="rf_${k}"><label for="r_${k}">${l} %${stlHtml()}</label>${stepper('r_'+k,CFG.res?.[k],d['res_'+k])}<span class="st">${v==null?'':ok?'al limite':`mancano ${rm-v}%`}</span>${stnHtml()}</div>`}).join('')}</div>
  <h3 style="margin-bottom:8px">Capacità supporti <span class="cap">· dal pannello gemme in gioco: usati / massimo per attributo</span></h3>
  <div class="resg">${CAPK.map(([k,l])=>{const [u,m]=capV(k);return `<div class="fld resf ${u<m?'ok':''}" id="cf_${k}"><label>${l}</label><span class="small mut">Usati</span>${stepper('cp_'+k+'_u',CFG.cap?.[k+'_u'],DEFCAP[k][0])}<span class="small mut">Massimo</span>${stepper('cp_'+k+'_m',CFG.cap?.[k+'_m'],DEFCAP[k][1])}<span class="st">${u>=m?'⚠ piena':`${m-u} liberi`}</span></div>`}).join('')}</div>
  <h3 style="margin-bottom:8px">Gemme <span class="cap">· livello e DPS dal pannello gemme</span></h3>
@@ -576,11 +586,11 @@ function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effet
  <p class="small mut" style="margin:6px 0 0">Una guida aggiunta entra IN ATTESA: la leggo al prossimo giro dell'attività pianificata (o quando me lo chiedi) e scrivo il riassunto.</p>`;
  renderGuide()}
 function gsText(g){const o=ORIG['dps:'+g.nome];if(o?.o==='app')return `APP ≈ ${fmt(o.v,1)} a liv. ${g.liv} (stima, da ${o.da==='gioco'?'valore in gioco':'PoB2'})`;if(o?.nota)return o.nota;return g.dps!=null&&g.pob?'in gioco = PoB2 ×'+fmt(g.dps/g.pob,2):'vuoto: uso PoB2'}
-function updCfgLive(){const d=D.stato?.difese_effettive||{},rm=resMax();
+function updCfgLive(){updStale();const d=D.stato?.difese_effettive||{},rm=resMax();
  for(const [k] of RK){const v=CFG.res?.[k]??d['res_'+k],ok=v>=rm,el=$('#rf_'+k);if(!el)continue;el.classList.toggle('ok',ok);el.querySelector('.st').textContent=v==null?'':ok?'al limite':`mancano ${rm-v}%`}
  gemList().forEach(g=>{const v=$('#gv_'+g.id),s=$('#gs_'+g.id);if(v)v.textContent=g.dps!=null?fmt(g.dps):'–';if(s)s.textContent=gsText(g)});
  const sp=spiritoLibero(),e=$('#spLib');if(e){e.textContent=sp.libero??'–';e.style.color=sp.libero==null?'var(--mut)':sp.libero<0?'var(--badt)':'var(--okt)';$('#spVoci').textContent=sp.voci.map(v=>`${v.nome} ${v.costo}`).join(' · ')}}
-function readField(id){const v=num($('#'+id)?.value);
+function readField(id){const v=num($('#'+id)?.value);if(STK[id])CFG.fts={...CFG.fts,[STK[id]]:new Date().toISOString()};
  if(id==='c_liv')CFG.liv=v;else if(id==='c_atto'){CFG.atto=v;if(v>=1&&v<=6){attoSel=v;renderTl();renderUp();renderAtti()}}else if(id==='c_vita')CFG.vita=v;else if(id==='c_es')CFG.es=v;else if(id==='c_sptot')CFG.spTot=v;else if(id==='c_punti')CFG.punti=v;
  else if(id.startsWith('r_')){CFG.res={...CFG.res,[id.slice(2)]:v}}
  else if(id.startsWith('cp_')){CFG.cap={...CFG.cap,[id.slice(3)]:v};const k=id.slice(3,6),[u,m]=capV(k),el=$('#cf_'+k);if(el){el.classList.toggle('ok',u<m);el.querySelector('.st').textContent=u>=m?'⚠ piena':`${m-u} liberi`}}
