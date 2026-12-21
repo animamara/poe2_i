@@ -1,0 +1,11 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.12 · 21/12/2026",
+ "id": "2026-12-21-v4.12",
+ "novita": [
+  "Tablet: le sezioni a due colonne (Consigli gemme, Valuta un oggetto, Configurazione, Attributi, Storico) si mettono su una colonna quando la colonna principale è stretta, invece di schiacciarsi",
+  "Storico per livello: colonna Spirito (totale e libero); tolta la colonna «Da»",
+  "Equipaggiamento › «Attributi dagli oggetti»: per ogni slot il pezzo di oggi e l'alternativa affiancati (vuoto = slot che si libera), con i totali di Forza, Intelligenza e Destrezza prima e dopo",
+  "Debolezze › Attributi: link «Vedi chi li porta e dove spostarli»"
+ ]
+}
