@@ -417,15 +417,21 @@ function renderServ(){
  const tot=sp.totale||0, used=sp.usato??(tot&&sp.libero!=null?tot-sp.libero:0);
  const fase=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
  const GL=Object.fromEntries(gemList().map(g=>[g.nome,g])),cnt=m=>{const g=GL[m.nome];return m.in_uso&&g&&g.srv?` <span class="mut">×${g.srv}${g.free?`, ${g.free} dallo scettro`:''}</span>`:''};
- const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}${cnt(m)}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
- const now=rec.filter(m=>m.consigliato_fase===fase), later=rec.filter(m=>m.consigliato_fase!==fase);
+ const fOk=id=>(decisioniApp[id]?.stato||D.fonti?.[id]?.stato)==='VALIDATA'&&D.fonti?.[id]?.uso!=='alternativa';
+ const okSrc=m=>(m.fonti||[]).filter(fOk);
+ const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}${cnt(m)}${!m.in_uso&&okSrc(m).length?`<br><span class="small mut" style="font-weight:400">${srcLine(okSrc(m))}</span>`:''}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${m.in_uso?'<span class="chip c-fire">ce l\'hai</span>':esc(m.livello)}</td><td data-l="Spirito" class="r">${m.in_uso?'<span class="mut">—</span>':cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
+ const FA=D.piano?.fasi||[],fs=FA[(attoSel||1)-1]||FA.find(f=>f.id===fase)||{},val=rec.filter(m=>okSrc(m).length),nog=rec.filter(m=>!okSrc(m).length);
+ const now=val.filter(m=>m.consigliato_fase===fs.id), later=val.filter(m=>m.consigliato_fase!==fs.id);
+ const fi=id=>{const i=FA.findIndex(f=>f.id===id);return i<0?99:i};later.sort((x,y)=>fi(x.consigliato_fase)-fi(y.consigliato_fase));
+ const fn=id=>FA.find(f=>f.id===id)?.nome||'senza atto indicato';
  $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">Spirito <b>${esc(sp.usato??(tot&&sp.libero!=null?tot-sp.libero:'–'))}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:var(--okt)">${esc(sp.libero??'–')}</b> libero</span></div>
  ${tot?`<div class="spbar" role="img" aria-label="Spirito usato ${esc(used)} su ${esc(tot)}"><div style="width:${Math.min(100,used/tot*100)}%;background:var(--fire)"></div></div>`:''}
  <table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col">Ruolo</th><th scope="col">Quando</th><th scope="col" class="r">Spirito</th><th scope="col" class="r">DPS</th><th scope="col">Affidabilità</th></tr></thead><tbody>
  ${cur.map(row).join('')}
- ${now.length?`<tr><td colspan="6" class="cap" style="padding-top:14px">Consigliati adesso</td></tr>${now.map(row).join('')}`:''}
+ <tr><td colspan="6" class="cap" style="padding-top:14px">Consigliati in ${esc(fs.nome||'questo atto')} dalle guide che hai validato${now.length?'':': nessun servitore nuovo'}</td></tr>${now.map(row).join('')}
  </tbody></table>
- ${later.length?`<details class="fase"><summary><span>Più avanti (${later.length}) <span class="small mut" style="font-weight:400">${later.map(m=>esc(m.nome)).join(', ')}</span></span></summary><table class="stack"><tbody>${later.map(row).join('')}</tbody></table></details>`:''}
+ ${later.length?`<details class="fase"><summary><span>Negli altri atti (${later.length}) <span class="small mut" style="font-weight:400">${later.map(m=>esc(m.nome)).join(', ')}</span></span></summary><table class="stack"><tbody>${later.map((m,i)=>(i===0||later[i-1].consigliato_fase!==m.consigliato_fase?`<tr><td colspan="6" class="cap" style="padding-top:12px">${esc(fn(m.consigliato_fase))}</td></tr>`:'')+row(m)).join('')}</tbody></table></details>`:''}
+ ${nog.length?`<details class="fase"><summary><span>Senza una guida validata (${nog.length}) <span class="small mut" style="font-weight:400">${nog.map(m=>esc(m.nome)).join(', ')}: non entrano nei consigli</span></span></summary><table class="stack"><tbody>${nog.map(row).join('')}</tbody></table></details>`:''}
  <p class="small mut" style="margin:10px 0 0">${esc(sp.nota||'')} DPS per singolo servitore, da PoB2.</p>`;
 }
 function renderGemme(){
@@ -532,7 +538,7 @@ function renderGuide(){const L=guideElenco().sort((a,b)=>({VALIDATA:0,'IN ATTESA
  <div class="act">${g.stato!=='VALIDATA'?`<button type="button" class="ok" data-gv="${esc(g.id)}">Valida</button>`:''}${g.stato!=='RIFIUTATA'?`<button type="button" class="no" data-gr="${esc(g.id)}">Rifiuta</button>`:''}</div>
  <div class="sum">${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div>
  ${notaGuida===g.id?`<div class="note">Validata. Per farla entrare nel piano scrivimi in chat: <b>«aggiorna il piano con ${esc(g.titolo)}»</b> <button type="button" class="btn" data-copy="aggiorna il piano con ${esc(g.titolo)}" style="min-height:36px">Copia</button></div>`:''}</div>`).join('')}
-async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};notaGuida=stato==='VALIDATA'?id:null;renderGuide();
+async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};notaGuida=stato==='VALIDATA'?id:null;renderGuide();renderServ();
  if(DB){try{await DB.doc(`decisioni/${ts}-${id}`).set({id_fonte:id,stato,motivo:'Deciso dall\'app',data:new Date().toISOString(),canale:'app',ts})}catch(e){}}}
 
 /* ---------- Passivi ---------- */
@@ -602,7 +608,7 @@ async function initDb(){try{if(!window.claude?.use)return;const db=await window.
  else if(CFG.ts){db.doc('config/attuale').set(JSON.parse(JSON.stringify(CFG))).catch(()=>{})}
  const L=await db.collection('livelli').get();L.docs.forEach(d=>{const r=d.data();livelliDb[r.livello]=r});renderSto();
  const Dd=await db.collection('decisioni').get();Dd.docs.map(d=>d.data()).sort((a,b)=>(a.ts||0)-(b.ts||0)).forEach(d=>{decisioniApp[d.id_fonte]={stato:d.stato,ts:d.ts}});
- const G=await db.collection('guide_nuove').get();guideNuove=G.docs.map(d=>d.data());renderGuide();
+ const G=await db.collection('guide_nuove').get();guideNuove=G.docs.map(d=>d.data());renderGuide();renderServ();
 }catch(e){}}
 
 /* ===== Motore dell'app (v4): DPS stimato da livello gemme e passivi presi, tarato su PoB2 (data/motore.json) ===== */
@@ -700,7 +706,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bResetOk')){CFG={};saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
- if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;renderTl();renderUp();renderAtti();renderPanel();return}
+ if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;renderTl();renderUp();renderAtti();renderServ();renderPanel();return}
  if(false){const d=document.getElementById('fase-'+a.dataset.fase);if(!d)return;
   document.querySelectorAll('details.fase').forEach(x=>x.open=x===d);d.classList.remove('hl');void d.offsetWidth;d.classList.add('hl');
   d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary').focus({preventScroll:true});return}
