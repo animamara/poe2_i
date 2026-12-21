@@ -60,6 +60,7 @@ aside{grid-column:2;grid-row:1;position:sticky;top:16px}
 main>section.collapsed>*:not(.sec-h){display:none!important}
 main>section.collapsed>.sec-h{margin-bottom:0}
 .csum{display:none}
+.cfgv{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
 #upgrade.collapsed>.sec-h>span,#passivi.collapsed>.sec-h>span{display:none}
 main>section.collapsed>.sec-h>.csum{display:block;flex:0 1 auto;max-width:68%;margin-left:auto;text-align:right;color:var(--ink);line-height:1.5}
 @container main (max-width:560px){main>section.collapsed>.sec-h>.csum{max-width:none;text-align:left;margin-left:0}}
@@ -550,7 +551,7 @@ function refreshAll(){applyCfg();renderPanel();renderDeb();renderUp();renderGemm
 const stepper=(id,v,ph,dec)=>`<div class="num"><button type="button" data-st="${id}" data-d="-1" aria-label="meno">−</button><input id="${id}" inputmode="${dec?'decimal':'numeric'}" value="${v??''}" placeholder="${esc(ph??'')}"><button type="button" data-st="${id}" data-d="1" aria-label="più">+</button></div>`;
 function renderCfg(){const st=D.stato||{},p=st.personaggio||{},d=st.difese_effettive||{},sp=spiritoLibero();const rm=resMax();
  const fld=(id,l,v,ph,note)=>`<div class="fld"><label for="${id}">${l}</label>${stepper(id,v,ph)}<span class="pob">${note||'&nbsp;'}</span></div>`;
- $('#config').innerHTML=`<div class="sec-h"><h2 id="cfgH">Configurazione</h2><span class="saved" id="cfgSaved" title="${esc(D.bk?.ultimo?'Ultimo backup '+new Date(D.bk.ultimo).toLocaleDateString('it-IT'):'')}">${CFG.ts?'Salvato · '+esc(new Date(CFG.ts).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):'Valori dell\'ultimo export PoB2'}</span></div>
+ $('#config').innerHTML=`<div class="sec-h"><h2 id="cfgH">Configurazione</h2><span class="cfgv"><span class="small mut">App <b style="color:var(--ink)">${esc(D.ver?.versione||'–')}</b></span><span class="saved" id="cfgSaved" title="${esc(D.bk?.ultimo?'Ultimo backup '+new Date(D.bk.ultimo).toLocaleDateString('it-IT'):'')}">${CFG.ts?'Salvato · '+esc(new Date(CFG.ts).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):'Valori dell\'ultimo export PoB2'}</span></span></div>
  <p class="small mut" style="margin:-6px 0 14px">Copia i numeri dal gioco (pannello personaggio e pannello gemme). Si salvano da soli: li leggo anche io, senza screenshot. Un campo vuoto usa il valore di PoB2, scritto in grigio.</p>
  <div class="cfg-top">${fld('c_liv','Livello',CFG.liv,p.livello,`Export: ${esc(p.livello??'–')}`)}${fld('c_atto','Atto',CFG.atto,st.posizione?.atto,'Cambia fasce e consigli')}${fld('c_vita','Vita',CFG.vita,d.vita,`PoB2 ${esc(d.vita??'–')}`)}${fld('c_es','Energy Shield',CFG.es,d.scudo_energia,`PoB2 ${esc(d.scudo_energia??'–')}`)}${fld('c_sptot','Spirito totale',CFG.spTot,st.spirito?.totale,`PoB2 ${esc(st.spirito?.totale??'–')}`)}${fld('c_punti','Punti passivi liberi',CFG.punti,'','')}
  <div class="fld"><span class="lab">Spirito libero</span><div class="spl" id="spLib" style="color:${sp.libero==null?'var(--mut)':sp.libero<0?'var(--badt)':'var(--okt)'}">${sp.libero??'–'}</div><span class="pob" id="spVoci">${sp.voci.map(v=>`${esc(v.nome)} ${v.costo}`).join(' · ')||'manca il totale'}</span></div></div>

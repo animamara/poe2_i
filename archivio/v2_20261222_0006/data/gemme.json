@@ -1,0 +1,306 @@
+{
+ "schema": "gemme/v3",
+ "aggiornato": "2026-12-21",
+ "stima_gioco": false,
+ "origine": "Ricalcolo PoB2 0.27 sul tuo export del 21/12 sera (liv. 29), Atto 2, nemico senza resistenze, Spark attraverso Flame Wall.",
+ "capacita": {
+  "testo": "Capacità supporti: l'ultimo dato è quello che hai inserito il 20/12 (Forza 9/9, Destrezza 1/1, Intelligenza 4/10). Aggiornalo in Configurazione se è cambiato."
+ },
+ "avviso": "Infernal Hound: PoB2 0.27 calcola solo il colpo del segugio. Non conta l'aura che incendia i nemici vicini né l'esplosione a comando, e non cambia con il livello della gemma (8, 9 e 10 danno lo stesso valore). I consigli sui suoi supporti sono quindi DA VERIFICARE in gioco.",
+ "consigli": [
+  {
+   "gemma": "Infernal Hound",
+   "ruolo": "Danno + ignite (ascendenza Loyal Hellhound)",
+   "supporti_attuali": [
+    "Wildfire",
+    "Magnified Area I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 144.92,
+   "dps_pob2_dopo": 144.92,
+   "chiave_gioco": "dps:Summon Infernal Hound",
+   "perche": "Il segugio incendia i nemici vicini: i supporti che contano sono quelli per l'ignite e l'area, che PoB2 non misura. In PoB2 nessun supporto alza il colpo rispetto a oggi (tabella sotto). Tieni Wildfire + Magnified Area I (diffondono l'ignite e allargano l'area). Searing Flame I abbassa il colpo in PoB2 ma rinforza l'ignite: provalo in gioco al posto di Magnified Area se il segugio sembra debole sui boss. Fire Exposure non cambia il segugio ma abbassa la resistenza al fuoco del nemico per tutto il resto del build: utile quando avrai un supporto Int libero. Meat Shield II lo rende più resistente ma dimezza il danno.",
+   "costo": "Spirito: PoB2 0.27 non gli assegna un costo, verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "tabella": {
+    "testo": "Infernal Hound: supporti provati in PoB2 al posto di Magnified Area I (DPS del colpo di un segugio)",
+    "righe": [
+     {
+      "caso": "Oggi: Wildfire + Magnified Area I",
+      "dps": 144.9
+     },
+     {
+      "caso": "Senza Wildfire",
+      "dps": 144.9
+     },
+     {
+      "caso": "Searing Flame I al posto di Magnified Area",
+      "dps": 128.4
+     },
+     {
+      "caso": "Searing Flame II al posto di Magnified Area",
+      "dps": 112.0
+     },
+     {
+      "caso": "Fire Exposure al posto di Magnified Area",
+      "dps": 144.9
+     },
+     {
+      "caso": "Elemental Armament II al posto di Magnified Area",
+      "dps": 144.9
+     },
+     {
+      "caso": "Infernal Legion I al posto di Magnified Area",
+      "dps": 144.9
+     },
+     {
+      "caso": "Meat Shield II al posto di Magnified Area",
+      "dps": 80.2
+     }
+    ]
+   }
+  },
+  {
+   "gemma": "Plague Harvester (spettro)",
+   "ruolo": "Prima linea (Bind Spectre)",
+   "supporti_attuali": [
+    "Brutality II",
+    "Minion Splash I"
+   ],
+   "togli": [
+    "Minion Splash I"
+   ],
+   "supporti": [
+    "Feeding Frenzy I"
+   ],
+   "dps_pob2_prima": 141.82,
+   "dps_pob2_dopo": 186.97,
+   "chiave_gioco": "dps:Spectre: Plague Harvester",
+   "perche": "Brutality II è giusto: il Plague Harvester fa danno fisico. Feeding Frenzy I al posto di Minion Splash porta il bersaglio singolo da 141,8 a 187,0 (+31,8%), ma perdi l'area sui gruppi. Il livello della gemma conta molto: liv. 8 = 174,5, liv. 9 = 211,3.",
+   "costo": "84 Spirito (dati PoB2 del mostro)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "tabella": {
+    "testo": "Spettro Plague Harvester: supporti provati in PoB2 al posto di Minion Splash I (bersaglio singolo)",
+    "righe": [
+     {
+      "caso": "Oggi: Brutality II + Minion Splash I",
+      "dps": 141.8
+     },
+     {
+      "caso": "Feeding Frenzy I al posto di Minion Splash",
+      "dps": 187.0
+     },
+     {
+      "caso": "Rage I al posto di Minion Splash",
+      "dps": 141.8
+     },
+     {
+      "caso": "Meat Shield I al posto di Minion Splash",
+      "dps": 88.4
+     },
+     {
+      "caso": "Spettro liv. 8 (stessi supporti)",
+      "dps": 174.5
+     },
+     {
+      "caso": "Spettro liv. 9",
+      "dps": 211.3
+     },
+     {
+      "caso": "Spettro liv. 10",
+      "dps": 250.3
+     }
+    ]
+   },
+   "nota": "PoB2: 141,8 → 187,0 DPS sul bersaglio singolo (+31,8%). Minion Splash non cambia il calcolo di PoB2 perché colpisce i nemici VICINI: lo perdi sui gruppi. Feeding Frenzy è un supporto di tier 3: verifica di averlo. DA VERIFICARE in gioco.",
+   "prossimo_passo": "Spectre liv. 8 (adesso): 141,8 → 174,5 DPS PoB2."
+  },
+  {
+   "gemma": "Spark",
+   "ruolo": "Abilità principale (attraverso Flame Wall)",
+   "supporti_attuali": [
+    "Rapid Casting I",
+    "Minion Pact I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 190.35,
+   "dps_pob2_dopo": 190.35,
+   "chiave_gioco": "dps:Spark",
+   "perche": "A posto. Passare attraverso Flame Wall lo porta da 100,2 a 190,3 DPS (PoB2). Minion Pact vale +30,1%.",
+   "costo": "mana a lancio + vita di un servitore (Minion Pact)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spark liv. 8 (adesso): 190,3 → 231,5 DPS PoB2."
+  },
+  {
+   "gemma": "Flame Wall",
+   "ruolo": "Muro: rinforza Spark e Fireball, evoca spiriti",
+   "supporti_attuali": [
+    "Ignite I",
+    "Prolonged Duration I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 24.57,
+   "dps_pob2_dopo": 24.57,
+   "chiave_gioco": "dps:Flame Wall",
+   "perche": "Il valore del muro sta nel danno che aggiunge ai proiettili. Flame Wall liv. 8 porta Spark a 222,6 e Fireball a 250,0.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Flame Wall liv. 8 (adesso): muro 24,6 → 36,5.",
+   "nota": "Concentrated Area dimezza l'area del muro: è più facile mancarlo con i proiettili e Raging Spirits può evocare meno spiriti. PoB2 non cambia il bonus ai proiettili. DA VERIFICARE in gioco."
+  },
+  {
+   "gemma": "Fireball",
+   "ruolo": "Boss e situazioni difficili",
+   "supporti_attuali": [
+    "Controlled Destruction",
+    "Fire Attunement"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 233.18,
+   "dps_pob2_dopo": 233.18,
+   "chiave_gioco": "dps:Fireball",
+   "perche": "A posto. Attraversa anche lui il muro (184,6 senza, 233,2 con). È l'abilità che sale di più con il livello.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Fireball liv. 8 (adesso): 233,2 → 310,4 DPS PoB2."
+  },
+  {
+   "gemma": "Unearth",
+   "ruolo": "Carne da macello e danno fisico",
+   "supporti_attuali": [
+    "Minion Instability",
+    "Brutality I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 68.87,
+   "dps_pob2_dopo": 68.87,
+   "chiave_gioco": "dps:Unearth",
+   "perche": "A posto. Brutality vale +31,5%.",
+   "costo": "un supporto di Intelligenza e uno di Forza",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Unearth liv. 8 (adesso): 68,9 → 102,5 DPS PoB2."
+  },
+  {
+   "gemma": "Skeletal Arsonist",
+   "ruolo": "Danno (servitore, 2 evocati)",
+   "supporti_attuali": [
+    "Multishot I",
+    "Elemental Armament I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 24.57,
+   "dps_pob2_dopo": 24.57,
+   "chiave_gioco": "dps:Skeletal Arsonist",
+   "perche": "Dipende da quante bombe colpiscono lo stesso nemico. PoB2 calcola UNA bomba: con Multishot 24,6, senza 50,8.",
+   "costo": "Spirito: verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "nota": "PoB2 calcola UNA bomba che colpisce. Multishot: +2 bombe, 35% meno danno e 20% meno velocità. Per 2 Arsonist su un bersaglio solo: senza Multishot 2×50,8 = 101,6; con Multishot 2×24,6 = 49,1 se colpisce 1 bomba, 98,3 se 2, 147,4 se tutte 3. Conviene toglierlo solo se di solito colpiscono al boss 1-2 bombe su 3. Sui gruppi Multishot copre più area. DA VERIFICARE in gioco.",
+   "tabella": {
+    "testo": "2 Arsonist, bersaglio singolo (PoB2 × numero di bombe che colpiscono)",
+    "righe": [
+     {
+      "caso": "Senza Multishot (1 bomba)",
+      "dps": 101.6
+     },
+     {
+      "caso": "Multishot, colpisce 1 bomba su 3",
+      "dps": 49.1
+     },
+     {
+      "caso": "Multishot, colpiscono 2 bombe",
+      "dps": 98.3
+     },
+     {
+      "caso": "Multishot, colpiscono 3 bombe",
+      "dps": 147.4
+     }
+    ]
+   }
+  },
+  {
+   "gemma": "Raging Spirits",
+   "ruolo": "Danno (servitori a tempo)",
+   "supporti_attuali": [
+    "Elemental Armament I",
+    "Prolonged Duration I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 73.92,
+   "dps_pob2_dopo": 73.92,
+   "chiave_gioco": "dps:Raging Spirits",
+   "perche": "A posto. Minion Pact non si applica.",
+   "costo": "30 Spirito",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Raging Spirits liv. 8 (adesso): 73,9 → 110,6 DPS per spirito.",
+   "nota": "PoB2 non calcola quanti spiriti evochi: il DPS è per singolo spirito."
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "ruolo": "Tank secondario (3 guerrieri, scettro Damnation Grinder)",
+   "supporti_attuali": [
+    "Meat Shield I",
+    "Rage I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 19.3,
+   "dps_pob2_dopo": 19.3,
+   "chiave_gioco": "dps:Skeletal Warrior",
+   "perche": "Ora la prima linea è il Plague Harvester. Se ti serve Spirito, il guerriero a pagamento (il terzo) è il primo da togliere: i 2 gratis dello scettro restano.",
+   "costo": "Spirito: verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "difensivo": true
+  }
+ ],
+ "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco.",
+ "minion_pact": {
+  "testo": "Dove rende Minion Pact (PoB2, stesso build, spostando solo il supporto)",
+  "righe": [
+   {
+    "abilita": "Spark",
+    "senza": 146.28,
+    "con": 190.35
+   },
+   {
+    "abilita": "Fireball",
+    "senza": 233.18,
+    "con": 304.92
+   },
+   {
+    "abilita": "Unearth",
+    "senza": 68.87,
+    "con": 93.69
+   },
+   {
+    "abilita": "Flame Wall",
+    "senza": 24.57,
+    "con": 32.85
+   }
+  ]
+ }
+}

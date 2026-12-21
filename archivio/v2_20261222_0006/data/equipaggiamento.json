@@ -1,0 +1,220 @@
+{
+ "schema": "equipaggiamento/v1",
+ "aggiornato": "2026-12-20",
+ "priorita": [
+  {
+   "testo": "Resistenza al freddo (oggi 37% con la penalità dell'Atto 2, limite 75%)",
+   "perche": "Il boss dell'Atto 1 fa danni da freddo",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false
+  },
+  {
+   "testo": "Resistenza al fulmine prima del boss dell'Atto 2 (oggi 27%, limite 75%): è la più bassa",
+   "perche": "Il boss dell'Atto 2 fa danni da fulmine",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false
+  },
+  {
+   "testo": "Vita massima su ogni pezzo che la può avere",
+   "perche": "Il tuo punto debole è la difesa",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true
+  },
+  {
+   "testo": "Controlla il venditore a ogni livello",
+   "perche": "Basi e resistenze economiche durante la campagna",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "mobalytics-aaron-levelling"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": true
+  }
+ ],
+ "per_slot": [
+  {
+   "slot": "Scettro",
+   "attuale": "Damnation Grinder, Rattling Sceptre (Spirito 134, +Spirito, alleati +46% danno, Skeletal Warrior liv. 6)",
+   "cerca": "+ livello delle gemme servitore, % Spirito aumentato, danno dei servitori",
+   "fonti": [
+    "maxroll-minion-army-leveling",
+    "mobalytics-aaron-levelling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Focus / scudo",
+   "attuale": "Loath Charm, Woven Focus (17 ES, 10% più danno incantesimi, runa +10% res freddo)",
+   "cerca": "Energy Shield e resistenze; uno scudo dà anche blocco",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Elmo",
+   "attuale": "Agony Salvation, Twig Circlet (24 ES, +1 livello servitori, res fuoco, runa +10% res fulmine)",
+   "cerca": "+ livello dei servitori, vita, resistenze",
+   "fonti": [
+    "mobalytics-aaron-levelling"
+   ],
+   "pre_1_0": false
+  },
+  {
+   "slot": "Corazza",
+   "attuale": "Behemoth Shelter, Feathered Robe (48 ES, +Spirito, rune +14% fuoco e +10% fulmine)",
+   "cerca": "Armatura + Energy Shield, vita, resistenze; runa di resistenza se ha uno slot",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Guanti",
+   "attuale": "Rift Claw, Torn Gloves (11 ES, mana, res fuoco)",
+   "cerca": "Vita e resistenze",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Stivali",
+   "attuale": "Victory Pace, Mail Sabatons (+15% velocità, vita, res fuoco, runa +10% res fulmine)",
+   "cerca": "Velocità di movimento, vita, resistenze",
+   "fonti": [
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  },
+  {
+   "slot": "Amuleto e anelli",
+   "attuale": "Kraken Pendant (+1 incantesimi, ES, res fuoco); Frosted Ruby Ring (res fuoco); Searing Sapphire Ring (res freddo, +Forza)",
+   "cerca": "Resistenze e vita: sono gli slot più facili per chiudere le resistenze; amuleto con + livello servitori",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "maxroll-minion-army-leveling"
+   ],
+   "pre_1_0": true
+  }
+ ],
+ "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno.",
+ "nota_stato": "Valori PoB2 del 20/12 (liv. 24, penalità Atto 2 -10%): vita 472, ES 242, res fuoco 70 / freddo 37 / fulmine 27 / caos 0. Nessuno screenshot nuovo.",
+ "slot": [
+  {
+   "k": "Weapon 1",
+   "slot": "Scettro",
+   "nome": "Damnation Grinder",
+   "base": "Rattling Sceptre",
+   "valori": {
+    "intelligenza": 6
+   }
+  },
+  {
+   "k": "Weapon 2",
+   "slot": "Focus",
+   "nome": "Loath Charm",
+   "base": "Woven Focus",
+   "valori": {
+    "es_base": 17,
+    "freddo": 10
+   }
+  },
+  {
+   "k": "Helmet",
+   "slot": "Elmo",
+   "nome": "Agony Salvation",
+   "base": "Twig Circlet",
+   "valori": {
+    "es_base": 24,
+    "fulmine": 10,
+    "vita": 9,
+    "fuoco": 8
+   }
+  },
+  {
+   "k": "Body Armour",
+   "slot": "Corazza",
+   "nome": "Behemoth Shelter",
+   "base": "Feathered Robe",
+   "valori": {
+    "es_base": 48,
+    "fuoco": 14,
+    "fulmine": 17,
+    "spirito": 33
+   }
+  },
+  {
+   "k": "Gloves",
+   "slot": "Guanti",
+   "nome": "Rift Claw",
+   "base": "Torn Gloves",
+   "valori": {
+    "es_base": 11,
+    "fulmine": 10,
+    "intelligenza": 7,
+    "fuoco": 8
+   }
+  },
+  {
+   "k": "Boots",
+   "slot": "Stivali",
+   "nome": "Victory Pace",
+   "base": "Mail Sabatons",
+   "valori": {
+    "fulmine": 10,
+    "vita": 21,
+    "fuoco": 12
+   }
+  },
+  {
+   "k": "Amulet",
+   "slot": "Amuleto",
+   "nome": "Kraken Pendant",
+   "base": "Crimson Amulet",
+   "valori": {
+    "es": 20,
+    "fuoco": 12
+   }
+  },
+  {
+   "k": "Ring 1",
+   "slot": "Anello 1",
+   "nome": "Frosted Ruby Ring of the Newt",
+   "base": "",
+   "valori": {
+    "fuoco": 26
+   }
+  },
+  {
+   "k": "Ring 2",
+   "slot": "Anello 2",
+   "nome": "Searing Sapphire Ring of the Wrestler",
+   "base": "",
+   "valori": {
+    "freddo": 27,
+    "forza": 10
+   }
+  },
+  {
+   "k": "Belt",
+   "slot": "Cintura",
+   "nome": "Cataclysm Locket",
+   "base": "Plate Belt",
+   "valori": {
+    "forza": 12,
+    "freddo": 15
+   }
+  }
+ ],
+ "slot_nota": "Valori letti dall'export PoB2, prima della penalità dell'atto. Non contate le righe «Bonded» delle rune."
+}

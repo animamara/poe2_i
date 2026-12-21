@@ -1,0 +1,10 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.18 · 21/12/2026",
+ "id": "2026-12-21-v4.18",
+ "novita": [
+  "Configurazione: in alto a destra c'è la versione dell'app",
+  "Sezioni compresse: a destra del titolo compare un riassunto (debolezze aperte, numero di consigli gemme e per atto, resistenze e attributi, ultimo livello nello storico); Cosa migliorare e Passivi restano senza testo; sul telefono il riassunto va sotto il titolo",
+  "La sezione «Spettri: e se» ora si chiama semplicemente «Spettri»"
+ ]
+}
