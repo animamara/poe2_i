@@ -1,0 +1,11 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.8 · 21/12/2026",
+ "id": "2026-12-21-v4.8",
+ "novita": [
+  "Debolezze › Attributi: i pezzi che ti tengono Forza e Intelligenza, e quanto deve darne un sostituto (dalla tua nota)",
+  "«Valuta un oggetto» legge anche Forza, Intelligenza e Destrezza e ti avvisa se l'oggetto ti porta sotto il richiesto",
+  "Nuova sezione «Debolezze» in cima al Piano: categorie trovate dai tuoi dati (resistenze, mana, attributi, vita ed ES, Spirito, danno) con le mosse calcolate; confermi o scarti, e le confermate salgono in cima a «Cosa migliorare»",
+  "Opzioni nuove: passivo Mana Blessing e «+5 a un attributo» su Intelligenza"
+ ]
+}

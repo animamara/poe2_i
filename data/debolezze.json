@@ -1,4 +1,13 @@
 {
+ "attributi": {
+  "forza": 61.0,
+  "intelligenza": 53.0,
+  "destrezza": 7.0,
+  "req_forza": 55,
+  "req_int": 41.0,
+  "req_int_gemme8": 48,
+  "req_destrezza": 7.0
+ },
  "schema": "debolezze/v1",
  "aggiornato": "2026-12-21",
  "categorie": [
@@ -109,8 +118,13 @@
     },
     {
      "k": "Forza (serve 55)",
-     "v": "61",
-     "c": "ok"
+     "v": "61 · margine 6",
+     "c": "warn"
+    },
+    {
+     "k": "Pezzi da cui dipendi per gli attributi",
+     "v": "Scettro (Int +6), Guanti (Int +7), Anello 2 (For +10), Cintura (For +14)",
+     "c": "warn"
     },
     {
      "k": "Supporti Forza / Destrezza",
@@ -119,6 +133,26 @@
     }
    ],
    "mosse": [
+    {
+     "t": "Cintura Gale Bond: ti tiene la Forza",
+     "d": "+14 For",
+     "n": "Senza questo pezzo scendi a 47, sotto i 55 richiesti: il sostituto deve darne almeno 8. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
+    },
+    {
+     "t": "Anello 2 Searing Sapphire Ring of the Wrestler: ti tiene la Forza",
+     "d": "+10 For",
+     "n": "Senza questo pezzo scendi a 51, sotto i 55 richiesti: il sostituto deve darne almeno 4. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
+    },
+    {
+     "t": "Guanti Rift Claw: ti tiene l'Intelligenza",
+     "d": "+7 Int",
+     "n": "Senza questo pezzo scendi a 46, sotto i 48 richiesti dalle gemme a liv. 8: il sostituto deve darne almeno 2. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
+    },
+    {
+     "t": "Scettro Damnation Grinder: ti tiene l'Intelligenza",
+     "d": "+6 Int",
+     "n": "Senza questo pezzo scendi a 47, sotto i 48 richiesti dalle gemme a liv. 8: il sostituto deve darne almeno 1. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
+    },
     {
      "t": "«+5 a un attributo» (1 punto)",
      "d": "+5 Int o For",
@@ -133,7 +167,7 @@
    "opzioni": [
     "p-int"
    ],
-   "nota": "Per alzare le gemme la Forza basta (PoB2: richiesta 55). Il limite vero sono i supporti di Forza e Destrezza già pieni."
+   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 6 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
   },
   {
    "id": "vita",

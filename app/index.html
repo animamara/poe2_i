@@ -573,6 +573,7 @@ function renderSto(){const base=(D.sl?.righe||[]);const m=new Map(base.map(r=>[r
  <p class="small mut" style="margin:10px 0 0">${esc(D.sl?.nota||'')} In grigio i DPS solo PoB2.</p>`}
 
 /* ---------- Equipaggiamento ---------- */
+const ATTR={strength:'forza',dexterity:'destrezza',intelligence:'intelligenza'};
 function parseItem(t){const v={};const add=(k,n)=>v[k]=(v[k]||0)+n;
  for(const line of String(t).split('\n')){let m;
   if(m=line.match(/([+-]\d+)% to all Elemental Resistances/i))['fuoco','freddo','fulmine'].forEach(k=>add(k,+m[1]));
@@ -580,13 +581,19 @@ function parseItem(t){const v={};const add=(k,n)=>v[k]=(v[k]||0)+n;
   else if(m=line.match(/([+-]\d+) to maximum Life/i))add('vita',+m[1]);
   else if(m=line.match(/([+-]\d+) to maximum Energy Shield/i))add('es',+m[1]);
   else if(m=line.match(/^Energy Shield: (\d+)/i))add('es_base',+m[1]);
-  else if(m=line.match(/([+-]\d+) to Spirit/i))add('spirito',+m[1])}
+  else if(m=line.match(/([+-]\d+) to Spirit/i))add('spirito',+m[1]);
+  else if(m=line.match(/([+-]\d+) to all Attributes/i))['forza','destrezza','intelligenza'].forEach(k=>add(k,+m[1]));
+  else if(m=line.match(/([+-]\d+) to (Strength|Dexterity|Intelligence) and (Strength|Dexterity|Intelligence)/i))[m[2],m[3]].forEach(x=>add(ATTR[x.toLowerCase()],+m[1]));
+  else if(m=line.match(/([+-]\d+) to (Strength|Dexterity|Intelligence)\b/i))add(ATTR[m[2].toLowerCase()],+m[1])}
  return v}
 function itemOpt(){const s=(D.eq?.slot||[]).find(x=>x.k===slotSel);if(!s||!itemTxt.trim())return null;const nv=parseItem(itemTxt),a=D.up.attuale,o=s.valori;const dopo={...a};
  RK.forEach(([k])=>{if(a['res_'+k]!=null)dopo['res_'+k]=a['res_'+k]-(o[k]||0)+(nv[k]||0)});
  if(a.vita!=null)dopo.vita=a.vita-(o.vita||0)+(nv.vita||0);if(a.es!=null)dopo.es=a.es-(o.es||0)+(nv.es||0);
- return {id:'__item',titolo:`Oggetto incollato al posto di ${s.slot}`,dopo,nv,nota:'ES solo dai valori piatti: l\'ES base del pezzo cambia con le % del tuo albero.'}}
-const TAG=[['fuoco','f','F'],['freddo','c','C'],['fulmine','l','L'],['caos','x','Caos'],['vita','h','Vita'],['es','e','ES'],['es_base','e','ES base'],['spirito','s','Spirito']];
+ const At=D.deb?.attributi,avv=[];if(At){for(const [k,n,r] of [['forza','Forza',At.req_forza],['intelligenza','Intelligenza',At.req_int],['destrezza','Destrezza',At.req_destrezza]]){const prima=At[k],dopoA=prima-(o[k]||0)+(nv[k]||0);if(dopoA===prima)continue;
+  avv.push(dopoA<r?`⚠ ${n} ${prima} → ${dopoA}: sotto i ${r} richiesti, qualcosa smette di funzionare`:`${n} ${prima} → ${dopoA} (richiesti ${r})`)}
+  if(At.req_int_gemme8&&(nv.intelligenza||0)!==(o.intelligenza||0)){const di=At.intelligenza-(o.intelligenza||0)+(nv.intelligenza||0);if(di<At.req_int_gemme8&&di>=At.req_int)avv.push(`Con le gemme a liv. 8 servono ${At.req_int_gemme8} di Intelligenza`)}}
+ return {id:'__item',titolo:`Oggetto incollato al posto di ${s.slot}`,dopo,nv,nota:(avv.length?avv.join(' · ')+'. ':'')+'ES solo dai valori piatti: l\'ES base del pezzo cambia con le % del tuo albero.'}}
+const TAG=[['forza','s','For'],['intelligenza','e','Int'],['destrezza','h','Des'],['fuoco','f','F'],['freddo','c','C'],['fulmine','l','L'],['caos','x','Caos'],['vita','h','Vita'],['es','e','ES'],['es_base','e','ES base'],['spirito','s','Spirito']];
 const tagsOf=v=>TAG.filter(([k])=>v?.[k]).map(([k,c,l])=>`<span class="${c}">${l} ${['fuoco','freddo','fulmine','caos'].includes(k)?v[k]+'%':'+'+v[k]}</span>`).join('')||'<span class="z">niente res, vita o ES</span>';
 function renderEquip(){const E=D.eq;if(!E)return;const a=D.up?.attuale||{},rm=resMax();
  const cerca=s=>{const p=(E.per_slot||[]).find(x=>x.slot.toLowerCase().startsWith(s.slot.toLowerCase().replace(/ \d$/,'').slice(0,5)));return p?.cerca};

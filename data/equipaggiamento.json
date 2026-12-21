@@ -115,7 +115,9 @@
    "slot": "Scettro",
    "nome": "Damnation Grinder",
    "base": "Rattling Sceptre",
-   "valori": {}
+   "valori": {
+    "intelligenza": 6
+   }
   },
   {
    "k": "Weapon 2",
@@ -159,6 +161,7 @@
    "valori": {
     "es_base": 11,
     "fulmine": 10,
+    "intelligenza": 7,
     "fuoco": 8
    }
   },
@@ -198,7 +201,8 @@
    "nome": "Searing Sapphire Ring of the Wrestler",
    "base": "",
    "valori": {
-    "freddo": 27
+    "freddo": 27,
+    "forza": 10
    }
   },
   {
@@ -207,6 +211,7 @@
    "nome": "Gale Bond",
    "base": "Wide Belt",
    "valori": {
+    "forza": 14,
     "fulmine": 11
    }
   }

@@ -50,6 +50,14 @@ for k, nome in NOMI.items():
             add('es_base', int(m.group(1)))
         elif m := re.match(r'^\+(\d+) to Spirit', t):
             add('spirito', int(m.group(1)))
+        elif m := re.match(r'^\+(\d+) to all Attributes', t):
+            for key in ('forza', 'destrezza', 'intelligenza'):
+                add(key, int(m.group(1)))
+        elif m := re.match(r'^\+(\d+) to (Strength|Dexterity|Intelligence)$', t.strip()):
+            add({'strength': 'forza', 'dexterity': 'destrezza', 'intelligence': 'intelligenza'}[m.group(2).lower()], int(m.group(1)))
+        elif m := re.match(r'^\+(\d+) to (Strength|Dexterity|Intelligence) and (Strength|Dexterity|Intelligence)$', t.strip()):
+            for g in (2, 3):
+                add({'strength': 'forza', 'dexterity': 'destrezza', 'intelligence': 'intelligenza'}[m.group(g).lower()], int(m.group(1)))
     slot.append({'k': k, 'slot': nome, 'nome': righe[1] if len(righe) > 1 else '', 'base': righe[2] if len(righe) > 2 and not righe[2].startswith(('Unique', 'Spirit', 'Charm')) else '', 'valori': v})
 
 eq['slot'] = slot

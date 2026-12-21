@@ -47,11 +47,23 @@ attr1 = [c for c in C if c['nome'] == 'Attribute' and len(c['path']) == 1]
 ib = [c for c in best('Int') if c['nome'] != 'Attribute']
 mosse = [{'t': '«+5 a un attributo» (1 punto)', 'd': '+5 Int o For', 'n': f"{len(attr1)} nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a {f(I+5,0)}, quasi il {ir['9']} che serve per le gemme a liv. 9 (liv. 31)."}]
 mosse += [{'t': f"{c['nome']} ({len(c['path'])} punti)", 'd': f"+{f(c['v']['Int']-I,0)} Int", 'n': c['stats'].replace(' · ', ', ') + '.'} for c in ib[:1]]
+# Pezzi che «tengono» gli attributi (nota di Giuseppe 21/12: non può cambiarli senza perdere Forza/Intelligenza richieste)
+RS, RI = req['str_req'], ir['8']
+legati = []
+for sl in eq['slot']:
+    fz, it = sl['valori'].get('forza', 0), sl['valori'].get('intelligenza', 0)
+    if fz and S - fz < RS: legati.append((sl, 'Forza', fz, RS - (S - fz)))
+    if it and I - it < RI: legati.append((sl, 'Intelligenza', it, RI - (I - it)))
+for sl, at, v, serve in legati:
+    mosse.insert(0, {'t': f"{sl['slot']} {sl['nome']}: ti tiene {'la Forza' if at=='Forza' else "l'Intelligenza"}", 'd': f"+{v} {at[:3]}",
+      'n': f"Senza questo pezzo scendi a {f((S if at=='Forza' else I)-v,0)}, sotto i {RS if at=='Forza' else RI} richiesti{'' if at=='Forza' else ' dalle gemme a liv. 8'}: il sostituto deve darne almeno {f(serve,0)}. Ogni punto «+5 {at}» preso nell'albero abbassa questa soglia di 5."})
 cats.append({'id': 'attr', 'gruppo': 'Attributi', 'nome': 'Intelligenza e Forza', 'stato': 'critica' if I < ir['8'] else 'occhio' if I < ir['10'] else 'ok',
   'vedo': [{'k': 'Intelligenza', 'v': f(I, 0), 'c': 'ink'}, {'k': 'Serve per gemme liv. 9 / 10', 'v': f"{ir['9']} / {ir['10']}", 'c': 'warn' if I < ir['10'] else 'ok'},
-           {'k': f"Forza (serve {req['str_req']})", 'v': f(S, 0), 'c': 'ok' if S >= req['str_req'] else 'bad'}, {'k': 'Supporti Forza / Destrezza', 'v': 'cap', 'c': 'cap'}],
+           {'k': f"Forza (serve {req['str_req']})", 'v': f"{f(S, 0)} · margine {f(S-RS,0)}", 'c': 'warn' if S - RS < 10 else 'ok'},
+           {'k': 'Pezzi da cui dipendi per gli attributi', 'v': ', '.join(f"{x[0]['slot']} ({x[1][:3]} +{x[2]})" for x in legati) or 'nessuno', 'c': 'warn' if legati else 'ok'},
+           {'k': 'Supporti Forza / Destrezza', 'v': 'cap', 'c': 'cap'}],
   'mosse': mosse, 'opzioni': ['p-int'],
-  'nota': f"Per alzare le gemme la Forza basta (PoB2: richiesta {req['str_req']}). Il limite vero sono i supporti di Forza e Destrezza già pieni."})
+  'nota': f"Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di {f(S-RS,0)} Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."})
 # Vita ed ES
 eb = best('EnergyShield')
 mosse = [{'t': f"Passivo Energy Shield ({len(c['path'])} punt{'o' if len(c['path'])==1 else 'i'}, nodo {c['id']})", 'd': f"ES {f(b['EnergyShield'],0)} → {f(c['v']['EnergyShield'],0)}", 'n': c['stats'] + '.'} for c in eb[:2]]
@@ -66,7 +78,8 @@ cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': '
 cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
   'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
   'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['spec_ff', 'spark8', 'fireball8', 'spectre8']})
-out = {'schema': 'debolezze/v1', 'aggiornato': up['aggiornato'], 'categorie': cats,
+out = {'attributi': {'forza': S, 'intelligenza': I, 'destrezza': b['Dex'], 'req_forza': RS, 'req_int': b['ReqInt'], 'req_int_gemme8': RI, 'req_destrezza': b['ReqDex']},
+  'schema': 'debolezze/v1', 'aggiornato': up['aggiornato'], 'categorie': cats,
   'origine': "Calcolato con PoB2 0.27 sul tuo export (passivi raggiungibili in 1-3 punti, requisiti di attributo delle gemme) e sull'equipaggiamento. Soglie: resistenza critica se più di 20 punti sotto il limite; mana critico se rigeneri meno di quanto consuma Spark lanciato di continuo. Consigli DA VERIFICARE."}
 json.dump(out, open(R / 'debolezze.json', 'w'), ensure_ascii=False, indent=1)
 # opzioni nuove nel Piano (fascia attuale): stesso build, effetto fuori dalle misure del riquadro
