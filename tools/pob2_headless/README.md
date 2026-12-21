@@ -7,3 +7,10 @@
 5. `python3 tools/applica_ricalcolo.py risultati.tsv` scrive stato.json, servitori.json e i valori «dopo» in piano.json.
 
 `ricalcola.lua` imposta la penalità resistenze su Atto 1: va cambiata quando Eliha avanza (Atto 2 = indice 2, ecc.).
+
+## Spettri: e se (21/12)
+1. `build_spettri_liv24.xml` = build_liv24 + gruppo "Spettro" (gemma Spectre liv. 7 su Plague Harvester) + `<Spectre id>` nel `<Build>`.
+2. `python3 -I tools/estrai_spettri.py PathOfBuilding-PoE2/src/Data/Spectres.lua data/spettri_pob2.json` e lista id.
+3. Da `src/`: `ATTO=2 luajit spettri_whatif.lua build_spettri.xml ids.txt | grep ^ROW > spettri.tsv` (611 spettri in ~2 min, ogni abilità del mostro).
+4. `python3 -I tools/genera_spettri.py data/spettri_pob2.json spettri.tsv data/spettri.json <id spettro attuale> <data>`.
+Con un nuovo export: rifare il build con lo spettro e i SUOI supporti, poi i passi 3-4.

@@ -1,0 +1,611 @@
+ROW	Metadata/Monsters/LeagueAbyss/Lightless/Cocoon3Spectre	1975.0000	33.0000	Basic Attack=124.3409;Large Ball Spit=0.0000;Large Ball Impact=178.3856;Large Ball Flame Geyser=116.2293;Small Ball Spit=0.0000;Small Ball Impact=156.3970
+ROW	Metadata/Monsters/LeagueAbyss/Lightless/MorayClanCasterSpectre	1293.0000	52.0000	Basic Attack=88.2971;Flamethrower=17.3107;Fireball=0.0000
+ROW	Metadata/Monsters/LeagueAbyss/Lightless/CarrionWingAbyssSpectre	1166.0000	63.0000	Basic Attack=70.5050;Beam=31.6487;Beam Impact=61.3758
+ROW	Metadata/Monsters/LeagueAbyss/Lightless/SerpentClanCasterAbyssSpectre	1256.0000	59.0000	Basic Attack=75.7322
+ROW	Metadata/Monsters/LeagueAbyss/Pit/PrimordialMonster2Spectre	539.0000	89.0000	Basic Attack=27.4035
+ROW	Metadata/Monsters/LeagueAbyss/Pit/PrimordialMonster2LargeSpectre	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/LeagueAbyss/Pit/PrimordialMonster3AbyssSpectre	583.0000	87.0000	Basic Attack=39.6776;Screech=76.2190
+ROW	Metadata/Monsters/LeagueAbyss/Pit/CorpseStrider/CorpseStriderAbyssSpectre	1975.0000	33.0000	Basic Attack=124.3409
+ROW	Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker2/KulemaksGraspSpectre	898.0000	73.0000	Fireball=89.3343
+ROW	Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker1/KulemaksGripSpectre	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker3/KulemaksClutchSpectre	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/LeagueAbyss/Fodder/HuhuGrubLarvaeLargeAbyssSpectre	898.0000	73.0000	Basic Attack=43.4125;Mortar=55.8352
+ROW	Metadata/Monsters/LeagueAbyss/Pit/FungalArtillery/FungalArtilleryAbyssSpectre	763.0000	79.0000	Artillery=0.0000;Artillery Impact=99.1380
+ROW	Metadata/Monsters/LeagueAbyss/Blackblood/CollectorSpectre	1031.0000	68.0000	Basic Attack=61.1126;Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueAbyss/Blackblood/CretinSpectre	718.0000	81.0000	Basic Attack=39.6776
+ROW	Metadata/Monsters/LeagueAbyss/Blackblood/PaleEliteSpectre_	1034.0000	52.0000	Snowball=0.0000;Beam=41.8714;Snowball Impact=100.1610
+ROW	Metadata/Monsters/LeagueAbyss/Blackblood/RumCarrierSpectre	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/LeagueAbyss/Blackblood/TarHulkSpectre	1975.0000	33.0000	Basic Attack=124.3409
+ROW	Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleArmoured	763.0000	79.0000	Basic Attack=42.7721;Lightning Nova=119.9250
+ROW	Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleArmouredDull	763.0000	79.0000	Basic Attack=42.7721;Lightning Nova=119.9250
+ROW	Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleArmouredDull	1346.0000	56.0000	Basic Attack=82.0116;Charged Sunder=46.7748;Sunder=30.7926
+ROW	Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleArmouredTuskWide	1346.0000	56.0000	Basic Attack=82.0116;Charged Sunder=46.7748;Sunder=30.7926
+ROW	Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonFodder1_	928.0000	68.0000	Fireball=93.1565;Laser=5.2850
+ROW	Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonFodder2_	1031.0000	68.0000	Basic Attack (Fire)=42.7668
+ROW	Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonFodder3_	987.0000	70.0000	Basic Attack (Fire)=61.2485
+ROW	Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonElite1_	1796.0000	39.0000	Basic Attack (Fire)=94.4439
+ROW	Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonElite2_	1263.0000	36.0000	Triple Mortar=52.1889;Beam=62.2153
+ROW	Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder1_	1166.0000	63.0000	Basic Attack (Fire)=48.8045;Leap Slam=25.1115
+ROW	Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder2_	1526.0000	49.0000	Basic Attack=120.8180
+ROW	Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder3_	987.0000	70.0000	Basic Attack=131.7900
+ROW	Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder4_	877.0000	68.0000	Basic Attack (Lightning)=79.0106
+ROW	Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshElite1_	1670.0000	39.0000	Basic Spell (Physical)=86.6702
+ROW	Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshElite2_	2020.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder1_	970.0000	66.0000	Basic Spell (Physical)=109.6921
+ROW	Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder2_	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder3_	1031.0000	68.0000	Basic Attack=42.7721
+ROW	Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleElite1_	1332.0000	29.0000	Lightning Bolt=25.4846;Bolt Impact=118.6875;Omega Beam=24.0824
+ROW	Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleElite2__	2020.0000	32.0000	Basic Attack=31.5693;Stab Attack=139.4127;Charge=5.3157;Basic Attack (Lightning)=110.3210
+ROW	Metadata/Monsters/GoreCharger/GoreCharger	1526.0000	49.0000	Basic Attack=186.5716;Charge=85.3015
+ROW	Metadata/Monsters/TumourMonsters/Statue07/QimarMonstrositySpectre	2693.0000	10.0000	Basic Attack=122.2387
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverButcherSpectre	1796.0000	39.0000	Basic Attack=184.9747;Dash=79.9843
+ROW	Metadata/Monsters/QuillCrab/QuillCrab	628.0000	85.0000	Spike Burst=18.0008;Spike Shrapnel=4.2235
+ROW	Metadata/Monsters/QuillCrab/QuillCrabTropical	628.0000	85.0000	Spike Burst=14.7433
+ROW	Metadata/Monsters/QuillCrab/QuillCrabBigTropical	763.0000	79.0000	Spike Burst=18.2036
+ROW	Metadata/Monsters/CrabMonsters/CrabCoconut	583.0000	87.0000	Basic Attack=31.4718
+ROW	Metadata/Monsters/QuillCrab/QuillCrabBig	763.0000	79.0000	Spike Burst=22.3915;Spike Shrapnel=4.8345
+ROW	Metadata/Monsters/QuillCrab/QuillCrabPoison	628.0000	85.0000	Spike Burst=26.8896;Spike Shrapnel=5.7433
+ROW	Metadata/Monsters/QuillCrab/QuillCrabBigPoison_	763.0000	79.0000	Spike Burst=32.8546;Spike Shrapnel=7.3478
+ROW	Metadata/Monsters/ShellMonster/ShellMonster	1031.0000	68.0000	Basic Attack=91.2128;Firehose=7.1728;Death Mortar=51.0447;Flamethrower=13.6670;Mortar=51.0447
+ROW	Metadata/Monsters/ShellMonster/ShellMonsterPoison_	1031.0000	68.0000	Basic Attack=91.2128;Death Mortar=99.0599;Poison Spray=3.4295;Mortar=99.0599
+ROW	Metadata/Monsters/CrazedCannibalPicts/PictFemaleBow	1166.0000	63.0000	Basic Attack=71.3148;Toxic Rain=45.3362
+ROW	Metadata/Monsters/CrazedCannibalPicts/PictFemaleDaggerDagger	898.0000	73.0000	Basic Attack=53.9380
+ROW	Metadata/Monsters/CrazedCannibalPicts/PictFemaleStaff	1436.0000	39.0000	Chaos Bolt=157.7680;Chaos Bolt=31.4530
+ROW	Metadata/Monsters/Sanctified/Floppy/SanctifiedFloppy	898.0000	73.0000	Basic Attack=53.1338
+ROW	Metadata/Monsters/Sanctified/Monstrosity/SanctifiedMonstrosity	3141.0000	-4.0000	Basic Attack=128.5459;Railgun=28.4845;Pus Ground=82.8800
+ROW	Metadata/Monsters/Sanctified/Scythe/SanctifiedScythe_	1796.0000	39.0000	Basic Attack=124.3409
+ROW	Metadata/Monsters/Sanctified/Snake/SanctifiedSnake	1929.0000	35.0000	Basic Attack=108.5809;Basic Attack=108.5809
+ROW	Metadata/Monsters/Sanctified/Spider/SanctifiedSpider	1929.0000	35.0000	Basic Attack=120.1368
+ROW	Metadata/Monsters/Sanctified/Tentacle/SanctifiedTentacle	1301.0000	57.0000	Basic Attack=78.8710
+ROW	Metadata/Monsters/Sanctified/Writhing/SanctifiedWrithing	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Mutewind/MutewindBanditExecutioner	1796.0000	39.0000	Basic Attack=84.0087
+ROW	Metadata/Monsters/Mutewind/MutewindBoy	718.0000	81.0000	Basic Attack=45.0882
+ROW	Metadata/Monsters/Mutewind/MutewindGirl	718.0000	81.0000	Basic Attack=39.6776
+ROW	Metadata/Monsters/Mutewind/MutewindMan2HSpear	1077.0000	66.0000	Basic Attack=67.9545
+ROW	Metadata/Monsters/Mutewind/MutewindManDualSword	1077.0000	66.0000	Basic Attack=67.9545
+ROW	Metadata/Monsters/Mutewind/MutewindManSpearShield_	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/Mutewind/MutewindWomanDualDaggerCorroded__	942.0000	72.0000	Basic Attack=55.2128
+ROW	Metadata/Monsters/Mutewind/MutewindWomanDualSword	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Mutewind/MutewindWomanJavelin	942.0000	72.0000	Basic Attack=55.2128
+ROW	Metadata/Monsters/Mutewind/MutewindWomanSpearCorrodedEliteSpectre_	1346.0000	56.0000	Basic Attack=126.5214;Spear Throw=13.8539
+ROW	Metadata/Monsters/Mutewind/MutewindWomanSpearCorroded__	987.0000	70.0000	Basic Attack=57.9876;Leap Slam=8.6704;Spear Stab=26.0543
+ROW	Metadata/Monsters/Mutewind/MutewindWomanSpearShield	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Cenobite/CenobiteBloater/CenobiteBloater	2244.0000	24.0000	Basic Attack=53.8608;Death Explosion=381.3161;Slam=73.3176
+ROW	Metadata/Monsters/TheCountsEliteGuardCorrupted/MeleeVariantB/CorruptedEliteBloater	1616.0000	46.0000	Basic Attack=94.2380
+ROW	Metadata/Monsters/TheCountsEliteGuardCorrupted/Ranged/CorruptedEliteRanger_	1256.0000	59.0000	Basic Attack=75.7322
+ROW	Metadata/Monsters/TheCountsEliteGuardCorrupted/VariantA/CorruptedEliteSpear_	1077.0000	66.0000	Basic Attack=53.1338
+ROW	Metadata/Monsters/TheCountsEliteGuardCorrupted/VariantB/CorruptedEliteToothy	1346.0000	56.0000	Basic Attack=126.5214
+ROW	Metadata/Monsters/TheCountsGuardEliteCorruptedMageLessCorrupted/CorruptedEliteGuard	942.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/TwoheadedTitan/TwoHeadedTitan_	2244.0000	24.0000	Basic Attack=143.2698;Slam=143.2698;Stomp=143.2698
+ROW	Metadata/Monsters/ParasiteMonsters/OctopusParasite	1301.0000	57.0000	Basic Attack=78.8710
+ROW	Metadata/Monsters/ParasiteMonsters/TurtleParasite__	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/ParasiteMonsters/AngerfishParasite	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/ParasiteMonsters/MantaRayParasite	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/BoneCultists/BoneCultist_Necromancer/BoneCultistNecromancer	862.0000	66.0000	Basic Spell (Lightning)=107.6369
+ROW	Metadata/Monsters/BoneCultists/BoneCultist_Zealots/BoneCultistZealot01	1029.0000	61.0000	Basic Spell (Lightning)=89.9662;Lightning Storm=133.6053
+ROW	Metadata/Monsters/BoneCultists/BoneCultist_Zealots/BoneCultistZealot02	1029.0000	61.0000	Basic Spell (Fire)=120.3151;Firestorm=38.8313
+ROW	Metadata/Monsters/BoneCultists/BoneCultist_Zealots/FarudinLocustWarlock	942.0000	56.0000	Rend=69.9547;Raise Bugs=0.0000
+ROW	Metadata/Monsters/BoneCultists/BoneCultists_Beast/BoneCultistBeast	2244.0000	24.0000	Basic Attack=140.7634;Sunder=150.1654
+ROW	Metadata/Monsters/BoneCultists/BoneCultists_Savage/BoneCultists_Savage__	1211.0000	61.0000	Basic Attack=72.5952
+ROW	Metadata/Monsters/BoneCultists/BoneCultists_Shield/BoneCultistShield	1616.0000	46.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/Quadrilla/Quadrilla	1796.0000	39.0000	Basic Attack=84.0087
+ROW	Metadata/Monsters/RatMonster/RatMonster	672.0000	83.0000	Basic Attack=52.9848
+ROW	Metadata/Monsters/RatMonster/RatMonsterPoison__	718.0000	81.0000	Basic Attack=55.8839
+ROW	Metadata/Monsters/LeagueExpeditionNew/Skeletons/ExpeditionSkeletonBow_	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/LeagueExpeditionNew/Skeletons/ExpeditionSkeletonSword	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/LeagueExpeditionNew/Skeletons/ExpeditionSkeletonSwordShield	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/LeagueExpeditionNew/SwordSkeleton/ExpeditionMegaSkeleton	1796.0000	39.0000	Basic Attack=124.3409
+ROW	Metadata/Monsters/Skeletons/BoneRabble/BoneRabbleEagle	898.0000	73.0000	Basic Attack=68.5287;Burning Arrow=15.4259
+ROW	Metadata/Monsters/Skeletons/BoneRabble/BoneRabbleJaguar_	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/BoneRabble/BoneRabblePriest	808.0000	73.0000	Mortar=138.5800
+ROW	Metadata/Monsters/Skeletons/BoneRabble/BoneRabbleSquire	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/FungalSkeletonOneHandSword	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/RetchSkeletonOneHandSword	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/Maraketh/MarakethSkeletonUnarmed	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/Rusted/RustedSkeletonOneHandSwordShield	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/SkeletonSoldier/Rusted/RustedSoldierOneHandSword	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/SerpentClanMonster/SerpentClanCaster	1706.0000	39.0000	Basic Attack=292.1015;Tail Whip=71.1940;Vulnerability=0.0000
+ROW	Metadata/Monsters/VaalMonsters/Machinarium/Wraith/ProwlingShade	1353.0000	32.0000	Basic Attack=144.8802;Ice Beam=27.7461
+ROW	Metadata/Monsters/TerracottaGuardians/TerracottaGuardianSceptre	1382.0000	70.0000	Basic Attack=87.7126
+ROW	Metadata/Monsters/TerracottaGuardians/TerracottaGuardianSceptreAmbush__	888.0000	107.0000	Basic Attack=57.4862
+ROW	Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderSoldier	987.0000	70.0000	Basic Attack=49.5621;Stab=26.8628;Charge=49.5621;Charge Impact=62.6721
+ROW	Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderOfficer_	1436.0000	52.0000	Basic Attack=75.4676;Smite=13.5537
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving	898.0000	73.0000	Basic Attack=52.0950;Explosive Grenade=199.1752;Oil Grenade=7.0897
+ROW	Metadata/Monsters/VaalMonsters/Living/BloodPriests/VaalBloodPriestMale	1436.0000	39.0000	Basic Attack=111.7316;Exsanguinate=143.1370;Detonate Dead=187.3884;Blood Projectile=105.7576;Boiling Blood=124.3200
+ROW	Metadata/Monsters/VaalMonsters/Living/BloodPriests/VaalBloodPriestFemale	1777.0000	10.0000	Basic Attack=172.0373;Soulrend=124.3200;Blood Projectile=105.7576
+ROW	Metadata/Monsters/VaalMonsters/ViperLegionnaire/ViperLegionnaireBow_	1436.0000	52.0000	Basic Attack=75.7322
+ROW	Metadata/Monsters/Werewolves/WerewolfMoonClan1	942.0000	72.0000	Basic Attack=47.1905
+ROW	Metadata/Monsters/Werewolves/WerewolfPack1	942.0000	72.0000	Basic Attack=55.2128
+ROW	Metadata/Monsters/Werewolves/WerewolfProwler1	1256.0000	59.0000	Basic Attack=56.0707;Basic Attack=56.0707
+ROW	Metadata/Monsters/Werewolves/WerewolfProwlerRed1	1256.0000	59.0000	Basic Attack=56.0707;Basic Attack=56.0707
+ROW	Metadata/Monsters/Wolves/Wolf1	898.0000	73.0000	Basic Attack=31.2570
+ROW	Metadata/Monsters/Monkeys/MonkeyJungle	583.0000	87.0000	Basic Attack=46.9728
+ROW	Metadata/Monsters/BloodChieftain/MonkeyChiefJungle	1570.0000	47.0000	Basic Attack=75.8549
+ROW	Metadata/Monsters/Spiker/Spiker3_	1256.0000	59.0000	Basic Attack=108.1889
+ROW	Metadata/Monsters/Spiker/Spiker3SanctumTrial__	1256.0000	59.0000	Basic Attack=108.1889
+ROW	Metadata/Monsters/MudBurrower/BrambleBurrower	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/StonebackRhoa/BrambleRhoa	1166.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/Wraith/WraithSpookyColdSpectre	729.0000	64.0000	Basic Spell=111.4695;Sword Barrage=56.2548;Dash=0.0000
+ROW	Metadata/Monsters/Wraith/WraithSpookyLightningSpectre	934.0000	52.0000	Basic Spell=133.6053
+ROW	Metadata/Monsters/FungusZombie/FungusZombieMedium	1031.0000	68.0000	Basic Attack=55.5569
+ROW	Metadata/Monsters/FungusZombie/FungusZombieFungalmancer	1796.0000	39.0000	Basic Attack=74.4878
+ROW	Metadata/Monsters/MudGolem/MudGolem	1481.0000	51.0000	Basic Attack=45.5461
+ROW	Metadata/Monsters/MudGolem/SandGolem	1166.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/Zombies/Lumberjack/LumberingDrownedUnarmed	898.0000	73.0000	Basic Attack=37.8429
+ROW	Metadata/Monsters/Zombies/Lumberjack/LumberingDrownedDryUnarmed	898.0000	73.0000	Basic Attack=37.8429
+ROW	Metadata/Monsters/Urchins/SlingUrchin1	583.0000	87.0000	Sling Rock=24.4622;Basic Attack=32.1871
+ROW	Metadata/Monsters/Hags/UrchinHag1	1616.0000	39.0000	Basic Attack=62.3938
+ROW	Metadata/Monsters/Hags/TrenchHag	1436.0000	39.0000	Basic Attack=98.8775
+ROW	Metadata/Monsters/HuhuGrub/HuhuGrubLarvaeSpectre	539.0000	89.0000	Basic Attack=27.4035
+ROW	Metadata/Monsters/Stalker/Stalker	718.0000	81.0000	Basic Attack=59.2203
+ROW	Metadata/Monsters/BloodMonsters/BloodCourtesan1	1436.0000	39.0000	Basic Attack=74.4878
+ROW	Metadata/Monsters/BloodMonsters/BloodCarrier1	987.0000	70.0000	Basic Attack=62.3523
+ROW	Metadata/Monsters/BloodMonsters/BloodCretin1	718.0000	81.0000	Basic Attack=44.8392
+ROW	Metadata/Monsters/BloodMonsters/BloodCollector1__	1211.0000	61.0000	Basic Attack=45.3720;Basic Attack=45.3720
+ROW	Metadata/Monsters/Knight/DeathKnight1	1796.0000	39.0000	Slam=47.4859;Basic Attack=73.8262
+ROW	Metadata/Monsters/Knight/DeathKnightNecropolisElite	1796.0000	39.0000	Slam=47.4859;Basic Attack=73.8262;Overhead Slam=106.1281
+ROW	Metadata/Monsters/Gargoyle/GargoyleGolemRed	1796.0000	39.0000	Basic Attack=153.4410
+ROW	Metadata/Monsters/Mercenary/Infected/InfectedMercenaryAxe__	1077.0000	66.0000	Basic Attack=54.0151
+ROW	Metadata/Monsters/Crow/CrowCarrion	583.0000	87.0000	Basic Attack=44.3265
+ROW	Metadata/Monsters/BrambleHulk/BrambleHulk1	1796.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/Ghouls/GhoulCommander	1211.0000	61.0000	Basic Attack=72.5952
+ROW	Metadata/Monsters/Ghouls/Ghoul	718.0000	81.0000	Basic Attack=46.6795
+ROW	Metadata/Monsters/Zombies/Fungal/FungalArtillery1__	1077.0000	66.0000	Mortar=138.3119
+ROW	Metadata/Monsters/Wretches/CoffinWretch1	897.0000	64.0000	Soulrend=137.2947
+ROW	Metadata/Monsters/Wretches/StatueWretch	1122.0000	64.0000	Slam=113.6004
+ROW	Metadata/Monsters/Wretches/StatueWretchElite	1616.0000	46.0000	Slam=164.1855
+ROW	Metadata/Monsters/Frog/PaleFrog1	807.0000	77.0000	Basic Attack=47.2927
+ROW	Metadata/Monsters/BoneStalker/TombStalker1	1346.0000	56.0000	Basic Attack=117.1594
+ROW	Metadata/Monsters/Sentinels/TendrilSentinel1__	1122.0000	64.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/Wolves/RottenWolf1_	898.0000	73.0000	Basic Attack=31.2570
+ROW	Metadata/Monsters/Wolves/FungalWolf1_	898.0000	73.0000	Basic Attack=34.7300
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonUnarmed	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonUnarmedHusbandWife	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonUnarmedStance2	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSword__	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordHusbandWife	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordShield	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordShieldHusbandWife	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonBowHusbandWife	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/Basic/GraveSkeletonCasterColdHusbandWife	808.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/SnakeFlowerMan/BloomSerpent1	898.0000	73.0000	Basic Attack=44.5257
+ROW	Metadata/Monsters/Zombies/Farmer/FarmerZombieMedium	898.0000	73.0000	Basic Attack=37.8429
+ROW	Metadata/Monsters/Zombies/Burned/BurnedLumberjackUnarmed	898.0000	73.0000	Basic Attack (Fire)=39.4987
+ROW	Metadata/Monsters/Monkeys/Bramble/BrambleMonkey1	628.0000	85.0000	Basic Attack=52.3329
+ROW	Metadata/Monsters/RisenArbalest__	1211.0000	61.0000	Rain of Arrows=13.5794;Snipe=14.0914;Basic Attack=92.4902
+ROW	Metadata/Monsters/Bugbot/BugbotRockyNoEmerge	539.0000	89.0000	Basic Attack=40.9008
+ROW	Metadata/Monsters/FaridunLizards/FaridunLizard_	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/FaridunLizards/FaridunLizard_Armoured_	987.0000	70.0000	Basic Attack=65.2841
+ROW	Metadata/Monsters/Parasites/FishParasite	539.0000	89.0000	Basic Attack=27.4035
+ROW	Metadata/Monsters/Parasites/PirateFishParasite	539.0000	89.0000	Basic Attack=27.4035
+ROW	Metadata/Monsters/LeagueExpeditionNew/Zombies/ExpeditionBasicZombie	898.0000	73.0000	Basic Attack=71.8155
+ROW	Metadata/Monsters/LeagueExpeditionNew/Zombies/ExpeditionZombieLarge	1481.0000	51.0000	Basic Attack=91.0923
+ROW	Metadata/Monsters/LeagueExpeditionNew/MercurialArmour/MercurialArmourCaster	1166.0000	63.0000	Basic Spell=79.9949;Rune Blast=47.9432
+ROW	Metadata/Monsters/LeagueExpeditionNew/MercurialArmour/MercurialArmourAxeShield	1166.0000	63.0000	Basic Attack=101.0709
+ROW	Metadata/Monsters/LeagueExpeditionNew/Urchin/ExpeditionUrchin	583.0000	87.0000	Basic Attack=39.9607
+ROW	Metadata/Monsters/LeagueExpeditionNew/Arbalest/ExpeditionArbalest	1211.0000	61.0000	Basic Attack=73.5595;Snipe=38.2399
+ROW	Metadata/Monsters/LeagueExpeditionNew/DeathKnight/ExpeditionDeathKnight	1796.0000	39.0000	Basic Attack=82.1932
+ROW	Metadata/Monsters/LeagueExpeditionNew/VaalArmour/ExpeditionArmourCaster	1436.0000	52.0000	Fireball=91.9744;Ground Laser=11.7921;Volatile Mote=1.5809
+ROW	Metadata/Monsters/LeagueExpeditionNew/Golemancer/ExpeditionGolemancer	1346.0000	56.0000	Basic Attack=136.1321
+ROW	Metadata/Monsters/LeagueExpeditionNew/BoneCultist/ExpeditionBoneCultist	1346.0000	56.0000	Basic Spell (Cold)=113.1133;Pustule=40.1678
+ROW	Metadata/Monsters/LeagueExpeditionNew/RatMonster/ExpeditionRat	898.0000	73.0000	Basic Attack=100.4433
+ROW	Metadata/Monsters/LeagueExpeditionNew/ScytheHand/ExpeditionScytheHand_	1346.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/TwigMonsters/canopy/TwigMonster	1050.0000	63.0000	Basic Attack=79.2191
+ROW	Metadata/Monsters/SaplingMonster/TwigMonsterArchnemesis	1616.0000	39.0000	Basic Attack=125.5412
+ROW	Metadata/Monsters/DemonSpiders/MeleeSpider	807.0000	77.0000	Basic Attack=47.5174
+ROW	Metadata/Monsters/DemonSpiders/SpiderSabre	807.0000	77.0000	Basic Attack=64.6111
+ROW	Metadata/Monsters/RamGiant/RamGiant	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/RamGiant/RamGiantQuarry	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/RamGiant/RottingRamGiant_	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/RamGiant/RottingRamGiantBog	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/MaggotHusks/MaggotHusk	898.0000	73.0000	Basic Attack=64.2407
+ROW	Metadata/Monsters/SerpentClanMonster/SerpentClan1	1346.0000	56.0000	Basic Attack=122.4053;Tail Whip=26.9962;Acid Spit=54.2271
+ROW	Metadata/Monsters/SaltGolem/SaltGolem_	1616.0000	46.0000	=99.4832
+ROW	Metadata/Monsters/HyenaMonster/HyenaMonster	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/HyenaMonster/HyenaCentaurSpear	1796.0000	39.0000	Basic Attack=191.2386;Swipe=110.8264;Spear Throw=56.8465
+ROW	Metadata/Monsters/VultureRegurgitator/VultureRegurgitator_	1211.0000	61.0000	Basic Attack=63.1263
+ROW	Metadata/Monsters/VultureZombie/VultureDemonSpectre	2064.0000	30.0000	Basic Attack=77.6901
+ROW	Metadata/Monsters/SandLeaper02/DesertLeaper1_	539.0000	89.0000	Basic Attack=86.8085
+ROW	Metadata/Monsters/SkeletonGolemancer/SkeletonGolemancer	1077.0000	56.0000	Basic Spell=15.6998;=119.9812
+ROW	Metadata/Monsters/SandGolemancer/SandGolemancer	942.0000	56.0000	Basic Attack=41.0058
+ROW	Metadata/Monsters/MarAcolyte/MarAcolyte	1211.0000	56.0000	Basic Attack (Fire)=113.4971
+ROW	Metadata/Monsters/WingedFiend/WingedFiend	718.0000	81.0000	Basic Attack=55.8839
+ROW	Metadata/Monsters/SkeletonSnake	898.0000	73.0000	Basic Attack=59.1989
+ROW	Metadata/Monsters/PitifulFabrications/PitifulFabrication01	718.0000	81.0000	Skull Throw=46.5640
+ROW	Metadata/Monsters/PitifulFabrications/Canopy/PitifulFabrication02	718.0000	81.0000	Despair=0.0000;Temporal Chains=0.0000;Enfeeble=0.0000
+ROW	Metadata/Monsters/PitifulFabrications/PitifulFabrication02	718.0000	81.0000	Basic Attack=37.4317
+ROW	Metadata/Monsters/PitifulFabrications/PitifulFabrication03_	718.0000	81.0000	Basic Attack=45.2313
+ROW	Metadata/Monsters/Skeletons/TitanGrotto/SkeletonTitanGrottoUnarmed_	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Skeletons/TitanGrotto/SkeletonTitanGrottoSword_	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Skeletons/TitanGrotto/SkeletonTitanGrottoCaster	898.0000	73.0000	Basic Spell (Cold)=88.3140
+ROW	Metadata/Monsters/PorcupineAnt/PorcupineAntSmall	718.0000	81.0000	Basic Attack=59.2203;Spike Nova=59.2203;Spike Mortar=59.2203
+ROW	Metadata/Monsters/PorcupineAnt/PorcupineAntMedium	898.0000	73.0000	Basic Attack=77.7538;Spike Nova=77.7538;Spike Mortar=77.7538
+ROW	Metadata/Monsters/PorcupineAnt/PorcupineAntLarge	1077.0000	66.0000	Basic Attack=94.3249;Spike Nova=94.3249;Spike Mortar=94.3249
+ROW	Metadata/Monsters/CaveDweller/CaveDweller	1211.0000	61.0000	Basic Attack=108.3511;Sonic Pulse=1.8894;Sonic Projectile=312.5727
+ROW	Metadata/Monsters/MineBat/MineBatDesertCaveNoEmerge	1077.0000	66.0000	Basic Attack=63.1977;Zap=21.0325
+ROW	Metadata/Monsters/SummonedPhantasm/DesertPhantasm	947.0000	70.0000	Basic Attack=49.5621
+ROW	Metadata/Monsters/Kinarha/KinarhaSpectre	1077.0000	66.0000	Basic Attack=96.5111
+ROW	Metadata/Monsters/Zombies/Maraketh/MarakethZombie	898.0000	73.0000	Basic Attack=37.8429
+ROW	Metadata/Monsters/PlagueMorphs/PlagueMorph1	898.0000	73.0000	Basic Attack=42.1318
+ROW	Metadata/Monsters/PlagueSwarm/PlagueSwarm	628.0000	85.0000	Basic Attack=51.5518
+ROW	Metadata/Monsters/PlagueNymph/PlagueNymph_	1122.0000	64.0000	Basic Attack=100.5547
+ROW	Metadata/Monsters/PlagueBringer/PlagueBringer	1796.0000	39.0000	Basic Attack=95.4971
+ROW	Metadata/Monsters/BrainWorm/DuneLurker_	1481.0000	51.0000	Basic Attack=135.9586
+ROW	Metadata/Monsters/WingedCreature/WingedCreature	1211.0000	61.0000	Basic Attack=108.3511
+ROW	Metadata/Monsters/MantisRat/MantisRat	898.0000	73.0000	Basic Attack=59.2240;Leap=0.0000;Dual Strike=69.0694
+ROW	Metadata/Monsters/MudGolem/MarshBruiser	1292.0000	66.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/BogBodies/BogCorpseUnarmed	898.0000	73.0000	Basic Attack=34.7300
+ROW	Metadata/Monsters/BogBodies/BogCorpseOneHandAxe	898.0000	73.0000	Basic Attack=40.7417
+ROW	Metadata/Monsters/TwigMonsters/DredgeFiend	1515.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/VaalSavage/CannibalTribeSpearThrower	898.0000	73.0000	Basic Attack=80.1462
+ROW	Metadata/Monsters/VaalSavage/CannibalTribeSpearMelee	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalSavage/CannibalTribeDagger	898.0000	73.0000	Basic Attack=92.9966
+ROW	Metadata/Monsters/VaalSavage/CannibalTribeShaman	1436.0000	39.0000	Basic Attack=101.5742
+ROW	Metadata/Monsters/VaalSavage/VaalSavageStalker	1256.0000	59.0000	Basic Attack=75.7322
+ROW	Metadata/Monsters/VaalSavage/VaalSavageSpearThrower_	987.0000	70.0000	Basic Attack=90.2534
+ROW	Metadata/Monsters/VaalSavage/VaalSavageSpearMelee	987.0000	70.0000	Basic Attack=69.8646
+ROW	Metadata/Monsters/VaalSavage/VaalSavageBeastMaster	1346.0000	56.0000	Basic Attack=82.9428
+ROW	Metadata/Monsters/VaalSavage/VaalSavageDagger_	942.0000	72.0000	Basic Attack=96.3110
+ROW	Metadata/Monsters/VaalSavage/VaalSavageShaman	1436.0000	39.0000	Basic Attack=97.1579
+ROW	Metadata/Monsters/VaalSavage/VaalSavageBrute	1346.0000	56.0000	Basic Attack=82.9428;Basic Attack=82.9428
+ROW	Metadata/Monsters/VaalSavage/VaalSavageDelinquent	898.0000	73.0000	Blow Dart=42.8710
+ROW	Metadata/Monsters/VaalSavage/VaalSavageTorchbearer	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/VaalSavage/VaalSavageGiant	2020.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/PlagueSwarm/BloodDrone	448.0000	94.0000	Basic Attack=33.8805
+ROW	Metadata/Monsters/IgguranRaider/BladeStalkerPale	1436.0000	52.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/IgguranRaider/BladeStalker	1436.0000	52.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/Anchorite/AnchoriteSpawn_	807.0000	77.0000	Basic Attack=47.7853
+ROW	Metadata/Monsters/Anchorite/AnchoriteFlathead	852.0000	75.0000	Basic Attack=46.3139;Basic Attack=46.3139
+ROW	Metadata/Monsters/Anchorite/AnchoriteMother	933.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/BaneSapling/BaneSapling	1122.0000	64.0000	Basic Spell=0.0000
+ROW	Metadata/Monsters/ArmadilloDemon/ArmadilloDemon	1796.0000	39.0000	Basic Attack=143.2457
+ROW	Metadata/Monsters/ChawMongrel/ChawMongrel	898.0000	73.0000	Basic Attack=78.9319
+ROW	Metadata/Monsters/ZombieTreasureHunters/IllFatedExplorer1	898.0000	73.0000	Basic Attack=54.9541
+ROW	Metadata/Monsters/NettleAnt/NettleAntSummoned	628.0000	85.0000	Basic Attack=75.0864
+ROW	Metadata/Monsters/SnakeHulk/SnakeHulk	2244.0000	24.0000	Basic Attack=103.4552
+ROW	Metadata/Monsters/SerpentHusk/SerpentHusk__	898.0000	73.0000	Basic Attack=54.2628
+ROW	Metadata/Monsters/GutViper/GutViper	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/SpittingSnake/SpittingSnake	987.0000	70.0000	Basic Attack=69.8646
+ROW	Metadata/Monsters/ConstrictorCorpse/ConstrictorCorpse	1346.0000	56.0000	Basic Attack=122.2627
+ROW	Metadata/Monsters/ConstrictorCorpse/ConstrictorCorpseRanged_	1346.0000	56.0000	Basic Attack=122.2627
+ROW	Metadata/Monsters/SpiderMonkey/SpiderMonkey	718.0000	81.0000	Basic Attack=47.8043
+ROW	Metadata/Monsters/GoreCharger/GoreCharger	1526.0000	49.0000	Basic Attack=186.5716;Charge=85.3015
+ROW	Metadata/Monsters/CrazedCannibalPicts/PictMaleAxe	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/CrazedCannibalPicts/PictBigMale	1346.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/WereCat/TigerChimeral	1481.0000	51.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/Taniwha/RiverTaniwhaNoJank	1122.0000	64.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/VaalConstructs/Sentinel/VaalConstructSentinelNoEmerge_	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/VaalConstructs/Sentinel/VaalConstructSentinelGoldenNoEmerge	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/VaalConstructs/Pyramid/VaalConstructPyramidAncientActivated	839.0000	70.0000	Pyramid Beam=88.6200
+ROW	Metadata/Monsters/VaalConstructs/Pyramid/VaalConstructPyramidSpawned	839.0000	70.0000	Pyramid Beam=88.6200
+ROW	Metadata/Monsters/VaalConstructs/Golem/VaalConstructGolem	928.0000	68.0000	Basic Attack=78.3495
+ROW	Metadata/Monsters/VaalConstructs/Golem/VaalConstructGolemAncient	928.0000	68.0000	Basic Attack=78.3495
+ROW	Metadata/Monsters/VaalConstructs/Skitterbot/VaalConstructSkitterbot	610.0000	81.0000	Grenade Explosion=226.8455
+ROW	Metadata/Monsters/VaalMonsters/Machinarium/VaalGuards/UndeadGuardDaggers	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/VaalMonsters/Machinarium/VaalGuards/UndeadGuardMortar	1122.0000	64.0000	Basic Attack=86.3739
+ROW	Metadata/Monsters/Cenobite/CenobiteHighborn/CenobiteHighborn	1077.0000	56.0000	Basic Attack=72.0167
+ROW	Metadata/Monsters/Cenobite/CenobiteHighborn/CenobitePawn	628.0000	85.0000	Basic Attack=52.3329
+ROW	Metadata/Monsters/Cenobite/CenobiteLeash/CenobiteLeash	1166.0000	63.0000	Basic Attack=63.5180
+ROW	Metadata/Monsters/Cenobite/CenobiteSlam/CenobiteSlam	1570.0000	47.0000	Basic Attack=90.8828
+ROW	Metadata/Monsters/Cenobite/CenobiteStoneThrower/CenobiteStoneThrower	1031.0000	68.0000	Basic Attack=55.0564
+ROW	Metadata/Monsters/Cenobite/CenobiteSwarmUgly/CenobiteSwarm	1077.0000	66.0000	Basic Attack=65.1522
+ROW	Metadata/Monsters/Cenobite/CenobiteBloater/CenobiteBloater	2244.0000	24.0000	Basic Attack=53.8608;Death Explosion=381.3161;Slam=73.3176
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersBlood	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersChaos	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersCold_	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersFire	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotSpearLightning	825.0000	68.0000	Basic Attack (Lightning)=74.2509;Spark=95.5837;Spark Nova=121.1625;Lightning Blast=15.2951
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersLightning	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersBannerPatrolSpectre	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalGuardClawsLiving	942.0000	72.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalOverseerLiving_	1616.0000	46.0000	Basic Attack=66.3222
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalGoliathLiving_	2244.0000	24.0000	Basic Attack=143.2698;Basic Attack=143.2698
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalStormcaller	1436.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalShapeshifter_	1211.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalEagleKnightLiving	1526.0000	49.0000	Basic Attack=102.4326
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalArchivistLiving	789.0000	70.0000	Basic Attack=74.3431
+ROW	Metadata/Monsters/VaalMonsters/Living/Beasts/VaalJaguar	1122.0000	64.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/Procession/ProcessionAxeShield	1085.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Procession/ProcessionSpear_	987.0000	70.0000	Basic Attack=65.2841
+ROW	Metadata/Monsters/Procession/ProcessionDagger	987.0000	70.0000	Basic Attack=60.0188
+ROW	Metadata/Monsters/Procession/ProcessionBow	1301.0000	57.0000	Basic Attack=79.7691
+ROW	Metadata/Monsters/Procession/ProcessionBannerSpectre	808.0000	66.0000	Banner=77.7000
+ROW	Metadata/Monsters/GoldenOnes/GoldenOnesTwoHandSword	898.0000	73.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/DrownedCrew/DrownedCrewGhost	242.0000	73.0000	Basic Attack=44.5257
+ROW	Metadata/Monsters/VaalForgeMan/VaalForgeMan	1616.0000	46.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/LiquidElementals/LiquidElementalBlood	3033.0000	56.0000	Basic Attack=194.8542
+ROW	Metadata/Monsters/BloodBathers/BloodBatherDualWield/BloodBatherDualWield	987.0000	70.0000	Basic Attack=65.2841
+ROW	Metadata/Monsters/BloodBathers/VaalApparition/SunVaalApparition	1436.0000	39.0000	Basic Spell=138.1341
+ROW	Metadata/Monsters/BloodCultistDrones/BloodBatherMage	1220.0000	49.0000	Blood Projectile=17.6086;Exsanguinate=155.6847
+ROW	Metadata/Monsters/AscendancyBatMonster/AscendancyBat	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/VaalConstructs/Ball/VaalBowlingBall	928.0000	68.0000	Cannon=72.6195
+ROW	Metadata/Monsters/VaalMonsters/Living/VaalAxeThrower_	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/CauldronCrone/CauldronCrone	1445.0000	30.0000	Basic Attack=130.6488
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidGoliathFist/VaalHumanoidGoliathFist_	1706.0000	39.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidPyramidHands/VaalPyramidHands	2064.0000	24.0000	=74.0000
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidShieldLegs/VallHumanoidShieldLegs	1077.0000	56.0000	Basic Attack=68.4158
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidSwordShield/VaalHumanoidSwordShield_	1150.0000	61.0000	Basic Attack=72.5952;Basic Attack=72.5952
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidCannon/VaalHumanoidCannonFire	1256.0000	59.0000	Cannon=0.0000;Napalm Cannon=67.2976
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidCannon/VaalHumanoidCannonLightning	1256.0000	59.0000	Shock Rifle=29.6407
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidBladeHands/VaalHumanoidBladeHands	1211.0000	56.0000	Basic Attack=82.9428
+ROW	Metadata/Monsters/VaalHumanoids/VaalHumanoidStalker/VaalHumanoidStalker	1108.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/RootedGuys/RootedGuy04/RaisedBranchMonster	1256.0000	59.0000	Basic Attack=84.1061
+ROW	Metadata/Monsters/Baron/BaronWerewolfSummon	942.0000	72.0000	Basic Attack=47.1905;Basic Attack=79.4931
+ROW	Metadata/Monsters/ScarecrowBeast/ScarecrowBeast	2020.0000	32.0000	Basic Attack=95.8606
+ROW	Metadata/Monsters/FallenGods/FallenGodsStalkerFoundry_	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/FallenGods/FallenGodsCrawlerFoundry_	807.0000	77.0000	Basic Attack=45.8739
+ROW	Metadata/Monsters/FallenGods/FallenHooksFoundry	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/DruidicFallenStag	2020.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/SpinningWheelHag/SpinningWheelHag	1077.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/RabidFeralDogMonster/RabidDog	898.0000	73.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/KaruiBoar/ExplosivePig	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Ghouls/FarudinCrawler	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/DrudgeMiners/DrudgeBedrockBlaster	898.0000	73.0000	Basic Attack=52.0950;Explosive Grenade=0.0000
+ROW	Metadata/Monsters/TitanWalker/TitanWalker	1929.0000	35.0000	Basic Attack=133.8034;Basic Attack=133.8034
+ROW	Metadata/Monsters/SkeletalKnight/SkeletalKnight	2020.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/SkeletalReaper/SkeletalReaper	1796.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/VaseMonster/VaseMonsterSpectre	1526.0000	49.0000	Basic Attack=94.2380
+ROW	Metadata/Monsters/UndeadMarakethPriest/UndeadMarakethPriest	1077.0000	56.0000	Basic Attack (Fire)=87.1218
+ROW	Metadata/Monsters/Zombies/CourtGuardZombieAxe	898.0000	73.0000	Basic Attack=37.8429
+ROW	Metadata/Monsters/ChaosGodRangedFodder/ChaosGodRangedFodder_	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/ChaosGodJaguar/ChaosGodJaguar_	1346.0000	56.0000	Basic Attack=82.9428;Basic Attack=82.9428
+ROW	Metadata/Monsters/ChaosGodTriHeadBat/ChaosGodTri-headBat_	1562.0000	39.0000	Basic Attack=112.9754
+ROW	Metadata/Monsters/ChaosGodGorilla/ChaosGodGorilla_	2244.0000	24.0000	Basic Attack=134.8551
+ROW	Metadata/Monsters/ChaosGodTriceratops/ChaosGodTriceratops_	3141.0000	-4.0000	Basic Attack=85.4922
+ROW	Metadata/Monsters/Breach/BreachEliteFallenLunarisMonster__	1652.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/Breach/BreachEliteCorruptedEliteBloater__	2064.0000	30.0000	Basic Attack=116.9843
+ROW	Metadata/Monsters/Breach/BreachFodderCorruptedEliteRanger	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/Breach/BreachFodderCorruptedEliteToothy__	1077.0000	66.0000	Basic Attack=98.2450
+ROW	Metadata/Monsters/Breach/BreachEliteCorruptedEliteGuard	1293.0000	46.0000	Basic Spell (Cold)=120.7680
+ROW	Metadata/Monsters/Breach/BreachElitePaleElite1	1347.0000	39.0000	Lightning Bolt=0.0000
+ROW	Metadata/Monsters/Breach/Monsters/FingerDemon/FingerDemon	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/Breach/Monsters/HandSpider/HandSpider	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/Breach/Monsters/FingersBat/FingersBat	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/Breach/BreachFodderDemonicSpikeThrower	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/Breach/BreachElitePaleElite2	1616.0000	46.0000	Basic Attack (Lightning)=99.8501
+ROW	Metadata/Monsters/ChaosGodTriHeadLizard/ChaosGodTriHeadLizard_	2074.0000	10.0000	Basic Spell (Chaos)=117.1050
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/FungalZombie/DruidicFungusZombieTree	898.0000	73.0000	Basic Attack=57.4524
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/SplitMonster/SplitMonsterSpectre	1346.0000	56.0000	Basic Attack=77.8246
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/HooksMonster/HooksMonster	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/RootBehemoth	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/TwigMonsterMeleeRitual_	1050.0000	63.0000	Basic Attack=79.2191
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/TwigMonsterCasterRitual_	1050.0000	63.0000	Basic Attack=79.2191
+ROW	Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/TwigMonsterCasterRitual2	1050.0000	63.0000	Basic Attack=79.2191
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/CaveDweller_	1526.0000	49.0000	Basic Attack=140.6538
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/PrimordialMonster3_	1211.0000	61.0000	Basic Attack=72.5952
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/DemonRhoa	1166.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/DemonRat	672.0000	83.0000	Basic Attack=52.9848
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/DemonBurrower	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/DemonHulk_	1796.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/LeagueRitual/DemonFaction/DemonMonkey	628.0000	85.0000	Basic Attack=52.3329
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedDaggersBloodUltimatium	898.0000	73.0000	Basic Attack=62.7651
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickBloodUltimatium	1031.0000	68.0000	Basic Attack=64.3290
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickChaosUltimatium	1031.0000	68.0000	Basic Attack=64.3290
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickColdUltimatium	1031.0000	68.0000	Basic Attack=64.3290
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickFireUltimatium	1031.0000	68.0000	Basic Attack=64.3290
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickLightning__Ultimatium	1031.0000	68.0000	Basic Attack=64.3290
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearBloodUltimatium	825.0000	68.0000	Basic Attack=73.6296
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearChaosUltimatium	825.0000	68.0000	Basic Attack=73.6296
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearColdUltimatium	825.0000	68.0000	Basic Attack (Cold)=74.2509
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearFireUltimatium	825.0000	68.0000	Basic Attack (Fire)=78.5161
+ROW	Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearLightningUltimatium_	825.0000	68.0000	Basic Attack (Lightning)=74.2509;Spark=95.5837;Spark Nova=121.1625;Lightning Blast=15.2951
+ROW	Metadata/Monsters/KaruiSpiritTortoise/SpiritTortoise_	2424.0000	10.0000	Slam=59.5725;Basic Attack=135.9068
+ROW	Metadata/Monsters/PlagueBringer/TwilightOrderPlagueBringer	1796.0000	39.0000	Basic Attack=95.4971
+ROW	Metadata/Monsters/DrownedCrew/DrownedCrewSword_	898.0000	73.0000	Basic Attack=49.5621
+ROW	Metadata/Monsters/DrownedCrew/DrownedCrewFigurehead	1616.0000	46.0000	Basic Attack=1.8478;Slam=67.4481
+ROW	Metadata/Monsters/DrownedCrawler/DrownedCrawler__	1346.0000	56.0000	Swipe=127.9911;Basic Attack=105.1430
+ROW	Metadata/Monsters/Pirates/PirateBootyBlaster	1347.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/ManOWar/ManoWar	1413.0000	47.0000	Basic Attack=96.3358
+ROW	Metadata/Monsters/Pirates/PirateCannon	1346.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/Pirates/PirateBarrel	1346.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/GullGoliath/GullGoliath_	1796.0000	39.0000	Basic Attack=81.5436;Slam=34.0282
+ROW	Metadata/Monsters/GullMen/GullMen	987.0000	70.0000	Basic Attack=68.2207
+ROW	Metadata/Monsters/GullCarrion/GullCarrion	628.0000	85.0000	Basic Attack=48.6475
+ROW	Metadata/Monsters/WingedFiend/CrawGull	718.0000	81.0000	Basic Attack=55.8839;Spit=54.6905
+ROW	Metadata/Monsters/Skeletons/FleshPicked/FleshPickedSkeletonNoEmerge	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/HarpyMonster/RavenHarpyShrikeIsland	1122.0000	64.0000	Screech=3.5176;Basic Attack=60.6952
+ROW	Metadata/Monsters/HarpyMonster/GullHarpy	1122.0000	64.0000	Basic Attack=60.6952
+ROW	Metadata/Monsters/CageSkeleton/CageSkeleton_	1796.0000	39.0000	Basic Attack=130.6488
+ROW	Metadata/Monsters/PrisonTorturerZombieMonster/ZombieTorturer	1346.0000	56.0000	Basic Attack=121.5037;Basic Attack=121.5037
+ROW	Metadata/Monsters/NecromancerRemakeBook/SpinedNecromancer	936.0000	47.0000	Basic Attack=43.5908
+ROW	Metadata/Monsters/SkeletonProwler/SkeletonProwler_	1122.0000	64.0000	Basic Attack=76.5587
+ROW	Metadata/Monsters/RatMonster/RatMonsterPrison	807.0000	77.0000	Basic Attack=64.6111
+ROW	Metadata/Monsters/Zombies/UpperPrison/PrisonZombieUnarmed_	898.0000	73.0000	Basic Attack=70.2196
+ROW	Metadata/Monsters/PaleWalker/PaleWalkerWave	970.0000	66.0000	Basic Attack=63.1977;Wave=21.5763
+ROW	Metadata/Monsters/PaleWalker/PaleWalkerMirage	970.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/PaleWalker/PaleWalkerShield_	970.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/PrisonStalker/UpperPrisonStalker	1031.0000	68.0000	Basic Attack=87.8232
+ROW	Metadata/Monsters/TarHulk/PaleHulk_	1929.0000	35.0000	Basic Attack=120.1368
+ROW	Metadata/Monsters/Skeletons/DrownedSkeleton/DrownedSkeleton_	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/RumCarrier/PaleCrawler_	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/PaleFishman/PaleFisherman	1346.0000	56.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/ElephantRhino/ElephantRhino	3141.0000	-4.0000	Basic Attack=97.2462
+ROW	Metadata/Monsters/DeepDwellerBoss/SpikedDweller	2020.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/StonebackRhoa/StonebackRhoa	1166.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/StonebackRhoa/GoblinStonebackRhoa	1166.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/Goblins/GoblinStabber	628.0000	85.0000	Basic Attack=42.1270
+ROW	Metadata/Monsters/Goblins/GoblinStabberNoSkull	628.0000	85.0000	Basic Attack=42.1270
+ROW	Metadata/Monsters/Goblins/GoblinSpearman/GoblinSpearman	672.0000	83.0000	Basic Attack=47.5977;Spear Throw=47.5977
+ROW	Metadata/Monsters/Goblins/GoblinStiltsFighter/GoblinStiltsFighter	807.0000	77.0000	Basic Attack=46.4217;Basic Attack=46.4217
+ROW	Metadata/Monsters/Goblins/GoblinDrummer/GoblinDrummer	1256.0000	59.0000	Basic Attack=75.7322
+ROW	Metadata/Monsters/Goblins/GoblinTusker/GoblinTusker	807.0000	77.0000	Basic Attack=46.4217
+ROW	Metadata/Monsters/Goblins/GoblinShaman/GoblinShaman	1077.0000	39.0000	Basic Spell=106.4639
+ROW	Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy	1122.0000	64.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/Goblins/GoblinMiner/GoblinMinerMining	583.0000	87.0000	Basic Attack=31.8640;Rock Throw=32.9460
+ROW	Metadata/Monsters/Goblins/GoblinMiner/GoblinMinerTorch	583.0000	87.0000	Basic Attack (Fire)=33.9037
+ROW	Metadata/Monsters/ElectricStingray/ElectricStingray_	1436.0000	52.0000	Basic Attack=88.2971;Basic Spell (Lightning)=107.2942
+ROW	Metadata/Monsters/JellfishNettler/JellyfishNettlerSmall	534.0000	85.0000	Basic Attack (Lightning)=35.2478
+ROW	Metadata/Monsters/JellfishNettler/JellyfishNettlerBig	1009.0000	56.0000	Basic Attack (Lightning)=82.0889;Arc=15.9521;Summon Minions=0.0000
+ROW	Metadata/Monsters/TentacleDemonFemale/TentacleWhipper	1077.0000	66.0000	Basic Attack=53.1338
+ROW	Metadata/Monsters/GiantStarfish/GiantStarfish_	2244.0000	24.0000	Basic Attack=173.0902;Vomit=0.0000;Vomit Ground=103.6000;Vomit Impact=103.5000
+ROW	Metadata/Monsters/CarrionWing/CarrionWing_	1010.0000	64.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/BrineMaiden/BrineMaiden	1010.0000	64.0000	Basic Attack=67.3716;Ice Projectile=117.1050
+ROW	Metadata/Monsters/ProwlerLeviathan/ProwlerLeviathan	1796.0000	39.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/KaruiTuatara/KaruiTuatara_	1256.0000	59.0000	Basic Attack=67.3716;Tail Slam=31.3191;Basic Attack=67.3716
+ROW	Metadata/Monsters/KaruiSoulCaster/KaruiSoulCaster_	785.0000	64.0000	Basic Attack=67.3716;Basic Spell (Cold)=74.0000
+ROW	Metadata/Monsters/FallenKarui/FallenKaruiArcher_______	1346.0000	56.0000	Basic Attack=86.6890
+ROW	Metadata/Monsters/FallenKarui/FallenKaruiShieldAxe	1346.0000	56.0000	Basic Attack=91.0923
+ROW	Metadata/Monsters/FallenKarui/FallenKaruiTwoHandAxe	1436.0000	52.0000	Basic Attack=102.2818
+ROW	Metadata/Monsters/FallenKarui/FallenKaruiOneHandMace	1346.0000	56.0000	Basic Attack=91.0923
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneNgamahu/FirebreatherStandalone	1211.0000	61.0000	Basic Attack=3299.7826;Slam=209.8781
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneNgamahu/BlackbarkDemolisherStandalone	1481.0000	51.0000	Basic Attack (Fire)=2348.1003
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneTasalio/SpearfisherStandalone	1166.0000	63.0000	Spear Throw=20.3736
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneTasalio/RiptideStandalone	1077.0000	66.0000	Basic Attack (Cold)=2911.3658
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneTasalio/TrawlerStandalone_	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/PlagueSwarm/TwilightOrderPlagueSwarm	628.0000	85.0000	Basic Attack=51.5518
+ROW	Metadata/Monsters/PlagueSwarm/LargeParasiticCrab	2244.0000	24.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Cleaver/ExcavatorCleaver	1031.0000	68.0000	Basic Attack=61.1126;Basic Attack=61.1126
+ROW	Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Maul/ExcavatorMaulSpectre	1346.0000	39.0000	Basic Attack (Lightning)=17.1734
+ROW	Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Orb/ExcavatorOrb	1166.0000	63.0000	Orb Explosion=346.6129;Orb Charge=0.0000;Orb Donut Explosion=253.4153
+ROW	Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Raptor/ExcavatorRaptor	1031.0000	68.0000	Slam=199.3740
+ROW	Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Sceptre/ExcavatorSceptre	1166.0000	63.0000	Beam=20.7870
+ROW	Metadata/Monsters/Anchorman/BloatedAnchorman	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/KelpDreg/KelpDregSword	898.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/KelpDreg/KelpDregCrossbowSniper	898.0000	73.0000	Basic Attack=57.9876;Puncture=90.7428
+ROW	Metadata/Monsters/KelpDreg/KelpDregCrossbowEnsarer	898.0000	73.0000	Basic Attack=68.0677
+ROW	Metadata/Monsters/KelpDreg/KelpDregCrossbowIceShot	898.0000	73.0000	Basic Attack=58.8680;Puncture=90.7428
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverDrunk	1436.0000	52.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverHook	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverSpear	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverKarui1HAxe_	942.0000	72.0000	Basic Attack=55.2128
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverKarui2HAxe	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverKarui1HMace	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverBoar	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverMedicineWoman	1580.0000	39.0000	Basic Attack=111.7316
+ROW	Metadata/Monsters/KaruiWarriorHorn/KaruiWarriorHorn_	1481.0000	51.0000	Basic Attack=91.0923
+ROW	Metadata/Monsters/BloodFeverKarui/BloodFeverBloater	2244.0000	24.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/TwilightOrderStigmata/TwilightOrderStigmataAxe_	1031.0000	68.0000	Basic Attack=61.1126;Basic Attack=61.1126
+ROW	Metadata/Monsters/TwilightOrderStigmata/TwilightOrderStigmataMace_	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/TwilightOrderStigmata/TwilightOrderStigmataArcher_	987.0000	70.0000	Basic Attack=61.4677
+ROW	Metadata/Monsters/TwilightOrderSorceror/TwilightOrderSorcerer	862.0000	66.0000	Basic Attack=63.1977;Fireball=133.1574
+ROW	Metadata/Monsters/TwilightOrderCleric/TwilightOrderCleric	1077.0000	56.0000	Basic Spell=118.6875
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneTawhoa/Boar/TawhoaBoarStandalone	898.0000	73.0000	Basic Attack=65.1188
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneTawhoa/Tuatata/TawhoaTuataraStandalone	898.0000	73.0000	Basic Attack=77.7538
+ROW	Metadata/Monsters/LeagueAncestral/StandaloneTawhoa/MedicineWoman/TawhoaMedicineWomanStandalone__	898.0000	73.0000	Basic Attack=56.0162
+ROW	Metadata/Monsters/LeagueIncursionNew/Smithy/ProcessionSwordShieldIncursion	1085.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidCannonFireIncursion	1256.0000	59.0000	Cannon=0.0000;Napalm Cannon=67.2976
+ROW	Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidCannonLightningIncursion	1256.0000	59.0000	Shock Rifle=29.6407
+ROW	Metadata/Monsters/LeagueIncursionNew/Thaumaturge/MonkeyExperiment	583.0000	87.0000	Basic Attack=46.9728
+ROW	Metadata/Monsters/LeagueIncursionNew/Thaumaturge/GoreChargerExperiment	1526.0000	49.0000	Basic Attack=186.5716
+ROW	Metadata/Monsters/LeagueIncursionNew/Thaumaturge/SpittingSnakeExperiment	987.0000	70.0000	Basic Attack=69.8646
+ROW	Metadata/Monsters/PrecursorDrillSphere/DrillSphere	915.0000	79.0000	Basic Attack=42.7721
+ROW	Metadata/Monsters/PrecursorCannisterMover/PrecursorCannisterMover	1130.0000	72.0000	Basic Attack=55.2128
+ROW	Metadata/Monsters/PrecursorCorruptionProcessor/PrecursorCorruptionProcessor	1158.0000	35.0000	Basic Attack=120.1368
+ROW	Metadata/Monsters/PrecursorRaptorDefender/RaptorDefender_	1885.0000	47.0000	Explosive Shot=0.0000;Rail Shot=22.1516
+ROW	Metadata/Monsters/PrecursorCentipedeTrain/PrecursorCentipedeTrainHead	1077.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/AntCarrierExpedition	2020.0000	32.0000	Basic Attack=127.4946
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/BaneSaplingExpedition	1166.0000	63.0000	Basic Attack=60.2607
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/HoneyAntExpedition	718.0000	81.0000	Basic Attack=40.1588
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/NettleAntExpedition	718.0000	81.0000	Basic Attack=87.3018
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/ArachnidFaction/ShakariExpedition	2244.0000	24.0000	Basic Attack=146.1872;Tail Swipe=57.7246;Slam=31.8794
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/ArachnidFaction/TumourSpiderExpedition	987.0000	70.0000	Basic Attack=2666.5764
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/CrustaceanFaction/AnglerFishParasiteExpedition	1023.0000	66.0000	Basic Attack=45.8739
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/CrustaceanFaction/ShellMonsterExpedition	1023.0000	66.0000	Basic Attack=94.3249
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/IceCasterExpedition	877.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/MassGoldSkeletonExpedition	1616.0000	66.0000	Basic Attack=89.3451
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/ParasiteFaction/MantaRayParasiteExpedition	1166.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/ParasiteFaction/OctopusParasiteExpedition	1077.0000	66.0000	Basic Attack=63.1977
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/ParasiteFaction/ParasiteHostMonsterExpedition	2693.0000	10.0000	Basic Attack=118.0351
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueBringerExpedition	1796.0000	39.0000	Basic Attack=95.4971
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph1Expedition	898.0000	73.0000	Basic Attack=42.1318
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph2Expedition_	898.0000	73.0000	Basic Attack=42.1318
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph3Expedition	898.0000	73.0000	Basic Attack=42.1318
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph4Expedition	898.0000	73.0000	Basic Attack=42.1318
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueNymphExpedition	1122.0000	64.0000	Basic Attack=100.5547
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/TumourStatue2Expedition	1031.0000	68.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/TumourStatueSnakeExpedition	1436.0000	52.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/CorpseWheel/PlagueCorpseWheel	898.0000	73.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/BloodClan/BloodClanTrapper	1077.0000	73.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/BloodClan/BloodClanVillager	1077.0000	73.0000	Basic Attack=72.5952
+ROW	Metadata/Monsters/BloodClan/BloodClanCaster	1029.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/BloodClan/BloodClanVaulter	898.0000	73.0000	Basic Attack=72.5952
+ROW	Metadata/Monsters/BloodClan/BloodClanKina	807.0000	77.0000	Basic Attack=60.0706
+ROW	Metadata/Monsters/BloodClan/BloodClanHarpooner	987.0000	70.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/BloodClan/BloodClanBirdFisherman	987.0000	70.0000	Basic Attack=80.9645
+ROW	Metadata/Monsters/BloodClan/BloodClanBird	898.0000	73.0000	Basic Attack=67.3716
+ROW	Metadata/Monsters/VaalConstructs/Monkey/VaalConstructMonkey	808.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/VaalConstructs/Monkey/VaalConstructMonkeyHead	808.0000	73.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/VaalMonsters/ViperNapuatzi/ViperNapuatziSnakeMinion	898.0000	73.0000	Basic Attack=39.1482
+ROW	Metadata/Monsters/VaalMonsters/Living/Minions/VaalJaguarMinion	1292.0000	68.0000	Basic Attack=78.8710
+ROW	Metadata/Monsters/VaalMonsters/Living/Minions/VaalSnakeMinion	718.0000	81.0000	Basic Attack=47.8043
+ROW	Metadata/Monsters/VaalMonsters/Living/Minions/VaalMonkeyMinion_	718.0000	81.0000	Basic Attack=59.2203
+ROW	Metadata/Monsters/SerpentHusk/snakes/SerpentHuskSnake	448.0000	94.0000	Basic Attack=22.6999
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumMinion1	1166.0000	63.0000	Basic Attack=35.7456
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumMinion2	571.0000	83.0000	Basic Attack=42.7491
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumMinion3	1436.0000	52.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumMinion4	718.0000	81.0000	Basic Attack=48.2215
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumMinion5_	1436.0000	52.0000	Basic Attack=113.2013
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumMinion6_	672.0000	83.0000	Basic Attack=48.2297
+ROW	Metadata/Monsters/LeagueDelirium/DeliriumDemonColdIceSpear	898.0000	73.0000	Basic Attack=77.7538
+ROW	Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker3/KulemaksClutch_Strongbox_	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/SkeletonSnake/SandSkeletonSnake	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionDisgust	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionFury	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionMalice	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionRage	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionSpite	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/LeagueIncursionNew/Smithy/VaalForgemanIncursion	1616.0000	46.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/LeagueIncursionNew/Doctor/DoctorIncursionTier1_	1616.0000	39.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/LeagueIncursionNew/CommanderNew/VaalGuardClawsIncursion	942.0000	72.0000	Basic Attack=61.1126
+ROW	Metadata/Monsters/LeagueIncursionNew/CommanderNew/VaalGuardSpearIncursion	987.0000	70.0000	Basic Attack=65.2841
+ROW	Metadata/Monsters/LeagueIncursionNew/CommanderOld/UndeadVaalGuardSpearIncursion	1122.0000	64.0000	Basic Attack=86.3739
+ROW	Metadata/Monsters/LeagueIncursionNew/Garrison/VaalOverseerLivingIncursionRare	1616.0000	46.0000	Basic Attack=66.3222;Basic Attack=66.3222
+ROW	Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidBladeHandsIncursion	1211.0000	56.0000	Basic Attack=82.9428
+ROW	Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidStalkerIncursion	1108.0000	63.0000	Basic Attack=70.5050
+ROW	Metadata/Monsters/LeagueIncursionNew/ViperLegionnaire/ViperLegionnaireSwordIncursion	1436.0000	52.0000	Basic Attack=88.2971
+ROW	Metadata/Monsters/LeagueIncursionNew/Constructs/VaalConstructPyramidIncursion	839.0000	70.0000	Basic Attack=57.9876;Pyramid Beam=88.6200
+ROW	Metadata/Monsters/LeagueIncursionNew/Constructs/VaalConstructSkitterbotIncursion	610.0000	81.0000	Grenade Explosion=226.8455
+ROW	Metadata/Monsters/LeagueIncursionNew/Thaumaturge/VaalThaumaturgeSpear	1211.0000	61.0000	Basic Attack=80.9645
+ROW	Metadata/Monsters/LeagueIncursionNew/MiniBosses/SoulCoreQuadrillaBoss/SoulCoreQuadrillaMinion	2244.0000	39.0000	Basic Attack=224.8203
+ROW	Metadata/Monsters/LeagueIncursionNew/MiniBosses/IncursionChainedBeastBoss/ChainedBeastBossMinion_	2244.0000	39.0000	Basic Attack=191.6944
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/GoldenOnesUnarmedExpedition_	987.0000	70.0000	Basic Attack=57.9876
+ROW	Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/VaalForgeManExpedition	1616.0000	46.0000	Basic Attack=99.4832
+ROW	Metadata/Monsters/CrowBell/CrowBellBossMinion1	2244.0000	24.0000	Basic Attack=133.7609
+ROW	Metadata/Monsters/CrowBell/CrowBellBossMinion2	2244.0000	24.0000	Basic Attack=133.7609
+ROW	Metadata/Monsters/MudBurrower/MudBurrowerHeadBossMinion1	2244.0000	24.0000	Left Cleave=151.7023;Right Cleave=151.7023;Bite=151.7023;Blood Spit=0.0000;Blood Spray=0.0000;Blood Spit Impact=106.9178;Summon Maggots=0.0000;Goop Ball=0.0000;Goop Ball Impact=87.0784;Large Goop Ball=0.0000;Goop Explosion=417.4035;Blood Spray Impact=270.9218;Dive=0.0000;Head Slam=255.3294;Vomit Ground=155.4000;Vomit=0.0000
+ROW	Metadata/Monsters/MudBurrower/MudBurrowerHeadBossMinion2	2244.0000	24.0000	Left Cleave=151.7023;Right Cleave=151.7023;Bite=151.7023;Blood Spit=0.0000;Blood Spray=0.0000;Blood Spit Impact=106.9178;Summon Maggots=0.0000;Goop Ball=0.0000;Goop Ball Impact=87.0784;Large Goop Ball=0.0000;Goop Explosion=417.4035;Blood Spray Impact=270.9218;Dive=0.0000;Head Slam=255.3294;Vomit Ground=155.4000;Vomit=0.0000
+ROW	Metadata/Monsters/ChimeraWetlandsBoss/ChimeraWetlandsBossMinion1	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/ChimeraWetlandsBoss/ChimeraWetlandsBossMinion2	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/Ultimatum/ChimeraUltimatumBossMinion1	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/Ultimatum/ChimeraUltimatumBossMinion2	2244.0000	24.0000	Basic Attack=143.2698
+ROW	Metadata/Monsters/Bird2/MutantBird2Minion1	2244.0000	24.0000	Basic Attack=140.4356
+ROW	Metadata/Monsters/Bird2/MutantBird2Minion2	2244.0000	24.0000	Basic Attack=140.4356
+ROW	Metadata/Monsters/HyenaMonster/RathbreakerBossMinion1	2244.0000	24.0000	Basic Attack=165.3318;Slam=139.5036;Charge=34.0189
+ROW	Metadata/Monsters/HyenaMonster/RathbreakerBossMinion2	2244.0000	24.0000	Basic Attack=165.3318;Slam=139.5036;Charge=34.0189
+ROW	Metadata/Monsters/Quadrilla/QuadrillaBossMinion1	2244.0000	24.0000	Basic Attack=225.6955;Pillar Slam=688.6575
+ROW	Metadata/Monsters/Quadrilla/QuadrillaBossMinion2	2244.0000	24.0000	Basic Attack=225.6955;Pillar Slam=688.6575
+ROW	Metadata/Monsters/Quadrilla/IcyQuadrillaBossMinion2	2244.0000	24.0000	Basic Attack=203.4660;Pillar Slam=623.2919
+ROW	Metadata/Monsters/GreatWhiteOne/GreatWhiteOneMinion1	2585.0000	24.0000	Basic Attack=422.5256
+ROW	Metadata/Monsters/GreatWhiteOne/GreatWhiteOneMinion2	2585.0000	24.0000	Basic Attack=422.5256
+ROW	Metadata/Monsters/Goblins/Beast/ArenaBeastBossMinion1_	2693.0000	24.0000	Basic Attack=143.2698;Slam=48.8748;Empowered Slam=158.0015;Headbutt=173.0902;Empowered Headbutt=158.0015;Ground Slash=233.5768;Big Slam=255.7249;Shockwave=158.0015;Punch=158.1676;Empowered Punch=158.0015;Punch=158.1676;Empowered Punch=158.0015;Fissure=90.7894;Fissure Explosion=90.7894;Sulphur Gas=113.9600;Lightning Ground Slash=218.6676;Leap Slam=158.0015;Enraged Leap Slam=158.1676;Enraged Kick=158.1676
+ROW	Metadata/Monsters/ChaosGodOwlBoss/ChaosGodOwlBossMinion	1997.0000	24.0000	Basic Attack=291.5677
+ROW	Metadata/Monsters/ChaosGodOwlBoss/IcyOwlBossMinion1	1997.0000	24.0000	Basic Attack=291.8874
+ROW	Metadata/Monsters/ChaosGodOwlBoss/IcyOwlBossMinion2	1997.0000	24.0000	Basic Attack=291.8874
+ROW	Metadata/Monsters/MarakethSanctumTrial/Boss/Shakari/ShakariMinion1_	2244.0000	24.0000	Basic Attack=230.6913
+ROW	Metadata/Monsters/MarakethSanctumTrial/Boss/Shakari/ShakariMinion2	2244.0000	24.0000	Basic Attack=230.6913
+ROW	Metadata/Monsters/Goblins/Beast/FireBeastBoss/FireBeastBossMinion2	2809.0000	24.0000	Basic Attack (Fire)=333.0836
+ROW	Metadata/Monsters/MarakethSanctumTrial/Boss/Shakari/ShakariDuoMinion	1796.0000	24.0000	Basic Attack=230.6913
+ROW	Metadata/Monsters/Monkeys/MonkeyJungleTamed	583.0000	87.0000	Basic Attack=46.9728
+ROW	Metadata/Monsters/QuillCrab/QuillCrabBigElite	763.0000	79.0000	Spike Burst=22.3915;Spike Shrapnel=4.8345;Burning Ground=103.6000
+ROW	Metadata/Monsters/QuillCrab/QuillCrabBigPoisonElite	763.0000	79.0000	Spike Burst=32.8546;Spike Shrapnel=7.3478;Caustic Ground=103.6000
+ROW	Metadata/Monsters/HuhuGrub/HuhuGrubLarvaeRanged1Spectre	898.0000	73.0000	Basic Attack=43.4125;Mortar=55.8352
+ROW	Metadata/Monsters/DemonSpiders/BlackStrider	1796.0000	39.0000	Basic Attack=111.7316;Mass Mortar=0.0000;Web Impact=52.4412;Web Projectile=0.0000;Web Projectile=0.0000
+ROW	Metadata/Monsters/DemonSpiders/BlackStriderSanctumTrial	1796.0000	39.0000	Basic Attack=111.7316;Web Ground=0.0000;Web Projectile=25.7803
+ROW	Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleArmouredDullSanctumScorpionBoss	763.0000	79.0000	Basic Attack=42.7721;Lightning Nova=119.9250
+ROW	Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleArmouredTuskWideSanctumTrial	1346.0000	56.0000	Basic Attack=82.0116;Charged Sunder=46.7748;Sunder=30.7926
+ROW	Metadata/Monsters/EtchedBeetles/LargeEtchedBeetleBossMinion	763.0000	79.0000	Basic Attack=42.7721
+ROW	Metadata/Monsters/HyenaMonster/HyenaMonsterHighAggro	898.0000	73.0000	Basic Attack=52.0950
+ROW	Metadata/Monsters/HyenaMonster/HyenaCentaurSpearBossMinion_	1796.0000	39.0000	Basic Attack=191.2386;Swipe=110.8264;Spear Throw=56.8465;Spear Throw=231.5343
+ROW	Metadata/Monsters/PorcupineAnt/PorcupineAntMediumSanctumTrial	898.0000	73.0000	Basic Attack=77.7538;Spike Nova=100.4625;Spike Mortar=100.4625
+ROW	Metadata/Monsters/PorcupineAnt/PorcupineAntLargeSanctumTrial	1077.0000	66.0000	Basic Attack=94.3249;Spike Nova=121.4596;Spike Mortar=121.4596
+ROW	Metadata/Monsters/CaveDweller/CaveDwellerSanctumTrial__	1211.0000	61.0000	Basic Attack=108.3511;Sonic Pulse=1.8894;Sonic Projectile=0.0000;Sonic Projectile=312.5727
+ROW	Metadata/Monsters/PlagueNymph/PlagueNymphFoundry	1122.0000	64.0000	Basic Attack=100.5547;Laser=154.9971;Rail Gun=156.6538
+ROW	Metadata/Monsters/ChawMongrel/ChawMongrelLeashBoss	898.0000	73.0000	Basic Attack=78.9319
+ROW	Metadata/Monsters/Goblins/Beast/ArenaBeastBossMinion2	2693.0000	24.0000	Basic Attack=143.2698;Slam=48.8748;Empowered Slam=158.0015;Headbutt=173.0902;Empowered Headbutt=158.0015;Ground Slash=233.5768;Big Slam=255.7249;Shockwave=158.0015;Punch=158.1676;Empowered Punch=158.0015;Punch=158.1676;Empowered Punch=158.0015;Fissure=90.7894;Fissure Explosion=90.7894;Sulphur Gas=113.9600;Lightning Ground Slash=218.6676;Leap Slam=158.0015;Enraged Leap Slam=158.1676;Enraged Kick=158.1676
+ROW	Metadata/Monsters/ParasiteMonsters/ParasiteMonster01	718.0000	81.0000	Basic Attack=39.6776;Leap=0.0000;Leap Attach=0.0000
+ROW	Metadata/Monsters/ParasiteMonsters/ParasiteMonster02	628.0000	85.0000	Basic Attack=34.5397;Leap=0.0000;Leap Attach=0.0000
+ROW	Metadata/Monsters/MorayClanMonster/MorayClan	898.0000	73.0000	Basic Attack=52.0950;Tail Whip=17.4316;Acid Spit=54.2271
+ROW	Metadata/Monsters/Baron/BaronWerewolfProwlerSummon	1256.0000	59.0000	Basic Attack=56.0707;Basic Attack=56.0707;Basic Attack=101.4134
+ROW	Metadata/Monsters/RabidFeralDogMonster/RabidDogLargeFarmlandsNoName	1031.0000	68.0000	Basic Attack=82.0116
+ROW	Metadata/Monsters/PlagueNymph/TwilightOrderPlagueNymph	1122.0000	64.0000	Basic Attack=100.5547;Rail Gun=19.5353;Laser=256.4767
+ROW	Metadata/Monsters/MudBurrower/DevourerDuo/DevourerBossDuoHeadMinion	1796.0000	24.0000	Left Cleave=151.7023;Right Cleave=151.7023;Bite=151.7023;Blood Spit=0.0000;Blood Spray=0.0000;Blood Spit Impact=106.9178;Summon Maggots=0.0000;Goop Ball=0.0000;Goop Ball Impact=87.0784;Large Goop Ball=0.0000;Goop Explosion=417.4035;Blood Spray Impact=270.9218;Dive=0.0000;Head Slam=255.3294;Vomit Ground=155.4000;Vomit=0.0000

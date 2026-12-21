@@ -1,118 +1,134 @@
 {
-  "schema": "decisioni/v1",
-  "decisioni": [
-    {
-      "id_fonte": "ggg-patch-1.0.0",
-      "stato": "VALIDATA",
-      "motivo": "Fonte ufficiale: validata di default",
-      "data": "2026-12-12",
-      "canale": "regola"
-    },
-    {
-      "id_fonte": "ggg-live-updates-1.0",
-      "stato": "VALIDATA",
-      "motivo": "Fonte ufficiale: validata di default",
-      "data": "2026-12-12",
-      "canale": "regola"
-    },
-    {
-      "id_fonte": "poe2db-infernalist",
-      "stato": "VALIDATA",
-      "motivo": "Fonte ufficiale: validata di default",
-      "data": "2026-12-12",
-      "canale": "regola"
-    },
-    {
-      "id_fonte": "poe2db-priest-of-the-sun",
-      "stato": "VALIDATA",
-      "motivo": "Fonte ufficiale: validata di default",
-      "data": "2026-12-12",
-      "canale": "regola"
-    },
-    {
-      "id_fonte": "maxroll-minion-army",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "maxroll-minion-army-leveling",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "maxroll-bombarding",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "poevault-hotfix-tracker",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "poevault-patch-classi",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "conquestcapped-patch-1.0",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "outputlag-best-minion-1.0",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "mobalytics-aaron-levelling",
-      "stato": "VALIDATA",
-      "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
-      "data": "2026-12-12",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "ggg-patch-1.0.0b",
-      "stato": "VALIDATA",
-      "motivo": "Fonte ufficiale: validata di default",
-      "data": "2026-12-15",
-      "canale": "regola"
-    },
-    {
-      "id_fonte": "ggg-patch-1.0.0c",
-      "stato": "VALIDATA",
-      "motivo": "Fonte ufficiale: validata di default",
-      "data": "2026-12-18",
-      "canale": "regola"
-    },
-    {
-      "id_fonte": "outputlag-witch-class-1.0",
-      "stato": "VALIDATA",
-      "motivo": "Confermata da Giuseppe in chat: alimenta il piano principale (servitori, ascendenza)",
-      "data": "2026-12-18",
-      "canale": "chat"
-    },
-    {
-      "id_fonte": "luxthos-infernalist-leveling-1.0",
-      "stato": "VALIDATA",
-      "uso": "alternativa",
-      "motivo": "Confermata da Giuseppe in chat come strada alternativa: non è focalizzata sul fuoco, che preferisce",
-      "data": "2026-12-18",
-      "canale": "chat"
-    }
-  ]
+ "schema": "decisioni/v1",
+ "decisioni": [
+  {
+   "id_fonte": "ggg-patch-1.0.0",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-12",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "ggg-live-updates-1.0",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-12",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "poe2db-infernalist",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-12",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "poe2db-priest-of-the-sun",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-12",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "maxroll-minion-army",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "maxroll-minion-army-leveling",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "maxroll-bombarding",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "poevault-hotfix-tracker",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "poevault-patch-classi",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "conquestcapped-patch-1.0",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "outputlag-best-minion-1.0",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "mobalytics-aaron-levelling",
+   "stato": "VALIDATA",
+   "motivo": "Decisione di Giuseppe in chat (fonti consigliate ⭐)",
+   "data": "2026-12-12",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "ggg-patch-1.0.0b",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-15",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "ggg-patch-1.0.0c",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-18",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "outputlag-witch-class-1.0",
+   "stato": "VALIDATA",
+   "motivo": "Confermata da Giuseppe in chat: alimenta il piano principale (servitori, ascendenza)",
+   "data": "2026-12-18",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "luxthos-infernalist-leveling-1.0",
+   "stato": "VALIDATA",
+   "uso": "alternativa",
+   "motivo": "Confermata da Giuseppe in chat come strada alternativa: non è focalizzata sul fuoco, che preferisce",
+   "data": "2026-12-18",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "exiledb-spectres-1.0",
+   "stato": "VALIDATA",
+   "uso": "alternativa",
+   "motivo": "Scelta di Giuseppe sulla card: valida solo ExileDB (dati dai file della 1.0.0) per i confronti 'e se' sugli spettri.",
+   "data": "2026-12-20",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "pob2-spectres-data",
+   "stato": "VALIDATA",
+   "uso": "principale",
+   "motivo": "Giuseppe in chat: PoB2 è affidabile e aggiornato spesso, è la fonte per i what-if sugli spettri; non servono altre fonti.",
+   "data": "2026-12-21",
+   "canale": "chat"
+  }
+ ]
 }

@@ -728,11 +728,17 @@
    "link": "https://exiledb.com/best/spectres",
    "ultimo_aggiornamento": null,
    "sintesi": "Tutti i 720 mostri legabili con Bind Spectre (patch 1.0.0, dai file di gioco): moltiplicatori di danno e vita, Spirito (20-141), danno e vita a gemma 20, tipo, resistenze, velocità d'attacco, abilità, zone dove trovarli. Classifica per danno; evidenzia il danno per Spirito. Plague Harvester: danno ×2, vita ×2, Spirito 84, 126° posto.",
-   "stato": "IN ATTESA",
+   "stato": "VALIDATA",
    "avvisi": [
     "Data di aggiornamento non indicata.",
     "Non indica il tipo di danno: va incrociato con poe2db."
-   ]
+   ],
+   "ultima_decisione": {
+    "ts": "2026-12-20T23:59:37Z",
+    "stato": "VALIDATA",
+    "motivo": "Scelta di Giuseppe sulla card: valida solo ExileDB (dati dai file della 1.0.0) per i confronti 'e se' sugli spettri.",
+    "canale": "chat"
+   }
   },
   {
    "versione_gioco": "1.0 (preview, dichiarata nel sito)",
@@ -758,6 +764,65 @@
    "avvisi": [
     "Dati da Path of Building 'patch 1.0 (preview)': da ricontrollare.",
     "Data di pubblicazione non visibile."
+   ]
+  },
+  {
+   "id": "pob2-spectres-data",
+   "titolo": "Path of Building PoE2: dati spettri (src/Data/Spectres.lua)",
+   "autore": "PathOfBuildingCommunity",
+   "sito": "github.com",
+   "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/dev/src/Data/Spectres.lua",
+   "versione_gioco": "1.0 (PoB2 0.27.0)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": "2026-12-20",
+   "ultima_verifica": "2026-12-21",
+   "sintesi": "Dati estratti dai file di gioco che PoB2 usa per calcolare il DPS degli spettri: 611 mostri legabili, ognuno con Spirito, moltiplicatori di vita e danno, resistenze, tempo d'attacco, affinità di danno (fisico/fuoco/freddo/fulmine/caos), ruolo (mischia/distanza/incantatore), zone dove trovarlo e abilità. Plague Harvester: Spirito 84, vita ×2, danno ×2, fisico mischia, res fuoco -30, Atto 2 Dreadnought. È l'unica fonte che si collega al ricalcolo PoB2 già usato dall'app: permette il what-if con DPS calcolato sul build reale di Eliha (supporti, passivi, ascendenza).",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "dati di gioco (database spettri)",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "uso": "principale",
+   "avvisi": [
+    "611 spettri contro i 720 di ExileDB: alcuni mostri mancano.",
+    "Lo Spirito di alcuni mostri deboli può non includere lo sconto 1.0 fino al 35% (es. Vaal Guard granate: 50 qui, 32 in ConquestCapped): il valore in gioco prevale.",
+    "PoB2 non è ancora allineato alla 1.0 per tutti i servitori: confrontare con il pannello in gioco."
+   ],
+   "ultima_decisione": {
+    "ts": "2026-12-21T00:03:59Z",
+    "stato": "VALIDATA",
+    "motivo": "Giuseppe in chat: PoB2 è affidabile e aggiornato spesso, è la fonte per i what-if sugli spettri; non servono altre fonti.",
+    "canale": "chat"
+   }
+  },
+  {
+   "id": "community-spectre-compendium",
+   "titolo": "POE2 Summoner Community Spectre Compendium",
+   "autore": "Comunità summoner (Trudi, MacroBioBoi, Ghazzy, Balormage)",
+   "sito": "Google Sheets",
+   "link": "https://docs.google.com/spreadsheets/d/1oadXSCHczpyCgRxzTk3nRBeeOLlefZAzKM3ijwmWevY",
+   "versione_gioco": "0.2-0.5 (colonne 1.0 vuote)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-21",
+   "sintesi": "Foglio della comunità con oltre 100 spettri: Spirito, famiglia, ruolo (DPS mischia/distanza, tank, supporto), tipo di danno, dove trovarlo, note di gioco e video. Utile per il comportamento in gioco (come si muove, se resta vivo, bug noti), non per i numeri.",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "database spettri comunitario",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "pre_1_0": true,
+   "uso": "alternativa",
+   "avvisi": [
+    "Valori pre-1.0: le colonne Spirito 1.0, Vita e Danno sono vuote.",
+    "Usare solo per le note qualitative."
    ]
   }
  ]
