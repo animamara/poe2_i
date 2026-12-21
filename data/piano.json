@@ -1,13 +1,13 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-20",
+ "aggiornato": "2026-12-21",
  "livello_riferimento": 17,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
  "prossimo_livello": {
-  "livello": 25,
+  "livello": 27,
   "scelte": [],
-  "nota": "Sei al liv. 24 (Atto 2): le opzioni (passivi e gemme a liv. 7) sono calcolate da PoB2 in upgrade.json, fascia 24-25."
+  "nota": "Sei al liv. 26 (Atto 2), Infernalist con Infernal Hound e spettro Plague Harvester: le opzioni (passivi, supporti dello spettro e gemme a liv. 8) sono calcolate da PoB2 in upgrade.json, fascia 26-30."
  },
  "fasi": [
   {

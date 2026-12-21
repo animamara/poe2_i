@@ -32,7 +32,7 @@ med = statistics.median([r['dps'] for r in righe if r['dps']])
 for r in righe: r['anomalo'] = bool(r['dps'] and r['dps'] > 10 * med)
 righe.sort(key=lambda r: -(r['dps'] or 0))
 json.dump(dict(schema='spettri/v1', aggiornato=sys.argv[5], fonte='pob2-spectres-data',
-    base=dict(build='liv. 24 (export 20/12, senza ascendenza)', gemma='Spectre (Bind Spectre) liv. 7', supporti='nessuno: i 2 supporti che usi non sono ancora nell\'export',
+    base=dict(build='liv. 26 (export 21/12, Infernalist)', gemma='Spectre (Bind Spectre) liv. 7', supporti='Brutality II + Minion Splash I (come nel tuo export): Brutality vale solo per il danno fisico, quindi gli spettri a danno elementale qui risultano penalizzati (con loro cambieresti supporti)',
               nemico='senza resistenze, Atto 2', nota='DPS di un singolo spettro calcolato da PoB2 0.27 con il tuo build. Le abilità che PoB2 non sa calcolare non contano.'),
     mediana_dps=round(med, 1), attuale=att, spettri=righe), open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(righe), 'mediana', med, 'anomali', [r['nome'] for r in righe if r['anomalo']], 'attuale', att['dps'], att['vita'])

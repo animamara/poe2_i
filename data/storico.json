@@ -206,6 +206,16 @@
    "cosa": "Liv. 24, Atto 2: export PoB2 0.27 con config di Giuseppe (penalità Atto 2, Spark attraverso Flame Wall). PoB2: vita 472, ES 242, res 70/37/27/0, Spirito 197. Spark 170,1, Fireball 208,8. Fasce upgrade 24-25, 26-30, 31-35. Supporti di Unearth: Minion Instability + Brutality I.",
    "perche": "Nuovo export di Giuseppe. Nessuno screenshot nuovo: i valori sono solo PoB2. Nessuno spettro in uso (Bind Spectre non usato).",
    "fonti": []
+  },
+  {
+   "id": "2026-12-21-liv26",
+   "data": "2026-12-21",
+   "sezione": "stato",
+   "cosa": "Liv. 26, Infernalist (Loyal Hellhound, Minion Life). Infernal Hound liv. 8 (Wildfire + Magnified Area I) e spettro Plague Harvester liv. 7 (Brutality II + Minion Splash I). PoB2: vita 500, ES 242, res 70/37/48/0. Spettro 143,9, Segugio 149,2, Spark 169,9, Fireball 208,2. Fasce 26-30, 31-35, 36-40.",
+   "perche": "Nuovo export di Giuseppe con ascendenza e spettro. Nessuno screenshot nuovo: i valori sono solo PoB2.",
+   "fonti": [
+    "pob2-spectres-data"
+   ]
   }
  ]
 }

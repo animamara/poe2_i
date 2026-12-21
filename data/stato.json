@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (20/12 10:53, PoB2 0.27)",
- "decodificato_il": "2026-12-20T11:00:14.220504Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (21/12 00:06, PoB2 0.27)",
+ "decodificato_il": "2026-12-21T00:10:42.031263Z",
  "personaggio": {
   "classe": "Witch",
-  "ascendenza": "None",
-  "livello": 24,
+  "ascendenza": "Infernalist",
+  "livello": 26,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -37,28 +37,56 @@
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 472.0,
+  "vita": 500.0,
   "scudo_energia": 242.0,
-  "mana": 266.0,
+  "mana": 274.0,
   "armatura": 22.0,
   "evasione": 24.0,
   "res_fuoco": 70.0,
   "res_freddo": 37.0,
-  "res_fulmine": 27.0,
+  "res_fulmine": 48.0,
   "res_caos": 0.0,
-  "ehp_totale": 1014.6420962243
+  "ehp_totale": 1139.4303964836
  },
  "spirito": {
   "totale": 197.0,
   "libero": null,
-  "nota": "Totale da PoB2. Libero: PoB2 dice 123 ma non conta gli Skeletal Warrior: dato reale mancante. Nessuno spettro in uso (Giuseppe, 20/12)."
+  "nota": "Totale da PoB2. PoB2 dice 39 libero (conta lo spettro, non gli Skeletal Warrior): valore reale mancante, inseriscilo in Configurazione."
  },
  "attributi": {
-  "for": 47.0,
+  "for": 61.0,
   "des": 7.0,
   "int": 53.0
  },
  "gruppi_abilita": [
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Summon Infernal Hound",
+     "livello": 8,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Wildfire",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Magnified Area I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
   {
    "etichetta": "",
    "slot": "Weapon 1",
@@ -93,21 +121,21 @@
    "attivo": true,
    "gemme": [
     {
-     "nome": "Skeletal Arsonist",
-     "livello": 6,
+     "nome": "Spectre: Plague Harvester",
+     "livello": 7,
      "qualita": 0,
      "attiva": true,
      "supporto": false
     },
     {
-     "nome": "Multishot I",
+     "nome": "Brutality II",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
      "supporto": true
     },
     {
-     "nome": "Elemental Armament I",
+     "nome": "Minion Splash I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -150,7 +178,7 @@
    "gemme": [
     {
      "nome": "Raging Spirits",
-     "livello": 5,
+     "livello": 6,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -233,8 +261,36 @@
    "attivo": true,
    "gemme": [
     {
+     "nome": "Skeletal Arsonist",
+     "livello": 6,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Multishot I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Armament I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
      "nome": "Unearth",
-     "livello": 5,
+     "livello": 6,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -387,9 +443,12 @@
    "Item Level: 6",
    "Quality: 0",
    "Sockets: S",
-   "Rune: None",
-   "LevelReq: 4",
-   "Implicits: 0",
+   "Rune: Lesser Storm Rune",
+   "LevelReq: 0",
+   "Implicits: 3",
+   "{enchant}{rune}Bonded: +20 to maximum Life",
+   "{enchant}{rune}Bonded: +20 to maximum Mana",
+   "{enchant}{rune}+10% to Lightning Resistance",
    "{tags:defences,energy_shield}{prefix}{range:0.454545}(15-26)% increased Energy Shield",
    "{tags:resource,mana}{prefix}{range:0.777778}+(15-24) to maximum Mana",
    "{tags:critical}{suffix}{range:0.75}(10-14)% increased Critical Hit Chance",
@@ -449,59 +508,60 @@
    "Frosted Ruby Ring of the Newt",
    "Unique ID: 4ad7785082c610cf0af600acf8619a471467e76b70a6d5a7950b4b3c1538098c",
    "Crafted: true",
-   "Prefix: None",
-   "Suffix: None",
+   "Prefix: {range:1}AddedColdDamage1",
+   "Suffix: {range:0.7}LifeRegeneration1",
    "Item Level: 13",
    "LevelReq: 8",
    "Implicits: 1",
    "{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{range:0.6}+(20-30)% to Fire Resistance",
-   "{tags:elemental_damage,damage,elemental,cold,attack}{prefix}{custom}{range:1}Adds 1 to (2-3) Cold damage to Attacks",
-   "{tags:flat_life_regen,resource,life}{suffix}{custom}{range:0.7}(1-2) Life Regeneration per second"
+   "{tags:elemental_damage,damage,elemental,cold,attack}{prefix}{range:1}Adds 1 to (2-3) Cold damage to Attacks",
+   "{tags:flat_life_regen,resource,life}{suffix}{range:0.7}(1-2) Life Regeneration per second"
   ],
   "Ring 2": [
    "Rarity: MAGIC",
    "Searing Sapphire Ring of the Wrestler",
    "Unique ID: 996b750d19eae46d07c68345a42072daac5160ca125340ee4bec1ae8bfb7bcf1",
    "Crafted: true",
-   "Prefix: None",
-   "Suffix: None",
+   "Prefix: {range:0}FireDamagePercent1",
+   "Suffix: {range:0.333}Strength2",
    "Item Level: 12",
    "LevelReq: 12",
    "Implicits: 1",
    "{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{range:0.7}+(20-30)% to Cold Resistance",
-   "{tags:elemental_damage,damage,elemental,fire}{prefix}{custom}{range:0}(8-12)% increased Fire Damage",
-   "{tags:attribute}{suffix}{custom}{range:0.333333}+(9-12) to Strength"
-  ],
-  "Belt": [
-   "Rarity: MAGIC",
-   "Healthy Long Belt of the Wrestler",
-   "Charm Slots: 1",
-   "Unique ID: 1d6cf16296ac65b982ef4776b983c94826b1ada7eb021105fa64205b788ddccb",
-   "Crafted: true",
-   "Prefix: {range:0.444}IncreasedLife2",
-   "Suffix: {range:0.333}Strength2",
-   "Item Level: 20",
-   "LevelReq: 20",
-   "Implicits: 2",
-   "{tags:charm}{range:0}(15-20)% increased Charm Effect Duration",
-   "{tags:charm}Has 1 Charm Slot",
-   "{tags:resource,life}{prefix}{range:0.444444}+(20-29) to maximum Life",
+   "{tags:elemental_damage,damage,elemental,fire}{prefix}{range:0}(8-12)% increased Fire Damage",
    "{tags:attribute}{suffix}{range:0.333333}+(9-12) to Strength"
   ],
-  "Charm 1": [
-   "Rarity: MAGIC",
-   "Floral Stone Charm of the Wide",
-   "Unique ID: 258181a71e0fc91474746ebdf089bd69ee4d23ea001599585032db2373534d1e",
+  "Belt": [
+   "Rarity: RARE",
+   "Gale Bond",
+   "Wide Belt",
+   "Charm Slots: 1",
+   "Unique ID: 2e7a7139a86a6665495f6443ee0ae7cf29b6f00b3a89224c7f07a096e515b899",
    "Crafted: true",
-   "Prefix: {range:0.941}CharmGainLifeOnUse2",
-   "Suffix: {range:0.571}FlaskExtraCharges1",
-   "Item Level: 15",
+   "Prefix: {range:0.2}BeltFlaskLifeRecoveryRate1",
+   "Prefix: None",
+   "Prefix: None",
+   "Suffix: {range:0.333}Strength3",
+   "Suffix: {range:0}LightningResist2",
+   "Suffix: None",
+   "Item Level: 23",
+   "LevelReq: 17",
+   "Implicits: 2",
+   "{tags:charm}Has 1 Charm Slot",
+   "{tags:flask}{range:0}(20-30)% increased Flask Charges gained",
+   "{tags:flask,resource,life}{prefix}{range:0.2}(5-10)% increased Flask Life Recovery rate",
+   "{tags:attribute}{suffix}{range:0.333333}+(13-16) to Strength",
+   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{range:0}+(11-15)% to Lightning Resistance"
+  ],
+  "Charm 1": [
+   "Rarity: NORMAL",
+   "Silver Charm",
+   "Unique ID: 53d50e1c8d1287ed4f72a810bea8886e8571b3ea0e762f6330f5845579056a52",
+   "Item Level: 19",
    "Quality: 0",
-   "LevelReq: 11",
+   "LevelReq: 10",
    "Implicits: 1",
-   "Used when you become Stunned",
-   "{tags:charm,resource,life}{prefix}{range:0.941176}Recover (35-52) Life when Used",
-   "{tags:flask}{suffix}{range:0.571429}(23-30)% increased maximum Charges"
+   "Used when you are affected by a Slow"
   ],
   "Flask 1": [
    "Rarity: MAGIC",
@@ -534,10 +594,11 @@
   ]
  },
  "passivi": {
-  "numero_nodi": 32,
+  "numero_nodi": 38,
   "nodi": [
    "2254",
    "3242",
+   "3823",
    "4456",
    "4739",
    "4748",
@@ -546,18 +607,23 @@
    "14666",
    "15408",
    "17386",
+   "17754",
    "17973",
    "18845",
    "22314",
    "22691",
    "22821",
+   "24655",
    "29502",
    "29695",
    "30346",
+   "32699",
    "34570",
    "36302",
    "39037",
+   "39470",
    "39886",
+   "41573",
    "42127",
    "43736",
    "44871",
@@ -689,34 +755,34 @@
  },
  "schermata_gioco": {
   "fonte": "nessuno screenshot dopo il 18/12",
-  "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi",
+  "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
   "valori": {},
   "mancanti": [
-   "tutti i valori in gioco al liv. 24"
+   "tutti i valori in gioco al liv. 26"
   ]
  },
  "discrepanze_pob2": [
   {
-   "campo": "spirito_libero",
-   "pob2": 123,
+   "campo": "dps:Summon Infernal Hound",
+   "pob2": 149.2,
    "gioco": null,
-   "nota": "PoB2 non conta gli Skeletal Warrior dello scettro: serve screenshot"
+   "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
   },
   {
-   "campo": "dps:Flame Wall",
-   "pob2": 23.7,
+   "campo": "spirito_libero",
+   "pob2": 39,
    "gioco": null,
-   "nota": "Al liv. 18 PoB2 era 2,4 volte sotto il gioco: ricontrollare con PoB2 0.27"
+   "nota": "PoB2 conta lo spettro (84) ma non gli Skeletal Warrior: serve il valore in gioco"
   }
  ],
  "difese_effettive": {
-  "vita": 472,
+  "vita": 500,
   "scudo_energia": 242,
   "armatura": 22,
-  "riduzione_fisica_pct": 12,
+  "riduzione_fisica_pct": 11,
   "res_fuoco": 70,
   "res_freddo": 37,
-  "res_fulmine": 27,
+  "res_fulmine": 48,
   "res_caos": 0,
   "res_max": 75,
   "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
@@ -724,7 +790,7 @@
  "posizione": {
   "atto": 2,
   "zona": null,
-  "origine": "config PoB2 di Giuseppe (penalità Atto 2), 20/12"
+  "origine": "config PoB2 di Giuseppe (penalità Atto 2), 21/12"
  },
  "dps": [
   {
@@ -782,26 +848,33 @@
    "nota": "Non nel build"
   }
  ],
- "aggiornato": "2026-12-20",
+ "aggiornato": "2026-12-21",
  "ricalcolo_pob2": {
-  "data": "2026-12-20 export code_12122026.txt",
-  "config": "PoB2 0.27, Atto 2 (-10% res), nemico senza resistenze, Spark principale attraverso Flame Wall (Lightning Infused)",
+  "data": "2026-12-21 export code_12122026.txt",
+  "config": "PoB2 0.27, Atto 2 (-10% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
   "dps": {
-   "Skeletal Warrior": 18.86,
-   "Skeletal Arsonist": 21.91,
-   "Spark": 170.07,
-   "Raging Spirits": 49.73,
-   "Fireball": 208.75,
-   "Flame Wall": 23.74,
-   "Unearth": 52.81
+   "Summon Infernal Hound": 149.16,
+   "Skeletal Warrior": 20.98,
+   "Spectre: Plague Harvester": 143.9,
+   "Spark": 169.89,
+   "Raging Spirits": 75.45,
+   "Fireball": 208.19,
+   "Flame Wall": 23.24,
+   "Skeletal Arsonist": 25.29,
+   "Unearth": 62.47
   },
-  "nota": "Export pulito, 7 gruppi, liv. 24."
+  "nota": "Export pulito, 9 gruppi, liv. 26, con Infernal Hound e spettro."
  },
  "dps_gioco": {
-  "dps:Unearth": null,
   "dps:Spark": null,
-  "dps:Flame Wall": null,
   "dps:Fireball": null,
+  "dps:Flame Wall": null,
+  "dps:Unearth": null,
+  "dps:Raging Spirits": null,
+  "dps:Skeletal Arsonist": null,
+  "dps:Skeletal Warrior": null,
+  "dps:Summon Infernal Hound": null,
+  "dps:Spectre: Plague Harvester": null,
   "origine": "nessuno screenshot dopo il 18/12"
  },
  "schermata_gioco_ultima": {
@@ -840,40 +913,8 @@
   "origine": "non nel file di export"
  },
  "confronto_precedente": {
-  "data_prima": "2026-12-18",
+  "data_prima": "2026-12-20",
   "prima": {
-   "livello": 18,
-   "difese": {
-    "vita": 393,
-    "scudo_energia": 240,
-    "mana": 220,
-    "armatura": 57,
-    "riduzione_fisica_pct": 15,
-    "res_fuoco": 55,
-    "res_freddo": 46,
-    "res_fulmine": 35,
-    "res_caos": 0,
-    "res_max": 75,
-    "origine": "screenshot in gioco 18/12"
-   },
-   "dps": {
-    "dps:Unearth": 44.0,
-    "dps:Spark": 39.3,
-    "dps:Flame Wall": 35.6,
-    "dps:Fireball": 75.5,
-    "origine": "screenshot pannello gemme 18/12"
-   },
-   "dps_pob2": {
-    "Skeletal Warrior": 14.47,
-    "Skeletal Arsonist": 26.59,
-    "Flame Wall": 14.89,
-    "Raging Spirits": 58.81,
-    "Fireball": 95.46,
-    "Unearth": 37.37,
-    "Spark": 51.24
-   }
-  },
-  "dopo": {
    "livello": 24,
    "difese": {
     "vita": 472,
@@ -896,6 +937,32 @@
     "Flame Wall": 23.74,
     "Unearth": 52.81
    }
+  },
+  "dopo": {
+   "livello": 26,
+   "difese": {
+    "vita": 500,
+    "scudo_energia": 242,
+    "armatura": 22,
+    "riduzione_fisica_pct": 11,
+    "res_fuoco": 70,
+    "res_freddo": 37,
+    "res_fulmine": 48,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
+   },
+   "dps_pob2": {
+    "Summon Infernal Hound": 149.16,
+    "Skeletal Warrior": 20.98,
+    "Spectre: Plague Harvester": 143.9,
+    "Spark": 169.89,
+    "Raging Spirits": 75.45,
+    "Fireball": 208.19,
+    "Flame Wall": 23.24,
+    "Skeletal Arsonist": 25.29,
+    "Unearth": 62.47
+   }
   }
  },
  "ricompense_missione": {
@@ -911,5 +978,34 @@
    "Mysterious Vial (Atto 5)"
   ],
   "nota": "PoB2 0.27 le tratta come nodi dell'albero: se ne hai prese altre in gioco, attivale in PoB2 prima dell'export."
+ },
+ "ascendenza": {
+  "classe": "Infernalist",
+  "nodi": [
+   {
+    "id": 17754,
+    "nome": "Loyal Hellhound",
+    "effetto": "Abilità Summon Infernal Hound"
+   },
+   {
+    "id": 39470,
+    "nome": "Minion Life",
+    "effetto": "Servitori +12% vita massima"
+   }
+  ],
+  "origine": "export PoB2 21/12",
+  "prossima": "seconda ascendenza: DA VERIFICARE con le guide validate"
+ },
+ "spettro": {
+  "mostro": "Plague Harvester",
+  "id_pob2": "Metadata/Monsters/PlagueBringer/PlagueBringer",
+  "gemma_livello": 7,
+  "supporti": [
+   "Brutality II",
+   "Minion Splash I"
+  ],
+  "spirito_pob2": 84,
+  "dps_pob2": 143.9,
+  "origine": "export PoB2 21/12"
  }
 }

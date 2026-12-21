@@ -1,9 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v4.5 · 21/12/2026",
- "id": "2026-12-21-v4.5",
+ "versione": "v4.6 · 21/12/2026",
+ "id": "2026-12-21-v4.6",
  "novita": [
-  "Nuova sezione «Spettri: e se»: 433 spettri calcolati con PoB2 sul tuo build al posto del Plague Harvester, con filtri per Spirito, atto, ruolo e tipo di danno",
-  "Capacità supporti (For/Des/Int, usati / massimo) in Configurazione e nel riquadro a destra, con box ⚠ quando è piena"
+  "Export del 21/12 (liv. 26, Infernalist): Infernal Hound e spettro Plague Harvester nel riquadro, nei consigli gemme e nello Spirito",
+  "Consigli supporti per Infernal Hound e Plague Harvester con tabella dei casi provati in PoB2",
+  "«Spettri: e se» ricalcolato sul nuovo build, con i tuoi 2 supporti sullo spettro",
+  "Fasce 26-30, 31-35, 36-40; passivo nuovo Minion Damage"
  ]
 }

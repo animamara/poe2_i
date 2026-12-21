@@ -158,6 +158,7 @@
    "base": "Torn Gloves",
    "valori": {
     "es_base": 11,
+    "fulmine": 10,
     "fuoco": 8
    }
   },
@@ -203,10 +204,10 @@
   {
    "k": "Belt",
    "slot": "Cintura",
-   "nome": "Healthy Long Belt of the Wrestler",
-   "base": "",
+   "nome": "Gale Bond",
+   "base": "Wide Belt",
    "valori": {
-    "vita": 24
+    "fulmine": 11
    }
   }
  ],

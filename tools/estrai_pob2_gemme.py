@@ -21,9 +21,13 @@ GEMME = {
     'unearth': ('Unearth', None), 'rs': ('Raging Spirits', None),
     'arson': ('Skeletal Arsonist Minion', 2), 'warrior': ('Skeletal Warrior Minion', 1),
     'cleric': ('Skeletal Cleric Minion', 1), 'elweak': ('Elemental Weakness', None),
+    'hound': ('Summon Infernal Hound', 1), 'spectre': ('Spectre: {0} ', 1),
 }
+# Lo spettro riserva lo Spirito del mostro legato (Data/Spectres.lua, spectreReservation), non quello della gemma (50).
+# 21/12: Plague Harvester 84. L'Infernal Hound (nodo d'ascendenza) in PoB2 0.27 non ha costo: dato mancante.
+SPETTRO = {'spectre': ('Spectre: Plague Harvester', 84)}
 
-src = ''.join((SK / f).read_text(encoding='utf-8') for f in ['act_int.lua', 'act_str.lua', 'act_dex.lua'])
+src = ''.join((SK / f).read_text(encoding='utf-8') for f in ['act_int.lua', 'act_str.lua', 'act_dex.lua', 'other.lua'])
 
 def blocco(nome):
     i = src.find(f'\tname = "{nome}",')
@@ -48,6 +52,9 @@ for gid, (nome, n) in GEMME.items():
     icon = re.search(r'icon = "([^"]+)"', b)
     costi = {int(m.group(1)): int(m.group(2)) for m in re.finditer(r'\[(\d+)\] = \{[^}]*spiritReservationFlat = (\d+)', b)}
     req = {int(m.group(1)): int(m.group(2)) for m in re.finditer(r'\[(\d+)\] = \{ levelRequirement = (\d+)', b)}
+    if gid in SPETTRO:
+        nome, c = SPETTRO[gid]
+        costi = {k: c for k in req}
     rec = {'nome': nome.replace(' Minion', ''), 'servitori': n, 'spirito_per_livello': costi or None, 'livello_richiesto': req or None, 'icona': None}
     if icon and icon.group(1) in indice:
         bc1(indice[icon.group(1)] - 1).save(OUT_IMG / f'{gid}.png')

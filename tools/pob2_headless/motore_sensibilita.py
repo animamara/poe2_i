@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BUILD, ATTO, LUAJIT = sys.argv[1], sys.argv[2], sys.argv[3]
 xml0 = Path(BUILD).read_text(encoding='utf-8')
 ENV = dict(os.environ, ATTO=ATTO, LUA_PATH='../runtime/lua/?.lua;../runtime/lua/?/init.lua;;')
-MINION = {'Skeletal Warrior', 'Skeletal Arsonist', 'Raging Spirits'}
+MINION = {'Skeletal Warrior', 'Skeletal Arsonist', 'Raging Spirits', 'Summon Infernal Hound', 'Spectre: Plague Harvester'}
 
 MODS = {
     'spell': '10% increased Spell Damage', 'fire': '10% increased Fire Damage', 'lightning': '10% increased Lightning Damage',

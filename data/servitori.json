@@ -1,12 +1,12 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-20",
+ "aggiornato": "2026-12-21",
  "spirito": {
   "totale": 197,
-  "totale_origine": "PoB2 0.27 (scettro Damnation Grinder +Spirito, corazza +Spirito, Gembloom Skull)",
+  "totale_origine": "PoB2 0.27",
   "usato": null,
   "libero": null,
-  "nota": "PoB2: 197 totale, 123 libero, ma senza gli Skeletal Warrior dello scettro (PoB2 non li conta). Non usi spettri. Manda la schermata Personaggio per lo Spirito libero reale."
+  "nota": "PoB2: 197 totale, 39 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
  },
  "fonti_spirito": [
   {
@@ -37,15 +37,35 @@
  ],
  "servitori": [
   {
+   "id": "plague-harvester",
+   "nome": "Plague Harvester (spettro)",
+   "tipo": "spettro (Bind Spectre)",
+   "ruolo": "prima linea, danno fisico",
+   "spirito": 84,
+   "spirito_origine": "dati PoB2 (Spectres.lua)",
+   "livello": "in uso (gemma liv. 7)",
+   "dove": "Atto 2 (luoghi in PoB2)",
+   "note": "Con Brutality II e Minion Splash I. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
+   "fonti": [
+    "poe2db-plague-harvester",
+    "pob2-spectres-data"
+   ],
+   "affidabilita": "CONFERMATO",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto2",
+   "dps_pob2": 143.9
+  },
+  {
    "id": "skeletal-warrior",
    "nome": "Skeletal Warrior",
    "tipo": "gemma (dallo scettro)",
-   "ruolo": "tank",
+   "ruolo": "tank secondario",
    "spirito": 25,
    "spirito_origine": "schermata di gioco 14/12",
    "livello": "in uso (liv. 6, 3 evocati)",
    "dove": "scettro Damnation Grinder",
-   "note": "Con Meat Shield I e Rage I. Fa da tank.",
+   "note": "Con Meat Shield I e Rage I. La prima linea ora è lo spettro.",
    "fonti": [
     "mobalytics-aaron-levelling"
    ],
@@ -53,7 +73,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 18.86
+   "dps_pob2": 20.98
   },
   {
    "id": "unearth",
@@ -62,7 +82,7 @@
    "ruolo": "carne da macello",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso (liv. 5 nell'export)",
+   "livello": "in uso (liv. 6)",
    "dove": "gemma",
    "note": "Con Minion Instability e Brutality I.",
    "fonti": [
@@ -74,7 +94,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 52.81,
+   "dps_pob2": 62.47,
    "dps_gioco": null
   },
   {
@@ -97,7 +117,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 21.91
+   "dps_pob2": 25.29
   },
   {
    "id": "raging-spirits",
@@ -106,9 +126,9 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 5 nell'export)",
+   "livello": "in uso (liv. 6)",
    "dove": "gemma",
-   "note": "Con Elemental Armament I e Prolonged Duration I. PoB2: 49,7 DPS per singolo spirito.",
+   "note": "Con Elemental Armament I e Prolonged Duration I. DPS per singolo spirito.",
    "fonti": [
     "maxroll-minion-army-leveling",
     "outputlag-best-minion-1.0",
@@ -118,7 +138,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 49.73
+   "dps_pob2": 75.45
   },
   {
    "id": "spirits-of-solerai",
@@ -143,10 +163,10 @@
    "tipo": "ascendenza",
    "ruolo": "danno + esplosione",
    "spirito": null,
-   "spirito_origine": null,
-   "livello": "prima ascendenza",
+   "spirito_origine": "PoB2 0.27 non gli assegna un costo: verifica in gioco",
+   "livello": "in uso (liv. 8)",
    "dove": "Trial of the Sekhemas",
-   "note": "In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "note": "Con Wildfire e Magnified Area I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0",
@@ -154,8 +174,9 @@
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
-   "in_uso": false,
-   "consigliato_fase": "atto2"
+   "in_uso": true,
+   "consigliato_fase": "atto2",
+   "dps_pob2": 149.16
   },
   {
    "id": "demon-magus",

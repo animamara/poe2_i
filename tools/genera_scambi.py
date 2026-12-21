@@ -10,15 +10,17 @@ ROOT = Path(__file__).resolve().parent.parent
 f = ROOT / 'data' / 'upgrade.json'
 up = json.loads(f.read_text(encoding='utf-8'))
 
-ATTO = {'f24': 2, 'f26': 2, 'f31': 3}
+ATTO = {'f24': 2, 'f26': 2, 'f31': 3}  # f36: atto non indicato dalle guide validate
 TOGLI = {
-    'f24': [
+    'f26': [
+        {'gemma': 'spectre', 'titolo': 'Spettro: Minion Splash I → Feeding Frenzy I', 'testo': 'Sul Plague Harvester: +31% sul bersaglio singolo in PoB2, ma perdi il danno sui nemici vicini. Feeding Frenzy è tier 3.', 'opzione': 'spec_ff', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'hound', 'titolo': 'Segugio: Magnified Area I → Searing Flame I (da provare)', 'testo': "Sull'Infernal Hound: rinforza l'ignite, che PoB2 non calcola (in PoB2 il colpo scende). Provalo in gioco sui boss.", 'opzione': None, 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
         {'gemma': 'flamewall', 'titolo': 'Prolonged Duration I → Concentrated Area', 'testo': 'Su Flame Wall: libera 1 supporto di Forza, ne usa 1 di Intelligenza.', 'opzione': 'fw_ignite_ca', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
         {'gemma': 'arson', 'titolo': 'Multishot I: toglilo solo contro i boss', 'testo': 'Su Skeletal Arsonist: 1 bomba invece di 3, ma ognuna fa più del doppio. PoB2 misura UNA bomba: conta quante colpiscono.', 'opzione': 'ars_senza_multishot', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
     ],
 }
 AGGIUNGI = {
-    'f24': [
+    'f26': [
         {'gemma': None, 'titolo': 'Flammability (maledizione)', 'testo': 'Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora.', 'opzione': None, 'fonti': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA GUIDA', 'pre_1_0': True},
     ],
     'f31': [

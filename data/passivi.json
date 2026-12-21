@@ -1,9 +1,9 @@
 {
  "schema": "passivi/v1",
- "aggiornato": "2026-12-20",
+ "aggiornato": "2026-12-21",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 24,
- "presi": 31,
+ "livello": 26,
+ "presi": 37,
  "gruppi": [
   {
    "id": "quest",
@@ -129,6 +129,16 @@
      "icona": "img/passivi/minionlife.png"
     },
     {
+     "id": 3823,
+     "nome": "Power of the Dead",
+     "tipo": "Notable",
+     "stats": [
+      "Minions deal 20% increased Damage",
+      "Minions have 4% increased Attack and Cast Speed"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
      "id": 51184,
      "nome": "Raw Destruction",
      "tipo": "Notable",
@@ -167,6 +177,15 @@
      "icona": "img/passivi/minionlife.png"
     },
     {
+     "id": 39470,
+     "nome": "Minion Life",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions have 12% increased maximum Life"
+     ],
+     "icona": "img/passivi/infernalistnode.png"
+    },
+    {
      "id": 4739,
      "nome": "Spell and Minion Damage",
      "tipo": "Piccolo",
@@ -198,11 +217,11 @@
     }
    ],
    "totale": [
-    "Minions have 35% increased maximum Life",
+    "Minions have 47% increased maximum Life",
     "Minions Revive 15% faster",
-    "44% increased Spell Damage",
-    "Minions deal 54% increased Damage",
-    "+10 to Intelligence"
+    "Minions deal 74% increased Damage",
+    "Minions have 4% increased Attack and Cast Speed",
+    "44% increased Spell Damage"
    ]
   },
   {
@@ -228,6 +247,25 @@
    "nome": "Elementale e fuoco",
    "nodi": [
     {
+     "id": 24655,
+     "nome": "Breath of Fire",
+     "tipo": "Notable",
+     "stats": [
+      "Damage Penetrates 15% Fire Resistance",
+      "+10 to Strength"
+     ],
+     "icona": "img/passivi/firedamagenode.png"
+    },
+    {
+     "id": 41573,
+     "nome": "Fire Penetration",
+     "tipo": "Piccolo",
+     "stats": [
+      "Damage Penetrates 6% Fire Resistance"
+     ],
+     "icona": "img/passivi/firedamagenode.png"
+    },
+    {
      "id": 42127,
      "nome": "Fire Penetration",
      "tipo": "Piccolo",
@@ -238,7 +276,8 @@
     }
    ],
    "totale": [
-    "Damage Penetrates 6% Fire Resistance"
+    "Damage Penetrates 27% Fire Resistance",
+    "+10 to Strength"
    ]
   },
   {
@@ -367,27 +406,39 @@
    "totale": [
     "+25 to any Attribute"
    ]
+  },
+  {
+   "id": "altro",
+   "nome": "Altro",
+   "nodi": [
+    {
+     "id": 17754,
+     "nome": "Loyal Hellhound",
+     "tipo": "Notable",
+     "stats": [
+      "Grants Skill: Summon Infernal Hound"
+     ],
+     "icona": "img/passivi/infernalfamiliar.png"
+    },
+    {
+     "id": 32699,
+     "nome": "Infernalist",
+     "tipo": "Piccolo",
+     "stats": [],
+     "icona": "img/passivi/damage.png"
+    }
+   ],
+   "totale": []
   }
  ],
  "consigliati": [
   {
-   "opzione": "p-potd",
-   "titolo": "Power of the Dead",
-   "descrizione": "1 punto: servitori +20% danno e +4% velocità",
+   "opzione": "p-mindmg",
+   "titolo": "Minion Damage",
+   "descrizione": "1 punto (nodo 10192, scelta «Minion Damage»): servitori +10% danno",
    "nota": null,
-   "punti": 1,
-   "nodi": [
-    {
-     "id": 3823,
-     "nome": "Power of the Dead",
-     "tipo": "Notable",
-     "stats": [
-      "Minions deal 20% increased Damage",
-      "Minions have 4% increased Attack and Cast Speed"
-     ],
-     "icona": "img/passivi/miniondamageblue.png"
-    }
-   ],
+   "punti": null,
+   "nodi": [],
    "affidabilita": "DA VERIFICARE"
   },
   {
