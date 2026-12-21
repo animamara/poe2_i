@@ -485,7 +485,7 @@ function catCosto(costi,liv){if(!costi)return null;const ks=Object.keys(costi).m
 function simVoci(){const V=[];
  gemList().forEach(g=>{const p=D.pg?.gemme?.[g.id];const c=p?.spirito_per_livello?.[String(g.liv)];if(!c)return;const min=!!p.servitori;V.push({key:'g:'+g.id,nome:g.nome,liv:g.liv,costo:c,min,real:min?g.srv:1,free:min?g.free:0,tua:false})});
  (CFG.possedute||[]).forEach((o,i)=>{let c=null,min=true,nome=o.nome,liv=o.liv;
-  if(o.tipo==='spettro'){c=(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito??null;nome='Spectre: '+o.nome;liv=null}
+  if(o.tipo==='spettro'){c=o.spirito??(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito??null;nome='Spectre: '+o.nome}
   else{const g=(D.scat?.gemme||[]).find(x=>x.id===o.id);if(g){c=catCosto(g.costi,o.liv||1);min=g.tipo==='servitore';nome=g.nome}}
   V.push({key:'p:'+o.id+':'+i,idx:i,nome,liv,costo:c,min,real:0,free:0,tua:true})});
  V.forEach(v=>{v.n=Math.max(0,Math.min(v.min?20:1,SIM[v.key]??v.real));v.sub=v.costo==null?0:v.costo*Math.max(0,v.n-v.free)});return V}
