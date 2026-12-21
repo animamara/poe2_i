@@ -516,7 +516,7 @@ let saveT=null;
 function saveCfg(){CFG.ts=new Date().toISOString();ls.set('cfg',CFG);applyCfg();
  clearTimeout(saveT);saveT=setTimeout(async()=>{const el=$('#cfgSaved');if(!DB){if(el)el.textContent='Salvato su questo dispositivo';return}
   try{await DB.doc('config/attuale').set(JSON.parse(JSON.stringify(CFG)));
-   const liv=CFG.liv??D.stato?.personaggio?.livello;if(liv!=null){const gl=gemList();await DB.doc('livelli/'+liv).set({livello:liv,data:new Date().toISOString().slice(0,10),origine:'configurazione',dps:Object.fromEntries(gl.filter(x=>x.dps!=null).map(x=>[x.nome,x.dps])),vita:D.up.attuale.vita,es:D.up.attuale.es,res:Object.fromEntries(RK.map(([k])=>[k,D.up.attuale['res_'+k]])),ts:CFG.ts})}
+   const liv=CFG.liv??D.stato?.personaggio?.livello;if(liv!=null){const gl=gemList();await DB.doc('livelli/'+liv).set({livello:liv,data:new Date().toISOString().slice(0,10),origine:'configurazione',dps:Object.fromEntries(gl.filter(x=>x.dps!=null).map(x=>[x.nome,x.dps])),vita:D.up.attuale.vita,es:D.up.attuale.es,spirito:(()=>{const x=spiritoLibero();return {tot:x.tot,libero:x.libero}})(),res:Object.fromEntries(RK.map(([k])=>[k,D.up.attuale['res_'+k]])),ts:CFG.ts})}
    if(el)el.textContent='Salvato · '+new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}catch(e){if(el)el.textContent='Non salvato online: riprova'}},700)}
 function refreshAll(){applyCfg();renderPanel();renderDeb();renderUp();renderGemme();renderServ();renderPas();renderEquip();renderTl()}
 
@@ -591,10 +591,14 @@ let livelliDb={};
 function renderSto(){const base=(D.sl?.righe||[]);const m=new Map(base.map(r=>[r.livello,r]));Object.values(livelliDb).forEach(r=>m.set(r.livello,r));
  const R=[...m.values()].sort((a,b)=>b.livello-a.livello);const rm=resMax();const COL=['Spark','Fireball','Flame Wall','Unearth'];
  const dp=(r,k)=>r.dps?.[k]!=null?esc(fmt(r.dps[k],1)):r.dps_pob2?.[k]!=null?`<span class="mut">PoB2 ${esc(fmt(r.dps_pob2[k],1))}</span>`:'<span class="mut">–</span>';
+ const curL=CFG.liv??D.stato?.personaggio?.livello;
+ const spv=r=>{let x=r.spirito;if(r.livello===curL){const c=spiritoLibero();x={tot:x?.tot??c.tot,libero:c.libero??x?.libero}}if(!x||(x.tot==null&&x.libero==null))return '<span class="mut">–</span>';return `${esc(x.tot??'–')}${x.libero!=null?` <span style="color:${x.libero<0?'var(--badt)':'var(--okt)'}">· ${esc(x.libero)} lib.</span>`:''}`};
+ const DA={'screenshot':'gioco','screenshot + export':'gioco + PoB2','export PoB2':'PoB2','configurazione':'config.'};
+ const da=o=>esc(DA[o]??(String(o||'').length>12?String(o).slice(0,12)+'…':o||''));
  const rc=v=>v==null?'<span class="mut">–</span>':`<span style="color:${v>=rm?'var(--okt)':'var(--badt)'}">${esc(v)}</span>`;
  $('#storico').innerHTML=`<div class="sec-h"><h2>Storico per livello</h2><span class="small mut">una riga per livello, salvata quando cambi la configurazione</span></div>
- <table class="stack"><thead><tr><th scope="col">Liv.</th><th scope="col">Data</th>${COL.map(c=>`<th scope="col">${c}</th>`).join('')}<th scope="col">Vita</th><th scope="col">ES</th><th scope="col">Res F/C/L/Caos</th><th scope="col">Da</th></tr></thead><tbody>
- ${R.map(r=>`<tr><th scope="row" data-l="Liv.">${esc(r.livello)}</th><td data-l="Data">${esc((r.data||'').split('-').reverse().slice(0,2).join('/'))}</td>${COL.map(c=>`<td data-l="${c}">${dp(r,c)}</td>`).join('')}<td data-l="Vita">${esc(r.vita??'–')}</td><td data-l="ES">${esc(r.es??'–')}</td><td data-l="Res F/C/L/Caos">${RK.map(([k])=>rc(r.res?.[k])).join(' / ')}</td><td data-l="Da" class="small mut">${esc(r.origine||'')}</td></tr>`).join('')}</tbody></table>
+ <table class="stack"><thead><tr><th scope="col">Liv.</th><th scope="col">Data</th>${COL.map(c=>`<th scope="col">${c}</th>`).join('')}<th scope="col">Vita</th><th scope="col">ES</th><th scope="col">Spirito</th><th scope="col">Res F/C/L/Caos</th><th scope="col">Da</th></tr></thead><tbody>
+ ${R.map(r=>`<tr><th scope="row" data-l="Liv.">${esc(r.livello)}</th><td data-l="Data">${esc((r.data||'').split('-').reverse().slice(0,2).join('/'))}</td>${COL.map(c=>`<td data-l="${c}">${dp(r,c)}</td>`).join('')}<td data-l="Vita">${esc(r.vita??'–')}</td><td data-l="ES">${esc(r.es??'–')}</td><td data-l="Spirito" style="white-space:nowrap">${spv(r)}</td><td data-l="Res F/C/L/Caos">${RK.map(([k])=>rc(r.res?.[k])).join(' / ')}</td><td data-l="Da" class="small mut" title="${esc(r.origine||'')}">${da(r.origine)}</td></tr>`).join('')}</tbody></table>
  <p class="small mut" style="margin:10px 0 0">${esc(D.sl?.nota||'')} In grigio i DPS solo PoB2.</p>`}
 
 /* ---------- Equipaggiamento ---------- */
