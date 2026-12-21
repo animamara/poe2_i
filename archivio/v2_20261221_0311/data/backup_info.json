@@ -1,0 +1,15 @@
+{
+ "schema": "backup_info/v1",
+ "ultimo": "2026-12-20T12:10:44.348268+00:00",
+ "file": "backup/db_20261220_1210.json",
+ "dove": [
+  "repo",
+  "Drive"
+ ],
+ "contenuto": {
+  "config": false,
+  "livelli": 0,
+  "decisioni": 0,
+  "guide_nuove": 0
+ }
+}
