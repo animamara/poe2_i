@@ -1,0 +1,245 @@
+{
+ "schema": "debolezze/v1",
+ "aggiornato": "2026-12-21",
+ "categorie": [
+  {
+   "id": "res",
+   "gruppo": "Difesa",
+   "nome": "Resistenze",
+   "stato": "critica",
+   "vedo": [
+    {
+     "k": "Freddo",
+     "v": "37% su 75%",
+     "c": "bad"
+    },
+    {
+     "k": "Fulmine",
+     "v": "48% su 75%",
+     "c": "bad"
+    },
+    {
+     "k": "Fuoco",
+     "v": "70% su 75%",
+     "c": "warn"
+    },
+    {
+     "k": "Caos",
+     "v": "0%",
+     "c": "warn"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Amuleto (Kraken Pendant)",
+     "d": "slot da cambiare",
+     "n": "Oggi dà solo fuoco +12, e il fuoco è a 70%: un pezzo con freddo chiude il buco più grande."
+    },
+    {
+     "t": "Anello 1 (Frosted Ruby Ring of the Newt)",
+     "d": "slot da cambiare",
+     "n": "Oggi dà solo fuoco +26, e il fuoco è a 70%: un pezzo con freddo chiude il buco più grande."
+    },
+    {
+     "t": "Cintura Gale Bond",
+     "d": "fulmine +11",
+     "n": "Tienila. Sui prossimi pezzi cerca freddo prima di tutto."
+    }
+   ],
+   "opzioni": []
+  },
+  {
+   "id": "mana",
+   "gruppo": "Risorse",
+   "nome": "Mana",
+   "stato": "critica",
+   "vedo": [
+    {
+     "k": "Rigenerazione",
+     "v": "20,8 al secondo",
+     "c": "ink"
+    },
+    {
+     "k": "Spark lanciato di continuo",
+     "v": "23,4 al secondo",
+     "c": "ink"
+    },
+    {
+     "k": "Saldo",
+     "v": "−2,6 al secondo",
+     "c": "bad"
+    },
+    {
+     "k": "Mana massimo",
+     "v": "274",
+     "c": "ink"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Passivo Mana Blessing (1 punto)",
+     "d": "20,8 → 24,7 /s",
+     "n": "+20 to maximum Mana, 20% increased Mana Regeneration Rate (nodo 61027)."
+    },
+    {
+     "t": "Passivo Mana Regeneration (3 punti)",
+     "d": "20,8 → 23,0 /s",
+     "n": "10% increased Mana Regeneration Rate (nodo 7971)."
+    }
+   ],
+   "opzioni": [
+    "p-manab"
+   ]
+  },
+  {
+   "id": "attr",
+   "gruppo": "Attributi",
+   "nome": "Intelligenza e Forza",
+   "stato": "occhio",
+   "vedo": [
+    {
+     "k": "Intelligenza",
+     "v": "53",
+     "c": "ink"
+    },
+    {
+     "k": "Serve per gemme liv. 9 / 10",
+     "v": "57 / 65",
+     "c": "warn"
+    },
+    {
+     "k": "Forza (serve 55)",
+     "v": "61",
+     "c": "ok"
+    },
+    {
+     "k": "Supporti Forza / Destrezza",
+     "v": "cap",
+     "c": "cap"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "«+5 a un attributo» (1 punto)",
+     "d": "+5 Int o For",
+     "n": "11 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 58, quasi il 57 che serve per le gemme a liv. 9 (liv. 31)."
+    },
+    {
+     "t": "Breath of Ice (3 punti)",
+     "d": "+10 Int",
+     "n": "Damage Penetrates 15% Cold Resistance, +10 to Intelligence."
+    }
+   ],
+   "opzioni": [
+    "p-int"
+   ],
+   "nota": "Per alzare le gemme la Forza basta (PoB2: richiesta 55). Il limite vero sono i supporti di Forza e Destrezza già pieni."
+  },
+  {
+   "id": "vita",
+   "gruppo": "Difesa",
+   "nome": "Vita ed Energy Shield",
+   "stato": "occhio",
+   "vedo": [
+    {
+     "k": "Vita",
+     "v": "500",
+     "c": "ink"
+    },
+    {
+     "k": "Energy Shield",
+     "v": "242",
+     "c": "ink"
+    },
+    {
+     "k": "Armatura / Evasione",
+     "v": "22 / 24",
+     "c": "warn"
+    },
+    {
+     "k": "Riferimento delle guide al liv. 26",
+     "v": "manca",
+     "c": "miss"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Passivo Energy Shield (1 punto, nodo 34006)",
+     "d": "ES 242 → 263",
+     "n": "15% increased maximum Energy Shield."
+    },
+    {
+     "t": "Passivo Energy Shield (3 punti, nodo 62436)",
+     "d": "ES 242 → 284",
+     "n": "15% increased maximum Energy Shield."
+    }
+   ],
+   "opzioni": [
+    "p-es2"
+   ]
+  },
+  {
+   "id": "spirito",
+   "gruppo": "Risorse",
+   "nome": "Spirito",
+   "stato": "app",
+   "vedo": [
+    {
+     "k": "Totale (PoB2)",
+     "v": "197",
+     "c": "ink"
+    },
+    {
+     "k": "Libero",
+     "v": "sp",
+     "c": "sp"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Il terzo Skeletal Warrior (a pagamento)",
+     "d": "+25 Spirito",
+     "n": "La prima linea ora è il Plague Harvester: è il primo da togliere se lo Spirito non basta."
+    }
+   ],
+   "opzioni": []
+  },
+  {
+   "id": "danno",
+   "gruppo": "Danno",
+   "nome": "Danno sul bersaglio singolo",
+   "stato": "ok",
+   "vedo": [
+    {
+     "k": "Spark (attraverso Flame Wall)",
+     "v": "169,9",
+     "c": "ink"
+    },
+    {
+     "k": "Fireball",
+     "v": "208,2",
+     "c": "ink"
+    },
+    {
+     "k": "Plague Harvester",
+     "v": "143,9",
+     "c": "ink"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Nessuna priorità",
+     "d": "",
+     "n": "Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali."
+    }
+   ],
+   "opzioni": [
+    "spec_ff",
+    "spark8",
+    "fireball8",
+    "spectre8"
+   ]
+  }
+ ],
+ "origine": "Calcolato con PoB2 0.27 sul tuo export (passivi raggiungibili in 1-3 punti, requisiti di attributo delle gemme) e sull'equipaggiamento. Soglie: resistenza critica se più di 20 punti sotto il limite; mana critico se rigeneri meno di quanto consuma Spark lanciato di continuo. Consigli DA VERIFICARE."
+}

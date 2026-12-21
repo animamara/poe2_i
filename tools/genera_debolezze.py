@@ -1,0 +1,85 @@
+"""Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv26.json tools/pob2_headless/debolezze_req_liv26.json
+Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
+di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
+scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.
+"""
+import json, sys
+from pathlib import Path
+R = Path(__file__).resolve().parent.parent / 'data'
+deb = json.load(open(sys.argv[1])); req = json.load(open(sys.argv[2]))
+b = deb['base']; C = deb['candidati']
+up = json.load(open(R / 'upgrade.json')); A = up['attuale']
+eq = json.load(open(R / 'equipaggiamento.json')); st = json.load(open(R / 'stato.json'))
+f = lambda v, d=1: f"{v:.{d}f}".replace('.', ',')
+def best(k, maxp=3):
+    L = [c for c in C if c['v'][k] - b[k] > 0 and len(c['path']) <= maxp]
+    L.sort(key=lambda c: -(c['v'][k] - b[k]) / len(c['path']))
+    return L
+cats = []
+# Resistenze
+RM = 75; res = {k: A['res_' + k] for k in ('fuoco', 'freddo', 'fulmine', 'caos')}
+gap = {k: RM - v for k, v in res.items() if k != 'caos'}
+col = lambda v: 'bad' if RM - v > 20 else 'warn' if v < RM else 'ok'
+peggiore = max(gap, key=gap.get)
+solo_fuoco = [s for s in eq['slot'] if set(k for k in s['valori'] if k in ('fuoco', 'freddo', 'fulmine', 'caos')) == {'fuoco'}]
+mosse = []
+for s in solo_fuoco:
+    mosse.append({'t': f"{s['slot']} ({s['nome']})", 'd': 'slot da cambiare', 'n': f"Oggi dà solo fuoco +{s['valori']['fuoco']}, e il fuoco è a {f(res['fuoco'],0)}%: un pezzo con {peggiore} chiude il buco più grande."})
+for s in eq['slot']:
+    if s['nome'] == 'Gale Bond': mosse.append({'t': 'Cintura Gale Bond', 'd': f"fulmine +{s['valori'].get('fulmine')}", 'n': f'Tienila. Sui prossimi pezzi cerca {peggiore} prima di tutto.'})
+cats.append({'id': 'res', 'gruppo': 'Difesa', 'nome': 'Resistenze', 'stato': 'critica' if max(gap.values()) > 20 else 'occhio' if max(gap.values()) > 0 else 'ok',
+  'vedo': [{'k': n.capitalize(), 'v': f"{f(res[n],0)}% su {RM}%", 'c': col(res[n])} for n in ('freddo', 'fulmine', 'fuoco')] + [{'k': 'Caos', 'v': f"{f(res['caos'],0)}%", 'c': 'bad' if res['caos'] < 0 else 'warn'}],
+  'mosse': mosse, 'opzioni': []})
+# Mana
+reg, cost = b['ManaRegenRecovery'], b['ManaPerSecondCost']
+mb = best('ManaRegenRecovery')
+mosse = [{'t': f"Passivo {c['nome']} ({len(c['path'])} punt{'o' if len(c['path'])==1 else 'i'})", 'd': f"{f(reg)} → {f(c['v']['ManaRegenRecovery'])} /s",
+          'n': c['stats'].replace(' · ', ', ') + f" (nodo {c['id']})."} for c in mb[:2]]
+cats.append({'id': 'mana', 'gruppo': 'Risorse', 'nome': 'Mana', 'stato': 'critica' if reg < cost else 'occhio' if reg < cost * 1.2 else 'ok',
+  'vedo': [{'k': 'Rigenerazione', 'v': f"{f(reg)} al secondo", 'c': 'ink'}, {'k': 'Spark lanciato di continuo', 'v': f"{f(cost)} al secondo", 'c': 'ink'},
+           {'k': 'Saldo', 'v': f"{'+' if reg>=cost else '−'}{f(abs(reg-cost))} al secondo", 'c': 'bad' if reg < cost else 'ok'}, {'k': 'Mana massimo', 'v': f(b['Mana'], 0), 'c': 'ink'}],
+  'mosse': mosse, 'opzioni': ['p-manab']})
+# Attributi
+I, S = b['Int'], b['Str']; ir = req['int_req']
+cap = st.get('capacita_supporti')  # non nell'export: valori da Configurazione nell'app
+attr1 = [c for c in C if c['nome'] == 'Attribute' and len(c['path']) == 1]
+ib = [c for c in best('Int') if c['nome'] != 'Attribute']
+mosse = [{'t': '«+5 a un attributo» (1 punto)', 'd': '+5 Int o For', 'n': f"{len(attr1)} nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a {f(I+5,0)}, quasi il {ir['9']} che serve per le gemme a liv. 9 (liv. 31)."}]
+mosse += [{'t': f"{c['nome']} ({len(c['path'])} punti)", 'd': f"+{f(c['v']['Int']-I,0)} Int", 'n': c['stats'].replace(' · ', ', ') + '.'} for c in ib[:1]]
+cats.append({'id': 'attr', 'gruppo': 'Attributi', 'nome': 'Intelligenza e Forza', 'stato': 'critica' if I < ir['8'] else 'occhio' if I < ir['10'] else 'ok',
+  'vedo': [{'k': 'Intelligenza', 'v': f(I, 0), 'c': 'ink'}, {'k': 'Serve per gemme liv. 9 / 10', 'v': f"{ir['9']} / {ir['10']}", 'c': 'warn' if I < ir['10'] else 'ok'},
+           {'k': f"Forza (serve {req['str_req']})", 'v': f(S, 0), 'c': 'ok' if S >= req['str_req'] else 'bad'}, {'k': 'Supporti Forza / Destrezza', 'v': 'cap', 'c': 'cap'}],
+  'mosse': mosse, 'opzioni': ['p-int'],
+  'nota': f"Per alzare le gemme la Forza basta (PoB2: richiesta {req['str_req']}). Il limite vero sono i supporti di Forza e Destrezza già pieni."})
+# Vita ed ES
+eb = best('EnergyShield')
+mosse = [{'t': f"Passivo Energy Shield ({len(c['path'])} punt{'o' if len(c['path'])==1 else 'i'}, nodo {c['id']})", 'd': f"ES {f(b['EnergyShield'],0)} → {f(c['v']['EnergyShield'],0)}", 'n': c['stats'] + '.'} for c in eb[:2]]
+cats.append({'id': 'vita', 'gruppo': 'Difesa', 'nome': 'Vita ed Energy Shield', 'stato': 'occhio',
+  'vedo': [{'k': 'Vita', 'v': f(A['vita'], 0), 'c': 'ink'}, {'k': 'Energy Shield', 'v': f(A['es'], 0), 'c': 'ink'}, {'k': 'Armatura / Evasione', 'v': f"{f(b['Armour'],0)} / {f(st['difese'].get('evasione') or 0,0)}", 'c': 'warn'},
+           {'k': 'Riferimento delle guide al liv. 26', 'v': 'manca', 'c': 'miss'}],
+  'mosse': mosse, 'opzioni': ['p-es2']})
+# Spirito (calcolato nell'app dalla Configurazione)
+cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': 'app', 'vedo': [{'k': 'Totale (PoB2)', 'v': f(b['Spirit'], 0), 'c': 'ink'}, {'k': 'Libero', 'v': 'sp', 'c': 'sp'}],
+  'mosse': [{'t': 'Il terzo Skeletal Warrior (a pagamento)', 'd': '+25 Spirito', 'n': 'La prima linea ora è il Plague Harvester: è il primo da togliere se lo Spirito non basta.'}], 'opzioni': []})
+# Danno
+cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
+  'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
+  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['spec_ff', 'spark8', 'fireball8', 'spectre8']})
+out = {'schema': 'debolezze/v1', 'aggiornato': up['aggiornato'], 'categorie': cats,
+  'origine': "Calcolato con PoB2 0.27 sul tuo export (passivi raggiungibili in 1-3 punti, requisiti di attributo delle gemme) e sull'equipaggiamento. Soglie: resistenza critica se più di 20 punti sotto il limite; mana critico se rigeneri meno di quanto consuma Spark lanciato di continuo. Consigli DA VERIFICARE."}
+json.dump(out, open(R / 'debolezze.json', 'w'), ensure_ascii=False, indent=1)
+# opzioni nuove nel Piano (fascia attuale): stesso build, effetto fuori dalle misure del riquadro
+fa = up['fasce'][0]; ids = [o['id'] for o in fa['opzioni']]
+nuove = []
+if mb:
+    c = mb[0]; nuove.append({'id': 'p-manab', 'tipo': 'passivo', 'titolo': f"Passivo {c['nome']}", 'descrizione': f"{len(c['path'])} punto (nodo {c['id']}): {c['stats'].replace(' · ', ', ')}",
+      'fonti': [], 'nota': None, 'effetto': f"mana {f(reg)} → {f(c['v']['ManaRegenRecovery'])} al secondo, mana massimo {f(b['Mana'],0)} → {f(c['v']['Mana'],0)}"})
+nuove.append({'id': 'p-int', 'tipo': 'passivo', 'titolo': 'Passivo «+5 a un attributo» su Intelligenza', 'descrizione': f"1 punto: {len(attr1)} nodi così accanto al tuo albero, scegli Intelligenza",
+  'fonti': [], 'nota': None, 'effetto': f"Intelligenza {f(I,0)} → {f(I+5,0)} (gemme a liv. 9 ne chiedono {ir['9']})"})
+for o in nuove:
+    o['dopo'] = dict(A)
+    if o['id'] in ids: fa['opzioni'][ids.index(o['id'])] = o
+    else: fa['opzioni'].insert(0, o)
+json.dump(up, open(R / 'upgrade.json', 'w'), ensure_ascii=False, indent=1)
+print([(c['id'], c['stato']) for c in cats], [o['id'] for o in nuove])

@@ -1,11 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v4.6 · 21/12/2026",
- "id": "2026-12-21-v4.6",
+ "versione": "v4.7 · 21/12/2026",
+ "id": "2026-12-21-v4.7",
  "novita": [
+  "Nuova sezione «Debolezze» in cima al Piano: categorie trovate dai tuoi dati (resistenze, mana, attributi, vita ed ES, Spirito, danno) con le mosse calcolate; confermi o scarti, e le confermate salgono in cima a «Cosa migliorare»",
+  "Opzioni nuove: passivo Mana Blessing e «+5 a un attributo» su Intelligenza",
   "Export del 21/12 (liv. 26, Infernalist): Infernal Hound e spettro Plague Harvester nel riquadro, nei consigli gemme e nello Spirito",
-  "Consigli supporti per Infernal Hound e Plague Harvester con tabella dei casi provati in PoB2",
-  "«Spettri: e se» ricalcolato sul nuovo build, con i tuoi 2 supporti sullo spettro",
-  "Fasce 26-30, 31-35, 36-40; passivo nuovo Minion Damage"
+  "Consigli supporti per Infernal Hound e Plague Harvester con tabella dei casi provati in PoB2"
  ]
 }

@@ -23,6 +23,18 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .mut{color:var(--mut)}.small{font-size:13px}
 .chip{display:inline-block;padding:3px 9px;border-radius:12px;font-size:12px;font-weight:700;white-space:nowrap;vertical-align:middle}
 .c-guida{background:#1d3a5c;color:var(--blue)}.c-verif{background:#4a3a10;color:var(--warn)}.c-pre{color:#e0b48a;border:1px solid #8a5a32}.c-alt{background:#2e2440;color:#c9b3f0}details.alt{border-left:3px solid #6b5596}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
+.dcard{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--box);display:flex;flex-direction:column;gap:10px}
+.dcard.conf{border:2px solid var(--fire)}
+.dcard h3{margin:0;font-size:18px}.dcard .grp{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.dcard .lab{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#c9b49a}
+.dv{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line2);padding:4px 0;font-size:14px}.dv b{text-align:right}
+.dm{background:rgba(40,34,28,.7);border-radius:9px;padding:8px 10px;display:flex;flex-direction:column;gap:3px}
+.dm .t{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:600;font-size:14px}.dm .t i{font-style:normal;color:var(--fire3);font-weight:700}
+.dbtn{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.dbtn button{min-height:44px;padding:0 14px;border-radius:10px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dbtn button.si{border-color:var(--fire);color:var(--fire3)}.dbtn button.si[aria-pressed=true]{background:var(--fire);color:#1a0f08}.dbtn button.no[aria-pressed=true]{background:#3a322a}
+.c-crit{background:#4a1a16;color:var(--badt)}.c-occ{background:#4a3a14;color:var(--warn)}.c-okk{background:#1d3a22;color:var(--okt)}.c-miss{background:#1d2740;color:var(--blue)}
+.c-deb{background:#5a2a12;color:#ffb27a}
 .c-off{background:#2a2825;color:var(--mut)}.c-fire{background:#4a2410;color:#ffb27a}
 .btn{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--box);color:var(--ink);font-size:14px}
 .wrap{max-width:1400px;margin:0 auto;padding:20px 28px 40px;display:flex;flex-direction:column;gap:20px}
@@ -241,6 +253,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
  <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
  <div class="cols">
   <main>
+   <section class="box v-piano" id="debol" aria-labelledby="debH"></section>
    <section class="box v-piano" id="upgrade" aria-labelledby="upH"></section>
    <section class="box v-piano" id="passivi" aria-labelledby="pasH"></section>
    <section class="box v-piano" id="gemme"></section>
@@ -308,7 +321,7 @@ function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,
  return `<div class="row"><span>${esc(l)}${list===DPS?origChip(k):''}</span><span class="a">${X==null?'—':esc(fmt(X,dd))}</span><span class="b"${grey}>${est&&Math.abs(d)>=0.05?'≈ ':''}${esc(fmt(Y,dd))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dd))}</span>${sub}${dec&&(X||Y)?`<span class="bar"><i style="width:${(Math.min(X||0,Y)||0)/max*100}%"></i>${Y>(X||0)?`<i style="width:${(Y-(X||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
 function panelHtml(){
  const a=D.up?.attuale, o=opt(), b=o?.dopo; if(!a)return'';
- return `${o?`<div class="cap">Con «${esc(o.titolo)}»</div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-bottom:8px">${esc(o.nota)}</div>`:''}`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark${origChip('dps:Spark')}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
+ return `${o?`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="cap">Con «${esc(o.titolo)}»</div><button type="button" class="btn" data-clr="1" style="min-height:40px;padding:0 12px;white-space:nowrap" aria-label="Togli la selezione e torna ai valori di oggi">✕ Valori di oggi</button></div><div class="small mut" style="margin:2px 0 10px">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-bottom:8px">${esc(o.nota)}</div>`:''}`:`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark${origChip('dps:Spark')}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
  <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap" title="IN GIOCO = scritto da te · PoB2 = calcolo sull'export · APP = stima del motore dell'app, DA VERIFICARE">ⓘ · ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}
  <h3 style="font-size:15px;margin-top:14px">Resistenze <span class="cap">· limite ${esc(resMax())}% · ⚠ critica: più di 20 punti sotto (caos: sotto 0)</span></h3>${resBlock(a,b)}${capBlock()}
  <h3 style="font-size:15px;margin-top:14px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}
@@ -316,6 +329,28 @@ function panelHtml(){
 }
 function renderPanel(){$('#panel').innerHTML=panelHtml();const i=$('#inl');if(i){i.innerHTML=opt()&&D.up?.fasce[fascia]?.opzioni.some(o=>o.id===sel)?panelHtml():'';i.classList.toggle('on',!!opt()&&!!D.up?.fasce[fascia]?.opzioni.some(o=>o.id===sel))}}
 
+/* ===== Debolezze (21/12): categorie trovate dai dati, Giuseppe conferma o scarta ===== */
+const DST={critica:['Critica','c-crit'],occhio:["Da tenere d'occhio",'c-occ'],ok:['A posto','c-okk'],miss:['Dato mancante','c-miss']};
+const DCOL={bad:'var(--badt)',warn:'var(--warn)',ok:'var(--okt)',miss:'var(--blue)',ink:'var(--ink)'};
+function debCats(){const L=D.deb?.categorie||[];return L.map(c=>{let stato=c.stato,vedo=c.vedo.map(v=>({...v}));
+ for(const v of vedo){if(v.v==='cap'){const [su,sm]=capV('str'),[du,dm]=capV('dex');v.v=`${su}/${sm} · ${du}/${dm}`;v.c=(su>=sm||du>=dm)?'bad':'ok'}
+  if(v.v==='sp'){const sp=spiritoLibero();if(sp.libero==null){v.v='inseriscilo in Configurazione';v.c='miss'}else{v.v=`${sp.libero} (dalla tua Configurazione)`;v.c=sp.libero<0?'bad':sp.libero<15?'warn':'ok'}}}
+ if(stato==='app'){const sp=spiritoLibero();stato=sp.libero==null?'miss':sp.libero<0?'critica':sp.libero<15?'occhio':'ok'}
+ return {...c,stato,vedo}})}
+const debSi=()=>new Set(Object.entries(CFG.deb||{}).filter(([k,v])=>v==='si').map(([k])=>k));
+function debTags(oid){const si=debSi();return debCats().filter(c=>si.has(c.id)&&(c.opzioni||[]).includes(oid)).map(c=>c.nome)}
+function renderDeb(){const el=$('#debol');if(!D.deb){el.hidden=true;return}const v=CFG.deb||{};
+ el.innerHTML=`<div class="sec-h"><h2 id="debH">Debolezze</h2><span class="small mut">trovate dai tuoi dati · tu confermi o scarti</span></div>
+ <p class="small" style="margin:0 0 12px">Quelle che confermi salgono in cima a «Cosa migliorare» con l'etichetta <span class="chip c-deb">risponde a</span>.</p>
+ <div class="dgrid">${debCats().map(c=>{const s=DST[c.stato]||DST.miss,x=v[c.id];return `<div class="dcard${x==='si'?' conf':''}">
+ <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><div class="grp">${esc(c.gruppo)}</div><h3>${esc(c.nome)}</h3></div><span class="chip ${s[1]}">${esc(s[0])}</span></div>
+ <div><div class="lab">Cosa vedo</div>${c.vedo.map(r=>`<div class="dv"><span>${esc(r.k)}</span><b style="color:${DCOL[r.c]||'var(--ink)'}">${esc(r.v)}</b></div>`).join('')}</div>
+ ${c.nota?`<p class="small mut" style="margin:0">${esc(c.nota)}</p>`:''}
+ <div style="display:flex;flex-direction:column;gap:6px"><div class="lab">Mosse che la risolvono</div>${c.mosse.map(m=>`<div class="dm"><span class="t">${esc(m.t)}<i>${esc(m.d)}</i></span><span class="small mut">${esc(m.n)}</span></div>`).join('')}</div>
+ <div class="dbtn"><button type="button" class="si" data-deb="${esc(c.id)}:si" aria-pressed="${x==='si'}">È un problema anche per me</button><button type="button" class="no" data-deb="${esc(c.id)}:no" aria-pressed="${x==='no'}">Non mi pesa</button><span class="small mut">${x==='si'?'Confermata: alza la priorità nel Piano':x==='no'?'Scartata':''}</span></div></div>`}).join('')}</div>
+ <div style="margin-top:12px"><label for="debNota" style="font-weight:700">Altro che senti in gioco</label><p class="small mut" style="margin:2px 0 6px">Una riga libera: la leggo al prossimo aggiornamento e, se si può misurare, diventa una categoria.</p>
+ <textarea id="debNota" rows="2" style="width:100%;box-sizing:border-box;background:#14110f;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit" placeholder="es. i servitori muoiono contro i boss dell'Atto 2">${esc(CFG.deb_nota||'')}</textarea></div>
+ <p class="small mut" style="margin:10px 0 0">${esc(D.deb.origine)}</p>`}
 function renderUp(){
  const U=D.up; if(!U){$('#upgrade').innerHTML='<h2 id="upH">Cosa migliorare</h2><p class="mut">Dati non disponibili.</p>';return}
  const ids=U.fasce.map((x,i)=>i).filter(i=>U.fasce[i].atto==null||U.fasce[i].atto===attoSel);
@@ -330,7 +365,7 @@ function renderUp(){
  <div class="swap"><div class="col out"><h3>Gemme da togliere o sostituire <span class="chip c-bad">${(f.togli||[]).length}</span></h3>${(f.togli||[]).map(scambio).join('')||'<p class="small mut" style="margin:0">Niente da togliere in questa fascia.</p>'}</div>
  <div class="col in"><h3>Gemme da aggiungere <span class="chip c-ok">${(f.aggiungi||[]).length}</span></h3>${(f.aggiungi||[]).map(scambio).join('')||'<p class="small mut" style="margin:0">Le guide validate non aggiungono gemme in questa fascia.</p>'}</div></div>
  ${U.avviso?`<p class="small" style="margin:0 0 10px;color:var(--warn)">${esc(U.avviso)}</p>`:''}<p class="small" style="margin:0 0 10px">${esc(f.sottotitolo)}</p>
- <div class="opts">${f.opzioni.map(o=>{const g=gain(o);return `<button class="opt" aria-pressed="${o.id===sel}" data-o="${esc(o.id)}"><span><span class="chip ${o.tipo==='passivo'?'c-off':o.tipo==='gemma'?'c-fire':'c-guida'}">${esc(o.tipo)}</span></span><b>${esc(o.titolo)}</b><span class="s">${esc(o.descrizione)}</span>${o.nota?`<span class="s" style="color:var(--warn)">${esc(o.nota)}</span>`:''}<span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button>`}).join('')}</div>
+ <div class="opts">${[...f.opzioni].map((o,i)=>({o,i,t:debTags(o.id)})).sort((x,y)=>(y.t.length>0)-(x.t.length>0)||x.i-y.i).map(({o,t})=>{const g=gain(o)||o.effetto;return `<button class="opt" aria-pressed="${o.id===sel}" data-o="${esc(o.id)}"><span><span class="chip ${o.tipo==='passivo'?'c-off':o.tipo==='gemma'?'c-fire':'c-guida'}">${esc(o.tipo)}</span>${t.map(n=>` <span class="chip c-deb">risponde a: ${esc(n.toLowerCase())}</span>`).join('')}</span><b>${esc(o.titolo)}</b><span class="s">${esc(o.descrizione)}</span>${o.nota?`<span class="s" style="color:var(--warn)">${esc(o.nota)}</span>`:''}<span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button>`}).join('')}</div>
  <div class="inl box" id="inl" style="padding:14px"></div>
  <p class="small mut" style="margin:12px 0 0">${esc(U.origine)} ${esc(U.nota)}</p>`;
  renderPanel();
@@ -442,7 +477,7 @@ function saveCfg(){CFG.ts=new Date().toISOString();ls.set('cfg',CFG);applyCfg();
   try{await DB.doc('config/attuale').set(JSON.parse(JSON.stringify(CFG)));
    const liv=CFG.liv??D.stato?.personaggio?.livello;if(liv!=null){const gl=gemList();await DB.doc('livelli/'+liv).set({livello:liv,data:new Date().toISOString().slice(0,10),origine:'configurazione',dps:Object.fromEntries(gl.filter(x=>x.dps!=null).map(x=>[x.nome,x.dps])),vita:D.up.attuale.vita,es:D.up.attuale.es,res:Object.fromEntries(RK.map(([k])=>[k,D.up.attuale['res_'+k]])),ts:CFG.ts})}
    if(el)el.textContent='Salvato · '+new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}catch(e){if(el)el.textContent='Non salvato online: riprova'}},700)}
-function refreshAll(){applyCfg();renderPanel();renderUp();renderGemme();renderServ();renderPas();renderEquip();renderTl()}
+function refreshAll(){applyCfg();renderPanel();renderDeb();renderUp();renderGemme();renderServ();renderPas();renderEquip();renderTl()}
 
 /* ---------- Configurazione ---------- */
 const stepper=(id,v,ph,dec)=>`<div class="num"><button type="button" data-st="${id}" data-d="-1" aria-label="meno">−</button><input id="${id}" inputmode="${dec?'decimal':'numeric'}" value="${v??''}" placeholder="${esc(ph??'')}"><button type="button" data-st="${id}" data-d="1" aria-label="più">+</button></div>`;
@@ -483,7 +518,7 @@ function readField(id){const v=num($('#'+id)?.value);
  else if(id.startsWith('cp_')){CFG.cap={...CFG.cap,[id.slice(3)]:v};const k=id.slice(3,6),[u,m]=capV(k),el=$('#cf_'+k);if(el){el.classList.toggle('ok',u<m);el.querySelector('.st').textContent=u>=m?'⚠ piena':`${m-u} liberi`}}
  else if(/^s[nf]_/.test(id)){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id[1]==='n'?'srv':'free']:v}}}
  else if(id.startsWith('gl_')||id.startsWith('gd_')){const g=id.slice(3);CFG.gemme={...CFG.gemme,[g]:{...(CFG.gemme?.[g]||{}),[id.startsWith('gl_')?'liv':'dps']:v}};if(id.startsWith('gd_'))CFG.gemme[g].rif={liv:livelliCorrenti(),presi:[...(CFG.presi||[])]}}
- saveCfg();updCfgLive();renderPanel();renderEquip();if(/^s[nf]_/.test(id))renderServ()}
+ saveCfg();updCfgLive();renderPanel();renderEquip();renderDeb();if(/^s[nf]_/.test(id))renderServ()}
 
 /* ---------- Guide ---------- */
 const GSTATO={VALIDATA:'c-ok','IN ATTESA':'c-wait',RIFIUTATA:'c-bad',SCADUTA:'c-verif'};
@@ -628,7 +663,7 @@ function renderSpettri(){const E=D.spe,el=$('#spettri');if(!E){el.hidden=true;re
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  const lv=CFG.liv??p.livello, at=CFG.atto??pos.atto;$('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(lv??'?')}${at!=null?' · Atto '+esc(at):''}</span>`;
- renderTl();renderUp();renderPas();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
+ renderTl();renderDeb();renderUp();renderPas();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
@@ -648,6 +683,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(x=q('[data-pt]')){ptab=x.dataset.pt;renderPas();return}
  if(x=q('[data-spf]')){const [k,v]=x.dataset.spf.split(':');SPF[k]=v;ls.set('spf',SPF);spN=20;renderSpettri();return}
  if(q('#spMore')){spN+=20;renderSpettri();return}
+ if(x=q('[data-deb]')){const [id,val]=x.dataset.deb.split(':');CFG.deb={...(CFG.deb||{})};CFG.deb[id]=CFG.deb[id]===val?null:val;saveCfg();renderDeb();renderUp();return}
  if(x=q('[data-preso]')){const id=x.dataset.preso;setPreso(id,!(CFG.presi||[]).includes(id));return}
  if(x=q('[data-gf]')){gfil=x.dataset.gf||null;renderAtti();return}
  if(x=q('[data-gv]')){decidi(x.dataset.gv,'VALIDATA');return}
@@ -673,7 +709,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
   if(sel&&t.closest('#upgrade')&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
  else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.opt,.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
  else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
-document.addEventListener('input',ev=>{const t=ev.target;if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
+document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
  if(t.id==='itxt'){itemTxt=t.value;ls.set('itemTxt',itemTxt);const io=itemOpt();$('#itLetto').innerHTML=io?tagsOf(io.nv):'<span class="z">incolla un oggetto</span>';const b=$('#equip [data-o="__item"]');if(b)b.disabled=!io;if(sel==='__item')renderPanel()}});
 document.addEventListener('change',ev=>{const t=ev.target;if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
  if(t.id==='impFile'&&t.files?.[0]){t.files[0].text().then(x=>{$('#impTxt').value=x})}});
@@ -684,7 +720,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri'].map(get));D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze'].map(get));D.deb=deb;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;
