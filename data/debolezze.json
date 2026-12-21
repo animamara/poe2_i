@@ -6,7 +6,116 @@
   "req_forza": 55,
   "req_int": 41.0,
   "req_int_gemme8": 48,
-  "req_destrezza": 7.0
+  "req_destrezza": 7.0,
+  "piano": {
+   "righe": [
+    {
+     "k": "Belt",
+     "tipo": "libera",
+     "altro": "fulmine +11, recupero vita fiaschette",
+     "alt": null,
+     "nota": "Libera: vita e freddo (37%, la tua resistenza più bassa).",
+     "slot": "Cintura",
+     "nome": "Gale Bond",
+     "bonus": "+14 Forza"
+    },
+    {
+     "k": "Ring 2",
+     "tipo": "libera",
+     "altro": "freddo +27, danno fuoco +8% (magico)",
+     "alt": null,
+     "nota": "Libera solo se il nuovo anello tiene freddo ≥ +27.",
+     "slot": "Anello 2",
+     "nome": "Searing Sapphire Ring of the Wrestler",
+     "bonus": "+10 Forza"
+    },
+    {
+     "k": "Gloves",
+     "tipo": "libera",
+     "altro": "fuoco +8, fulmine +10 (runa), mana, critico",
+     "alt": null,
+     "nota": "Libera: diventano da resistenze.",
+     "slot": "Guanti",
+     "nome": "Rift Claw",
+     "bonus": "+7 Int"
+    },
+    {
+     "k": "Weapon 1",
+     "tipo": "libera",
+     "altro": "la runa resta con lo scettro",
+     "alt": null,
+     "nota": "Libera: puoi cambiare scettro senza pensare alla runa.",
+     "slot": "Scettro",
+     "nome": "Damnation Grinder",
+     "bonus": "+6 Int"
+    },
+    {
+     "k": "Amulet",
+     "tipo": "riceve",
+     "altro": "+1 incantesimi, ES +20, fuoco +12",
+     "alt": {
+      "nome": "Amber Amulet",
+      "bonus": "+10-15 Forza",
+      "altro": "implicito; deve avere anche +1 incantesimi"
+     },
+     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 70%).",
+     "slot": "Amuleto",
+     "nome": "Kraken Pendant",
+     "bonus": "—"
+    },
+    {
+     "k": "Helmet",
+     "tipo": "riceve",
+     "altro": "+1 servitori, fuoco +8, vita, ES",
+     "alt": {
+      "nome": "elmo raro",
+      "bonus": "+13-16 Int",
+      "altro": "suffisso (oggetti liv. 22+); deve tenere +1 servitori"
+     },
+     "nota": "Prende l'Int di Guanti e Scettro.",
+     "slot": "Elmo",
+     "nome": "Agony Salvation",
+     "bonus": "—"
+    },
+    {
+     "k": "Ring 1",
+     "tipo": "riceve",
+     "altro": "fuoco +26 (magico, suffisso già pieno)",
+     "alt": {
+      "nome": "anello raro",
+      "bonus": "+9-12 Forza",
+      "altro": "con fuoco ~+26"
+     },
+     "nota": "Prende la Forza dell'Anello 2. In alternativa 2 nodi «+5 a un attributo».",
+     "slot": "Anello 1",
+     "nome": "Frosted Ruby Ring of the Newt",
+     "bonus": "—"
+    }
+   ],
+   "base_forza": 37.0,
+   "base_int": 40.0,
+   "totali": [
+    {
+     "n": "Forza",
+     "att": 61.0,
+     "alt": "56-64",
+     "req": "55 richiesti"
+    },
+    {
+     "n": "Intelligenza",
+     "att": 53.0,
+     "alt": "53-56",
+     "req": "48 per le gemme a liv. 8 (57 al liv. 9: serve un altro pezzo)"
+    },
+    {
+     "n": "Destrezza",
+     "att": 7.0,
+     "alt": "7",
+     "req": "7 richiesti: nessun oggetto la dà"
+    }
+   ],
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 40 Int di base (classe + albero) più i nuovi pezzi."
+  }
  },
  "schema": "debolezze/v1",
  "aggiornato": "2026-12-21",
