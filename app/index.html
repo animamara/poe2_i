@@ -60,6 +60,7 @@ aside{grid-column:2;grid-row:1;position:sticky;top:16px}
 main>section.collapsed>*:not(.sec-h){display:none!important}
 main>section.collapsed>.sec-h{margin-bottom:0}
 .csum{display:none}
+#upgrade.collapsed>.sec-h>span,#passivi.collapsed>.sec-h>span{display:none}
 main>section.collapsed>.sec-h>.csum{display:block;flex:0 1 auto;max-width:68%;margin-left:auto;text-align:right;color:var(--ink);line-height:1.5}
 @container main (max-width:560px){main>section.collapsed>.sec-h>.csum{max-width:none;text-align:left;margin-left:0}}
 main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.collapsed>.sec-h:has(>.csum)>span.saved{display:none}
@@ -775,13 +776,13 @@ function sumHtml(id){const A=D.up?.attuale||{},n=v=>v==null?'–':esc(fmt(v,0)),
   return [cr.length?B('Critiche:',esc(cr.join(', ')),'var(--badt)'):'',oc.length?B("Da tenere d'occhio:",esc(oc.join(', ')),'#f0c96a'):''].filter(Boolean).join(' · ')||'nessuna debolezza aperta'}
  if(id==='upgrade'){const f=(D.up?.fasce||[])[0];if(!f)return'';const o=f.opzioni?.[0];return `${B('Fascia',esc(f.livelli))} · ${esc((f.opzioni||[]).length)} opzioni${o?` · prima: <b>${esc(o.titolo)}</b>`:''}`}
  if(id==='passivi'){const P=D.pas;if(!P)return'';const c=P.consigliati?.[0];return `${B('Presi',esc(P.presi))}${CFG.punti!=null?' · '+B('da spendere',esc(CFG.punti)):''}${c?` · consigliato: <b>${esc(c.titolo)}</b>`:''}`}
- if(id==='gemme')return ['Spark','Fireball','Spectre: Plague Harvester','Summon Infernal Hound'].filter(k=>A['dps:'+k]!=null).map(k=>B(k.replace('Spectre: ','').replace('Summon ',''),n(A['dps:'+k]),'var(--fire2)')).join(' · ')+' <span class="mut">DPS</span>';
+ if(id==='gemme'){const n=(D.gemme?.consigli||[]).length;return n?`<b>${esc(n)}</b> consigli`:''}
  if(id==='atti'){const f=D.piano?.fasi?.[attoSel-1];return f?`<b>${esc(f.nome||('Atto '+attoSel))}</b> · ${esc((f.passi||[]).length)} consigli`:''}
  if(id==='equip'){const a=D.deb?.attributi;return `Res ${RK.map(([k,l])=>`<b style="color:${rc(A['res_'+k])}">${n(A['res_'+k])}</b>`).join('/')}${a?` · ${B('For',esc(Math.round(a.forza))+'/'+esc(a.req_forza),a.forza-a.req_forza<5?'#f0c96a':'')} · ${B('Int',esc(Math.round(a.intelligenza)))}`:''}`}
  if(id==='config'){const sp=spiritoLibero();return [CFG.liv!=null?B('Liv.',esc(CFG.liv)):'',B('Vita',n(A.vita)),B('ES',n(A.es)),sp.libero!=null?B('Spirito libero',esc(sp.libero),sp.libero<0?'var(--badt)':'var(--okt)'):''].filter(Boolean).join(' · ')}
  if(id==='storico'){const m=new Map((D.sl?.righe||[]).map(r=>[r.livello,r]));Object.values(livelliDb||{}).forEach(r=>m.set(r.livello,r));const R=[...m.values()].sort((a,b)=>b.livello-a.livello);const r=R[0];return r?`${esc(R.length)} livelli · ultimo ${B('liv.',esc(r.livello))} · vita ${n(r.vita)} · ES ${n(r.es)}`:''}
  return ''}
-function updSums(){document.querySelectorAll('main>section.box').forEach(sec=>{const h=sec.querySelector(':scope>.sec-h');if(!h||sec.id==='serv'||sec.id==='spettri')return;
+function updSums(){document.querySelectorAll('main>section.box').forEach(sec=>{const h=sec.querySelector(':scope>.sec-h');if(!h||['serv','spettri','upgrade','passivi'].includes(sec.id))return;
  let html='';try{html=sumHtml(sec.id)}catch(e){html=''}
  let sp=h.querySelector(':scope>.csum');if(!html){if(sp)sp.remove();return}
  if(!sp){sp=document.createElement('span');sp.className='csum small';h.appendChild(sp)}

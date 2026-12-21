@@ -1,0 +1,596 @@
+{
+ "schema": "passivi/v1",
+ "aggiornato": "2026-12-21",
+ "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
+ "livello": 29,
+ "presi": 41,
+ "gruppi": [
+  {
+   "id": "quest",
+   "nome": "Ricompense missione",
+   "nodi": [
+    {
+     "id": 17386,
+     "nome": "Candlemass' Essence",
+     "tipo": "missione",
+     "stats": [
+      "+20 to maximum Life"
+     ],
+     "icona": null
+    },
+    {
+     "id": 22820,
+     "nome": "Clan Relics",
+     "tipo": "missione",
+     "stats": [],
+     "icona": null
+    },
+    {
+     "id": 46213,
+     "nome": "Gembloom Skull",
+     "tipo": "missione",
+     "stats": [
+      "+30 to Spirit"
+     ],
+     "icona": null
+    },
+    {
+     "id": 34570,
+     "nome": "Head of the Winter Wolf",
+     "tipo": "missione",
+     "stats": [
+      "+10% to Cold Resistance"
+     ],
+     "icona": null
+    }
+   ],
+   "totale": [
+    "+20 to maximum Life",
+    "+30 to Spirit",
+    "+10% to Cold Resistance"
+   ]
+  },
+  {
+   "id": "es",
+   "nome": "Energy Shield",
+   "nodi": [
+    {
+     "id": 9642,
+     "nome": "Dampening Shield",
+     "tipo": "Notable",
+     "stats": [
+      "28% increased maximum Energy Shield",
+      "Add 12% of maximum Energy Shield to your Stun Threshold",
+      "Add 12% of maximum Energy Shield to your Ailment Threshold"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 2254,
+     "nome": "Pure Energy",
+     "tipo": "Notable",
+     "stats": [
+      "30% increased maximum Energy Shield",
+      "+10 to Intelligence"
+     ],
+     "icona": "img/passivi/deepwisdom.png"
+    },
+    {
+     "id": 15408,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 30346,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "+10 to maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 44871,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "+10 to maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 14666,
+     "nome": "Stun and Ailment Threshold from Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "Add 8% of maximum Energy Shield to your Stun Threshold",
+      "Add 8% of maximum Energy Shield to your Ailment Threshold"
+     ],
+     "icona": "img/passivi/energyshieldnode.png"
+    }
+   ],
+   "totale": [
+    "73% increased maximum Energy Shield",
+    "Add 20% of maximum Energy Shield to your Stun Threshold",
+    "Add 20% of maximum Energy Shield to your Ailment Threshold",
+    "+10 to Intelligence",
+    "+20 to maximum Energy Shield"
+   ]
+  },
+  {
+   "id": "min",
+   "nome": "Servitori",
+   "nodi": [
+    {
+     "id": 17973,
+     "nome": "Living Death",
+     "tipo": "Notable",
+     "stats": [
+      "Minions have 15% increased maximum Life",
+      "Minions Revive 15% faster"
+     ],
+     "icona": "img/passivi/minionlife.png"
+    },
+    {
+     "id": 3823,
+     "nome": "Power of the Dead",
+     "tipo": "Notable",
+     "stats": [
+      "Minions deal 20% increased Damage",
+      "Minions have 4% increased Attack and Cast Speed"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 51184,
+     "nome": "Raw Destruction",
+     "tipo": "Notable",
+     "stats": [
+      "16% increased Spell Damage",
+      "Minions deal 16% increased Damage",
+      "+10 to Intelligence"
+     ],
+     "icona": "img/passivi/increasedmanacostnotable.png"
+    },
+    {
+     "id": 22821,
+     "nome": "Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions deal 10% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 4748,
+     "nome": "Minion Life",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions have 10% increased maximum Life"
+     ],
+     "icona": "img/passivi/minionlife.png"
+    },
+    {
+     "id": 22691,
+     "nome": "Minion Life",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions have 10% increased maximum Life"
+     ],
+     "icona": "img/passivi/minionlife.png"
+    },
+    {
+     "id": 39470,
+     "nome": "Minion Life",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions have 12% increased maximum Life"
+     ],
+     "icona": "img/passivi/infernalistnode.png"
+    },
+    {
+     "id": 4739,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 18845,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 22314,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    }
+   ],
+   "totale": [
+    "Minions have 47% increased maximum Life",
+    "Minions Revive 15% faster",
+    "Minions deal 74% increased Damage",
+    "Minions have 4% increased Attack and Cast Speed",
+    "44% increased Spell Damage"
+   ]
+  },
+  {
+   "id": "spell",
+   "nome": "Danno incantesimi",
+   "nodi": [
+    {
+     "id": 53975,
+     "nome": "Spell Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    },
+    {
+     "id": 33254,
+     "nome": "Spell Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    },
+    {
+     "id": 55104,
+     "nome": "Spell Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    }
+   ],
+   "totale": [
+    "30% increased Spell Damage"
+   ]
+  },
+  {
+   "id": "fire",
+   "nome": "Elementale e fuoco",
+   "nodi": [
+    {
+     "id": 24655,
+     "nome": "Breath of Fire",
+     "tipo": "Notable",
+     "stats": [
+      "Damage Penetrates 15% Fire Resistance",
+      "+10 to Strength"
+     ],
+     "icona": "img/passivi/firedamagenode.png"
+    },
+    {
+     "id": 41573,
+     "nome": "Fire Penetration",
+     "tipo": "Piccolo",
+     "stats": [
+      "Damage Penetrates 6% Fire Resistance"
+     ],
+     "icona": "img/passivi/firedamagenode.png"
+    },
+    {
+     "id": 42127,
+     "nome": "Fire Penetration",
+     "tipo": "Piccolo",
+     "stats": [
+      "Damage Penetrates 6% Fire Resistance"
+     ],
+     "icona": "img/passivi/firedamagenode.png"
+    }
+   ],
+   "totale": [
+    "Damage Penetrates 27% Fire Resistance",
+    "+10 to Strength"
+   ]
+  },
+  {
+   "id": "speed",
+   "nome": "Velocità e mana",
+   "nodi": [
+    {
+     "id": 61027,
+     "nome": "Mana Blessing",
+     "tipo": "Notable",
+     "stats": [
+      "+20 to maximum Mana",
+      "20% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/mana.png"
+    },
+    {
+     "id": 59636,
+     "nome": "Open Mind",
+     "tipo": "Notable",
+     "stats": [
+      "25% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 36302,
+     "nome": "Practiced Signs",
+     "tipo": "Notable",
+     "stats": [
+      "8% increased Cast Speed"
+     ],
+     "icona": "img/passivi/castspeed.png"
+    },
+    {
+     "id": 29502,
+     "nome": "Cast Speed",
+     "tipo": "Piccolo",
+     "stats": [
+      "3% increased Cast Speed"
+     ],
+     "icona": "img/passivi/castspeed.png"
+    },
+    {
+     "id": 3242,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 13769,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 29695,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 43736,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    }
+   ],
+   "totale": [
+    "+20 to maximum Mana",
+    "85% increased Mana Regeneration Rate",
+    "11% increased Cast Speed"
+   ]
+  },
+  {
+   "id": "attr",
+   "nome": "Attributi",
+   "nodi": [
+    {
+     "id": 4456,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 39037,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 39886,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 47555,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 57710,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    }
+   ],
+   "totale": [
+    "+25 to any Attribute"
+   ]
+  },
+  {
+   "id": "altro",
+   "nome": "Altro",
+   "nodi": [
+    {
+     "id": 17754,
+     "nome": "Loyal Hellhound",
+     "tipo": "Notable",
+     "stats": [
+      "Grants Skill: Summon Infernal Hound"
+     ],
+     "icona": "img/passivi/infernalfamiliar.png"
+    },
+    {
+     "id": 32699,
+     "nome": "Infernalist",
+     "tipo": "Piccolo",
+     "stats": [],
+     "icona": "img/passivi/damage.png"
+    }
+   ],
+   "totale": []
+  }
+ ],
+ "consigliati": [
+  {
+   "opzione": "p-potent",
+   "titolo": "Potent Incantation",
+   "descrizione": "1 punto (nodo 19125, accanto agli Spell Damage appena presi): +30% danno incantesimi, 5% lancio più lento",
+   "nota": null,
+   "punti": 1,
+   "nodi": [
+    {
+     "id": 19125,
+     "nome": "Potent Incantation",
+     "tipo": "Notable",
+     "stats": [
+      "30% increased Spell Damage",
+      "5% reduced Cast Speed"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-smd",
+   "titolo": "Spell and Minion Damage",
+   "descrizione": "1 punto: più danno a incantesimi e servitori",
+   "nota": null,
+   "punti": 1,
+   "nodi": [
+    {
+     "id": 1755,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-es2",
+   "titolo": "Energy Shield",
+   "descrizione": "1 punto: +15% Energy Shield massimo",
+   "nota": null,
+   "punti": 1,
+   "nodi": [
+    {
+     "id": 34006,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-es3",
+   "titolo": "Passivi Energy Shield (3 punti)",
+   "descrizione": "+5 a un attributo + 2× Energy Shield 15%",
+   "nota": null,
+   "punti": 3,
+   "nodi": [
+    {
+     "id": 11672,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 34006,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 48030,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-mregen",
+   "titolo": "Passivi Mana Regeneration (2 punti)",
+   "descrizione": "+5 a un attributo + 10% rigenerazione mana",
+   "nota": "Mana: vedi l'effetto sotto; il DPS non cambia.",
+   "punti": 2,
+   "nodi": [
+    {
+     "id": 8616,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 43576,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  }
+ ]
+}
