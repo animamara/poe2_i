@@ -1,5 +1,5 @@
 """Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
-Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv26.json tools/pob2_headless/debolezze_req_liv26.json
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv29.json tools/pob2_headless/debolezze_req_liv29.json
 Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
 di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
 scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.
@@ -25,7 +25,7 @@ peggiore = max(gap, key=gap.get)
 solo_fuoco = [s for s in eq['slot'] if set(k for k in s['valori'] if k in ('fuoco', 'freddo', 'fulmine', 'caos')) == {'fuoco'}]
 mosse = []
 for s in solo_fuoco:
-    mosse.append({'t': f"{s['slot']} ({s['nome']})", 'd': 'slot da cambiare', 'n': f"Oggi dà solo fuoco +{s['valori']['fuoco']}, e il fuoco è a {f(res['fuoco'],0)}%: un pezzo con {peggiore} chiude il buco più grande."})
+    mosse.append({'t': f"{s['slot']} ({s['nome']})", 'd': 'slot da cambiare', 'n': f"Oggi dà solo fuoco +{s['valori']['fuoco']}, e il fuoco è a {f(res['fuoco'],0)}%: un pezzo con {peggiore} chiude il buco più grande.{' Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi.' if s['k']=='Amulet' else ''}"})
 for s in eq['slot']:
     if s['nome'] == 'Gale Bond': mosse.append({'t': 'Cintura Gale Bond', 'd': f"fulmine +{s['valori'].get('fulmine')}", 'n': f'Tienila. Sui prossimi pezzi cerca {peggiore} prima di tutto.'})
 cats.append({'id': 'res', 'gruppo': 'Difesa', 'nome': 'Resistenze', 'stato': 'critica' if max(gap.values()) > 20 else 'occhio' if max(gap.values()) > 0 else 'ok',
@@ -39,7 +39,7 @@ mosse = [{'t': f"Passivo {c['nome']} ({len(c['path'])} punt{'o' if len(c['path']
 cats.append({'id': 'mana', 'gruppo': 'Risorse', 'nome': 'Mana', 'stato': 'critica' if reg < cost else 'occhio' if reg < cost * 1.2 else 'ok',
   'vedo': [{'k': 'Rigenerazione', 'v': f"{f(reg)} al secondo", 'c': 'ink'}, {'k': 'Spark lanciato di continuo', 'v': f"{f(cost)} al secondo", 'c': 'ink'},
            {'k': 'Saldo', 'v': f"{'+' if reg>=cost else '−'}{f(abs(reg-cost))} al secondo", 'c': 'bad' if reg < cost else 'ok'}, {'k': 'Mana massimo', 'v': f(b['Mana'], 0), 'c': 'ink'}],
-  'mosse': mosse, 'opzioni': ['p-manab']})
+  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'Spark liv. 8: 30,6/s', 'n': 'Il costo di Spark lanciato di continuo sale a 30,6/s con la gemma a liv. 8, 34,2/s a liv. 9, 37,8/s a liv. 10 (PoB2, 21/12): dall\'albero restano pochi nodi di rigenerazione, il resto dovrà venire dagli oggetti.'}], 'opzioni': ['p-manab', 'p-mregen']})
 # Attributi
 I, S = b['Int'], b['Str']; ir = req['int_req']
 cap = st.get('capacita_supporti')  # non nell'export: valori da Configurazione nell'app
@@ -69,7 +69,7 @@ eb = best('EnergyShield')
 mosse = [{'t': f"Passivo Energy Shield ({len(c['path'])} punt{'o' if len(c['path'])==1 else 'i'}, nodo {c['id']})", 'd': f"ES {f(b['EnergyShield'],0)} → {f(c['v']['EnergyShield'],0)}", 'n': c['stats'] + '.'} for c in eb[:2]]
 cats.append({'id': 'vita', 'gruppo': 'Difesa', 'nome': 'Vita ed Energy Shield', 'stato': 'occhio',
   'vedo': [{'k': 'Vita', 'v': f(A['vita'], 0), 'c': 'ink'}, {'k': 'Energy Shield', 'v': f(A['es'], 0), 'c': 'ink'}, {'k': 'Armatura / Evasione', 'v': f"{f(b['Armour'],0)} / {f(st['difese'].get('evasione') or 0,0)}", 'c': 'warn'},
-           {'k': 'Riferimento delle guide al liv. 26', 'v': 'manca', 'c': 'miss'}],
+           {'k': f"Riferimento delle guide al liv. {st['personaggio']['livello']}", 'v': 'manca', 'c': 'miss'}],
   'mosse': mosse, 'opzioni': ['p-es2']})
 # Spirito (calcolato nell'app dalla Configurazione)
 cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': 'app', 'vedo': [{'k': 'Totale (PoB2)', 'v': f(b['Spirit'], 0), 'c': 'ink'}, {'k': 'Libero', 'v': 'sp', 'c': 'sp'}],
@@ -88,7 +88,7 @@ def bon(k):
     return ' · '.join(r) or '—'
 base_f = S - sum(x['valori'].get('forza', 0) for x in eq['slot']); base_i = I - sum(x['valori'].get('intelligenza', 0) for x in eq['slot'])
 righe = [
- {'k': 'Belt', 'tipo': 'libera', 'altro': 'fulmine +11, recupero vita fiaschette', 'alt': None, 'nota': f"Libera: vita e freddo ({f(b['ColdResist'],0)}%, la tua resistenza più bassa)."},
+ {'k': 'Belt', 'tipo': 'libera', 'altro': 'freddo +15, armatura +166, carica fiaschette', 'alt': None, 'nota': f"Libera: vita e {peggiore} ({f(res[peggiore],0)}%, la tua resistenza più bassa)."},
  {'k': 'Ring 2', 'tipo': 'libera', 'altro': 'freddo +27, danno fuoco +8% (magico)', 'alt': None, 'nota': 'Libera solo se il nuovo anello tiene freddo ≥ +27.'},
  {'k': 'Gloves', 'tipo': 'libera', 'altro': 'fuoco +8, fulmine +10 (runa), mana, critico', 'alt': None, 'nota': 'Libera: diventano da resistenze.'},
  {'k': 'Weapon 1', 'tipo': 'libera', 'altro': 'la runa resta con lo scettro', 'alt': None, 'nota': 'Libera: puoi cambiare scettro senza pensare alla runa.'},

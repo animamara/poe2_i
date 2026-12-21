@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (21/12 00:06, PoB2 0.27)",
- "decodificato_il": "2026-12-21T00:10:42.031263Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (21/12 23:00, PoB2 0.27) + Mana Blessing e 2× Spell Damage presi dopo l'export",
+ "decodificato_il": "2026-12-21T22:04:24.347397Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "Infernalist",
-  "livello": 26,
+  "livello": 29,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -33,20 +33,20 @@
  },
  "dps_abilita_principale": {
   "TotalDPS": 165.414744,
-  "CombinedDPS": 170.06960908816,
+  "CombinedDPS": 169.89486450335,
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 500.0,
+  "vita": 532.0,
   "scudo_energia": 242.0,
-  "mana": 274.0,
-  "armatura": 22.0,
+  "mana": 286.0,
+  "armatura": 188.0,
   "evasione": 24.0,
   "res_fuoco": 70.0,
-  "res_freddo": 37.0,
-  "res_fulmine": 48.0,
+  "res_freddo": 52.0,
+  "res_fulmine": 37.0,
   "res_caos": 0.0,
-  "ehp_totale": 1139.4303964836
+  "ehp_totale": 1303.5456273729
  },
  "spirito": {
   "totale": 197.0,
@@ -54,7 +54,7 @@
   "nota": "Totale da PoB2. PoB2 dice 39 libero (conta lo spettro, non gli Skeletal Warrior): valore reale mancante, inseriscilo in Configurazione."
  },
  "attributi": {
-  "for": 61.0,
+  "for": 59.0,
   "des": 7.0,
   "int": 53.0
  },
@@ -533,49 +533,69 @@
   ],
   "Belt": [
    "Rarity: RARE",
-   "Gale Bond",
-   "Wide Belt",
+   "Cataclysm Locket",
+   "Plate Belt",
    "Charm Slots: 1",
-   "Unique ID: 2e7a7139a86a6665495f6443ee0ae7cf29b6f00b3a89224c7f07a096e515b899",
+   "Unique ID: 55c0467af82898f8b3df7fd8b840f1651db825f4b4197ac82fc520eb86c32860",
    "Crafted: true",
-   "Prefix: {range:0.2}BeltFlaskLifeRecoveryRate1",
+   "Prefix: {range:1}BeltFlaskChargeGeneration1",
+   "Prefix: {range:0.6}BeltFlaskLifeRecoveryRate1",
    "Prefix: None",
-   "Prefix: None",
-   "Suffix: {range:0.333}Strength3",
-   "Suffix: {range:0}LightningResist2",
+   "Suffix: {crafted}{range:1}ColdResist2",
+   "Suffix: {range:1}Strength2",
    "Suffix: None",
-   "Item Level: 23",
-   "LevelReq: 17",
+   "Item Level: 25",
+   "LevelReq: 24",
    "Implicits: 2",
+   "{tags:defences,armour}{range:0.65}+(140-180) to Armour",
    "{tags:charm}Has 1 Charm Slot",
-   "{tags:flask}{range:0}(20-30)% increased Flask Charges gained",
-   "{tags:flask,resource,life}{prefix}{range:0.2}(5-10)% increased Flask Life Recovery rate",
-   "{tags:attribute}{suffix}{range:0.333333}+(13-16) to Strength",
-   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{range:0}+(11-15)% to Lightning Resistance"
+   "{tags:flask,resource,life}{prefix}{range:0.6}(5-10)% increased Flask Life Recovery rate",
+   "{tags:attribute}{suffix}{range:1}+(9-12) to Strength",
+   "{prefix}{range:1}Flasks gain (0.3-0.35) charges per Second",
+   "{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{suffix}{crafted}{range:1}+(11-15)% to Cold Resistance"
   ],
   "Charm 1": [
-   "Rarity: NORMAL",
-   "Silver Charm",
-   "Unique ID: 53d50e1c8d1287ed4f72a810bea8886e8571b3ea0e762f6330f5845579056a52",
-   "Item Level: 19",
+   "Rarity: MAGIC",
+   "Floral Stone Charm of the Wide",
+   "Unique ID: 258181a71e0fc91474746ebdf089bd69ee4d23ea001599585032db2373534d1e",
+   "Crafted: true",
+   "Prefix: {range:0.941}CharmGainLifeOnUse2",
+   "Suffix: {range:0.571}FlaskExtraCharges1",
+   "Item Level: 15",
    "Quality: 0",
-   "LevelReq: 10",
+   "LevelReq: 11",
    "Implicits: 1",
-   "Used when you are affected by a Slow"
+   "Used when you become Stunned",
+   "{tags:charm,resource,life}{prefix}{range:0.941176}Recover (35-52) Life when Used",
+   "{tags:flask}{suffix}{range:0.571429}(23-30)% increased maximum Charges"
+  ],
+  "Charm 2": [
+   "Rarity: MAGIC",
+   "Investigator's Thawing Charm",
+   "Unique ID: 9938f171e08fd1a4c35c59143d04ea194071800964055fe1590ff94a2c4155a8",
+   "Crafted: true",
+   "Prefix: {range:0.25}CharmIncreasedDuration1",
+   "Suffix: None",
+   "Item Level: 13",
+   "Quality: 0",
+   "LevelReq: 12",
+   "Implicits: 1",
+   "Used when you become Frozen",
+   "{tags:charm}{prefix}{range:0.25}(16-20)% increased Duration"
   ],
   "Flask 1": [
    "Rarity: MAGIC",
-   "Undiluted Grand Life Flask of the Foliage",
-   "Unique ID: 5ddc42769646e7bf771b39b5578e74916f6077a6dd03c14732fc471f15422bc5",
+   "Opaque Grand Life Flask of the Medic",
+   "Unique ID: 75f2f766eac4447638544db7541346d597fd73d3f0bb5c77e40db0ae883f64a7",
    "Crafted: true",
-   "Prefix: {range:1}FlaskIncreasedRecoverySpeed2",
-   "Suffix: {range:0.5}FlaskFillChargesPerMinute1",
-   "Item Level: 16",
+   "Prefix: {range:1}FlaskIncreasedRecoveryAmount1",
+   "Suffix: {range:1}FlaskChanceRechargeOnKill1",
+   "Item Level: 25",
    "Quality: 0",
    "LevelReq: 16",
    "Implicits: 0",
-   "{suffix}Gains 0.15 Charges per Second",
-   "{tags:flask}{prefix}{range:1}(46-50)% increased Recovery rate"
+   "{tags:flask}{prefix}{range:1}(41-45)% increased Amount Recovered",
+   "{tags:flask}{suffix}{range:1}(21-25)% Chance to gain a charge when you kill an enemy"
   ],
   "Flask 2": [
    "Rarity: MAGIC",
@@ -594,7 +614,7 @@
   ]
  },
  "passivi": {
-  "numero_nodi": 38,
+  "numero_nodi": 42,
   "nodi": [
    "2254",
    "3242",
@@ -612,6 +632,7 @@
    "18845",
    "22314",
    "22691",
+   "22820",
    "22821",
    "24655",
    "29502",
@@ -633,8 +654,12 @@
    "53975",
    "54447",
    "57710",
-   "59636"
-  ]
+   "59636",
+   61027,
+   33254,
+   55104
+  ],
+  "nota_claude": "Mana Blessing (61027) e Spell Damage (33254, 55104) presi dopo l'export (Giuseppe, 21/12 23:05)"
  },
  "stats_grezze": {
   "AverageHit": 0.0,
@@ -758,13 +783,13 @@
   "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
   "valori": {},
   "mancanti": [
-   "tutti i valori in gioco al liv. 26"
+   "tutti i valori in gioco al liv. 29"
   ]
  },
  "discrepanze_pob2": [
   {
    "campo": "dps:Summon Infernal Hound",
-   "pob2": 149.2,
+   "pob2": 144.9,
    "gioco": null,
    "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
   },
@@ -776,13 +801,13 @@
   }
  ],
  "difese_effettive": {
-  "vita": 500,
+  "vita": 532,
   "scudo_energia": 242,
-  "armatura": 22,
-  "riduzione_fisica_pct": 11,
+  "armatura": 188,
+  "riduzione_fisica_pct": 48,
   "res_fuoco": 70,
-  "res_freddo": 37,
-  "res_fulmine": 48,
+  "res_freddo": 52,
+  "res_fulmine": 37,
   "res_caos": 0,
   "res_max": 75,
   "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
@@ -853,17 +878,17 @@
   "data": "2026-12-21 export code_12122026.txt",
   "config": "PoB2 0.27, Atto 2 (-10% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
   "dps": {
-   "Summon Infernal Hound": 149.16,
-   "Skeletal Warrior": 20.98,
-   "Spectre: Plague Harvester": 143.9,
-   "Spark": 169.89,
-   "Raging Spirits": 75.45,
-   "Fireball": 208.19,
-   "Flame Wall": 23.24,
-   "Skeletal Arsonist": 25.29,
-   "Unearth": 62.47
+   "Summon Infernal Hound": 144.92,
+   "Skeletal Warrior": 19.3,
+   "Spectre: Plague Harvester": 141.82,
+   "Spark": 190.35,
+   "Raging Spirits": 73.92,
+   "Fireball": 233.18,
+   "Flame Wall": 24.57,
+   "Skeletal Arsonist": 24.57,
+   "Unearth": 68.87
   },
-  "nota": "Export pulito, 9 gruppi, liv. 26, con Infernal Hound e spettro."
+  "nota": "Export pulito, 9 gruppi, liv. 29; i 3 punti (Mana Blessing 61027, Spell Damage 33254 e 55104) aggiunti all'albero dopo l'export, su indicazione di Giuseppe."
  },
  "dps_gioco": {
   "dps:Spark": null,
@@ -913,32 +938,8 @@
   "origine": "non nel file di export"
  },
  "confronto_precedente": {
-  "data_prima": "2026-12-20",
+  "data_prima": "2026-12-21",
   "prima": {
-   "livello": 24,
-   "difese": {
-    "vita": 472,
-    "scudo_energia": 242,
-    "armatura": 22,
-    "riduzione_fisica_pct": 12,
-    "res_fuoco": 70,
-    "res_freddo": 37,
-    "res_fulmine": 27,
-    "res_caos": 0,
-    "res_max": 75,
-    "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
-   },
-   "dps_pob2": {
-    "Skeletal Warrior": 18.86,
-    "Skeletal Arsonist": 21.91,
-    "Spark": 170.07,
-    "Raging Spirits": 49.73,
-    "Fireball": 208.75,
-    "Flame Wall": 23.74,
-    "Unearth": 52.81
-   }
-  },
-  "dopo": {
    "livello": 26,
    "difese": {
     "vita": 500,
@@ -962,6 +963,32 @@
     "Flame Wall": 23.24,
     "Skeletal Arsonist": 25.29,
     "Unearth": 62.47
+   }
+  },
+  "dopo": {
+   "livello": 29,
+   "difese": {
+    "vita": 532,
+    "scudo_energia": 242,
+    "armatura": 188,
+    "riduzione_fisica_pct": 48,
+    "res_fuoco": 70,
+    "res_freddo": 52,
+    "res_fulmine": 37,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
+   },
+   "dps_pob2": {
+    "Summon Infernal Hound": 144.92,
+    "Skeletal Warrior": 19.3,
+    "Spectre: Plague Harvester": 141.82,
+    "Spark": 190.35,
+    "Raging Spirits": 73.92,
+    "Fireball": 233.18,
+    "Flame Wall": 24.57,
+    "Skeletal Arsonist": 24.57,
+    "Unearth": 68.87
    }
   }
  },
@@ -1005,7 +1032,7 @@
    "Minion Splash I"
   ],
   "spirito_pob2": 84,
-  "dps_pob2": 143.9,
+  "dps_pob2": 141.8,
   "origine": "export PoB2 21/12"
  }
 }

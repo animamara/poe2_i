@@ -1,6 +1,6 @@
 {
  "attributi": {
-  "forza": 61.0,
+  "forza": 59.0,
   "intelligenza": 53.0,
   "destrezza": 7.0,
   "req_forza": 55,
@@ -12,12 +12,12 @@
     {
      "k": "Belt",
      "tipo": "libera",
-     "altro": "fulmine +11, recupero vita fiaschette",
+     "altro": "freddo +15, armatura +166, carica fiaschette",
      "alt": null,
-     "nota": "Libera: vita e freddo (37%, la tua resistenza più bassa).",
+     "nota": "Libera: vita e fulmine (37%, la tua resistenza più bassa).",
      "slot": "Cintura",
-     "nome": "Gale Bond",
-     "bonus": "+14 Forza"
+     "nome": "Cataclysm Locket",
+     "bonus": "+12 Forza"
     },
     {
      "k": "Ring 2",
@@ -97,7 +97,7 @@
    "totali": [
     {
      "n": "Forza",
-     "att": 61.0,
+     "att": 59.0,
      "alt": "56-64",
      "req": "55 richiesti"
     },
@@ -128,12 +128,12 @@
    "vedo": [
     {
      "k": "Freddo",
-     "v": "37% su 75%",
+     "v": "52% su 75%",
      "c": "bad"
     },
     {
      "k": "Fulmine",
-     "v": "48% su 75%",
+     "v": "37% su 75%",
      "c": "bad"
     },
     {
@@ -151,17 +151,12 @@
     {
      "t": "Amuleto (Kraken Pendant)",
      "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +12, e il fuoco è a 70%: un pezzo con freddo chiude il buco più grande."
+     "n": "Oggi dà solo fuoco +12, e il fuoco è a 70%: un pezzo con fulmine chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
     },
     {
      "t": "Anello 1 (Frosted Ruby Ring of the Newt)",
      "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +26, e il fuoco è a 70%: un pezzo con freddo chiude il buco più grande."
-    },
-    {
-     "t": "Cintura Gale Bond",
-     "d": "fulmine +11",
-     "n": "Tienila. Sui prossimi pezzi cerca freddo prima di tutto."
+     "n": "Oggi dà solo fuoco +26, e il fuoco è a 70%: un pezzo con fulmine chiude il buco più grande."
     }
    ],
    "opzioni": []
@@ -170,11 +165,11 @@
    "id": "mana",
    "gruppo": "Risorse",
    "nome": "Mana",
-   "stato": "critica",
+   "stato": "occhio",
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "20,8 al secondo",
+     "v": "25,7 al secondo",
      "c": "ink"
     },
     {
@@ -184,29 +179,35 @@
     },
     {
      "k": "Saldo",
-     "v": "−2,6 al secondo",
-     "c": "bad"
+     "v": "+2,3 al secondo",
+     "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "274",
+     "v": "306",
      "c": "ink"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Mana Blessing (1 punto)",
-     "d": "20,8 → 24,7 /s",
-     "n": "+20 to maximum Mana, 20% increased Mana Regeneration Rate (nodo 61027)."
+     "t": "Passivo Mana Regeneration (3 punti)",
+     "d": "25,7 → 28,2 /s",
+     "n": "10% increased Mana Regeneration Rate (nodo 7971)."
     },
     {
-     "t": "Passivo Mana Regeneration (3 punti)",
-     "d": "20,8 → 23,0 /s",
-     "n": "10% increased Mana Regeneration Rate (nodo 7971)."
+     "t": "Passivo Mana Regeneration (2 punti)",
+     "d": "25,7 → 26,9 /s",
+     "n": "10% increased Mana Regeneration Rate (nodo 43576)."
+    },
+    {
+     "t": "Attenzione quando alzi le gemme",
+     "d": "Spark liv. 8: 30,6/s",
+     "n": "Il costo di Spark lanciato di continuo sale a 30,6/s con la gemma a liv. 8, 34,2/s a liv. 9, 37,8/s a liv. 10 (PoB2, 21/12): dall'albero restano pochi nodi di rigenerazione, il resto dovrà venire dagli oggetti."
     }
    ],
    "opzioni": [
-    "p-manab"
+    "p-manab",
+    "p-mregen"
    ]
   },
   {
@@ -227,12 +228,12 @@
     },
     {
      "k": "Forza (serve 55)",
-     "v": "61 · margine 6",
+     "v": "59 · margine 4",
      "c": "warn"
     },
     {
      "k": "Pezzi da cui dipendi per gli attributi",
-     "v": "Scettro (Int +6), Guanti (Int +7), Anello 2 (For +10), Cintura (For +14)",
+     "v": "Scettro (Int +6), Guanti (Int +7), Anello 2 (For +10), Cintura (For +12)",
      "c": "warn"
     },
     {
@@ -243,14 +244,14 @@
    ],
    "mosse": [
     {
-     "t": "Cintura Gale Bond: ti tiene la Forza",
-     "d": "+14 For",
+     "t": "Cintura Cataclysm Locket: ti tiene la Forza",
+     "d": "+12 For",
      "n": "Senza questo pezzo scendi a 47, sotto i 55 richiesti: il sostituto deve darne almeno 8. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
     },
     {
      "t": "Anello 2 Searing Sapphire Ring of the Wrestler: ti tiene la Forza",
      "d": "+10 For",
-     "n": "Senza questo pezzo scendi a 51, sotto i 55 richiesti: il sostituto deve darne almeno 4. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
+     "n": "Senza questo pezzo scendi a 49, sotto i 55 richiesti: il sostituto deve darne almeno 6. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
     },
     {
      "t": "Guanti Rift Claw: ti tiene l'Intelligenza",
@@ -276,7 +277,7 @@
    "opzioni": [
     "p-int"
    ],
-   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 6 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
+   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 4 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
   },
   {
    "id": "vita",
@@ -286,7 +287,7 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "500",
+     "v": "532",
      "c": "ink"
     },
     {
@@ -296,11 +297,11 @@
     },
     {
      "k": "Armatura / Evasione",
-     "v": "22 / 24",
+     "v": "188 / 24",
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 26",
+     "k": "Riferimento delle guide al liv. 29",
      "v": "manca",
      "c": "miss"
     }
@@ -355,17 +356,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "169,9",
+     "v": "190,3",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "208,2",
+     "v": "233,2",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "143,9",
+     "v": "141,8",
      "c": "ink"
     }
    ],

@@ -2,8 +2,8 @@
  "schema": "passivi/v1",
  "aggiornato": "2026-12-21",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 26,
- "presi": 37,
+ "livello": 29,
+ "presi": 41,
  "gruppi": [
   {
    "id": "quest",
@@ -16,6 +16,13 @@
      "stats": [
       "+20 to maximum Life"
      ],
+     "icona": null
+    },
+    {
+     "id": 22820,
+     "nome": "Clan Relics",
+     "tipo": "missione",
+     "stats": [],
      "icona": null
     },
     {
@@ -236,10 +243,28 @@
       "10% increased Spell Damage"
      ],
      "icona": "img/passivi/damagespells.png"
+    },
+    {
+     "id": 33254,
+     "nome": "Spell Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    },
+    {
+     "id": 55104,
+     "nome": "Spell Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage"
+     ],
+     "icona": "img/passivi/damagespells.png"
     }
    ],
    "totale": [
-    "10% increased Spell Damage"
+    "30% increased Spell Damage"
    ]
   },
   {
@@ -284,6 +309,16 @@
    "id": "speed",
    "nome": "Velocità e mana",
    "nodi": [
+    {
+     "id": 61027,
+     "nome": "Mana Blessing",
+     "tipo": "Notable",
+     "stats": [
+      "+20 to maximum Mana",
+      "20% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/mana.png"
+    },
     {
      "id": 59636,
      "nome": "Open Mind",
@@ -349,7 +384,8 @@
     }
    ],
    "totale": [
-    "65% increased Mana Regeneration Rate",
+    "+20 to maximum Mana",
+    "85% increased Mana Regeneration Rate",
     "11% increased Cast Speed"
    ]
   },
@@ -433,12 +469,23 @@
  ],
  "consigliati": [
   {
-   "opzione": "p-mindmg",
-   "titolo": "Minion Damage",
-   "descrizione": "1 punto (nodo 10192, scelta «Minion Damage»): servitori +10% danno",
+   "opzione": "p-potent",
+   "titolo": "Potent Incantation",
+   "descrizione": "1 punto (nodo 19125, accanto agli Spell Damage appena presi): +30% danno incantesimi, 5% lancio più lento",
    "nota": null,
-   "punti": null,
-   "nodi": [],
+   "punti": 1,
+   "nodi": [
+    {
+     "id": 19125,
+     "nome": "Potent Incantation",
+     "tipo": "Notable",
+     "stats": [
+      "30% increased Spell Damage",
+      "5% reduced Cast Speed"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    }
+   ],
    "affidabilita": "DA VERIFICARE"
   },
   {
@@ -449,7 +496,7 @@
    "punti": 1,
    "nodi": [
     {
-     "id": 41965,
+     "id": 1755,
      "nome": "Spell and Minion Damage",
      "tipo": "Piccolo",
      "stats": [
@@ -457,44 +504,6 @@
       "Minions deal 8% increased Damage"
      ],
      "icona": "img/passivi/miniondamageblue.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-potent",
-   "titolo": "Potent Incantation",
-   "descrizione": "3 punti (2 di passaggio + Potent Incantation): il guadagno maggiore per gli incantesimi",
-   "nota": "Costa 3 punti: confrontalo con 3 punti spesi altrove.",
-   "punti": 3,
-   "nodi": [
-    {
-     "id": 33254,
-     "nome": "Spell Damage",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased Spell Damage"
-     ],
-     "icona": "img/passivi/damagespells.png"
-    },
-    {
-     "id": 55104,
-     "nome": "Spell Damage",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased Spell Damage"
-     ],
-     "icona": "img/passivi/damagespells.png"
-    },
-    {
-     "id": 19125,
-     "nome": "Potent Incantation",
-     "tipo": "Notable",
-     "stats": [
-      "30% increased Spell Damage",
-      "5% reduced Cast Speed"
-     ],
-     "icona": "img/passivi/damagespells.png"
     }
    ],
    "affidabilita": "DA VERIFICARE"
@@ -514,6 +523,71 @@
       "15% increased maximum Energy Shield"
      ],
      "icona": "img/passivi/energyshield.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-es3",
+   "titolo": "Passivi Energy Shield (3 punti)",
+   "descrizione": "+5 a un attributo + 2× Energy Shield 15%",
+   "nota": null,
+   "punti": 3,
+   "nodi": [
+    {
+     "id": 11672,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 34006,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 48030,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-mregen",
+   "titolo": "Passivi Mana Regeneration (2 punti)",
+   "descrizione": "+5 a un attributo + 10% rigenerazione mana",
+   "nota": "Mana: vedi l'effetto sotto; il DPS non cambia.",
+   "punti": 2,
+   "nodi": [
+    {
+     "id": 8616,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 43576,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
     }
    ],
    "affidabilita": "DA VERIFICARE"

@@ -208,11 +208,11 @@
   {
    "k": "Belt",
    "slot": "Cintura",
-   "nome": "Gale Bond",
-   "base": "Wide Belt",
+   "nome": "Cataclysm Locket",
+   "base": "Plate Belt",
    "valori": {
-    "forza": 14,
-    "fulmine": 11
+    "forza": 12,
+    "freddo": 15
    }
   }
  ],
