@@ -1,11 +1,9 @@
 {
  "schema": "versione/v1",
- "versione": "v4.14 · 21/12/2026",
- "id": "2026-12-21-v4.14",
+ "versione": "v4.15 · 21/12/2026",
+ "id": "2026-12-21-v4.15",
  "novita": [
-  "Liv. 29: nuovo export (cintura Cataclysm Locket, ciondoli) con Mana Blessing e 2× Spell Damage già presi: DPS, difese, mana e attributi ricalcolati con PoB2",
-  "Prossimi passivi: Potent Incantation ora è a 1 punto; aggiunte le opzioni Energy Shield (3 punti) e Mana Regeneration (2 punti)",
-  "Debolezze: il fulmine (37%) torna la resistenza più bassa; il mana ora è in positivo, ma sale con il livello delle gemme",
-  "Spettri: e se: campo di ricerca per nome, zona, abilità, tipo di danno o ruolo. Trova anche gli spettri fuori dai filtri scelti, in fondo e separati"
+  "Sezioni compresse: nel titolo compare un riassunto dei dati principali (debolezze aperte, fascia e prima opzione, passivi, DPS delle gemme, atto, resistenze e attributi, livello/vita/ES/Spirito, ultimo livello nello storico)",
+  "La sezione «Spettri: e se» ora si chiama semplicemente «Spettri»"
  ]
 }

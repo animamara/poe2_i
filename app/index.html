@@ -59,6 +59,10 @@ aside{grid-column:2;grid-row:1;position:sticky;top:16px}
 .sec-h .coll:focus-visible{outline:2px solid var(--fire);outline-offset:4px;border-radius:8px}
 main>section.collapsed>*:not(.sec-h){display:none!important}
 main>section.collapsed>.sec-h{margin-bottom:0}
+.csum{display:none}
+main>section.collapsed>.sec-h>.csum{display:block;flex-basis:100%;margin-top:4px;color:var(--ink);line-height:1.5}
+main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.collapsed>.sec-h:has(>.csum)>span.saved{display:none}
+
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tab{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
 .tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
@@ -736,7 +740,7 @@ function renderSpLista(){const{A,atS,at}=spContesto(),W=spParole();
 function renderSpettri(){const el=$('#spettri');if(!D.spe){el.hidden=true;return}
  const{E,A,at}=spContesto(),old=$('#spQ'),fuoco=old&&document.activeElement===old?[old.selectionStart,old.selectionEnd]:null;
  const chips=(k,opts)=>opts.map(([v,t])=>`<button type="button" data-spf="${k}:${v}" aria-pressed="${SPF[k]===v}">${esc(t)}</button>`).join('');
- el.innerHTML=`<div class="sec-h"><h2>Spettri: e se</h2><span class="small">Ora: <b>${esc(A.nome)}</b> · <b style="color:var(--fire2)">${esc(fmt(A.dps,0))}</b> DPS · vita ${esc(fmt(A.vita,0))} · ${esc(A.spirito)} Spirito</span></div>
+ el.innerHTML=`<div class="sec-h"><h2>Spettri</h2><span class="small">Ora: <b>${esc(A.nome)}</b> · <b style="color:var(--fire2)">${esc(fmt(A.dps,0))}</b> DPS · vita ${esc(fmt(A.vita,0))} · ${esc(A.spirito)} Spirito</span></div>
  <p class="small mut" style="margin:0 0 10px">Ogni spettro calcolato da PoB2 sul tuo build al posto del ${esc(A.nome)}. Percentuali rispetto a lui. <span class="chip c-verif">DA VERIFICARE</span></p>
  <div class="spf"><span class="lab">Spirito</span>${chips('sp',[['le','≤ '+A.spirito+' (come ora)'],['all','tutti']])}</div>
  <div class="spf"><span class="lab">Dove</span>${chips('dove',[['camp','fino all\'Atto '+at],['all','anche mappe']])}</div>
@@ -755,14 +759,33 @@ function renderAll(){
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
-function setColl(sec,closed){sec.classList.toggle('collapsed',closed);const b=sec.querySelector(':scope>.sec-h .coll');if(b)b.setAttribute('aria-expanded',!closed);collSt[sec.id]=closed;ls.set('coll',collSt);collLbl()}
+function setColl(sec,closed){sec.classList.toggle('collapsed',closed);const b=sec.querySelector(':scope>.sec-h .coll');if(b)b.setAttribute('aria-expanded',!closed);collSt[sec.id]=closed;ls.set('coll',collSt);collLbl();updSums()}
 function collLbl(){const b=$('#collAll');if(!b)return;const secs=[...document.querySelectorAll('main>section.box')].filter(x=>x.offsetParent);b.textContent=secs.length&&secs.every(x=>x.classList.contains('collapsed'))?'Espandi tutto':'Comprimi tutto'}
 function addToggles(){document.querySelectorAll('main>section.box').forEach(sec=>{
  if(collSt[sec.id])sec.classList.add('collapsed');
  const h=sec.querySelector(':scope>.sec-h');if(!h||h.querySelector('.coll'))return;const t=h.querySelector('h2');if(!t)return;
  const b=document.createElement('button');b.type='button';b.className='coll';b.dataset.coll=sec.id;b.setAttribute('aria-expanded',!sec.classList.contains('collapsed'));
  b.innerHTML='<span class="chev" aria-hidden="true">▾</span>';while(t.firstChild)b.appendChild(t.firstChild);t.appendChild(b)})}
-new MutationObserver(addToggles).observe(document.querySelector('main'),{childList:true,subtree:true});
+
+/* riassunto nel titolo delle sezioni compresse (Giuseppe 21/12) */
+function sumHtml(id){const A=D.up?.attuale||{},n=v=>v==null?'–':esc(fmt(v,0)),B=(l,v,c)=>`${l} <b${c?` style="color:${c}"`:''}>${v}</b>`;const rm=resMax();
+ const rc=v=>v==null?'var(--mut)':v>=rm?'var(--okt)':'var(--badt)';
+ if(id==='debol'){const L=debCats();const cr=L.filter(c=>c.stato==='critica').map(c=>c.gruppo==='Difesa'||c.gruppo==='Risorse'?c.nome:c.nome),oc=L.filter(c=>c.stato==='occhio').map(c=>c.nome);
+  return [cr.length?B('Critiche:',esc(cr.join(', ')),'var(--badt)'):'',oc.length?B("Da tenere d'occhio:",esc(oc.join(', ')),'#f0c96a'):''].filter(Boolean).join(' · ')||'nessuna debolezza aperta'}
+ if(id==='upgrade'){const f=(D.up?.fasce||[])[0];if(!f)return'';const o=f.opzioni?.[0];return `${B('Fascia',esc(f.livelli))} · ${esc((f.opzioni||[]).length)} opzioni${o?` · prima: <b>${esc(o.titolo)}</b>`:''}`}
+ if(id==='passivi'){const P=D.pas;if(!P)return'';const c=P.consigliati?.[0];return `${B('Presi',esc(P.presi))}${CFG.punti!=null?' · '+B('da spendere',esc(CFG.punti)):''}${c?` · consigliato: <b>${esc(c.titolo)}</b>`:''}`}
+ if(id==='gemme')return ['Spark','Fireball','Spectre: Plague Harvester','Summon Infernal Hound'].filter(k=>A['dps:'+k]!=null).map(k=>B(k.replace('Spectre: ','').replace('Summon ',''),n(A['dps:'+k]),'var(--fire2)')).join(' · ')+' <span class="mut">DPS</span>';
+ if(id==='atti'){const f=D.piano?.fasi?.[attoSel-1];return f?`<b>${esc(f.nome||('Atto '+attoSel))}</b> · ${esc((f.passi||[]).length)} consigli`:''}
+ if(id==='equip'){const a=D.deb?.attributi;return `Res ${RK.map(([k,l])=>`<b style="color:${rc(A['res_'+k])}">${n(A['res_'+k])}</b>`).join('/')}${a?` · ${B('For',esc(Math.round(a.forza))+'/'+esc(a.req_forza),a.forza-a.req_forza<5?'#f0c96a':'')} · ${B('Int',esc(Math.round(a.intelligenza)))}`:''}`}
+ if(id==='config'){const sp=spiritoLibero();return [CFG.liv!=null?B('Liv.',esc(CFG.liv)):'',B('Vita',n(A.vita)),B('ES',n(A.es)),sp.libero!=null?B('Spirito libero',esc(sp.libero),sp.libero<0?'var(--badt)':'var(--okt)'):''].filter(Boolean).join(' · ')}
+ if(id==='storico'){const m=new Map((D.sl?.righe||[]).map(r=>[r.livello,r]));Object.values(livelliDb||{}).forEach(r=>m.set(r.livello,r));const R=[...m.values()].sort((a,b)=>b.livello-a.livello);const r=R[0];return r?`${esc(R.length)} livelli · ultimo ${B('liv.',esc(r.livello))} · vita ${n(r.vita)} · ES ${n(r.es)}`:''}
+ return ''}
+function updSums(){document.querySelectorAll('main>section.box').forEach(sec=>{const h=sec.querySelector(':scope>.sec-h');if(!h||sec.id==='serv'||sec.id==='spettri')return;
+ let html='';try{html=sumHtml(sec.id)}catch(e){html=''}
+ let sp=h.querySelector(':scope>.csum');if(!html){if(sp)sp.remove();return}
+ if(!sp){sp=document.createElement('span');sp.className='csum small';h.appendChild(sp)}
+ if(sp.innerHTML!==html)sp.innerHTML=html})}
+new MutationObserver(()=>{addToggles();updSums()}).observe(document.querySelector('main'),{childList:true,subtree:true});
 document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#verOk')){ls.set('verVista',D.ver?.id);$('#newver').hidden=true;return}
  if(q('#collAll')){const secs=[...document.querySelectorAll('main>section.box')].filter(x=>x.offsetParent);const chiudi=secs.some(x=>!x.classList.contains('collapsed'));secs.forEach(x=>setColl(x,chiudi));collLbl();return}
