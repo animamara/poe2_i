@@ -1,0 +1,8 @@
+{
+ "schema": "versione/v1",
+ "versione": "v4.13 · 21/12/2026",
+ "id": "2026-12-21-v4.13",
+ "novita": [
+  "Spettri: e se: campo di ricerca per nome, zona, abilità, tipo di danno o ruolo. Trova anche gli spettri fuori dai filtri scelti, in fondo e separati"
+ ]
+}
