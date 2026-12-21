@@ -60,7 +60,8 @@ aside{grid-column:2;grid-row:1;position:sticky;top:16px}
 main>section.collapsed>*:not(.sec-h){display:none!important}
 main>section.collapsed>.sec-h{margin-bottom:0}
 .csum{display:none}
-main>section.collapsed>.sec-h>.csum{display:block;flex-basis:100%;margin-top:4px;color:var(--ink);line-height:1.5}
+main>section.collapsed>.sec-h>.csum{display:block;flex:0 1 auto;max-width:68%;margin-left:auto;text-align:right;color:var(--ink);line-height:1.5}
+@container main (max-width:560px){main>section.collapsed>.sec-h>.csum{max-width:none;text-align:left;margin-left:0}}
 main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.collapsed>.sec-h:has(>.csum)>span.saved{display:none}
 
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
