@@ -5,7 +5,7 @@ import json,base64,os,shutil,sys
 R=os.path.join(os.path.dirname(__file__),'..'); d=sys.argv[1]
 out=f'/mnt/project-files/app/versioni/v2_{d}/'; os.makedirs(out+'data',exist_ok=True); os.makedirs(out+'img',exist_ok=True)
 s=open(R+'/app/index.html').read()
-D={n:json.load(open(f'{R}/data/{n}.json')) for n in ['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione'] if os.path.exists(f'{R}/data/{n}.json')}
+D={n:json.load(open(f'{R}/data/{n}.json')) for n in ['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri'] if os.path.exists(f'{R}/data/{n}.json')}
 # icone gemme e passivi incorporate nel file unico
 def _uri(p): return 'data:image/png;base64,'+base64.b64encode(open(f'{R}/app/'+p,'rb').read()).decode()
 for g in (D.get('pob2_gemme') or {}).get('gemme',{}).values():
