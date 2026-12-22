@@ -487,11 +487,11 @@ function simVoci(){const V=[];
  (CFG.possedute||[]).forEach((o,i)=>{let c=null,min=true,nome=o.nome,liv=o.liv;
   if(o.tipo==='spettro'){c=o.spirito??(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito??null;nome='Spectre: '+o.nome}
   else{const g=(D.scat?.gemme||[]).find(x=>x.id===o.id);if(g){c=catCosto(g.costi,o.liv||1);min=g.tipo==='servitore';nome=g.nome}}
-  V.push({key:'p:'+o.id+':'+i,idx:i,nome,liv,costo:c,min,real:0,free:0,tua:true})});
+  V.push({key:'p:'+o.id+':'+i,idx:i,nome,liv,costo:c,min,real:o.attivo?1:0,free:0,tua:true,att:!!o.attivo,sup:o.supporti})});
  V.forEach(v=>{v.n=Math.max(0,Math.min(v.min?20:1,SIM[v.key]??v.real));v.sub=v.costo==null?0:v.costo*Math.max(0,v.n-v.free)});return V}
 function simStato(tot){const V=simVoci(),used=V.reduce((a,v)=>a+v.sub,0);return {V,used,lib:tot!=null?tot-used:null,diff:V.some(v=>v.n!==v.real)}}
 function simHtml(tot,S){const {V,used,lib,diff}=S;
- const row=v=>`<div class="simr${v.n?'':' off'}"><span class="nm">${esc(v.nome)}${v.liv!=null?` <span class="mut">liv. ${esc(v.liv)}</span>`:''}${v.tua?' <span class="chip c-off">in borsa</span>':''}</span>
+ const row=v=>`<div class="simr${v.n?'':' off'}"><span class="nm">${esc(v.nome)}${v.liv!=null?` <span class="mut">liv. ${esc(v.liv)}</span>`:''}${v.tua?(v.att?` <span class="chip c-fire">montata</span>${v.sup?` <span class="small mut">${esc(v.sup.join(' · '))}</span>`:''}`:' <span class="chip c-off">in borsa</span>'):''}</span>
   <span class="cu small mut">${v.costo==null?'costo mancante':`${esc(v.costo)} ${v.min?'per servitore':'Spirito'}`}${v.free?` · ${esc(v.free)} gratis dallo scettro`:''}</span>
   <span class="stp"><button type="button" data-sim="${esc(v.key)}" data-d="-1" aria-label="Togli uno: ${esc(v.nome)}">−</button><b>${v.n===0?'off':v.min?esc(v.n):'on'}</b><button type="button" data-sim="${esc(v.key)}" data-d="1" aria-label="Aggiungi uno: ${esc(v.nome)}">+</button></span>
   <span class="sub">${v.n?esc(v.sub):'<span class="mut">0</span>'}</span>${v.tua?`<button type="button" class="x" data-simdel="${v.idx}" aria-label="Togli ${esc(v.nome)} dall'elenco" title="Togli dall'elenco">✕</button>`:'<span></span>'}</div>`;
@@ -566,6 +566,7 @@ function gemList(){return (D.stato?.gruppi_abilita||[]).map(g=>{const m=g.gemme.
  return {id,nome:m.nome,liv_export:m.livello,liv:c.liv??m.livello,srv:c.srv??dS[0],free:c.free??dS[1],srvDef:dS,dps:c.dps??null,sup:g.gemme.filter(x=>x.supporto).map(x=>x.nome),pob:D.up0?.attuale?.['dps:'+m.nome]??null}}).filter(Boolean)}
 function spiritoLibero(){const tot=CFG.spTot??D.stato?.spirito?.totale;if(tot==null)return {tot:null,usato:null,libero:null,voci:[]};
  const voci=gemList().map(g=>{const p=D.pg?.gemme?.[g.id];const c=p?.spirito_per_livello?.[String(g.liv)];if(!c)return null;const n=p.servitori?Math.max(0,g.srv-g.free):1;return {nome:g.nome+(p.servitori?` ×${g.srv}${g.free?` (${g.free} dallo scettro)`:''}`:''),costo:c*n}}).filter(Boolean);
+ (CFG.possedute||[]).filter(o=>o.attivo).forEach(o=>{const c=o.tipo==='spettro'?(o.spirito??(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito):catCosto((D.scat?.gemme||[]).find(x=>x.id===o.id)?.costi,o.liv||1);if(c!=null)voci.push({nome:(o.tipo==='spettro'?'Spectre: ':'')+(o.nome||o.id),costo:c})});
  const usato=voci.reduce((s,v)=>s+v.costo,0);return {tot,usato,libero:tot-usato,voci}}
 /* applica la configurazione ai valori «oggi» e «dopo» del riquadro */
 function applyCfg(){if(!D.up0)return;const a0=D.up0.attuale,a={...a0};
