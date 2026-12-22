@@ -11,6 +11,8 @@ Per aggiornare piano, stato o fonti basta ripubblicare i file JSON: l'interfacci
 | `fonti.json` | fonti/v1 | registro fonti con stato IN ATTESA / VALIDATA / RIFIUTATA / SCADUTA | ricerca di Claude, stato deciso da Giuseppe |
 | `decisioni.json` | decisioni/v1 | decisioni prese in chat | Claude |
 | `livelli.json` | livelli/v1 | vista livello per livello: passivo consigliato + alternative (PoB2), upgrade gemme, consigli delle guide | Claude (`tools/genera_livelli.py` + `tools/pob2_headless/driver_passivi.py`) |
+| `spettri.json` | spettri/v2 | 433 spettri: DPS e vita per livello gemma 7-14 (`l.d`, `l.v`), con il migliore dei due abbinamenti di supporti montati (`sup`) | `tools/genera_spettri.py` da `pob2_headless/spettri_livelli.lua` |
+| `gemme_catalogo.json` | gemme_catalogo/v1 | 774 gemme incidibili: DPS da sole per livello, effetto (`eff`) sulle abilità montate | `tools/genera_gemme_catalogo.py` da `pob2_headless/gemme_catalogo.lua` |
 | `storico.json` | storico/v1 | modifiche al piano e decisioni | Claude |
 
 ## Database dell'artifact (capacità `db`)
@@ -20,6 +22,8 @@ La pagina salva nel proprio database solo ciò che Giuseppe fa dall'app:
 - `decisioni/{ts}-{id_fonte}`: `{id_fonte, stato, motivo, data, canale:"app", ts}` (pulsanti Valida/Rifiuta)
 - `scelte/{id}`: opzione segnata come fatta per una scelta del livello successivo, spunta di un passo (`id` = `passo:<id>`) o livello completato (`id` = `liv:<n>`, documento `scelte/liv_<n>`)
 - `storico/{ts}`: voci generate dall'app
+
+- `config/attuale` (v5.0): anche `ordine {main:[…], side:[…]}` (ordine di sezioni e riquadri), `spir [{k,v,liv}]` (Spirito in gioco: `s:<id spettro>` o `g:<id gemma>`), `pref [id spettro]`, `gemw [{id,liv,dps}]` (gemme da tenere d'occhio)
 
 Una decisione nel database prevale sullo stato del file se è più recente di `fonti[].ultima_decisione.ts`.
 L'attività pianificata legge `decisioni` con `db_list`, le riporta in `fonti.json` / `decisioni.json` (con `ultima_decisione.ts`) e ripubblica.

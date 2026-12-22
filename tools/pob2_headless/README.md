@@ -8,9 +8,9 @@
 
 `ricalcola.lua` imposta la penalità resistenze su Atto 1: va cambiata quando Eliha avanza (Atto 2 = indice 2, ecc.).
 
-## Spettri: e se (21/12)
-1. `build_spettri_liv24.xml` = build_liv24 + gruppo "Spettro" (gemma Spectre liv. 7 su Plague Harvester) + `<Spectre id>` nel `<Build>`.
-2. `python3 -I tools/estrai_spettri.py PathOfBuilding-PoE2/src/Data/Spectres.lua data/spettri_pob2.json` e lista id.
-3. Da `src/`: `ATTO=2 luajit spettri_whatif.lua build_spettri.xml ids.txt | grep ^ROW > spettri.tsv` (611 spettri in ~2 min, ogni abilità del mostro).
-4. `python3 -I tools/genera_spettri.py data/spettri_pob2.json spettri.tsv data/spettri.json <id spettro attuale> <data>`.
-Con un nuovo export: rifare il build con lo spettro e i SUOI supporti, poi i passi 3-4.
+## Spettri e gemme per livello (22/12, v5.0)
+Dal build con i due spettri montati (es. `build_liv30.xml`). lua-utf8 si compila da github.com/starwing/luautf8 (`gcc -O2 -shared -fPIC -I<LuaJIT>/src lutf8lib.c -o lua-utf8.so`, poi `LUA_CPATH`).
+1. `python3 -I tools/estrai_spettri.py PathOfBuilding-PoE2/src/Data/Spectres.lua data/spettri_pob2.json` e lista degli id con una zona.
+2. Da `src/`, una volta per spettro montato e in 4 quote parallele: `ATTO=2 GRUPPO="Plague Harvester" QUOTA=1/4 luajit spettri_livelli.lua build.xml ids.txt | grep ^ROW` (circa 5 minuti in tutto).
+3. `python3 -I tools/genera_spettri.py data/spettri_pob2.json set1.tsv set2.tsv data/spettri.json <data>` (aggiornare SET, USO e base se cambiano i supporti).
+4. `ATTO=2 QUOTA=1/4 luajit gemme_catalogo.lua build.xml > gem_1.txt` (4 quote, circa 5 minuti), poi `python3 -I tools/genera_gemme_catalogo.py gem_*.txt data/gemme_catalogo.json <data>`.
