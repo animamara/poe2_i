@@ -224,6 +224,14 @@
    "cosa": "Liv. 29: cintura Cataclysm Locket (Forza +12, freddo +15) al posto della Gale Bond, ciondoli Floral Stone e Thawing, presi Mana Blessing + 2× Spell Damage (rigenerazione mana 21,7 → 25,7). PoB2: vita 532, ES 242, res 70/52/37/0. Spettro 141,8, Segugio 144,9, Spark 190,3, Fireball 233,2. Fasce 26-30, 31-35, 36-40.",
    "perche": "Nuovo export di Giuseppe e scelta dei 3 punti (consiglio: mana e danno incantesimi). Il fulmine scende al 37% senza la Gale Bond. Valori solo PoB2.",
    "fonti": []
+  },
+  {
+   "id": "2026-12-22-liv30",
+   "data": "2026-12-22",
+   "sezione": "stato",
+   "cosa": "Liv. 30: Topaz Ring (Destrezza +, fulmine) al posto del Ruby Ring, Adorned Scarab (Rapid Attacks I + Elemental Armament II) al posto dello Skeletal Arsonist. PoB2: vita 544, ES 242, res 44/52/65/0, Spark 224,5, Fireball 277,0, Scarab 103,0.",
+   "perche": "Nuovo export di Giuseppe. Il fuoco scende al 44% senza il Ruby Ring; il fulmine sale al 65%. Valori solo PoB2.",
+   "fonti": []
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-22",
  "spirito": {
   "totale": 197,
   "totale_origine": "PoB2 0.27",
   "usato": null,
   "libero": null,
-  "nota": "PoB2: 197 totale, 39 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
+  "nota": "PoB2: 197 totale, -28 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
  },
  "fonti_spirito": [
   {
@@ -42,7 +42,7 @@
    "tipo": "spettro (Bind Spectre)",
    "ruolo": "prima linea, danno fisico",
    "spirito": 84,
-   "spirito_origine": "dati PoB2 (Spectres.lua)",
+   "spirito_origine": "confermato in gioco (22/12)",
    "livello": "in uso (gemma liv. 7)",
    "dove": "Atto 2 (luoghi in PoB2)",
    "note": "Con Brutality II e Minion Splash I. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
@@ -54,7 +54,26 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 141.82
+   "dps_pob2": 141.05
+  },
+  {
+   "id": "adorned-scarab",
+   "nome": "Adorned Scarab (spettro)",
+   "tipo": "spettro (Bind Spectre)",
+   "ruolo": "prima linea, tiene lontani i nemici",
+   "spirito": 58,
+   "spirito_origine": "in gioco (screenshot 22/12)",
+   "livello": "in uso (gemma liv. 7)",
+   "dove": "Atto 2 (Keth, Serpent Clan Stronghold)",
+   "note": "Con Rapid Attacks I ed Elemental Armament II. Con il Plague Harvester fa da tank (Giuseppe, 22/12).",
+   "fonti": [
+    "pob2-spectres-data"
+   ],
+   "affidabilita": "CONFERMATO",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": "atto2",
+   "dps_pob2": 103.0
   },
   {
    "id": "skeletal-warrior",
@@ -73,7 +92,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 19.3
+   "dps_pob2": 18.73
   },
   {
    "id": "unearth",
@@ -94,7 +113,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 68.87,
+   "dps_pob2": 67.8,
    "dps_gioco": null
   },
   {
@@ -104,7 +123,7 @@
    "ruolo": "danno",
    "spirito": 47,
    "spirito_origine": "schermata di gioco 14/12 (94 per 2), totale invariato al 18/12",
-   "livello": "in uso (liv. 6, 2 evocati)",
+   "livello": "in borsa (liv. 6): spento per lo Scarab, 22/12",
    "dove": "gemma",
    "note": "Con Multishot I ed Elemental Armament I.",
    "fonti": [
@@ -115,9 +134,9 @@
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
-   "in_uso": true,
+   "in_uso": false,
    "consigliato_fase": "atto1",
-   "dps_pob2": 24.57
+   "dps_pob2": 24.36
   },
   {
    "id": "raging-spirits",
@@ -126,7 +145,7 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 6)",
+   "livello": "in uso (liv. 7)",
    "dove": "gemma",
    "note": "Con Elemental Armament I e Prolonged Duration I. DPS per singolo spirito.",
    "fonti": [
@@ -138,7 +157,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 73.92
+   "dps_pob2": 89.48
   },
   {
    "id": "spirits-of-solerai",
@@ -176,7 +195,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 144.92
+   "dps_pob2": 143.39
   },
   {
    "id": "demon-magus",

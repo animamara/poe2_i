@@ -189,10 +189,11 @@
   {
    "k": "Ring 1",
    "slot": "Anello 1",
-   "nome": "Frosted Ruby Ring of the Newt",
+   "nome": "Tainted Topaz Ring of the Fox",
    "base": "",
    "valori": {
-    "fuoco": 26
+    "fulmine": 28,
+    "destrezza": 16
    }
   },
   {

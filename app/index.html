@@ -340,7 +340,7 @@ const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 const D={};
 let fascia=ls.get('fascia',0), sel=ls.get('sel',null);
 
-const DPS=[['dps:Spectre: Plague Harvester','Plague Harvester (spettro)'],['dps:Summon Infernal Hound','Infernal Hound'],['dps:Spark','Spark'],['dps:Fireball','Fireball'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Raging Spirits','Raging Spirits'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
+const DPS=[['dps:Spectre: Plague Harvester','Plague Harvester (spettro)'],['dps:Spectre: Adorned Scarab','Adorned Scarab (spettro)'],['dps:Summon Infernal Hound','Infernal Hound'],['dps:Spark','Spark'],['dps:Fireball','Fireball'],['dps:Incinerate','Incinerate'],['dps:Flame Wall','Flame Wall'],['dps:Skeletal Arsonist','Skeletal Arsonist'],['dps:Raging Spirits','Raging Spirits'],['dps:Skeletal Warrior','Skeletal Warrior'],['dps:Unearth','Unearth']];
 const DEF=[['vita','Vita'],['es','Energy Shield'],['res_fuoco','Res. fuoco %'],['res_freddo','Res. freddo %'],['res_fulmine','Res. fulmine %'],['res_caos','Res. caos %'],['spirito_libero','Spirito libero']];
 const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
 const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
@@ -554,7 +554,7 @@ function renderGemme(){
  <p class="small mut" style="margin:10px 0 0">${esc(G.origine)} ${esc(G.nota)}</p>`;
 }
 /* ===== Configurazione, passivi, equipaggiamento, guide, storico (v3, 20/12) ===== */
-const GID={'Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre'};
+const GID={'Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
 const RK=[['fuoco','Fuoco'],['freddo','Freddo'],['fulmine','Fulmine'],['caos','Caos']];
 let CFG=ls.get('cfg',null)||{}; let DB=null; let view=ls.get('view','piano'); let attoSel=null; let gfil=null; let ptab='cons'; let slotSel=ls.get('slotSel','Ring 2'); let itemTxt=ls.get('itemTxt','');
 const num=v=>v===''||v==null||isNaN(Number(String(v).replace(',','.')))?null:Number(String(v).replace(',','.'));

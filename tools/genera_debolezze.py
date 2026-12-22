@@ -1,5 +1,5 @@
 """Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
-Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv29.json tools/pob2_headless/debolezze_req_liv29.json
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv30.json tools/pob2_headless/debolezze_req_liv30.json
 Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
 di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
 scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.
@@ -77,7 +77,7 @@ cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': '
 # Danno
 cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
   'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
-  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['spec_ff', 'spark8', 'fireball8', 'spectre8']})
+  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_rapid', 'spark8', 'fireball8', 'spectre8']})
 # Piano «Attributi dagli oggetti» (mockup approvato da Giuseppe 21/12): attuale / alternativa per slot.
 # Alternative dai dati di PoB2 (Bases, ModItem): Amber Amulet implicito +10-15 For; suffissi For/Int +9-12 (liv. 11), +13-16 (liv. 22).
 SL = {x['k']: x for x in eq['slot']}
@@ -94,14 +94,14 @@ righe = [
  {'k': 'Weapon 1', 'tipo': 'libera', 'altro': 'la runa resta con lo scettro', 'alt': None, 'nota': 'Libera: puoi cambiare scettro senza pensare alla runa.'},
  {'k': 'Amulet', 'tipo': 'riceve', 'altro': '+1 incantesimi, ES +20, fuoco +12', 'alt': {'nome': 'Amber Amulet', 'bonus': '+10-15 Forza', 'altro': 'implicito; deve avere anche +1 incantesimi'}, 'nota': f"Prende la Forza della Cintura. Perdi fuoco +12 (sei al {f(b['FireResist'],0)}%)."},
  {'k': 'Helmet', 'tipo': 'riceve', 'altro': '+1 servitori, fuoco +8, vita, ES', 'alt': {'nome': 'elmo raro', 'bonus': '+13-16 Int', 'altro': 'suffisso (oggetti liv. 22+); deve tenere +1 servitori'}, 'nota': "Prende l'Int di Guanti e Scettro."},
- {'k': 'Ring 1', 'tipo': 'riceve', 'altro': 'fuoco +26 (magico, suffisso già pieno)', 'alt': {'nome': 'anello raro', 'bonus': '+9-12 Forza', 'altro': 'con fuoco ~+26'}, 'nota': "Prende la Forza dell'Anello 2. In alternativa 2 nodi «+5 a un attributo»."},
+ {'k': 'Ring 1', 'tipo': 'riceve', 'altro': 'fulmine +28, Destrezza +16 (magico, suffisso già pieno)', 'alt': {'nome': 'anello raro', 'bonus': '+9-12 Forza', 'altro': 'con fulmine ~+28 e Destrezza (ti dà gli slot supporto Destrezza)'}, 'nota': "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo»."},
 ]
 for r in righe:
     sl = SL.get(r['k'], {}); r['slot'] = sl.get('slot', r['k']); r['nome'] = sl.get('nome', '—'); r['bonus'] = bon(r['k'])
 piano = {'righe': righe, 'base_forza': base_f, 'base_int': base_i,
   'totali': [{'n': 'Forza', 'att': S, 'alt': f"{f(base_f+10+9,0)}-{f(base_f+15+12,0)}", 'req': f"{RS} richiesti"},
              {'n': 'Intelligenza', 'att': I, 'alt': f"{f(base_i+13,0)}-{f(base_i+16,0)}", 'req': f"{RI} per le gemme a liv. 8 ({ir['9']} al liv. 9: serve un altro pezzo)"},
-             {'n': 'Destrezza', 'att': b['Dex'], 'alt': f(b['Dex'],0), 'req': f"{f(b['ReqDex'],0)} richiesti: nessun oggetto la dà"}],
+             {'n': 'Destrezza', 'att': b['Dex'], 'alt': f(b['Dex'],0), 'req': f"{f(b['ReqDex'],0)} richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"}],
   'nota': f"Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = {f(base_f,0)} Forza e {f(base_i,0)} Int di base (classe + albero) più i nuovi pezzi."}
 out = {'attributi': {'forza': S, 'intelligenza': I, 'destrezza': b['Dex'], 'req_forza': RS, 'req_int': b['ReqInt'], 'req_int_gemme8': RI, 'req_destrezza': b['ReqDex'], 'piano': piano},
   'schema': 'debolezze/v1', 'aggiornato': up['aggiornato'], 'categorie': cats,

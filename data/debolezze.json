@@ -2,7 +2,7 @@
  "attributi": {
   "forza": 59.0,
   "intelligenza": 53.0,
-  "destrezza": 7.0,
+  "destrezza": 23.0,
   "req_forza": 55,
   "req_int": 41.0,
   "req_int_gemme8": 48,
@@ -14,7 +14,7 @@
      "tipo": "libera",
      "altro": "freddo +15, armatura +166, carica fiaschette",
      "alt": null,
-     "nota": "Libera: vita e fulmine (37%, la tua resistenza più bassa).",
+     "nota": "Libera: vita e fuoco (44%, la tua resistenza più bassa).",
      "slot": "Cintura",
      "nome": "Cataclysm Locket",
      "bonus": "+12 Forza"
@@ -58,7 +58,7 @@
       "bonus": "+10-15 Forza",
       "altro": "implicito; deve avere anche +1 incantesimi"
      },
-     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 70%).",
+     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 44%).",
      "slot": "Amuleto",
      "nome": "Kraken Pendant",
      "bonus": "—"
@@ -80,15 +80,15 @@
     {
      "k": "Ring 1",
      "tipo": "riceve",
-     "altro": "fuoco +26 (magico, suffisso già pieno)",
+     "altro": "fulmine +28, Destrezza +16 (magico, suffisso già pieno)",
      "alt": {
       "nome": "anello raro",
       "bonus": "+9-12 Forza",
-      "altro": "con fuoco ~+26"
+      "altro": "con fulmine ~+28 e Destrezza (ti dà gli slot supporto Destrezza)"
      },
-     "nota": "Prende la Forza dell'Anello 2. In alternativa 2 nodi «+5 a un attributo».",
+     "nota": "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo».",
      "slot": "Anello 1",
-     "nome": "Frosted Ruby Ring of the Newt",
+     "nome": "Tainted Topaz Ring of the Fox",
      "bonus": "—"
     }
    ],
@@ -109,9 +109,9 @@
     },
     {
      "n": "Destrezza",
-     "att": 7.0,
-     "alt": "7",
-     "req": "7 richiesti: nessun oggetto la dà"
+     "att": 23.0,
+     "alt": "23",
+     "req": "7 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
    "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 40 Int di base (classe + albero) più i nuovi pezzi."
@@ -133,13 +133,13 @@
     },
     {
      "k": "Fulmine",
-     "v": "37% su 75%",
-     "c": "bad"
+     "v": "65% su 75%",
+     "c": "warn"
     },
     {
      "k": "Fuoco",
-     "v": "70% su 75%",
-     "c": "warn"
+     "v": "44% su 75%",
+     "c": "bad"
     },
     {
      "k": "Caos",
@@ -151,12 +151,7 @@
     {
      "t": "Amuleto (Kraken Pendant)",
      "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +12, e il fuoco è a 70%: un pezzo con fulmine chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
-    },
-    {
-     "t": "Anello 1 (Frosted Ruby Ring of the Newt)",
-     "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +26, e il fuoco è a 70%: un pezzo con fulmine chiude il buco più grande."
+     "n": "Oggi dà solo fuoco +12, e il fuoco è a 44%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
     }
    ],
    "opzioni": []
@@ -165,38 +160,38 @@
    "id": "mana",
    "gruppo": "Risorse",
    "nome": "Mana",
-   "stato": "occhio",
+   "stato": "critica",
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "25,7 al secondo",
+     "v": "26,0 al secondo",
      "c": "ink"
     },
     {
      "k": "Spark lanciato di continuo",
-     "v": "23,4 al secondo",
+     "v": "27,0 al secondo",
      "c": "ink"
     },
     {
      "k": "Saldo",
-     "v": "+2,3 al secondo",
-     "c": "ok"
+     "v": "−1,0 al secondo",
+     "c": "bad"
     },
     {
      "k": "Mana massimo",
-     "v": "306",
+     "v": "310",
      "c": "ink"
     }
    ],
    "mosse": [
     {
      "t": "Passivo Mana Regeneration (3 punti)",
-     "d": "25,7 → 28,2 /s",
+     "d": "26,0 → 28,5 /s",
      "n": "10% increased Mana Regeneration Rate (nodo 7971)."
     },
     {
      "t": "Passivo Mana Regeneration (2 punti)",
-     "d": "25,7 → 26,9 /s",
+     "d": "26,0 → 27,3 /s",
      "n": "10% increased Mana Regeneration Rate (nodo 43576)."
     },
     {
@@ -287,7 +282,7 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "532",
+     "v": "544",
      "c": "ink"
     },
     {
@@ -301,7 +296,7 @@
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 29",
+     "k": "Riferimento delle guide al liv. 30",
      "v": "manca",
      "c": "miss"
     }
@@ -356,17 +351,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "190,3",
+     "v": "224,5",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "233,2",
+     "v": "277,0",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "141,8",
+     "v": "141,1",
      "c": "ink"
     }
    ],
@@ -378,7 +373,7 @@
     }
    ],
    "opzioni": [
-    "spec_ff",
+    "ph_rapid",
     "spark8",
     "fireball8",
     "spectre8"
