@@ -1,8 +1,9 @@
 {
  "schema": "versione/v1",
- "versione": "v4.25 · 22/12/2026",
- "id": "2026-12-22-v4.25",
+ "versione": "v4.26 · 22/12/2026",
+ "id": "2026-12-22-v4.26",
  "novita": [
+  "Corretto lo Spirito libero a -56: lo Scarab era contato due volte (gemma del build + voce aggiunta a mano prima dell'export)",
   "Liv. 30: nuovo export (Topaz Ring, Adorned Scarab con Rapid Attacks I + Elemental Armament II al posto dell'Arsonist): DPS, difese e attributi ricalcolati con PoB2. Fuoco sceso al 44%, fulmine salito al 65%",
   "Lo Scarab è ora una gemma vera del build: compare nel riquadro, in Configurazione e nel simulatore Spirito (58)",
   "Cosa migliorare: nuove opzioni «3° castone» per i Lesser Jeweller's Orb (Hound, Spark, Fireball, Plague Harvester, Scarab, Warrior)",

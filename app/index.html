@@ -481,10 +481,11 @@ function renderTl(){
 }
 /* simulatore Spirito (Giuseppe 22/12): ogni voce da 0 (off) in su, gemme possedute non usate in CFG.possedute */
 let SIM=ls.get('simSrv',{});
+function possLibere(){const nb=new Set(gemList().map(g=>g.nome));return (CFG.possedute||[]).map((o,i)=>({o,i})).filter(({o})=>!nb.has(o.tipo==='spettro'?'Spectre: '+o.nome:o.nome))}
 function catCosto(costi,liv){if(!costi)return null;const ks=Object.keys(costi).map(Number).sort((a,b)=>a-b);let c=null;for(const k of ks)if(k<=liv)c=costi[k];return c??costi[ks[0]]}
 function simVoci(){const V=[];
  gemList().forEach(g=>{const p=D.pg?.gemme?.[g.id];const c=p?.spirito_per_livello?.[String(g.liv)];if(!c)return;const min=!!p.servitori;V.push({key:'g:'+g.id,nome:g.nome,liv:g.liv,costo:c,min,real:min?g.srv:1,free:min?g.free:0,tua:false})});
- (CFG.possedute||[]).forEach((o,i)=>{let c=null,min=true,nome=o.nome,liv=o.liv;
+ possLibere().forEach(({o,i})=>{let c=null,min=true,nome=o.nome,liv=o.liv;
   if(o.tipo==='spettro'){c=o.spirito??(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito??null;nome='Spectre: '+o.nome}
   else{const g=(D.scat?.gemme||[]).find(x=>x.id===o.id);if(g){c=catCosto(g.costi,o.liv||1);min=g.tipo==='servitore';nome=g.nome}}
   V.push({key:'p:'+o.id+':'+i,idx:i,nome,liv,costo:c,min,real:o.attivo?1:0,free:0,tua:true,att:!!o.attivo,sup:o.supporti})});
@@ -566,7 +567,7 @@ function gemList(){return (D.stato?.gruppi_abilita||[]).map(g=>{const m=g.gemme.
  return {id,nome:m.nome,liv_export:m.livello,liv:c.liv??m.livello,srv:c.srv??dS[0],free:c.free??dS[1],srvDef:dS,dps:c.dps??null,sup:g.gemme.filter(x=>x.supporto).map(x=>x.nome),pob:D.up0?.attuale?.['dps:'+m.nome]??null}}).filter(Boolean)}
 function spiritoLibero(){const tot=CFG.spTot??D.stato?.spirito?.totale;if(tot==null)return {tot:null,usato:null,libero:null,voci:[]};
  const voci=gemList().map(g=>{const p=D.pg?.gemme?.[g.id];const c=p?.spirito_per_livello?.[String(g.liv)];if(!c)return null;const n=p.servitori?Math.max(0,g.srv-g.free):1;return {nome:g.nome+(p.servitori?` ×${g.srv}${g.free?` (${g.free} dallo scettro)`:''}`:''),costo:c*n}}).filter(Boolean);
- (CFG.possedute||[]).filter(o=>o.attivo).forEach(o=>{const c=o.tipo==='spettro'?(o.spirito??(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito):catCosto((D.scat?.gemme||[]).find(x=>x.id===o.id)?.costi,o.liv||1);if(c!=null)voci.push({nome:(o.tipo==='spettro'?'Spectre: ':'')+(o.nome||o.id),costo:c})});
+ possLibere().map(x=>x.o).filter(o=>o.attivo).forEach(o=>{const c=o.tipo==='spettro'?(o.spirito??(D.spe?.spettri||[]).find(x=>x.nome===o.nome)?.spirito):catCosto((D.scat?.gemme||[]).find(x=>x.id===o.id)?.costi,o.liv||1);if(c!=null)voci.push({nome:(o.tipo==='spettro'?'Spectre: ':'')+(o.nome||o.id),costo:c})});
  const usato=voci.reduce((s,v)=>s+v.costo,0);return {tot,usato,libero:tot-usato,voci}}
 /* applica la configurazione ai valori «oggi» e «dopo» del riquadro */
 function applyCfg(){if(!D.up0)return;const a0=D.up0.attuale,a={...a0};
