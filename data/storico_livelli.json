@@ -93,6 +93,28 @@
    }
   },
   {
+   "livello": 25,
+   "data": "2026-12-20",
+   "origine": "configurazione",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "vita": 472,
+   "es": 242,
+   "res": {
+    "caos": 0,
+    "freddo": 37,
+    "fulmine": 37,
+    "fuoco": 70
+   },
+   "spirito": {
+    "tot": null,
+    "libero": null
+   }
+  },
+  {
    "livello": 26,
    "data": "2026-12-21",
    "origine": "export PoB2",

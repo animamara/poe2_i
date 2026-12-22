@@ -129,6 +129,13 @@
    "motivo": "Giuseppe in chat: PoB2 è affidabile e aggiornato spesso, è la fonte per i what-if sugli spettri; non servono altre fonti.",
    "data": "2026-12-21",
    "canale": "chat"
+  },
+  {
+   "id_fonte": "ggg-patch-1.0.0c-hotfix",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-22",
+   "canale": "regola"
   }
  ]
 }

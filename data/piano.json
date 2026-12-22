@@ -1,13 +1,13 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-21",
- "livello_riferimento": 17,
+ "aggiornato": "2026-12-22",
+ "livello_riferimento": 30,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
  "prossimo_livello": {
-  "livello": 27,
+  "livello": 31,
   "scelte": [],
-  "nota": "Sei al liv. 26 (Atto 2), Infernalist con Infernal Hound e spettro Plague Harvester: le opzioni (passivi, supporti dello spettro e gemme a liv. 8) sono calcolate da PoB2 in upgrade.json, fascia 26-30."
+  "nota": "Sei al liv. 30 (Atto 2), Infernalist con Infernal Hound e spettri Plague Harvester + Adorned Scarab. Dal liv. 31 le gemme possono salire a liv. 9: le opzioni calcolate da PoB2 sono in upgrade.json, fascia 31-35."
  },
  "fasi": [
   {
@@ -196,7 +196,7 @@
       "poevault-patch-classi"
      ],
      "tipo": "ascendenza",
-     "nota": null
+     "nota": "Fatto: Loyal Hellhound (Infernal Hound) e Minion Life. I prossimi punti sono nell'Atto 3."
     },
     {
      "id": "a2-flamm",
@@ -208,97 +208,6 @@
      ],
      "tipo": "gemma",
      "nota": null
-    }
-   ],
-   "scelte": [
-    {
-     "id": "a2-prima-ascendenza",
-     "titolo": "Prima ascendenza Infernalist",
-     "perche": "Le fonti validate non concordano sul primo nodo.",
-     "categoria": "ascendenza",
-     "opzioni": [
-      {
-       "id": "hound",
-       "nome": "Infernal Hound (Loyal Hellhound)",
-       "sotto": "segugio di fuoco",
-       "pro": [
-        "Prima scelta nella guida Maxroll",
-        "In 1.0 non è più Companion e ha il comando carica-ed-esplodi"
-       ],
-       "contro": [
-        "Il testo dei nodi in 1.0 non è ancora riletto su poe2db"
-       ],
-       "affidabilita": "DA GUIDA",
-       "pre_1_0": true,
-       "fonti": [
-        "maxroll-minion-army-leveling",
-        "poevault-patch-classi",
-        "outputlag-witch-class-1.0"
-       ],
-       "effetto_dichiarato": null,
-       "nota_adattamento": null,
-       "dopo": {
-        "origine": null,
-        "data": null,
-        "valori": null,
-        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
-       }
-      },
-      {
-       "id": "magus",
-       "nome": "Demon Magus (Vassal of K'Tash)",
-       "sotto": "nuovo in 1.0",
-       "pro": [
-        "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag",
-        "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)"
-       ],
-       "contro": [
-        "Meccanica nuova, pochi dati"
-       ],
-       "affidabilita": "DA VERIFICARE",
-       "pre_1_0": false,
-       "fonti": [
-        "outputlag-best-minion-1.0",
-        "poevault-patch-classi",
-        "ggg-patch-1.0.0c",
-        "outputlag-witch-class-1.0"
-       ],
-       "effetto_dichiarato": null,
-       "nota_adattamento": null,
-       "dopo": {
-        "origine": null,
-        "data": null,
-        "valori": null,
-        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
-       }
-      },
-      {
-       "id": "altered",
-       "nome": "Altered Flesh",
-       "sotto": "converte parte del danno fisico subito",
-       "pro": [
-        "Difensivo, in linea con il tuo punto debole"
-       ],
-       "contro": [
-        "In 1.0 converte in fuoco, non più in caos: il testo letto su poe2db è pre-1.0"
-       ],
-       "affidabilita": "DA VERIFICARE",
-       "pre_1_0": true,
-       "fonti": [
-        "maxroll-minion-army-leveling",
-        "poevault-patch-classi",
-        "poe2db-infernalist"
-       ],
-       "effetto_dichiarato": null,
-       "nota_adattamento": null,
-       "dopo": {
-        "origine": null,
-        "data": null,
-        "valori": null,
-        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
-       }
-      }
-     ]
     }
    ]
   },
@@ -388,6 +297,98 @@
      "tipo": "servitore",
      "nota": null
     }
+   ],
+   "scelte": [
+    {
+     "id": "a3-seconda-ascendenza",
+     "titolo": "Prossimi 2 punti ascendenza",
+     "perche": "Infernal Hound è già preso. Le guide validate mettono dopo Altered Flesh e Beidat's Will; il Demon Magus è la novità della 1.0.",
+     "categoria": "ascendenza",
+     "opzioni": [
+      {
+       "id": "altered",
+       "nome": "Altered Flesh",
+       "sotto": "15% del danno fisico subito diventa fuoco",
+       "pro": [
+        "Difensivo, in linea con il tuo punto debole",
+        "In 1.0 converte in fuoco, che puoi portare al 75%, e non più in caos"
+       ],
+       "contro": [
+        "Funziona bene solo con la res. al fuoco alta: al liv. 30 sei al 44% (PoB2), da rialzare prima",
+        "Percentuale letta da una copia delle note di patch, non dalla pagina ufficiale"
+       ],
+       "affidabilita": "DA VERIFICARE",
+       "pre_1_0": false,
+       "fonti": [
+        "ggg-patch-1.0.0",
+        "poevault-patch-classi",
+        "maxroll-minion-army-leveling"
+       ],
+       "effetto_dichiarato": null,
+       "nota_adattamento": null,
+       "dopo": {
+        "origine": null,
+        "data": null,
+        "valori": null,
+        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+       }
+      },
+      {
+       "id": "magus",
+       "nome": "Demon Magus (Vassal of K'Tash)",
+       "sotto": "nuovo in 1.0",
+       "pro": [
+        "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag",
+        "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)"
+       ],
+       "contro": [
+        "Meccanica nuova, pochi dati"
+       ],
+       "affidabilita": "DA VERIFICARE",
+       "pre_1_0": false,
+       "fonti": [
+        "outputlag-best-minion-1.0",
+        "poevault-patch-classi",
+        "ggg-patch-1.0.0c",
+        "outputlag-witch-class-1.0"
+       ],
+       "effetto_dichiarato": null,
+       "nota_adattamento": null,
+       "dopo": {
+        "origine": null,
+        "data": null,
+        "valori": null,
+        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+       }
+      },
+      {
+       "id": "beidat-will",
+       "nome": "Beidat's Will",
+       "sotto": "più Spirito massimo in base alla vita",
+       "pro": [
+        "Lo Spirito è quasi tutto occupato: aprirebbe spazio a un altro servitore"
+       ],
+       "contro": [
+        "In 1.0 riserva il 33% della vita (prima 25%): pesante, la difesa è il tuo punto debole"
+       ],
+       "affidabilita": "DA GUIDA",
+       "pre_1_0": true,
+       "fonti": [
+        "maxroll-minion-army-leveling",
+        "outputlag-witch-class-1.0",
+        "poevault-patch-classi"
+       ],
+       "effetto_dichiarato": null,
+       "nota_adattamento": null,
+       "dopo": {
+        "origine": null,
+        "data": null,
+        "valori": null,
+        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
+       }
+      }
+     ]
+    }
    ]
   },
   {
@@ -423,12 +424,33 @@
    ]
   },
   {
-   "id": "interludi",
-   "nome": "Interludi",
+   "id": "atto5",
+   "nome": "Atto 5",
    "livelli": "dato mancante",
    "stato": "futuro",
-   "obiettivo": "Nessuna fonte validata copre gli interludi.",
+   "obiettivo": "Nuovo in 1.0. Nessuna fonte validata dà indicazioni specifiche.",
    "passi": []
+  },
+  {
+   "id": "atto6",
+   "nome": "Atto 6",
+   "livelli": "dato mancante",
+   "stato": "futuro",
+   "obiettivo": "Nuovo in 1.0, chiude la storia.",
+   "passi": [
+    {
+     "id": "a6-boss",
+     "testo": "Boss finale: arriva con resistenze e fiasche in ordine, le fasi 2 e 3 sono più dure dalla 1.0.0c",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": false,
+     "fonti": [
+      "ggg-patch-1.0.0c",
+      "ggg-patch-1.0.0c-hotfix"
+     ],
+     "tipo": "difesa",
+     "nota": "Dalla 1.0.0c Hotfix 4 (18/12) il boss ridà cariche alle fiasche tra una fase e l'altra. Letto in copie delle note ufficiali."
+    }
+   ]
   },
   {
    "id": "mappe",
@@ -500,11 +522,6 @@
  ],
  "alternative_in_attesa": [
   {
-   "testo": "Terzo interludio: +40 Spirito",
-   "fonte": "poevault-minion-leveling",
-   "nota": "Fonte IN ATTESA e dichiaratamente da aggiornare per la 1.0"
-  },
-  {
    "testo": "Endgame a spettri (Powered Zealot) con Cleric, Storm Mage, Frost Mage",
    "fonte": "poevault-spectre",
    "nota": "Fonte IN ATTESA, pre-1.0"
@@ -513,6 +530,21 @@
    "testo": "Infernal Covenant con 3 aure (Beidat, Ghorr, K'Tash)",
    "fonte": "aoeah-minion-1.0",
    "nota": "Fonte IN ATTESA, scritta prima del lancio"
+  },
+  {
+   "testo": "Vaal Guard con granate a 32 Spirito l'uno dall'Atto 3 (4-5 insieme), poi più Plague Harvester",
+   "fonte": "rankedboost-minion-infernalist-1.0",
+   "nota": "Fonte IN ATTESA; lo dice anche ConquestCapped, IN ATTESA"
+  },
+  {
+   "testo": "Skeletal Cleric negli Atti 5-6 per curare i servitori",
+   "fonte": "metaroad-minion-army-1.0",
+   "nota": "Fonte IN ATTESA"
+  },
+  {
+   "testo": "Ravenous Swarm (30 Spirito) come secondo sciame",
+   "fonte": "timesaver-ravenous-swarm-1.0",
+   "nota": "Fonte IN ATTESA"
   }
  ],
  "archivio_prossimo_livello_8": {

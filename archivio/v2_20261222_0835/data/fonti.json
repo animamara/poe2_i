@@ -1,0 +1,1001 @@
+{
+ "schema": "fonti/v1",
+ "aggiornato": "2026-12-22",
+ "versione_gioco_corrente": "1.0.0c Hotfix 5",
+ "regole": {
+  "scadenza_giorni": 21,
+  "stati": [
+   "IN ATTESA",
+   "VALIDATA",
+   "RIFIUTATA",
+   "SCADUTA"
+  ],
+  "ufficiali_validate_di_default": true,
+  "flag_pre_1_0": "Ogni consiglio che deriva da una fonte con pre_1_0=true porta il flag PRE_1.0, visibile in app accanto al livello di affidabilità (CONFERMATO / DA GUIDA / DA VERIFICARE). Il flag si toglie solo quando il dato è riconfermato da una fonte 1.0.",
+  "uso_alternativa": "Una fonte VALIDATA con uso='alternativa' compare solo nella sezione 'Strada alternativa' e non alimenta il percorso principale."
+ },
+ "note_ricerca": [
+  "Nessuna guida trovata usa Incinerate come danno principale con Priest of the Sun e Adorned Miscreation: il piano dovrà adattare guide a base Arsonists/Raging Spirits.",
+  "Adorned Miscreation non è stato verificato su poe2db in questa ricerca."
+ ],
+ "fonti": [
+  {
+   "id": "ggg-patch-1.0.0",
+   "titolo": "Content Update 1.0.0 — Path of Exile 2: Full Release (note di patch)",
+   "autore": "Grinding Gear Games",
+   "sito": "pathofexile2.com",
+   "link": "https://pathofexile2.com/news/683",
+   "versione_gioco": "1.0.0",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Note di patch ufficiali della 1.0. Riportate da fonti secondarie (non lette direttamente): Infernal Hound non più Companion + Loyal Pack (+2 segugi); Beidat's Gaze/Hand/Will riservano 33% vita (prima 25%); Altered Flesh cambiato; rimossi Bringer of Flame, Grinning Immolation, Seething Body; Vassal of K'Tash evoca un Demon Magus; Incinerate potenziato; Exposure da -20% a -30%; spettri ~55% danno in meno a gemma 20 e Bind Spectre fino al 35% di Spirito in meno. Riletta il 22/12 da copie del testo (exilesbase.com, poe2way.com): Interludi rimossi e contenuto spostato altrove, aggiunti gli Atti 5 e 6; Altered Flesh ora fa subire come fuoco il 15% del danno fisico.",
+   "alimenta": [
+    "percorso",
+    "servitori",
+    "ascendenza",
+    "danni-difese"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": true,
+   "tipo": "note di patch",
+   "pertinenza_build": "alta",
+   "letta_direttamente": false,
+   "avvisi": [
+    "Il sito ufficiale richiede JavaScript e non è raggiungibile dal mio ambiente cloud: contenuto ricavato da poe-vault e ConquestCapped. Ogni valore preso da qui resta DA VERIFICARE finché non lo leggo dalla pagina ufficiale (posso farlo dal browser del tuo PC)."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "ggg-live-updates-1.0",
+   "titolo": "Path of Exile 2 Full Release — Live Updates (hotfix)",
+   "autore": "Grinding Gear Games",
+   "sito": "pathofexile2.com",
+   "link": "https://pathofexile2.com/news/1758",
+   "versione_gioco": "1.0.0",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Pagina ufficiale con gli hotfix del lancio (1.0.0 fino a Hotfix 9). Ricontrollati il 22/12 tramite poe-vault: nessuna modifica a servitori, Infernalist, incantesimi di fuoco o Spirito. Gli hotfix della 1.0.0c hanno una voce propria.",
+   "alimenta": [
+    "storico"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": true,
+   "tipo": "hotfix",
+   "pertinenza_build": "media",
+   "letta_direttamente": false,
+   "avvisi": [
+    "Non letta direttamente (JavaScript / rete): stessa limitazione della pagina note di patch."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "poe2db-infernalist",
+   "titolo": "Infernalist (ascendenza)",
+   "autore": "poe2db",
+   "sito": "poe2db.tw",
+   "link": "https://poe2db.tw/us/Infernalist",
+   "versione_gioco": "non indicata (copia letta pre-1.0)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Testo esatto dei nodi d'ascendenza. La copia letta (ottobre 2026) mostra ancora i nodi rimossi nella 1.0 e Beidat al 25%: non è aggiornata alla 1.0.",
+   "alimenta": [
+    "ascendenza"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": true,
+   "tipo": "dati di gioco",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Dati pre-1.0 nella copia letta: da riverificare prima di usarli. Per le regole del registro potrebbe valere come SCADUTA finché poe2db non aggiorna.",
+    "22/12: disponibile solo una copia di ottobre 2026 (0.5), non aggiornata alla 1.0. Data di verifica NON rinnovata."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "poe2db-priest-of-the-sun",
+   "titolo": "Priest of the Sun (spettro)",
+   "autore": "poe2db",
+   "sito": "poe2db.tw",
+   "link": "https://poe2db.tw/us/Priest_of_the_Sun",
+   "versione_gioco": "non indicata (copia letta pre-1.0)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Confermato come spettro. Costo indicato 84 Spirito (pre-1.0), abilità: proiettile di fuoco, raggio (cooldown 20 s), minisole (cooldown 15 s). Si trova in Temple of Kopec e The Ziggurat Refuge. Con la 1.0 il costo di Bind Spectre scende fino al 35%: il valore 84 va riletto.",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": true,
+   "tipo": "dati di gioco",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Costo Spirito pre-1.0: dato da riverificare.",
+    "22/12: disponibile solo una copia di ottobre 2026 (0.5), non aggiornata alla 1.0. Data di verifica NON rinnovata."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "poevault-hotfix-tracker",
+   "titolo": "Path of Exile 2 1.0 Hotfix Tracker",
+   "autore": "EncampedWeevil",
+   "sito": "poe-vault.com",
+   "link": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker",
+   "versione_gioco": "1.0.0",
+   "data_pubblicazione": "2026-12-11",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Tracker non ufficiale degli hotfix e dei problemi noti, con link ai post GGG. Ricontrollato il 22/12: arriva alla 1.0.0c Hotfix 5; nessuna voce su servitori, Infernalist o abilità della build.",
+   "alimenta": [
+    "storico"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "notizie",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [],
+   "pre_1_0": false
+  },
+  {
+   "id": "poevault-patch-classi",
+   "titolo": "PoE2 1.0 Patch Notes: Every Class and Ascendancy Buff and Nerf",
+   "autore": "EncampedWeevil",
+   "sito": "poe-vault.com",
+   "link": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-every-class-and-ascendancy-buff-and-nerf",
+   "versione_gioco": "1.0.0",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Riassunto per ascendenza. Infernalist: segugio non più Companion con comando carica-ed-esplodi; Beidat 33% vita; Altered Flesh converte parte del danno fisico in fuoco (non più caos); rimossi 3 nodi. Servitori: Skeletal Cleric 20% danno ridotto (prima 40%), Unearth 30% (prima 50%), Storm Mage 20% (prima 30%).",
+   "alimenta": [
+    "ascendenza",
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "riassunto patch",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Date non indicate sulla pagina."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "conquestcapped-patch-1.0",
+   "titolo": "Path of Exile 2 Patch Notes 1.0 (riassunto)",
+   "autore": "Dmitro",
+   "sito": "conquestcapped.com",
+   "link": "https://conquestcapped.com/guides/path-of-exile-2/patch-notes-1-0/",
+   "versione_gioco": "1.0.0",
+   "data_pubblicazione": "2026-12-10",
+   "ultimo_aggiornamento": "2026-12-11",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Riassunto completo: Incinerate tra gli incantesimi potenziati; Exposure da -20% a -30%; spettri e bestie ~55% danno in meno a gemma 20, Bind Spectre fino al 35% di Spirito in meno; servitori rinascono dopo 7,5 s (Companion 15 s); Alpha's Howl +60 Spirito (prima +100).",
+   "alimenta": [
+    "danni-difese",
+    "servitori",
+    "percorso"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "riassunto patch",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Non linka le note ufficiali.",
+    "Ricontrollata il 22/12: la tabella hotfix si ferma alla 1.0.0b Hotfix 2. I valori usati nel piano (Exposure -30%, Bind Spectre fino a -35%, Incinerate) non sono cambiati."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "outputlag-best-minion-1.0",
+   "titolo": "PoE2 1.0 Best Minion Builds: Infernalist, Lich, More",
+   "autore": "Steven Mills",
+   "sito": "outputlag.com",
+   "link": "https://outputlag.com/guides/path-of-exile-2-1-0-best-minion-builds/",
+   "versione_gioco": "1.0.0",
+   "data_pubblicazione": "2026-12-11",
+   "ultimo_aggiornamento": "2026-12-16",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Classifica al lancio (non da dati ladder): Minion Army Infernalist migliore e più facile; campagna con Skeletal Arsonists, Volcano per Raging Spirits, Unearth, Elemental Weakness, Frost Bomb, Pain Offering; Vaal Guard come spettri da fine Atto 3; difesa ES + ricarica + blocco. Spettri incantatori i più colpiti dalla 1.0.",
+   "alimenta": [
+    "percorso",
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "tier list",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [],
+   "pre_1_0": false
+  },
+  {
+   "id": "aoeah-minion-1.0",
+   "titolo": "PoE 2 1.0 Best Minion Ascendancy & Builds",
+   "autore": "non indicato",
+   "sito": "aoeah.com",
+   "link": "https://www.aoeah.com/news/4971--poe-2-10-best-minion-ascendancy--builds",
+   "versione_gioco": "1.0.0 (pre-lancio)",
+   "data_pubblicazione": "2026-12-08",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Infernalist S tier per servitori. Pyromantic Pact rifatto sul mana, segugio con comando, Loyal Pack, Demon Magus da Vassal of K'Tash, Infernal Covenant con 3 aure.",
+   "alimenta": [
+    "ascendenza"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "tier list",
+   "pertinenza_build": "bassa",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Sito di vendita valuta; scritto prima del lancio."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "poecurrency-infernalist-1.0",
+   "titolo": "PoE 2 1.0 Infernalist Changes: Minion Buffs, Covenant Skills & Spell Damage",
+   "autore": "Nathan Cooper",
+   "sito": "poecurrency.com",
+   "link": "https://www.poecurrency.com/news/poe-2-1-0-infernalist-gets-new-minion-mechanics-build-options",
+   "versione_gioco": "1.0.0 (anticipazioni)",
+   "data_pubblicazione": "2026-11-21",
+   "ultimo_aggiornamento": "2026-11-21",
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Anticipazioni sui cambi Infernalist (Covenant Beidat/Ghorr/K'Tash, Pyromantic Pact sul mana, Reviving Demon Magus). Cita solo un post Reddit.",
+   "alimenta": [
+    "ascendenza"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "notizie",
+   "pertinenza_build": "bassa",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Precedente alle note di patch, nessuna fonte ufficiale citata: suggerisco di rifiutarla."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "mobalytics-aaron-levelling",
+   "titolo": "Minion Infernalist Levelling",
+   "autore": "AaronActionRPG",
+   "sito": "mobalytics.gg",
+   "link": "https://mobalytics.gg/poe-2/builds/aaron-action-rpg-minion-infernalist-levelling",
+   "versione_gioco": "1.0 (Conquerors of Wraeclast)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": "2026-12-16",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Livellamento 1.0 (WIP) su esercito di Arsonists: Skeletal Warrior, Arsonist, Contagion, Unearth, Flame Wall + Raging Spirits, Elemental Weakness, Frost Bomb, Pain Offering. Spirito solo da ricompense missione (+30, +40). Resistenze freddo/fulmine presto.",
+   "alimenta": [
+    "percorso",
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "guida livellamento",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Work in progress. È la più vicina alla tua build (Flame Wall, Elemental Weakness, Arsonists, Warriors) ma non usa Incinerate né spettri.",
+    "Aggiornata il 14/12 (ancora WIP): esercito di Arsonists perché Gas Arrow degli Sniper è cambiato in 1.0; Flame Wall con Ignite; Raging Spirits con Added Fire + Weapon Elemental. Nessun cambio che tocchi il piano.",
+    "Ricontrollata il 22/12: aggiornata il 16/12, ancora WIP. Sniper solo all'inizio dell'Atto 1, poi Arsonist. I contenuti delle schede per atto non erano leggibili: nessun cambio rilevato che tocchi il piano."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "mobalytics-p4wnyhof-1.0",
+   "titolo": "1.0 Minion Witch (WIP)",
+   "autore": "p4wnyhof",
+   "sito": "mobalytics.gg",
+   "link": "https://mobalytics.gg/poe-2/builds/p4wnyhof-minion-witch",
+   "versione_gioco": "1.0 (WIP)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": "2026-12-11",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Letta il 22/12 al nuovo indirizzo. Skeletal Sniper come danno e Warrior come tank, Flame Wall per i Raging Spirits, Infernal Hound dagli Atti 2-3, Elemental Weakness, Frost Bomb e Pain Offering sui boss, Storm Mage dall'Atto 4. Equipaggiamento: livelli servitori e Spirito.",
+   "alimenta": [
+    "percorso",
+    "servitori"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Work in progress; l'autore avverte che l'ordine dell'ascendenza va ricontrollato per la 1.0.",
+    "Non usa spettri né Incinerate."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "maxroll-minion-army",
+   "titolo": "Minion Army Infernalist Build Guide",
+   "autore": "Helm Breaker",
+   "sito": "maxroll.gg",
+   "link": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide",
+   "versione_gioco": "non indicata (testo da early access)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Endgame Skeletal Snipers + Reavers, Storm Mage, Cleric, Infernal Hound; Detonate Dead o Flame Wall; ES con Grim Feast, scudo con blocco, resistenze 75% e caos 60%+. Ascendenza: Loyal Hellhound, Altered Flesh, Beidat's Will, Beidat's Hand.",
+   "alimenta": [
+    "percorso",
+    "servitori",
+    "ascendenza"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "La copia letta non ha date né versione e descrive meccaniche pre-1.0 (Altered Flesh al caos, Snipers): probabilmente non ancora aggiornata.",
+    "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0.",
+    "22/12: riletta solo in una copia senza data, ancora da early access e senza riferimenti alla 1.0. Data di verifica NON rinnovata."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "maxroll-minion-army-leveling",
+   "titolo": "Minion Army Infernalist Leveling Guide",
+   "autore": "non indicato",
+   "sito": "maxroll.gg",
+   "link": "https://maxroll.gg/poe2/build-guides/minion-army-infernalist-leveling-guide",
+   "versione_gioco": "non indicata (testo da early access)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-18",
+   "sintesi": "Livellamento per atto: Unearth, Snipers, Contagion, Flame Wall, Essence Drain, Arsonists, Raging Spirits, Flammability, Skeletal Cleric, Grim Feast; resistenze e vita prioritarie, scudo per il blocco.",
+   "alimenta": [
+    "percorso"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "guida livellamento",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Copia senza date, probabilmente pre-1.0.",
+    "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0.",
+    "Ricontrollata il 15/12: ancora senza aggiornamento 1.0 (parla di early access). Resta PRE_1.0.",
+    "22/12: riletta solo in una copia senza data, ancora da early access e senza riferimenti alla 1.0. Data di verifica NON rinnovata."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "maxroll-bombarding",
+   "titolo": "Bombarding Minions Infernalist Build Guide",
+   "autore": "non indicato",
+   "sito": "maxroll.gg",
+   "link": "https://maxroll.gg/poe2/build-guides/bombarding-minions-infernalist-build-guide",
+   "versione_gioco": "non indicata (testo da early access)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Endgame Skeletal Arsonists con Scattershot, Raging Spirits da Flame Wall, Flammability, Storm Mage, Cleric, Infernal Hound; ES con Grim Feast.",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Copia senza date, probabilmente pre-1.0.",
+    "Validata da Giuseppe il 12/12/2026 nonostante la copia letta sembri pre-1.0: i consigli che ne derivano portano il flag PRE_1.0 se toccano meccaniche cambiate in 1.0.",
+    "22/12: riletta solo in una copia senza data, ancora da early access e senza riferimenti alla 1.0. Data di verifica NON rinnovata."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "poevault-minion-leveling",
+   "titolo": "Minion Witch Leveling Build",
+   "autore": "Lollash, GhazzyTV",
+   "sito": "poe-vault.com",
+   "link": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build",
+   "versione_gioco": "0.5 (banner: da aggiornare per la 1.0)",
+   "data_pubblicazione": "2025-04-05",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Livellamento con Snipers, Vaal Guard spettro da Atto 3, priorità vita > resistenze > ES, terzo interludio per +40 Spirito.",
+   "alimenta": [
+    "percorso"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "guida livellamento",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Dichiaratamente da aggiornare per la 1.0.",
+    "Il consiglio sul terzo interludio (+40 Spirito) è superato: gli Interludi sono stati rimossi nella 1.0."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "poevault-spectre",
+   "titolo": "Spectre Infernalist Endgame Guide",
+   "autore": "Lollash, GhazzyTV",
+   "sito": "poe-vault.com",
+   "link": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
+   "versione_gioco": "0.5",
+   "data_pubblicazione": "2025-09-03",
+   "ultimo_aggiornamento": "2026-06-24",
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Endgame a spettri (Powered Zealot, 55 Spirito pre-1.0) + Cleric, Storm Mage, Frost Mage; ES con ricarica rapida.",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Pre-1.0; spettri molto cambiati con la 1.0."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "poevault-arsonists",
+   "titolo": "Infernalist Arsonists Endgame Build",
+   "autore": "Balormage, Galaxy",
+   "sito": "poe-vault.com",
+   "link": "https://www.poe-vault.com/poe2/witch/infernalist/infernalist-arsonists-guide",
+   "versione_gioco": "early access (archiviata)",
+   "data_pubblicazione": "2025-03-28",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Guida archiviata, gli autori non la consigliano più.",
+   "alimenta": [],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "bassa",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Archiviata dagli autori: suggerisco di rifiutarla."
+   ],
+   "pre_1_0": true
+  },
+  {
+   "id": "yt-complete-infernalist-1.0",
+   "titolo": "POE 2 1.0: From Leveling to Endgame - The Complete Infernalist Minion Build Guide",
+   "autore": "non letto",
+   "sito": "youtube.com",
+   "link": "https://www.youtube.com/watch?v=Co1QuZZx5TY",
+   "versione_gioco": "1.0 (dal titolo)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Video non letto: YouTube blocca il mio ambiente. Titolo pertinente.",
+   "alimenta": [],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "video",
+   "pertinenza_build": "da valutare",
+   "letta_direttamente": false,
+   "avvisi": [
+    "Contenuto non verificato."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "yt-op-minion-witch-1.0",
+   "titolo": "THE MOST OP MINION WITCH BUILD I'VE EVER PLAYED! POE 2 Minion Build 1.0",
+   "autore": "non letto",
+   "sito": "youtube.com",
+   "link": "https://www.youtube.com/watch?v=uwVend6Z3h0",
+   "versione_gioco": "1.0 (dal titolo)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-12",
+   "sintesi": "Video non letto: YouTube blocca il mio ambiente.",
+   "alimenta": [],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "video",
+   "pertinenza_build": "da valutare",
+   "letta_direttamente": false,
+   "avvisi": [
+    "Contenuto non verificato."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "ggg-patch-1.0.0b",
+   "titolo": "1.0.0b Patch Notes (restartless)",
+   "autore": "Grinding Gear Games",
+   "sito": "pathofexile2.com (letta tramite copia patchbot.io)",
+   "link": "https://pathofexile2.com/community/post/8442/comment/11878",
+   "versione_gioco": "1.0.0b",
+   "data_pubblicazione": "2026-12-14",
+   "ultimo_aggiornamento": "2026-12-14",
+   "ultima_verifica": "2026-12-15",
+   "sintesi": "Patch senza riavvio dei server: 33 correzioni (Conquerors of Wraeclast, crash, progressione) e un solo cambio di bilanciamento (Festering Wounds 4 → 8 s). Nessuna voce su servitori, Infernalist, Witch, Spirito o sulle abilità della build. Ravenous Swarm: corretto bug con +livello gemma sull'arma.",
+   "alimenta": [
+    "storico"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": true,
+   "tipo": "note di patch",
+   "pertinenza_build": "bassa",
+   "letta_direttamente": false,
+   "avvisi": [
+    "pathofexile2.com non raggiungibile dal cloud: letta tramite copie (patchbot.io, titanquisitor.com)."
+   ],
+   "pre_1_0": false,
+   "ultima_decisione": {
+    "stato": "VALIDATA",
+    "motivo": "Fonte ufficiale: validata di default",
+    "ts": "2026-12-15T07:40:00Z",
+    "canale": "regola"
+   }
+  },
+  {
+   "id": "conquestcapped-minion-infernalist-1.0",
+   "titolo": "PoE 2 Minion Infernalist Build (1.0): Spectres and Swarm",
+   "autore": "Dmitro",
+   "sito": "conquestcapped.com",
+   "link": "https://conquestcapped.com/guides/path-of-exile-2/minion-infernalist-build/",
+   "versione_gioco": "1.0",
+   "data_pubblicazione": "2026-12-14",
+   "ultimo_aggiornamento": "2026-12-16",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Guida 1.0 a spettri (Vaal Guard 32 Spirito in campagna, poi Forgotten Cloven 58, Plague Harvester/Gargantuan Wasp 84) + Ravenous Swarm e Raging Spirits via Living Bomb, Demon Magus di supporto. Atto 2 Flame Wall per i Raging Spirits; Atto 3 chiudere la res. fuoco per Altered Flesh. Ascendenza: Vassal of K'Tash, Altered Flesh, Beidat's Will, Beidat's Hand (o Loyal Hellhound con equip debole). Priorità equip: res. fuoco, vita ed ES, livelli servitori sullo scettro.",
+   "alimenta": [
+    "percorso",
+    "servitori",
+    "ascendenza",
+    "equipaggiamento"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Non usa Incinerate, Priest of the Sun, Adorned Miscreation né Arsonists. Utile per spettri da campagna (Vaal Guard) e ordine ascendenza.",
+    "Aggiornata il 16/12: Plague Harvester diventa lo spettro da endgame, aggiunta la variante Storm Mage e l'opzione Prism Guardian."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "cfnboost-witch-infernalist-1.0",
+   "titolo": "PoE 2 Witch Build Guide: Infernalist Minions for 1.0",
+   "autore": "CFNBoost",
+   "sito": "cfnboost.com",
+   "link": "https://cfnboost.com/blog/path-of-exile-2/guides/poe-2-witch-build-guide",
+   "versione_gioco": "1.0",
+   "data_pubblicazione": "2026-12-13",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-15",
+   "sintesi": "Esercito di scheletri (Brutes, Frost Mages, Snipers), Infernal Hound, Demon Magus; supporti Muster, Crazed Minions, Bone Offering. Ascendenza: Loyal Hellhound, Vassal of K'Tash, Loyal Pack, Infernal Covenant. Resistenze alte per Atti 5-6, charm contro congelamento e stordimento.",
+   "alimenta": [
+    "percorso",
+    "ascendenza",
+    "equipaggiamento"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "guida build",
+   "pertinenza_build": "bassa",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Sito di boosting; si dichiara 'piano di partenza, non build meta testata'. Nessuna delle tue abilità principali."
+   ],
+   "pre_1_0": false
+  },
+  {
+   "id": "ggg-patch-1.0.0c",
+   "titolo": "1.0.0c Patch Notes (+ 1.0.0b Hotfix 3 e hotfix del 16/12)",
+   "autore": "Grinding Gear Games",
+   "sito": "pathofexile2.com (letta tramite copie pathofexile.gg e Outputlag)",
+   "link": "https://pathofexile2.com/community/post/12865",
+   "versione_gioco": "1.0.0c",
+   "data_pubblicazione": "2026-12-16",
+   "ultimo_aggiornamento": "2026-12-16",
+   "ultima_verifica": "2026-12-18",
+   "sintesi": "Conquerors (costi truppe dimezzati, truppe Veteran/Elite, metalli rinominati Sanguar), 10 mappe endgame, boss Atto 6 più difficile, Shroud/Igniferis/Volcano corretti, 70+ bug. Per la build: 'Fire spells cast by your Demon Magus can now create spirits from Raging Spirits and Spirits of Solerai'. Nessun cambio a servitori, Infernalist, Witch, Incinerate, Flame Wall, Spark, Unearth, Spirito. 1.0.0b Hotfix 3 (15/12): solo Burning Monolith.",
+   "alimenta": [
+    "ascendenza",
+    "servitori",
+    "storico"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": true,
+   "tipo": "note di patch",
+   "pertinenza_build": "media",
+   "letta_direttamente": false,
+   "avvisi": [
+    "pathofexile2.com non raggiungibile dal cloud: letta tramite copie (pathofexile.gg, outputlag.com)."
+   ],
+   "pre_1_0": false,
+   "ultima_decisione": {
+    "stato": "VALIDATA",
+    "motivo": "Fonte ufficiale: validata di default",
+    "ts": "2026-12-18T07:40:00Z",
+    "canale": "regola"
+   }
+  },
+  {
+   "id": "luxthos-infernalist-leveling-1.0",
+   "titolo": "Infernalist Leveling Guide (PoE 2 1.0)",
+   "autore": "Luxthos",
+   "sito": "luxthos.com",
+   "link": "https://luxthos.com/guides/path-of-exile-2/builds/infernalist-leveling-guide",
+   "versione_gioco": "1.0",
+   "data_pubblicazione": "2026-12-11",
+   "ultimo_aggiornamento": "2026-12-15",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Livellamento fino al 60 in due fasi: prima Skeletal Arsonist (Multishot, Elemental Armament, Rapid Attacks) con Essence Drain/Contagion; dopo la prima ascendenza Demon Magus + Raging Spirits, con Flame Wall e Spark collegati al Magus. Warrior con Last Gasp/Culling Strike/Sacrificial Lamb. Equip al 60 con fonti di resistenze, nessun obiettivo per atto.",
+   "alimenta": [
+    "strada_alternativa"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "guida livellamento",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Validata come STRADA ALTERNATIVA (decisione di Giuseppe 18/12): la guida non è focalizzata sul fuoco (Demon Magus su Spark, Essence Drain/Contagion), quindi non alimenta il percorso principale ma solo la sezione 'Strada alternativa'.",
+    "Nessun piano per atto né priorità passivi; non usa Incinerate né Priest of the Sun."
+   ],
+   "pre_1_0": false,
+   "uso": "alternativa",
+   "ultima_decisione": {
+    "ts": "2026-12-18T22:40:20Z",
+    "stato": "VALIDATA",
+    "motivo": "Confermata da Giuseppe in chat come strada alternativa: non focalizzata sul fuoco, che preferisce.",
+    "canale": "chat"
+   }
+  },
+  {
+   "id": "outputlag-witch-class-1.0",
+   "titolo": "PoE2 1.0 Witch Guide: Lich, Infernalist, Blood Mage",
+   "autore": "Steven Mills (Outputlag)",
+   "sito": "outputlag.com",
+   "link": "https://outputlag.com/guides/path-of-exile-2-witch-class-guide-1-0/",
+   "versione_gioco": "1.0 (verificata dall'autore)",
+   "data_pubblicazione": "2026-12-11",
+   "ultimo_aggiornamento": "2026-12-16",
+   "ultima_verifica": "2026-12-22",
+   "sintesi": "Guida di classe 1.0 (aggiornata 16/12). I 'tier' citati sono i livelli delle gemme (disponibilità), non una classifica di forza: Skeletal Sniper e Unearth dal liv. 1, Skeletal Arsonist gemma tier 3, Raging Spirits tier 4 appena hai Spirito, Raise Zombie tier 5; Bind Spectre su Vaal Guard negli Atti 2-3. Spettri che lanciano incantesimi: circa -25% di danno a gemma 10 e -55% a gemma 20 dopo una correzione 1.0; gli spettri d'attacco reggono meglio. Bind Spectre costa fino al 35% in meno di Spirito sui mostri deboli. Infernal Hound non più Companion (Loyal Pack +2). Demon Magus + Raging Spirits funziona dalla 1.0.0c. Beidat riserva il 33% della vita; Infernal Covenant con 3 varianti (Beidat, Ghorr, K'Tash).",
+   "alimenta": [
+    "servitori",
+    "ascendenza",
+    "percorso"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "guida classe",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "avvisi": [
+    "Stesso autore di outputlag-best-minion-1.0. Correzione 18/12: la sintesi precedente leggeva i tier come classifica di forza; sono livelli delle gemme.",
+    "'Spettri da incantesimo più deboli' tocca Priest of the Sun: resta DA VERIFICARE in gioco."
+   ],
+   "pre_1_0": false,
+   "uso": "principale",
+   "ultima_decisione": {
+    "ts": "2026-12-18T22:40:20Z",
+    "stato": "VALIDATA",
+    "motivo": "Confermata da Giuseppe in chat: alimenta il piano principale (servitori, ascendenza).",
+    "canale": "chat"
+   }
+  },
+  {
+   "versione_gioco": "1.0",
+   "data_pubblicazione": null,
+   "ultima_verifica": "2026-12-21",
+   "alimenta": [
+    "servitori"
+   ],
+   "ufficiale": true,
+   "tipo": "dati di gioco",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "uso": "principale",
+   "id": "poe2db-plague-harvester",
+   "titolo": "Plague Harvester (scheda mostro)",
+   "autore": "poe2db",
+   "sito": "poe2db.tw",
+   "link": "https://poe2db.tw/us/Plague_Harvester",
+   "ultimo_aggiornamento": null,
+   "sintesi": "Dati di gioco del Plague Harvester (bestia, attacco fisico): Spirito 84 come spettro, attacco base ogni 1,76 s, sanguisuga vita 125% del danno fisico, scatto con ricarica 12 s, res. fuoco -15/-30%. Si trova nell'Atto 2 (Mawdun Quarry, Dreadnought, Dreadnought's Wake) e alla Ziggurat Refuge.",
+   "stato": "VALIDATA",
+   "avvisi": [
+    "Dati di gioco: validata di default."
+   ]
+  },
+  {
+   "versione_gioco": "1.0",
+   "data_pubblicazione": null,
+   "ultima_verifica": "2026-12-21",
+   "alimenta": [
+    "servitori"
+   ],
+   "ufficiale": false,
+   "tipo": "database spettri",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "uso": "alternativa",
+   "id": "exiledb-spectres-1.0",
+   "titolo": "Best Spectres in PoE2 1.0.0: All 720 Monsters Ranked by Damage",
+   "autore": "ExileDB",
+   "sito": "exiledb.com",
+   "link": "https://exiledb.com/best/spectres",
+   "ultimo_aggiornamento": null,
+   "sintesi": "Tutti i 720 mostri legabili con Bind Spectre (patch 1.0.0, dai file di gioco): moltiplicatori di danno e vita, Spirito (20-141), danno e vita a gemma 20, tipo, resistenze, velocità d'attacco, abilità, zone dove trovarli. Classifica per danno; evidenzia il danno per Spirito. Plague Harvester: danno ×2, vita ×2, Spirito 84, 126° posto.",
+   "stato": "VALIDATA",
+   "avvisi": [
+    "Data di aggiornamento non indicata.",
+    "Non indica il tipo di danno: va incrociato con poe2db."
+   ],
+   "ultima_decisione": {
+    "ts": "2026-12-20T23:59:37Z",
+    "stato": "VALIDATA",
+    "motivo": "Scelta di Giuseppe sulla card: valida solo ExileDB (dati dai file della 1.0.0) per i confronti 'e se' sugli spettri.",
+    "canale": "chat"
+   }
+  },
+  {
+   "versione_gioco": "1.0 (preview, dichiarata nel sito)",
+   "data_pubblicazione": null,
+   "ultima_verifica": "2026-12-21",
+   "alimenta": [
+    "servitori"
+   ],
+   "ufficiale": false,
+   "tipo": "database spettri",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "uso": "alternativa",
+   "id": "parttimeexile-spectres",
+   "titolo": "PoE2 spectres & minions: every spectre with skills and DPS",
+   "autore": "Part-Time Exile",
+   "sito": "parttimeexile.com",
+   "link": "https://www.parttimeexile.com/minions",
+   "ultimo_aggiornamento": null,
+   "sintesi": "542 spettri con ruolo (mischia, incantatore, a distanza, evocatore, supporto), tipo di danno, Spirito, zona, DPS, DPS per 100 Spirito, vita e supporti consigliati; filtri per tipo di danno, zona (campagna/mappe) e ordinamento per danno/Spirito. Calcoli con i dati di Path of Building. Plague Harvester: DPS 80, vita 4.182, 95 DPS per 100 Spirito.",
+   "stato": "IN ATTESA",
+   "avvisi": [
+    "Dati da Path of Building 'patch 1.0 (preview)': da ricontrollare.",
+    "Data di pubblicazione non visibile."
+   ]
+  },
+  {
+   "id": "pob2-spectres-data",
+   "titolo": "Path of Building PoE2: dati spettri (src/Data/Spectres.lua)",
+   "autore": "PathOfBuildingCommunity",
+   "sito": "github.com",
+   "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/dev/src/Data/Spectres.lua",
+   "versione_gioco": "1.0 (PoB2 0.27.0)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": "2026-12-20",
+   "ultima_verifica": "2026-12-21",
+   "sintesi": "Dati estratti dai file di gioco che PoB2 usa per calcolare il DPS degli spettri: 611 mostri legabili, ognuno con Spirito, moltiplicatori di vita e danno, resistenze, tempo d'attacco, affinità di danno (fisico/fuoco/freddo/fulmine/caos), ruolo (mischia/distanza/incantatore), zone dove trovarlo e abilità. Plague Harvester: Spirito 84, vita ×2, danno ×2, fisico mischia, res fuoco -30, Atto 2 Dreadnought. È l'unica fonte che si collega al ricalcolo PoB2 già usato dall'app: permette il what-if con DPS calcolato sul build reale di Eliha (supporti, passivi, ascendenza).",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "VALIDATA",
+   "ufficiale": false,
+   "tipo": "dati di gioco (database spettri)",
+   "pertinenza_build": "alta",
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "uso": "principale",
+   "avvisi": [
+    "611 spettri contro i 720 di ExileDB: alcuni mostri mancano.",
+    "Lo Spirito di alcuni mostri deboli può non includere lo sconto 1.0 fino al 35% (es. Vaal Guard granate: 50 qui, 32 in ConquestCapped): il valore in gioco prevale.",
+    "PoB2 non è ancora allineato alla 1.0 per tutti i servitori: confrontare con il pannello in gioco."
+   ],
+   "ultima_decisione": {
+    "ts": "2026-12-21T00:03:59Z",
+    "stato": "VALIDATA",
+    "motivo": "Giuseppe in chat: PoB2 è affidabile e aggiornato spesso, è la fonte per i what-if sugli spettri; non servono altre fonti.",
+    "canale": "chat"
+   }
+  },
+  {
+   "id": "community-spectre-compendium",
+   "titolo": "POE2 Summoner Community Spectre Compendium",
+   "autore": "Comunità summoner (Trudi, MacroBioBoi, Ghazzy, Balormage)",
+   "sito": "Google Sheets",
+   "link": "https://docs.google.com/spreadsheets/d/1oadXSCHczpyCgRxzTk3nRBeeOLlefZAzKM3ijwmWevY",
+   "versione_gioco": "0.2-0.5 (colonne 1.0 vuote)",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-21",
+   "sintesi": "Foglio della comunità con oltre 100 spettri: Spirito, famiglia, ruolo (DPS mischia/distanza, tank, supporto), tipo di danno, dove trovarlo, note di gioco e video. Utile per il comportamento in gioco (come si muove, se resta vivo, bug noti), non per i numeri.",
+   "alimenta": [
+    "servitori"
+   ],
+   "stato": "IN ATTESA",
+   "ufficiale": false,
+   "tipo": "database spettri comunitario",
+   "pertinenza_build": "media",
+   "letta_direttamente": true,
+   "pre_1_0": true,
+   "uso": "alternativa",
+   "avvisi": [
+    "Valori pre-1.0: le colonne Spirito 1.0, Vita e Danno sono vuote.",
+    "Usare solo per le note qualitative."
+   ]
+  },
+  {
+   "data_pubblicazione": "2026-12-18",
+   "ultimo_aggiornamento": "2026-12-18",
+   "ultima_verifica": "2026-12-22",
+   "ufficiale": true,
+   "letta_direttamente": false,
+   "pre_1_0": false,
+   "stato": "VALIDATA",
+   "avvisi": [
+    "pathofexile2.com non leggibile dal cloud (richiede JavaScript): contenuto da tre copie concordanti."
+   ],
+   "id": "ggg-patch-1.0.0c-hotfix",
+   "titolo": "1.0.0c Hotfix 1-5",
+   "autore": "Grinding Gear Games",
+   "sito": "pathofexile2.com (letta tramite poe-vault, waypost.gg, cfnboost)",
+   "link": "https://pathofexile2.com/community/post/15409",
+   "versione_gioco": "1.0.0c Hotfix 5",
+   "sintesi": "Cinque hotfix del 17-18/12: crash corretti, texture su PC meno potenti, Cyclone, Melting Maelstrom, Cradle of Blood (un uso al secondo), Vermin Lord. Il boss finale dell'Atto 6 ridà cariche alle fiasche tra una fase e l'altra. Nessuna voce su servitori, spettri, Infernalist, Spirito o abilità della build.",
+   "alimenta": [
+    "percorso",
+    "storico"
+   ],
+   "tipo": "hotfix",
+   "pertinenza_build": "bassa",
+   "ultima_decisione": {
+    "stato": "VALIDATA",
+    "motivo": "Fonte ufficiale: validata di default",
+    "ts": "2026-12-22T07:40:00Z",
+    "canale": "regola"
+   }
+  },
+  {
+   "data_pubblicazione": "2026-12-19",
+   "ultimo_aggiornamento": "2026-12-20",
+   "ultima_verifica": "2026-12-22",
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "avvisi": [
+    "Autore non indicato. Molto simile a ConquestCapped (stessa ascendenza e stessi spettri).",
+    "Non usa Incinerate né Priest of the Sun; Infernal Hound solo come variante."
+   ],
+   "id": "rankedboost-minion-infernalist-1.0",
+   "titolo": "PoE2 Minion Infernalist Build (Patch 1.0)",
+   "autore": "non indicato",
+   "sito": "rankedboost.com",
+   "link": "https://rankedboost.com/path-of-exile-2/builds/minion-infernalist/",
+   "versione_gioco": "1.0",
+   "sintesi": "Build a spettri: Vaal Guard dall'Atto 3 (5 = 160 Spirito), poi Plague Harvester (4 = 336 Spirito) con Muster, Feeding Frenzy II, Brutality II, Rage III, Impale. Ravenous Swarm e Raging Spirits con Demon Magus. Ascendenza: Vassal of K'Tash, Altered Flesh, Beidat's Will, Beidat's Hand. Resistenze al 75% partendo dal fuoco (per Altered Flesh), caos circa 60%.",
+   "alimenta": [
+    "servitori",
+    "ascendenza",
+    "equipaggiamento"
+   ],
+   "tipo": "guida build",
+   "pertinenza_build": "alta"
+  },
+  {
+   "data_pubblicazione": "2026-11-16",
+   "ultimo_aggiornamento": "2026-12-15",
+   "ultima_verifica": "2026-12-22",
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "avvisi": [
+    "Dichiara di seguire la guida Maxroll di Helm Breaker: può sostituire le voci PRE_1.0 di Maxroll.",
+    "Dice che Volcano è buggato: da ricontrollare, la 1.0.0c lo elenca tra le correzioni."
+   ],
+   "id": "metaroad-minion-army-1.0",
+   "titolo": "Minion Army Infernalist Build Guide",
+   "autore": "DarkPirate",
+   "sito": "metaroad.gg",
+   "link": "https://metaroad.gg/poe2/build-guides/minion-army-infernalist-build-guide",
+   "versione_gioco": "1.0.0",
+   "sintesi": "Percorso di Helm Breaker (Maxroll) aggiornato alla 1.0: Arsonist, Raging Spirits con Flame Wall al posto di Volcano, Unearth, Frost Bomb, Pain Offering; Vaal Guard dagli Atti 3-4, Skeletal Cleric negli Atti 5-6, Plague Harvester più avanti. Ascendenza: Vassal of K'Tash, Loyal Hellhound, Altered Flesh. Priorità: livelli servitori su scettro, elmo e amuleto; ES e blocco dallo scudo.",
+   "alimenta": [
+    "percorso",
+    "servitori",
+    "ascendenza"
+   ],
+   "tipo": "guida build",
+   "pertinenza_build": "alta"
+  },
+  {
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": "2026-12-19",
+   "ultima_verifica": "2026-12-22",
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "avvisi": [
+    "Nessuno spettro e nessuna delle tue abilità principali, a parte Unearth."
+   ],
+   "id": "timesaver-ravenous-swarm-1.0",
+   "titolo": "PoE 2 Infernalist Minion Build 1.0: Ravenous Swarm Leveling Guide",
+   "autore": "Mira Vance",
+   "sito": "timesaver.gg",
+   "link": "https://timesaver.gg/guides/poe-2/witch/infernalist",
+   "versione_gioco": "1.0.0c",
+   "sintesi": "Livellamento con Ravenous Swarm (30 Spirito) e Unearth. Ascendenza: prima Altered Flesh, poi Vassal of K'Tash. Avvisa di controllare la resistenza al fuoco dopo Altered Flesh.",
+   "alimenta": [
+    "percorso",
+    "ascendenza"
+   ],
+   "tipo": "guida livellamento",
+   "pertinenza_build": "bassa"
+  },
+  {
+   "data_pubblicazione": "2026-12-12",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-22",
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "avvisi": [
+    "È una scheda personaggio, non una guida passo per passo: nessun ordine per i punti ascendenza."
+   ],
+   "id": "poebuilds-demon-magus-1.0",
+   "titolo": "Demon Magus Infernalist Build",
+   "autore": "Nihilus_Ancients",
+   "sito": "poebuilds.cc",
+   "link": "https://www.poebuilds.cc/poe2/build/LHscp1xITj0",
+   "versione_gioco": "1.0",
+   "sintesi": "Scheda di un personaggio con Demon Magus, scheletri, Ravenous Swarm e Infernal Hound. Riporta lo Spirito per gemma (Storm Mage 40, Sniper 30, Reaver 30, Cleric 21, Warrior 23). Ascendenza: Vassal of K'Tash, Loyal Hellhound, Altered Flesh, Beidat's Will.",
+   "alimenta": [
+    "servitori",
+    "ascendenza"
+   ],
+   "tipo": "guida build",
+   "pertinenza_build": "bassa"
+  },
+  {
+   "data_pubblicazione": "2026-12-10",
+   "ultimo_aggiornamento": null,
+   "ultima_verifica": "2026-12-22",
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "avvisi": [
+    "Sito di vendita valuta; scritto prima del lancio: suggerisco di rifiutarla."
+   ],
+   "id": "aoeah-witch-1.0",
+   "titolo": "PoE 2 1.0 Best Witch Builds (Conquerors of Wraeclast)",
+   "autore": "non indicato",
+   "sito": "aoeah.com",
+   "link": "https://www.aoeah.com/news/4974--poe-2-10-best-witch-builds-conquerors-of-wraeclast",
+   "versione_gioco": "1.0 (pre-lancio)",
+   "sintesi": "Due strade Infernalist: incantesimi di fuoco con Pyromantic Pact e molto mana (endgame, costosa), oppure servitori con Loyal Hellhound, Loyal Pack e Demon Magus.",
+   "alimenta": [
+    "ascendenza"
+   ],
+   "tipo": "tier list",
+   "pertinenza_build": "bassa"
+  }
+ ]
+}

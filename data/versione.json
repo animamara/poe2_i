@@ -1,12 +1,10 @@
 {
  "schema": "versione/v1",
- "versione": "v4.26 · 22/12/2026",
- "id": "2026-12-22-v4.26",
+ "versione": "v4.27 · 22/12/2026",
+ "id": "2026-12-22-v4.27",
  "novita": [
-  "Corretto lo Spirito libero a -56: lo Scarab era contato due volte (gemma del build + voce aggiunta a mano prima dell'export)",
-  "Liv. 30: nuovo export (Topaz Ring, Adorned Scarab con Rapid Attacks I + Elemental Armament II al posto dell'Arsonist): DPS, difese e attributi ricalcolati con PoB2. Fuoco sceso al 44%, fulmine salito al 65%",
-  "Lo Scarab è ora una gemma vera del build: compare nel riquadro, in Configurazione e nel simulatore Spirito (58)",
-  "Cosa migliorare: nuove opzioni «3° castone» per i Lesser Jeweller's Orb (Hound, Spark, Fireball, Plague Harvester, Scarab, Warrior)",
-  "Servitori: simulatore Spirito con ogni voce da off in su; Configurazione: ! sui valori più vecchi dell'ultimo export; riassunto nelle sezioni compresse"
+  "Percorso: tolti gli Interludi (rimossi dalla 1.0) e aggiunti gli Atti 5 e 6",
+  "Ascendenza: nuova scelta per i prossimi 2 punti (Altered Flesh, Demon Magus o Beidat's Will), con il testo 1.0 di Altered Flesh",
+  "Fonti: hotfix 1.0.0c 1-5 letti (nessun effetto sulla tua build), 5 guide nuove da valutare in Configurazione"
  ]
 }

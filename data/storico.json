@@ -232,6 +232,41 @@
    "cosa": "Liv. 30: Topaz Ring (Destrezza +, fulmine) al posto del Ruby Ring, Adorned Scarab (Rapid Attacks I + Elemental Armament II) al posto dello Skeletal Arsonist. PoB2: vita 544, ES 242, res 44/52/65/0, Spark 224,5, Fireball 277,0, Scarab 103,0.",
    "perche": "Nuovo export di Giuseppe. Il fuoco scende al 44% senza il Ruby Ring; il fulmine sale al 65%. Valori solo PoB2.",
    "fonti": []
+  },
+  {
+   "id": "2026-12-22-atti-5-6",
+   "data": "2026-12-22",
+   "sezione": "percorso",
+   "cosa": "Tolta la fase «Interludi» e aggiunti gli Atti 5 e 6; tolta l'alternativa del terzo interludio (+40 Spirito).",
+   "perche": "La 1.0 ha rimosso gli Interludi e aggiunto gli Atti 5 e 6 (note di patch 1.0.0).",
+   "fonti": [
+    "ggg-patch-1.0.0",
+    "ggg-patch-1.0.0c",
+    "ggg-patch-1.0.0c-hotfix"
+   ]
+  },
+  {
+   "id": "2026-12-22-ascendenza",
+   "data": "2026-12-22",
+   "sezione": "ascendenza",
+   "cosa": "La scelta della prima ascendenza è chiusa (Infernal Hound preso). Nuova scelta per i prossimi 2 punti nell'Atto 3: Altered Flesh, Demon Magus o Beidat's Will. Altered Flesh corretto: 15% del danno fisico subito diventa fuoco.",
+   "perche": "Stato reale al liv. 30 e testo 1.0 del nodo (prima il piano usava quello pre-1.0).",
+   "fonti": [
+    "ggg-patch-1.0.0",
+    "poevault-patch-classi",
+    "maxroll-minion-army-leveling",
+    "outputlag-witch-class-1.0"
+   ]
+  },
+  {
+   "id": "2026-12-22-fonti",
+   "data": "2026-12-22",
+   "sezione": "fonti",
+   "cosa": "Aggiunti gli hotfix 1-5 della 1.0.0c (ufficiali) e 5 fonti IN ATTESA: RankedBoost, Metaroad, Timesaver, poebuilds.cc, AOEAH. Riletta la guida di p4wnyhof. Nessuna fonte scaduta.",
+   "perche": "Controllo pianificato di martedì 22/12.",
+   "fonti": [
+    "ggg-patch-1.0.0c-hotfix"
+   ]
   }
  ]
 }
