@@ -362,6 +362,15 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
 .gw .lab{display:block;font-size:12px;color:var(--mut);font-weight:600;margin-bottom:4px}
 .gwf{display:grid;grid-template-columns:150px 130px minmax(0,1fr);gap:8px 14px;align-items:end}
 .gwr{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--line2)}
+.cn{border:1px solid var(--fire);border-radius:10px;padding:14px;background:var(--box2);margin-top:10px}.cnh{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-bottom:10px}.cnh h3{margin:0;font-size:21px;outline:none}
+.cng{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 22px}.cng>div+div{border-left:1px solid var(--line);padding-left:22px}.cng h4,#cnRis h4{margin:0 0 8px;font-size:15px;color:var(--fire3)}
+.cng .lab{display:block;font-size:12px;color:var(--mut);font-weight:600;margin-bottom:4px}.cnc{margin-bottom:12px}.cnc .small{margin-top:6px}.cnk{margin:6px 0 0;padding-left:18px}.cnk li{margin:3px 0}
+.cnr{padding:8px 0 8px 10px;border-left:3px solid var(--line);margin-bottom:8px}.cnr.on{border-left-color:var(--fire);background:rgba(255,122,47,.08)}.cnr.no{border-left-color:var(--bad)}.cnr .supg{margin:6px 0 2px}.cnr1{margin:2px 0}
+#consulta .src{font-size:13px;font-weight:700}#consulta .supg button{border:0;background:none;color:inherit;font:inherit;padding:0;min-height:26px;cursor:pointer;text-align:left}#consulta .supg button:hover{text-decoration:underline}#consulta .supg span{gap:5px}#consulta .supg small{color:var(--mut);font-weight:500}#consulta .supg .pn{border-color:#8a6a2a}
+.cnt{font-size:17px;margin:18px 0 2px}.cnf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:4px 16px;padding:10px 0;border-top:1px solid var(--line2)}.cnf>div:first-child>span{display:block}.cnfh{font-size:12px;color:var(--mut);font-weight:600;padding:4px 0;border:0}
+.cnn{font-size:16px;font-weight:700;text-align:left;min-height:32px;padding:0}.cnl1{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line2)}
+.cnl small{display:block;font-size:11px}#cnRis>.btn{margin-bottom:2px}
+@container main (max-width:680px){.cng{grid-template-columns:minmax(0,1fr)}.cng>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:14px}.cnf{grid-template-columns:minmax(0,1fr)}.cnfh{display:none}.cnf>div:nth-child(2)::before{content:"Guide";display:block;font-size:12px;color:var(--mut);font-weight:600}.cnf>div:nth-child(3)::before{content:"PoB2 (tier 1-2)";display:block;font-size:12px;color:var(--mut);font-weight:600}.cnl{grid-template-columns:repeat(4,minmax(0,1fr))}.cnn{min-height:44px}#consulta .supg button{min-height:36px}}
 @container main (max-width:560px){.gwf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gwf>:last-child{grid-column:1/-1}.gwr{grid-template-columns:44px minmax(0,1fr)}.gwr>:last-child{grid-column:2;text-align:left}}
 </style>
 </head>
@@ -380,6 +389,7 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
    <section class="box v-piano" id="debol" aria-labelledby="debH"></section>
    <section class="box v-piano" id="upgrade" aria-labelledby="upH"></section>
    <section class="box v-piano" id="passivi" aria-labelledby="pasH"></section>
+   <section class="box v-piano" id="consulta"></section>
    <section class="box v-piano" id="gemme"></section>
    <section class="box v-piano" id="serv"></section>
    <section class="box v-piano" id="spettri"></section>
@@ -614,7 +624,7 @@ function renderAtti(){
  $('#atti').innerHTML=`<div class="sec-h"><h2>Consigli per atto</h2><span class="small mut">dalle 4 guide in uso</span></div>
  ${usate.length>1?`<div class="gf" aria-label="Evidenzia i consigli di una guida"><span class="small mut" style="align-self:center">Evidenzia:</span><button type="button" aria-pressed="${!gfil}" data-gf="">Tutte</button>${usate.map(id=>`<button type="button" aria-pressed="${gfil===id}" data-gf="${esc(id)}">${esc(id)}</button>`).join('')}</div>`:''}
  ${P.fasi.map((f,fi)=>`<details class="fase${fi===attoSel-1?' ctx':''}" id="fase-${esc(f.id)}" ${fi===attoSel-1?'open':''}><summary>${esc(f.nome)}${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''} <span class="small mut" style="font-weight:400">${esc(f.obiettivo||'')}</span></summary>
- ${f.passi.map(p=>`<div class="step${fi===attoSel-1&&gfil?((p.fonti||[]).some(x=>sitoDi(x)===gfil)?' hit':' dim'):''}"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti,'',p)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}
+ ${f.passi.filter(p=>!p.consulta||!D.cg).map(p=>`<div class="step${fi===attoSel-1&&gfil?((p.fonti||[]).some(x=>sitoDi(x)===gfil)?' hit':' dim'):''}"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti,'',p)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}${D.cg&&f.passi.some(p=>p.consulta)?`<p class="small" style="margin:8px 0">Gemme e servitori di questo atto: ${[...new Set(f.passi.map(p=>p.consulta).filter(Boolean))].map(n=>{const v=D.cg.voci.find(x=>x.nome===n);return v?cnBtn(v.k||'v:'+v.nome,n):esc(n)}).join(', ')}</p>`:''}
  ${(f.scelte||[]).map(sc=>`<div class="step"><div class="t"><b>${esc(sc.titolo)}</b>: ${sc.opzioni.map(o=>esc(o.nome)).join(' · ')}<div class="small mut">${esc(sc.perche||'')}</div>${srcLine([...new Set(sc.opzioni.flatMap(o=>o.fonti||[]))])}</div><div class="tags"><span class="chip c-verif">da scegliere</span></div></div>`).join('')}
  </details>`).join('')}
  ${(P.strade_alternative||[]).filter(a=>attiva(a.fonte)).map(a=>`<details class="fase alt" id="alt-${esc(a.id)}"><summary><span class="chip c-alt">strada alternativa</span> ${esc(a.titolo)} <span class="small mut" style="font-weight:400">non fa parte del percorso principale</span></summary>
@@ -748,7 +758,7 @@ function mieiHtml(){const L=gemList().filter(eServ),val=g=>(D.serv?.servitori||[
  return `<h3 style="font-size:16px;margin:20px 0 4px">I tuoi servitori e i loro supporti</h3>
  <p class="small mut" style="margin:0 0 8px">Lo Spirito si può correggere con il valore che vedi in gioco: vale ovunque nell'app. Campo vuoto = PoB2. Il ruolo lo scegli tu, fino a due per servitore: il primo che scegli decide i supporti consigliati.</p>
  ${L.map(g=>{const c=consDi(g),m=val(g),k=spKey(g),o=spOver(k,g.liv),b=costoBase(g),v=oggiDps(g),of=spento(g),p=passo(c,g),usaSp=b!=null||g.id==='hound';
- return `<div class="mn${of?' off':''}"><div class="who">${gemIcon(g.id,44)}<div><b>${esc(nomeG(g))}</b> <span class="small mut">liv. ${esc(g.liv)}${g.srv>1?` · ×${esc(g.srv)}${g.free?` (${esc(g.free)} dallo scettro)`:''}`:''}</span>${of?' <span class="chip c-off">spento</span>':''}<div class="small mut">${g.nome.startsWith('Spectre')?'spettro · ':''}${esc(ruoliDi(g.id).map(ruoloN).join(' + ')||m?.ruolo||c?.ruolo||'')}</div></div></div>
+ return `<div class="mn${of?' off':''}"><div class="who">${gemIcon(g.id,44)}<div><b>${esc(nomeG(g))}</b> <span class="small mut">liv. ${esc(g.liv)}${g.srv>1?` · ×${esc(g.srv)}${g.free?` (${esc(g.free)} dallo scettro)`:''}`:''}</span>${of?' <span class="chip c-off">spento</span>':''}<div class="small mut">${g.nome.startsWith('Spectre')?'spettro · ':''}${esc(ruoliDi(g.id).map(ruoloN).join(' + ')||m?.ruolo||c?.ruolo||'')}</div>${cnLink(g)}</div></div>
  <div class="sups"><span class="lab">Supporti montati</span>${supHtml(g.sup)}</div>
  <div><span class="lab">Spirito${g.srv>1?' per servitore':''}</span>${usaSp?spFld(k,o,b,g.liv,nomeG(g))+(o!=null?`<span class="pob">tuo valore · PoB2 ${esc(b??'non lo indica')}</span>`:b==null?'<span class="pob">PoB2 non lo indica</span>':''):'<span class="val1 mut">—</span>'}</div>
  <div><span class="lab">DPS</span><span class="val1" style="color:var(--fire2)">${esc(fmt(v,1))}</span>${origChip('dps:'+g.nome)}</div>
@@ -784,7 +794,7 @@ function renderGemme(){
  const G=D.gemme; if(!G){$('#gemme').hidden=true;return}
  const L=gemList(),mie=L.filter(g=>!eServ(g)),srv=L.filter(eServ);
  const card=g=>{const c=consDi(g),p=passo(c,g),v=oggiDps(g);
-  return `<div class="gg"><div><div class="lab">La tua dotazione</div><div style="display:flex;gap:12px;align-items:center;margin-bottom:10px">${gemIcon(g.id,48)}<div><h3>${esc(g.nome)}</h3><span class="small mut">liv. ${esc(g.liv)}${c?` · ${esc(c.ruolo)}`:''}</span></div></div>
+  return `<div class="gg"><div><div class="lab">La tua dotazione</div><div style="display:flex;gap:12px;align-items:center;margin-bottom:10px">${gemIcon(g.id,48)}<div><h3>${esc(g.nome)}</h3><span class="small mut">liv. ${esc(g.liv)}${c?` · ${esc(c.ruolo)}`:''}</span><br>${cnLink(g)}</div></div>
   ${supHtml(g.sup)}<div class="gnum" style="margin-bottom:0"><span class="n">${esc(fmt(v,1))}</span> <span class="mut">DPS${origChip('dps:'+g.nome)}</span></div></div>
   <div><div class="lab"><span>Consiglio</span>${c?`<span>${tags(c)}</span>`:''}</div>${c?`<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${verdetto(c)}${cambio(c)}</div>
   ${c.togli.length||subito(c).length?`<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">${c.togli.map(x=>`<span class="chip" style="background:#4a1a16;color:var(--badt)">− ${esc(x)}</span>`).join('')}${subito(c).map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}${g.sup.filter(x=>!c.togli.includes(x)).map(x=>`<span class="chip c-off">tieni ${esc(x)}</span>`).join('')}</div>`:''}
@@ -839,6 +849,102 @@ const gwHtml=()=>!D.gcat?'':`<h3 id="gwH" style="font-size:16px;margin:18px 0 4p
  <div id="gwLista"></div>
  <div class="spq"><input type="search" id="gwQ" value="${esc(gwQ)}" placeholder="Cerca una gemma: nome, tipo, attributo…" aria-label="Cerca una gemma da tenere d'occhio" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="gwClr" aria-label="Cancella la ricerca"${gwQ?'':' hidden'}>✕</button></div>
  <div id="gwRis" aria-live="polite"></div>`;
+/*CONSULTA*/
+/* ===== Consulta (Giuseppe 23/12): cerco un incantesimo, un servitore, uno spettro o un supporto e vedo cosa dicono le 4 guide per livello, accanto al calcolo PoB2 ===== */
+let cnQ='',cnSel=null,cnFas=null,cnIdx=null;
+const cnGruppi=[['incantesimi','Incantesimi'],['servitori','Servitori'],['spiriti','Spettri e gemme Spirito']];
+const cnLiv=()=>CFG.liv??D.stato?.personaggio?.livello??1;
+const cnSup=id=>D.cpSup?.[id]||null;
+/* livello del personaggio richiesto dai livelli 1-14 della gemma (PoB2) */
+const CNREQ=[0,0,3,6,10,14,18,22,26,31,36,41,46,52,58];
+const cnGemMax=liv=>{let g=1;CNREQ.forEach((r,i)=>{if(i&&r<=liv)g=i});return g};
+function cnIndice(){if(cnIdx)return cnIdx;const M=new Map(),sp=D.spe?.spettri||[];
+ const metti=(key,x)=>{const o=M.get(key);if(o)Object.assign(o,x);else M.set(key,{key,...x})};
+ gwCat().forEach(g=>g.sup?metti('u:'+g.id,{nome:g.nome,tipo:'supporto',cat:g}):metti('g:'+g.nome,{nome:g.nome,tipo:/^Skeletal |^Raise Zombie|^Raging Spirits|^Ravenous Swarm/.test(g.nome)||g.servitore?'servitore':TAGIT[g.tipo]||'abilità',cat:g}));
+ sp.forEach(r=>metti('s:'+r.id,{nome:r.nome,tipo:'spettro',sp:r}));
+ (D.cg?.voci||[]).forEach(v=>metti(v.k||'v:'+v.nome,{nome:v.nome,v,...(M.has(v.k)?{}:{tipo:v.gruppo==='servitori'?'servitore':'incantesimo'})}));
+ for(const k in D.cp?.voci||{})if(!M.has(k))metti(k,{nome:k.slice(2),tipo:'servitore'});
+ for(const o of M.values()){o.p=D.cp?.voci?.[o.key]||null;o.t=spNorm([o.nome,o.v?.alias||'',o.tipo,o.v?.ruolo.testo||'',...(o.cat?gwTag(o.cat):[]),...(o.sp?[...o.sp.dove.map(spDove),tipoSp(o.sp)]:[])].join(' | '))}
+ return cnIdx=M}
+/* verdetto delle guide a un certo livello; «non consigliato» solo se lo scrive una guida */
+function cnVerd(o,liv){if(o.tipo==='supporto')return'';const R=o.v?.righe;if(!R?.length){const n=o.sp&&cnNota(o).some(x=>x.v==='lascia');return n?'<span class="chip c-bad">Non consigliato</span>':'<span class="chip c-off">Non citato dalle guide</span>'}
+ const Q=R.filter(r=>r.da<=liv&&liv<=r.a),u=Q.some(r=>r.v==='usa'),l=Q.some(r=>r.v==='lascia');
+ if(u&&l)return'<span class="chip c-verif">Guide divise</span>';if(u)return'<span class="chip c-ok">Consigliato al tuo livello</span>';if(l)return'<span class="chip c-bad">Non consigliato al tuo livello</span>';
+ const fut=R.filter(r=>r.v==='usa'&&r.da>liv).map(r=>r.da),pas=R.filter(r=>r.v==='usa'&&r.a<liv).map(r=>r.a);
+ return fut.length?`<span class="chip c-guida">Più avanti, dal liv. ${Math.min(...fut)}</span>`:pas.length?`<span class="chip c-off">Solo fino al liv. ${Math.max(...pas)}</span>`:'<span class="chip c-off">Citato, senza consiglio</span>'}
+const cnNota=o=>!o.sp?[]:(D.cg?.note_spettri||[]).filter(n=>n.se?o.sp.ruolo.includes(n.se):n.nome===o.sp.nome&&n.tranne!==o.sp.id);
+const cnBtn=(key,t)=>`<button type="button" class="ap-link cnn" data-cn="${esc(key)}">${esc(t)}</button>`;
+const cnPct=(v,b)=>{if(!b||v==null)return'';const p=(v/b-1)*100;return Math.abs(p)<.5?'':`<b class="${p>0?'up':'dn'}">${p>0?'+':'−'}${esc(fmt(Math.abs(p),0))}%</b>`};
+/* effetto di un supporto, da solo, sul DPS della voce */
+const cnEff=(p,id)=>{const s=p?.sup.find(x=>x[0]===id);return s?cnPct(s[1]??0,p.dps0):''};
+const cnIdSup=n=>D.cpNome?.[n]||null;
+const cnChipG=(n,p)=>{const id=cnIdSup(n),e=p?.dps0&&id?cnEff(p,id):'';return `<span>${id?`<button type="button" data-cn="u:${esc(id)}">${esc(n)}</button>`:esc(n)}${e?` ${e}`:''}</span>`};
+const cnChipP=id=>{const g=cnSup(id);if(!g)return'';const A=gwAttr(g),piena=A.some(([,k])=>{const [u,m]=capV(k);return u>=m});return `<span${piena?' class="pn"':''}><button type="button" data-cn="u:${esc(id)}">${esc(g.nome)}</button> <small>${esc(A.map(x=>x[0]).join('/'))} · tier ${esc(g.tier)}</small></span>`};
+const cnTappa=r=>`${esc(r.tappa)}${/liv\. \d|livello/.test(r.tappa)?'':` <span class="mut">(circa liv. ${esc(r.da)}${r.a>=100?'+':'-'+esc(r.a)})</span>`}`;
+const cnRiga=(r,p,on)=>`<div class="cnr${on?' on':''}${r.v==='lascia'?' no':''}"><div>${srcLine([r.g]).replace('Da: ','')} <span class="small">${cnTappa(r)}</span>${on?' <span class="chip c-ctx">ora</span>':''}${r.v==='lascia'?' <span class="chip c-bad">da lasciare</span>':''}</div>${r.sup.length?`<div class="supg">${r.sup.map(n=>cnChipG(n,p)).join('')}</div>`:''}${r.nota?`<div class="small mut">${esc(r.nota)}</div>`:''}</div>`;
+const cnRuolo=v=>v?`<p class="small" style="margin:0 0 8px"><b>Ruolo:</b> ${esc(v.ruolo.testo)} <span class="chip ${v.ruolo.origine==='guida'?'c-guida':'c-off'}">${v.ruolo.origine==='guida'?esc((v.ruolo.da||[]).map(sitoDi).join(' e ')):'dedotto da me'}</span></p>`:'';
+const cnPerTe=v=>v?(D.piano?.fasi||[]).flatMap(f=>f.passi).filter(p=>p.consulta===v.nome&&p.nota).map(p=>`<p class="small" style="margin:6px 0 0"><b>Per te:</b> ${esc(p.nota)}</p>`).join(''):'';
+function cnMontati(o){const n=o.sp?'Spectre: '+o.sp.nome:o.key.slice(2);return gemList().find(g=>g.nome===n&&(!o.sp||montato(o.sp)))}
+/* colonna PoB2 */
+function cnCombo(p,c,t,liv){if(!c)return'';const costi=[...c.sup,...(c.terzo?[c.terzo]:[])].map(id=>[id,D.cp.costi?.[id]]).filter(x=>x[1]);
+ return `<div class="cnc"><span class="lab">${t}</span><div class="supg">${c.sup.map(cnChipP).join('')}</div><div class="small">DPS ${esc(fmt(p.dps0,0))} → <b style="color:var(--fire2);font-size:17px">${esc(fmt(c.dps,0))}</b> ${cnPct(c.dps,p.dps0)}${c.mana!=null?` <span class="mut">· mana ${esc(fmt(c.mana,0))}/s, ne rigeneri ${esc(fmt(p.regen,0))}</span>`:''}${p.ehp0&&c.ehp&&Math.abs(c.ehp/p.ehp0-1)>.01?` <span class="mut">· vita effettiva</span> ${cnPct(c.ehp,p.ehp0)}`:''}</div>
+ ${c.terzo?`<div class="small">Con il 3° castone: <button type="button" class="ap-link" data-cn="u:${esc(c.terzo)}">${esc(cnSup(c.terzo)?.nome||'')}</button>, ${esc(fmt(c.dps3,0))} DPS</div>`:''}
+ ${costi.length?`<ul class="small cnk">${costi.map(([id,x])=>`<li><b>${esc(cnSup(id).nome)}</b>: ${esc(x)}</li>`).join('')}</ul>`:''}</div>`}
+function cnPob(o){const p=o.p,g=cnMontati(o),L=D.spe?.livelli||[];
+ const mont=g?`<p class="small" style="margin:0 0 8px"><b>Ora hai:</b> ${esc(g.sup.join(' + ')||'nessun supporto')} · gemma liv. ${esc(g.liv)}${D.pg?.gemme?.[g.id]?.servitori&&g.srv===0?' · ora spento':''}</p>`:'';
+ const strip=(lv,T,on)=>`<div class="lvs cnl">${lv.map((l,i)=>`<div class="${l===on?'on':''}"><span>liv. ${esc(l)}</span>${T.map(x=>x[i]).filter(Boolean).map((v,j)=>j?`<small>${esc(fmt(v,0))} vita</small>`:`<b>${esc(fmt(v,0))}</b>`).join('')}</div>`).join('')}</div>`;
+ if(!p){if(o.sp?.dps)return mont+`<p class="small">Con ${esc(D.spe.set_supporti[o.sp.sup])}: <b style="color:var(--fire2)">${esc(fmt(spAt(o.sp,'d',spLiv()),0))}</b> DPS a gemma liv. ${esc(spLiv())}, ${esc(spirR(o.sp))} Spirito.</p>${o.sp.l?strip(L,[o.sp.l.d,o.sp.l.v],spLiv()):''}<p class="small mut">Provato solo con le due coppie di supporti che usi. Se ti interessa, chiedimi di cercare i supporti migliori.</p>`;
+  const d=o.cat&&gwDps(o.cat,gwMin(o.cat));return mont+(d?`<p class="small">Senza supporti: <b style="color:var(--fire2)">${esc(fmt(d,0))}</b> DPS a gemma liv. ${esc(gwMin(o.cat))}. Supporti non provati.</p>`:'<p class="small mut">PoB2 non calcola un DPS per questa voce: serve ad altro (cura, potenzia, maledice) oppure manca nei suoi dati.</p>')}
+ if(!p.dps0)return mont+'<p class="small mut">PoB2 non calcola il DPS di questa abilità, quindi non posso ordinare i supporti. Dato mancante.</p>';
+ const liv=g?.liv??(o.sp?spLiv():cnGemMax(cnLiv())),on=p.l.lv.includes(liv)?liv:p.liv;
+ const dif=p.servitore?[...p.sup].filter(s=>s[2]&&(cnSup(s[0])?.tier||9)<=2).sort((a,b)=>b[2]-a[2])[0]:null;
+ return mont+cnCombo(p,p.ora,'Supporti che trovi adesso (tier 1-2)')+(dif&&dif[2]>p.ehp0*1.02?`<div class="cnc"><span class="lab">Se deve resistere</span><div class="supg">${cnChipP(dif[0])}</div><div class="small">Vita effettiva ${cnPct(dif[2],p.ehp0)} <span class="mut">· DPS</span> ${cnPct(dif[1]??0,p.dps0)||'uguale'}</div></div>`:'')
+ +(p.poi&&p.poi.sup.join()!==p.ora?.sup.join()?`<details class="fase"><summary><span class="ap-link">Più avanti, con i tier 3-5</span></summary>${cnCombo(p,p.poi,'Coppia migliore')}</details>`:'')
+ +`<span class="lab" style="margin-top:10px">DPS${p.servitore?' e vita':''} per livello della gemma${p.ora?', con i supporti di adesso':''}</span>${strip(p.l.lv,p.servitore?[p.ora?p.l.d:p.l.d0,p.l.v]:[p.ora?p.l.d:p.l.d0],on)}
+ <p class="small mut" style="margin:6px 0 0">${p.abilita?`Abilità contata: ${esc(p.abilita)}${o.sp?', la più forte del mostro. In gioco ne alterna più di una, quindi il danno reale può essere più basso':''}. ${/Death/.test(p.abilita)?'Attenzione: esplode solo quando muore, non è un danno continuo. ':''}`:''}${o.sp?`${esc(spirR(o.sp))} Spirito. `:''}${g?`I consigli su quella che hai montato, con ruolo e castoni, sono in ${eServ(g)?'Servitori':'Gemme'}.`:''}</p>`}
+function cnSblocco(o){const t=o.cat&&!o.cat.sup?o.cat.tier:null;return t?`<span class="chip ${CNREQ[t]>cnLiv()?'c-verif':'c-off'}">dalla gemma liv. ${esc(t)} (personaggio ${esc(CNREQ[t]||1)})</span>`:o.sp?`<span class="chip c-off">${esc(doveSp(o.sp))}</span>`:''}
+function cnCarta(o){const liv=cnLiv();if(o.tipo==='supporto')return cnCartaSup(o);const R=[...(o.v?.righe||[])].sort((a,b)=>a.da-b.da),N=cnNota(o),armi=o.cat?.armi&&!o.cat.armi.some(x=>/Sceptre|None/.test(x));
+ return `<div class="cn" id="cnCard"><div class="cnh"><h3 tabindex="-1">${esc(o.nome)}</h3> <span class="small mut">${esc(o.sp?'spettro · '+tipoSp(o.sp):o.tipo)}</span> ${cnVerd(o,liv)} ${cnSblocco(o)}${armi?` <span class="chip c-bad">serve ${esc(o.cat.armi.join(' / '))}</span>`:''}</div>
+ <div class="cng"><div><h4>Dalle guide</h4>${cnRuolo(o.v)}${R.map(r=>cnRiga(r,o.p,r.da<=liv&&liv<=r.a&&r.v!=='cita')).join('')||'<p class="small">Nessuna delle 4 guide ne parla. Non vuol dire che sia da evitare.</p>'}${N.map(n=>`<p class="small" style="color:var(--warn)">${esc(n.testo)}</p>`).join('')}${o.v?.avviso?`<p class="small" style="color:var(--warn)">${esc(o.v.avviso)}</p>`:''}${cnPerTe(o.v)}${o.p?.dps0&&R.some(r=>r.sup.length)?'<p class="small mut" style="margin:8px 0 0">La percentuale accanto a un supporto è il suo effetto sul DPS in PoB2, da solo. Se manca, PoB2 non vede effetti sul danno.</p>':''}${o.p?.dps0&&R.some(r=>r.sup.some(x=>/^Multishot/.test(x)))?'<p class="small" style="margin:6px 0 0;color:var(--warn)">Multishot: PoB2 conta un solo colpo a segno, quindi il segno meno inganna. Se ne colpiscono di più, in gioco può convenire.</p>':''}</div>
+ <div><h4>Calcolo PoB2 <span class="chip c-verif">DA VERIFICARE</span></h4>${cnPob(o)}</div></div></div>`}
+function cnCartaSup(o){const g=o.cat,U=(D.cg?.voci||[]).map(v=>[v,v.righe.filter(r=>r.sup.includes(g.nome))]).filter(x=>x[1].length);
+ const E=Object.entries(D.cp?.voci||{}).map(([k,p])=>{const s=p.sup.find(x=>x[0]===g.id);return s&&p.dps0?[k,((s[1]??0)/p.dps0-1)*100]:null}).filter(x=>x&&Math.abs(x[1])>=.5).sort((a,b)=>b[1]-a[1]);
+ const nm=k=>cnIndice().get(k)?.nome||k.slice(2),mt=k=>{const x=cnIndice().get(k);return x&&cnMontati(x)},mie=E.filter(x=>mt(x[0])),alt=E.filter(x=>!mt(x[0])).slice(0,8),riga=([k,p])=>`<li>${cnBtn(k,nm(k))} <b class="${p>0?'up':'dn'}">${p>0?'+':'−'}${esc(fmt(Math.abs(p),0))}%</b></li>`;
+ return `<div class="cn" id="cnCard"><div class="cnh"><h3 tabindex="-1">${esc(g.nome)}</h3> ${gwLimiti(g)}</div>${g.desc?`<p class="small">${esc(g.desc)}</p>`:''}${D.cp?.costi?.[g.id]?`<p class="small" style="color:var(--warn)">Attenzione: ${esc(D.cp.costi[g.id])}</p>`:''}
+ <div class="cng"><div><h4>Dalle guide</h4>${U.length?U.map(([v,R])=>`<div class="cnr"><div>${cnBtn(v.k||'v:'+v.nome,v.nome)}</div>${R.map(r=>`<div class="small">${srcLine([r.g]).replace('Da: ','')} ${cnTappa(r)}</div>`).join('')}</div>`).join(''):'<p class="small">Nessuna delle 4 guide lo usa. Non vuol dire che sia da evitare.</p>'}</div>
+ <div><h4>Calcolo PoB2 <span class="chip c-verif">DA VERIFICARE</span></h4>${E.length?`<p class="small mut" style="margin:0 0 6px">Effetto sul DPS, da solo.</p>${mie.length?`<span class="lab">Su ciò che hai</span><ul class="small cnk">${mie.map(riga).join('')}</ul>`:''}${alt.length?`<span class="lab">Dove rende di più tra le altre</span><ul class="small cnk">${alt.map(riga).join('')}</ul>`:''}`:'<p class="small mut">PoB2 non vede effetti sul DPS delle voci provate.</p>'}</div></div></div>`}
+/* senza ricerca: cosa consigliano le guide nella fascia di livello scelta */
+function cnFascia(){const F=D.cg?.fasce||[],liv=cnLiv(),ora=F.find(f=>f.da<=liv&&liv<=f.a)||F[0],f=F.find(x=>x.id===cnFas)||ora;if(!f)return'';const gl=Math.max(7,cnGemMax(f===ora?liv:f.a)),I=cnIndice(),lascia=[];
+ const inF=r=>r.da<=f.a&&r.a>=f.da;
+ const riga=v=>{const o=I.get(v.k||'v:'+v.nome),R=v.righe.filter(r=>inF(r)&&r.v==='usa'),p=o.p,i=p?.l?.lv.indexOf(gl),d=i>=0?p.l[p.ora?'d':'d0'][i]:null;
+  return `<div class="cnf"><div>${cnBtn(o.key,v.nome)}<span class="small mut">${esc(v.ruolo.testo)}${v.ruolo.origine==='guida'?'':' <i>(dedotto)</i>'.replace(/<\/?i>/g,'')}</span></div>
+  <div>${R.map(r=>`<div class="cnr1">${srcLine([r.g]).replace('Da: ','')} <span class="small">${r.sup.length?`<b>${esc(r.sup.join(', '))}</b>${/^letto il/.test(r.nota||'')?' <span class="mut">(lettura del 12/12)</span>':''}`:`<span class="mut">${esc(r.nota||'nessun supporto indicato')}</span>`}</span></div>`).join('')}</div>
+  <div class="small">${p?.ora&&d?`${esc(p.ora.sup.map(x=>cnSup(x)?.nome).join(' + '))}<br><b style="color:var(--fire2)">${esc(fmt(d,0))}</b> DPS <span class="mut">gemma liv. ${esc(gl)}</span>`:d?`<b style="color:var(--fire2)">${esc(fmt(d,0))}</b> DPS`:`<span class="mut">${p?.dps0?`si calcola dalla gemma liv. ${esc(p.liv)}`:'PoB2 non calcola il DPS'}</span>`}</div></div>`};
+ const blocco=([id,t])=>{const V=(D.cg.voci||[]).filter(v=>v.gruppo===id),S=V.filter(v=>v.righe.some(r=>inF(r)&&r.v==='usa'));V.forEach(v=>v.righe.filter(r=>inF(r)&&r.v==='lascia').forEach(r=>lascia.push([v,r])));
+  return `<h3 class="cnt">${esc(t)}</h3>${S.length?`<div class="cnf cnfh"><span>Nome e ruolo</span><span>Supporti dalle guide</span><span>Supporti da PoB2 <span class="mut">(tier 1-2)</span></span></div>${S.map(riga).join('')}`:'<p class="small mut">Le guide non danno consigli per questa fascia.</p>'}`};
+ const B=cnGruppi.map(blocco).join('');
+ return `<div class="spf" role="group" aria-label="Fascia di livello"><span class="lab">Livello</span>${F.map(x=>`<button type="button" data-cnf="${esc(x.id)}" aria-pressed="${x===f}">${esc(x.nome)}${x===ora?' · ora':''}</button>`).join('')}</div>
+ <p class="small mut" style="margin:0 0 4px">Livelli ${esc(f.nome)}, ${esc(f.tappa)}. ${esc(D.cg.nota)}</p>${B}
+ ${lascia.length?`<details class="fase"><summary>Da lasciare in questa fascia <span class="chip c-bad">${lascia.length}</span></summary>${lascia.map(([v,r])=>`<div class="cnr no"><div>${cnBtn(v.k||'v:'+v.nome,v.nome)} ${srcLine([r.g]).replace('Da: ','')}</div><div class="small mut">${esc(r.nota||'')}</div></div>`).join('')}</details>`:''}
+ <details class="fase"><summary><span class="ap-link">Limiti di questi dati</span></summary><ul class="small cnk">${D.cg.limiti.map(x=>`<li>${esc(x)}</li>`).join('')}<li>${esc(D.cp?.origine||'')}</li></ul></details>`}
+function cnCerca(){const W=spNorm(cnQ).split(/\s+/).filter(Boolean),n0=spNorm(cnQ.trim()),I=[...cnIndice().values()];
+ const pr=o=>{const n=spNorm(o.nome);return (n===n0?8:n.startsWith(n0)?4:n.includes(n0)?2:0)+(o.v?1.5:0)+(o.p?.5:0)-(o.tipo==='supporto'?.2:0)};
+ return I.filter(o=>W.every(w=>o.t.includes(w))).map(o=>[o,pr(o)]).sort((a,b)=>b[1]-a[1]||(b[0].sp?.dps||0)-(a[0].sp?.dps||0)||a[0].nome.localeCompare(b[0].nome)).map(x=>x[0])}
+function renderCnRis(){const el=$('#cnRis');if(!el)return;$('#cnClr').hidden=!cnQ&&!cnSel;const m=$('#cnMsg');
+ if(cnSel){const o=cnIndice().get(cnSel);if(o){m.textContent='';el.innerHTML=`<button type="button" class="btn" id="cnBack">← ${cnQ.trim()?'Torna ai risultati':'Consigli per livello'}</button>${cnCarta(o)}`;return}cnSel=null}
+ if(!cnQ.trim()){m.textContent='';el.innerHTML=cnFascia();return}
+ const T=cnCerca(),n0=spNorm(cnQ.trim()),es=T.filter(o=>spNorm(o.nome)===n0),uno=T.length===1?T[0]:es.length===1?es[0]:null,liv=cnLiv(),altri=T.filter(o=>o!==uno);
+ m.textContent=T.length?`${T.length} ${T.length===1?'risultato':'risultati'}`:'';
+ const li=o=>`<div class="cnl1"><div>${cnBtn(o.key,o.nome)} <span class="small mut">${esc(o.sp?'spettro · '+(o.sp.abilita_top||'')+' · '+doveSp(o.sp):o.tipo)}</span></div><div>${o.tipo==='supporto'?`<span class="chip c-off">tier ${esc(o.cat.tier)}</span>`:cnVerd(o,liv)}</div></div>`;
+ el.innerHTML=T.length?(uno?cnCarta(uno):'')+(altri.length?`${uno?'<h4 style="margin:14px 0 4px">Altri risultati</h4>':''}${altri.slice(0,uno?6:12).map(li).join('')}${altri.length>(uno?6:12)?`<p class="small mut">E altri ${altri.length-(uno?6:12)}: aggiungi una parola per restringere.</p>`:''}`:''):`<p class="small">Nessun risultato per «${esc(cnQ.trim())}»: non è nei dati delle guide né in PoB2. I nomi sono in inglese, come nel gioco.</p>`}
+function renderConsulta(){const el=$('#consulta');if(!D.cg){el.hidden=true;return}cnIdx=null;
+ el.innerHTML=`<div class="sec-h"><h2>Consulta</h2><span class="small mut">guide e PoB2 a confronto</span></div>
+ <div class="spq" style="margin-top:4px"><input type="search" id="cnQ" value="${esc(cnQ)}" placeholder="Scrivi un incantesimo, un servitore, uno spettro o un supporto…" aria-label="Cerca un incantesimo, un servitore, uno spettro o un supporto" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="cnClr" aria-label="Cancella la ricerca" hidden>✕</button></div>
+ <p class="small spn" id="cnMsg" role="status"></p><div id="cnRis"></div>`;renderCnRis()}
+/* apre una voce da qualsiasi punto dell'app */
+function cnApri(key){cnSel=key;const sc=$('#consulta');if(sc.classList.contains('collapsed'))setColl(sc,false);renderCnRis();sc.scrollIntoView({behavior:'smooth',block:'start'});$('#cnCard h3')?.focus({preventScroll:true})}
+const cnLink=g=>{const r=g.nome.startsWith('Spectre: ')?spByNome(g.nome.slice(9)):null,k=r?'s:'+r.id:'g:'+g.nome;return D.cg&&cnIndice().has(k)?`<button type="button" class="ap-link small" data-cn="${esc(k)}" aria-label="Guide e PoB2 su ${esc(nomeG(g))}">Consulta guide e PoB2</button>`:''};
+/*FINE CONSULTA*/
 function setGw(id,k,v){CFG.gemw=(CFG.gemw||[]).map(w=>{if(w.id!==id)return w;const n={...w,[k]:v};if(v==null)delete n[k];return n});saveCfg();renderGw()}
 /* ===== Configurazione, passivi, equipaggiamento, guide, storico (v3, 20/12) ===== */
 const GID={'Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
@@ -880,7 +986,7 @@ function saveCfg(){CFG.ts=new Date().toISOString();ls.set('cfg',CFG);applyCfg();
   try{await DB.doc('config/attuale').set(JSON.parse(JSON.stringify(CFG)));
    const liv=CFG.liv??D.stato?.personaggio?.livello;if(liv!=null){const gl=gemList();await DB.doc('livelli/'+liv).set({livello:liv,data:new Date().toISOString().slice(0,10),origine:'configurazione',dps:Object.fromEntries(gl.filter(x=>x.dps!=null).map(x=>[x.nome,x.dps])),vita:D.up.attuale.vita,es:D.up.attuale.es,spirito:(()=>{const x=spiritoLibero();return {tot:x.tot,libero:x.libero}})(),res:Object.fromEntries(RK.map(([k])=>[k,D.up.attuale['res_'+k]])),ts:CFG.ts})}
    if(el)el.textContent='Salvato · '+new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}catch(e){if(el)el.textContent='Non salvato online: riprova'}},700)}
-function refreshAll(){applyOrd();applyCfg();renderPanel();renderDeb();renderUp();renderGemme();renderServ();renderPas();renderEquip();renderTl()}
+function refreshAll(){applyOrd();applyCfg();renderPanel();renderDeb();renderUp();renderCnRis();renderGemme();renderServ();renderPas();renderEquip();renderTl()}
 
 /* ---------- Configurazione ---------- */
 const stepper=(id,v,ph,dec)=>`<div class="num"><button type="button" data-st="${id}" data-d="-1" aria-label="meno">−</button><input id="${id}" inputmode="${dec?'decimal':'numeric'}" value="${v??''}" placeholder="${esc(ph??'')}"><button type="button" data-st="${id}" data-d="1" aria-label="più">+</button></div>`;
@@ -962,6 +1068,7 @@ const basiHtml=()=>{const B=basi();return `<div class="basi"><h3 class="prh" sty
 /* tutti i consigli che citano una guida, divisi per sezione */
 function usiGuida(id){const U=[],c=(sez,T)=>{const L=T.filter(x=>(x[1]||[]).includes(id)).map(x=>x[0]);if(L.length)U.push([sez,L])};
  (D.piano?.fasi||[]).forEach(f=>c(f.nome,[...f.passi.map(p=>[p.testo,p.fonti]),...(f.scelte||[]).flatMap(s=>s.opzioni.map(o=>[s.titolo+': '+o.nome,o.fonti]))]));
+ (D.cg?.voci||[]).length&&c('Consulta',D.cg.voci.map(v=>[v.nome,v.righe.map(r=>r.g)]));
  c('Servitori',[...(D.serv?.servitori||[]).map(m=>[m.nome,m.fonti]),...(D.serv?.fonti_spirito||[]).map(m=>['Spirito: '+m.nome+(m.valore?` (+${m.valore})`:''),m.fonti])]);
  c('Equipaggiamento',[...(D.eq?.priorita||[]).map(p=>[p.testo,p.fonti]),...(D.eq?.per_slot||[]).map(s=>[s.slot+': '+s.cerca,s.fonti])]);
  const up=(D.up?.fasce||[]).flatMap(f=>[...f.opzioni,...(f.togli||[]),...(f.aggiungi||[])].map(o=>[o.titolo,o.fonti]));c('Cosa migliorare',up);return U}
@@ -1146,7 +1253,7 @@ function renderSpettri(){const el=$('#spettri');if(!D.spe){el.hidden=true;return
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  const lv=CFG.liv??p.livello, at=CFG.atto??pos.atto;$('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(lv??'?')}${at!=null?' · Atto '+esc(at):''}</span>`;
- applyOrd();renderPanel();renderTl();renderDeb();renderUp();renderPas();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
+ applyOrd();renderPanel();renderTl();renderDeb();renderUp();renderPas();renderConsulta();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
@@ -1166,7 +1273,8 @@ function sumHtml(id){const A=D.up?.attuale||{},n=v=>v==null?'–':esc(fmt(v,0)),
  if(id==='upgrade'){const f=(D.up?.fasce||[])[0];if(!f)return'';const o=f.opzioni?.[0];return `${B('Fascia',esc(f.livelli))} · ${esc((f.opzioni||[]).length)} opzioni${o?` · prima: <b>${esc(o.titolo)}</b>`:''}`}
  if(id==='passivi'){const P=D.pas;if(!P)return'';const c=ordinePassivi().punti[0]?.o;return `${B('Presi',esc(P.presi))}${CFG.punti!=null?' · '+B('da spendere',esc(CFG.punti)):''}${c?` · consigliato: <b>${esc(c.titolo)}</b>`:''}`}
  if(id==='gemme'){const n=(D.gemme?.consigli||[]).length;return n?`<b>${esc(n)}</b> consigli`:''}
- if(id==='atti'){const f=D.piano?.fasi?.[attoSel-1];return f?`<b>${esc(f.nome||('Atto '+attoSel))}</b> · ${esc((f.passi||[]).length)} consigli`:''}
+ if(id==='consulta')return D.cg?`<b>${esc(D.cg.voci.length)}</b> voci dalle guide · <b>${esc(Object.keys(D.cp?.voci||{}).length)}</b> provate con PoB2`:'';
+ if(id==='atti'){const f=D.piano?.fasi?.[attoSel-1];return f?`<b>${esc(f.nome||('Atto '+attoSel))}</b> · ${esc((f.passi||[]).filter(p=>!p.consulta||!D.cg).length)} consigli`:''}
  if(id==='equip'){const a=D.deb?.attributi;return `Res ${RK.map(([k,l])=>`<b style="color:${rc(A['res_'+k])}">${n(A['res_'+k])}</b>`).join('/')}${a?` · ${B('For',esc(Math.round(a.forza))+'/'+esc(a.req_forza),a.forza-a.req_forza<5?'#f0c96a':'')} · ${B('Int',esc(Math.round(a.intelligenza)))}`:''}`}
  if(id==='config'){const sp=spiritoLibero();return [CFG.liv!=null?B('Liv.',esc(CFG.liv)):'',B('Vita',n(A.vita)),B('ES',n(A.es)),sp.libero!=null?B('Spirito libero',esc(sp.libero),sp.libero<0?'var(--badt)':'var(--okt)'):''].filter(Boolean).join(' · ')}
  if(id==='salva')return D.bk?.ultimo?`Ultimo backup <b>${esc(new Date(D.bk.ultimo).toLocaleDateString('it-IT',{day:'2-digit',month:'2-digit'}))}</b>`:'';
@@ -1185,6 +1293,10 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(x=q('[data-spd]')){const i=x.parentElement.querySelector('input'),k=i.dataset.spk;setSpir(k,Math.max(0,(num(i.value)??num(i.placeholder)??0)+Number(x.dataset.spd)),num(i.dataset.liv));const n=[...document.querySelectorAll('#serv input[data-spk]')].find(y=>y.dataset.spk===k);n?.parentElement.querySelector(`[data-spd="${x.dataset.spd}"]`)?.focus({preventScroll:true});return}
  if(x=q('[data-gw]')){const id=x.dataset.gw,W=CFG.gemw||[],on=W.some(w=>w.id===id);CFG.gemw=on?W.filter(w=>w.id!==id):[...W,{id}];saveCfg();renderGw();const r=[...document.querySelectorAll('#gwRis [data-gw]')].find(b=>b.dataset.gw===id);(r||$('#gwQ'))?.focus({preventScroll:true});return}
  if(x=q('[data-gws]')){const L=gwLv(),id=x.dataset.gws,w=(CFG.gemw||[]).find(w=>w.id===id),m=gwMin(gwById(id));setGw(id,'liv',Math.max(m,Math.min(L[L.length-1],(w?.liv??m)+Number(x.dataset.d))));[...document.querySelectorAll(`[data-gws][data-d="${x.dataset.d}"]`)].find(b=>b.dataset.gws===id)?.focus({preventScroll:true});return}
+ if(x=q('[data-cn]')){cnApri(x.dataset.cn);return}
+ if(x=q('[data-cnf]')){cnFas=x.dataset.cnf;renderCnRis();document.querySelector(`[data-cnf="${cnFas}"]`)?.focus({preventScroll:true});return}
+ if(q('#cnBack')){cnSel=null;renderCnRis();$('#cnQ').focus({preventScroll:true});$('#consulta').scrollIntoView({block:'start'});return}
+ if(q('#cnClr')){cnQ='';cnSel=null;$('#cnQ').value='';renderCnRis();$('#cnQ').focus();return}
  if(q('#gwClr')){gwQ='';$('#gwQ').value='';$('#gwClr').hidden=true;renderGwRis();$('#gwQ').focus();return}
  if(x=q('[data-pref]')){togglePref(x.dataset.pref);return}
  if(x=q('[data-plv]')){prefLv=+x.dataset.plv;ls.set('prefLv',prefLv);renderServ();document.querySelector(`[data-plv="${prefLv}"]`)?.focus({preventScroll:true});return}
@@ -1234,8 +1346,8 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
   if(sel&&t.closest('#upgrade')&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
  else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.pr[data-o],.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
  else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
-document.addEventListener('keydown',ev=>{if(['spQ','gwQ'].includes(ev.target.id)&&ev.key==='Enter')ev.target.blur()});
-document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='spQ'){spQ=t.value;spN=20;renderSpLista();return}if(t.id==='gwQ'){gwQ=t.value;$('#gwClr').hidden=!gwQ;renderGwRis();return}if(t.dataset.gwf){setGw(t.dataset.id,t.dataset.gwf,num(t.value));return}if(t.dataset.spk){setSpir(t.dataset.spk,num(t.value),num(t.dataset.liv));return}if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
+document.addEventListener('keydown',ev=>{if(['spQ','gwQ','cnQ'].includes(ev.target.id)&&ev.key==='Enter')ev.target.blur()});
+document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='spQ'){spQ=t.value;spN=20;renderSpLista();return}if(t.id==='cnQ'){cnQ=t.value;cnSel=null;renderCnRis();return}if(t.id==='gwQ'){gwQ=t.value;$('#gwClr').hidden=!gwQ;renderGwRis();return}if(t.dataset.gwf){setGw(t.dataset.id,t.dataset.gwf,num(t.value));return}if(t.dataset.spk){setSpir(t.dataset.spk,num(t.value),num(t.dataset.liv));return}if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
  if(t.id==='itxt'){itemTxt=t.value;ls.set('itemTxt',itemTxt);const io=itemOpt();$('#itLetto').innerHTML=io?tagsOf(io.nv):'<span class="z">incolla un oggetto</span>';const b=$('#equip [data-o="__item"]');if(b)b.disabled=!io;if(sel==='__item')renderPanel()}});
 document.addEventListener('change',ev=>{const t=ev.target;if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
  if(t.id==='impFile'&&t.files?.[0]){t.files[0].text().then(x=>{$('#impTxt').value=x})}});
@@ -1247,7 +1359,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli'].map(get));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo,cg,cp]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli','consulta_guide','consulta_pob2'].map(get));D.cg=cg;D.cp=cp;D.cpSup=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.id,g]));D.cpNome=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.nome,g.id]));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.guideUso=fo?.guide_in_uso||[];D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;

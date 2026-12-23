@@ -70,7 +70,8 @@
       "mobalytics-aaron-levelling"
      ],
      "tipo": "gemma",
-     "nota": null
+     "nota": null,
+     "consulta": "Flame Wall"
     },
     {
      "id": "a1-arsonist",
@@ -81,7 +82,8 @@
       "mobalytics-aaron-levelling"
      ],
      "tipo": "gemma",
-     "nota": null
+     "nota": null,
+     "consulta": "Skeletal Arsonist"
     },
     {
      "id": "a1-pain",
@@ -93,7 +95,8 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": null
+     "nota": null,
+     "consulta": "Pain Offering"
     },
     {
      "id": "a1-ew",
@@ -104,7 +107,8 @@
       "mobalytics-aaron-levelling"
      ],
      "tipo": "gemma",
-     "nota": null
+     "nota": null,
+     "consulta": "Elemental Weakness"
     },
     {
      "id": "a1-incinerate",
@@ -139,7 +143,8 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Outputlag Witch Guide 1.0: gemma tier 4, da prendere quando hai Spirito. Conflitto con Volcano risolto: la guida di classe dello stesso autore (16/12) la usa come gemma. Ce l'hai già."
+     "nota": "Ce l'hai già montata.",
+     "consulta": "Raging Spirits"
     },
     {
      "id": "a1-vendor",
@@ -274,7 +279,8 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Le guide lo prendono già nell'Atto 2, ma con i tuoi due spettri lo Spirito è quasi finito."
+     "nota": "Le guide lo prendono già nell'Atto 2, ma con i tuoi due spettri lo Spirito è quasi finito.",
+     "consulta": "Ravenous Swarm"
     },
     {
      "id": "a3-fuoco",
@@ -297,7 +303,8 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Ha bisogno di uno scheletro vicino: ti bastano gli Skeletal Warrior dello scettro."
+     "nota": "Ha bisogno di uno scheletro vicino: ti bastano gli Skeletal Warrior dello scettro.",
+     "consulta": "Pain Offering"
     },
     {
      "id": "a3-venom",
@@ -333,7 +340,8 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Le due guide passano a questi spettri verso il liv. 40-43 e ne usano 4 o 5. PoB2, con la gemma a liv. 7: 250 DPS contro i 141 del Plague Harvester, ma metà della vita. PoB2 indica 50 Spirito, non 32: controllalo in gioco. Tieni il Plague Harvester davanti e aggiungi le Vaal Guard dietro."
+     "nota": "Le due guide passano a questi spettri verso il liv. 40-43 e ne usano 4 o 5. PoB2, con la gemma a liv. 7: 250 DPS contro i 141 del Plague Harvester, ma metà della vita. PoB2 indica 50 Spirito, non 32: controllalo in gioco. Tieni il Plague Harvester davanti e aggiungi le Vaal Guard dietro.",
+     "consulta": "Vaal Guard"
     },
     {
      "id": "a3-jeweller",
@@ -344,7 +352,8 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": "È un supporto di tier 3: montalo quando lo trovi. Le guide mettono il secondo Lesser Jeweller's Orb su Skeletal Arsonist, che tu ora non usi: per il tuo orb segui «Cosa migliorare»."
+     "nota": "È un supporto di tier 3: montalo quando lo trovi. Le guide mettono il secondo Lesser Jeweller's Orb su Skeletal Arsonist, che tu ora non usi: per il tuo orb segui «Cosa migliorare».",
+     "consulta": "Raging Spirits"
     }
    ],
    "scelte": [
@@ -461,7 +470,8 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": null
+     "nota": null,
+     "consulta": "Vaal Guard"
     },
     {
      "id": "a4-bind",
@@ -472,7 +482,8 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Multishot II chiede uno slot Destrezza: controlla la capacità supporti."
+     "nota": "Multishot II chiede uno slot Destrezza: controlla la capacità supporti.",
+     "consulta": "Vaal Guard"
     },
     {
      "id": "a4-vuln",
@@ -483,7 +494,8 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Aumenta il danno fisico, quello del Plague Harvester. Per i tuoi incantesimi di fuoco resta migliore Elemental Weakness: scegli in base a chi fa più danno."
+     "nota": "Aumenta il danno fisico, quello del Plague Harvester. Per i tuoi incantesimi di fuoco resta migliore Elemental Weakness: scegli in base a chi fa più danno.",
+     "consulta": "Vulnerability"
     },
     {
      "id": "a4-covenant",
@@ -525,7 +537,8 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Metaroad li aggiunge tra gli Atti 5 e 6."
+     "nota": "Metaroad li aggiunge tra gli Atti 5 e 6.",
+     "consulta": "Skeletal Cleric"
     }
    ]
   },
@@ -590,7 +603,8 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "servitore",
-     "nota": "RankedBoost: almeno 3, meglio 4. Metaroad lo fa solo al liv. 92. Serve Minion Splash II o una cintura con danno ad area per i servitori."
+     "nota": "RankedBoost: almeno 3, meglio 4. Metaroad lo fa solo al liv. 92. Serve Minion Splash II o una cintura con danno ad area per i servitori.",
+     "consulta": "Plague Harvester"
     },
     {
      "id": "m-es",
@@ -637,7 +651,8 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Per RankedBoost Flame Wall serve solo per salire di livello."
+     "nota": "Per RankedBoost Flame Wall serve solo per salire di livello.",
+     "consulta": "Detonate Dead"
     }
    ]
   }

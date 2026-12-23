@@ -14,3 +14,9 @@ Dal build con i due spettri montati (es. `build_liv30.xml`). lua-utf8 si compila
 2. Da `src/`, una volta per spettro montato e in 4 quote parallele: `ATTO=2 GRUPPO="Plague Harvester" QUOTA=1/4 luajit spettri_livelli.lua build.xml ids.txt | grep ^ROW` (circa 5 minuti in tutto).
 3. `python3 -I tools/genera_spettri.py data/spettri_pob2.json set1.tsv set2.tsv data/spettri.json <data>` (aggiornare SET, USO e base se cambiano i supporti).
 4. `ATTO=2 QUOTA=1/4 luajit gemme_catalogo.lua build.xml > gem_1.txt` (4 quote, circa 5 minuti), poi `python3 -I tools/genera_gemme_catalogo.py gem_*.txt data/gemme_catalogo.json <data>`.
+
+## Sezione Consulta (23/12, v5.7)
+1. Guide: a ogni rilettura correggere `tools/genera_consulta_guide.py` (trascrizione a mano, una riga per tappa) e lanciarlo → `data/consulta_guide.json`.
+2. PoB2: `lista.txt` con `g:<gemma>` o `s:<id spettro>` per riga; da `src/`, in 4 quote: `ATTO=2 MISCHIA=<id spettri solo mischia, separati da virgola> QUOTA=1/4 luajit supporti_migliori.lua build.xml lista.txt > full1.out` (circa 11 minuti per 69 voci).
+3. `python3 -I tools/genera_consulta_pob2.py full*.out data/consulta_pob2.json <data>` (contiene anche le note sugli svantaggi dei supporti). Le voci vanno passate tutte insieme: il file viene riscritto.
+La lista usata sta nelle chiavi `voci` di `data/consulta_pob2.json`.

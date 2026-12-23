@@ -291,6 +291,19 @@
     "rankedboost-minion-infernalist-1.0",
     "outputlag-witch-class-1.0"
    ]
+  },
+  {
+   "id": "2026-12-23-consulta",
+   "data": "2026-12-23",
+   "sezione": "servitori",
+   "cosa": "Nuova sezione Consulta: consigli delle 4 guide per fascia di livello e supporti migliori da PoB2, con ricerca. I consigli su gemme e servitori lasciano «Consigli per atto».",
+   "perche": "Richiesta di Giuseppe: interrogare le guide per incantesimo o servitore e confrontarle con PoB2",
+   "fonti": [
+    "metaroad-minion-army-1.0",
+    "mobalytics-aaron-levelling",
+    "rankedboost-minion-infernalist-1.0",
+    "outputlag-witch-class-1.0"
+   ]
   }
  ]
 }

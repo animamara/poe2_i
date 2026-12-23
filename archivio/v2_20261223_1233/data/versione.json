@@ -1,0 +1,12 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.7 · 23/12/2026",
+ "id": "2026-12-23-v5.7",
+ "novita": [
+  "Nuova sezione Consulta: scrivi un incantesimo, un servitore, uno spettro o un supporto e vedi cosa dicono le 4 guide per livello, accanto ai supporti migliori calcolati con PoB2",
+  "Senza cercare nulla, Consulta mostra i consigli delle guide per la tua fascia di livello; puoi scegliere le altre fasce",
+  "«Non citato dalle guide» è diverso da «Non consigliato», che compare solo quando lo scrive una guida",
+  "I ruoli dicono se li scrive la guida o se li ho dedotti io",
+  "Le gemme e i servitori dei Consigli per atto ora si aprono in Consulta; dalle tue gemme e dai tuoi servitori c'è un collegamento diretto"
+ ]
+}
