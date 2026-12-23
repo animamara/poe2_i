@@ -69,12 +69,15 @@ main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.col
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tab{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
 .tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
-.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-.opt{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:12px;border-radius:10px;background:var(--box);border:1px solid var(--line);min-height:110px}
-.opt[aria-pressed=true]{background:var(--box2);border:2px solid var(--fire)}
-.opt b{font-size:15px}.opt .s{font-size:13px;color:var(--mut)}
-.opt .gain{font-size:13px;font-weight:700;color:var(--okt);margin-top:auto}
-.opt .gain.z{color:var(--mut);font-weight:500}
+.prh{font-size:16px;margin:16px 0 8px}.prh .small{font-weight:400}
+.prl{display:grid;gap:8px}
+.pr{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;width:100%;text-align:left;padding:12px;border-radius:10px;background:var(--box);border:1px solid var(--line);color:inherit}
+.pr[aria-pressed=true]{background:var(--box2);border:2px solid var(--fire);padding:11px}
+.pr .n{font-size:28px;font-weight:700;line-height:1.1;color:#ffb27a;text-align:center}
+.pr b{font-size:16px}.pr .gain,.pr .s{display:block;font-size:14px;margin-top:3px}.pr .gain{font-weight:700;color:var(--okt)}.pr .s{color:var(--mut)}
+.pr .lab{font-weight:700;color:var(--ink)}.pr .w{color:var(--warn)}
+.pr.no{grid-template-columns:minmax(0,1fr);margin-bottom:6px;padding:10px 12px}.pr.no b{font-size:15px}
+details.fase .prl{margin-bottom:10px}
 .big{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;color:var(--fire2);line-height:1}
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:4px 10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line2);font-size:14px}
 .row:last-child{border-bottom:none}
@@ -152,8 +155,6 @@ details.fase.hl{animation:hl 1.2s ease-out}
  .tl .cur{border-color:var(--fire);background:#221a14}
  .tl a.path{border-style:dashed;border-color:var(--fire3)}
  .inl.on{display:block;margin-top:12px}
- .opts{grid-template-columns:minmax(0,1fr)}
- .opt{min-height:64px}
  .stack thead{display:none}.stack .r{text-align:left}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}
  .stack td,.stack tbody th{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}
  .stack td::before,.stack tbody th::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-weight:600}
@@ -202,10 +203,6 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 .note{grid-column:1/-1;margin-top:6px;padding:10px 12px;border-radius:8px;background:#1d3a5c;color:#d6e8fb;font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .addg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:8px;margin-top:10px}
 .addg input{min-height:44px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:#1a1816;color:var(--ink);font-size:16px}
-.swap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
-.swap .col{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--box)}
-.swap .col.out{border-top:4px solid var(--bad)}.swap .col.in{border-top:4px solid var(--ok)}
-.swap h3{font-size:15px;margin-bottom:8px;display:flex;gap:8px;align-items:center}
 .it{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 10px;padding:10px 8px;border-radius:8px;border:1px solid transparent;background:none;text-align:left;width:100%;color:inherit}
 .it[aria-pressed=true]{border:2px solid var(--fire);background:var(--box2)}
 .it>img,.it>span:first-child{grid-row:span 3}
@@ -258,7 +255,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
  .views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.vtab{padding:0 6px;font-size:13px}
  .fld{padding:8px}.num{gap:4px}.num button{width:36px}.num input{font-size:20px;padding:0 2px}.cfg-top,.resg{gap:8px}
  .gems{grid-template-columns:minmax(0,1fr)}
- .swap,.val{grid-template-columns:minmax(0,1fr)}
+ .val{grid-template-columns:minmax(0,1fr)}
  .need,.slots{grid-template-columns:repeat(2,minmax(0,1fr))}
  .addg{grid-template-columns:minmax(0,1fr)}
  .gd{grid-template-columns:minmax(0,1fr)}.gd .act{grid-row:auto}
@@ -268,7 +265,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 
 /* tablet (21/12, Giuseppe): le griglie seguono la larghezza della colonna principale, non dello schermo */
 @container main (max-width:680px){
- .mgrid,.ggrid,.swap,.val,.gems,.addg{grid-template-columns:minmax(0,1fr)}
+ .mgrid,.ggrid,.val,.gems,.addg{grid-template-columns:minmax(0,1fr)}
  .gd{grid-template-columns:minmax(0,1fr)}.gd .act{grid-row:auto}
  .pcard{grid-template-columns:44px minmax(0,1fr)}.pcard>img,.pcard>span:first-child{grid-row:auto;width:44px;height:44px}
  .pcard b{align-self:center}.pcard .stats,.pcard .gain{grid-column:1/-1}.pcard .side{grid-row:auto;grid-column:1/-1;text-align:left}
@@ -276,7 +273,6 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 }
 @container main (max-width:560px){
  .need,.slots{grid-template-columns:repeat(2,minmax(0,1fr))}
- .opts{grid-template-columns:minmax(0,1fr)}
  .stack thead{display:none}.stack .r{text-align:left}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}
  .stack td,.stack tbody th{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}
  .stack td::before,.stack tbody th::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-weight:600}
@@ -417,13 +413,13 @@ const srcLine=ids=>ids&&ids.length?`<span class="src">Fonti: ${ids.map(srcName).
 const tags=it=>`<span class="chip ${affChip(it.affidabilita)}">${esc(it.affidabilita)}</span>${it.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
 function opt2(id){for(const f of D.up?.fasce||[]){const o=f.opzioni.find(o=>o.id===id);if(o)return o}return null}
 function opt(){if(sel==='__item')return itemOpt();for(const f of D.up?.fasce||[]){const o=f.opzioni.find(o=>o.id===sel);if(o)return o}return null}
-function gain(o){const a=D.up.attuale;let best=null;
- for(const [k,l] of DPS){const b=a[k],c=o.dopo[k];if(c==null)continue;
+function gain(o,solo){const a=D.up.attuale;let best=null;
+ for(const [k,l] of DPS){const b=a[k],c=o.dopo[k];if(c==null||(solo&&k!==solo))continue;
   if(b==null){best={t:`${l}: nuovo, ${fmt(c)} DPS (PoB2)`};break}
   const g=D.up.gioco?.[k], p=b>0?(c-b)/b:0;
   const d=c-b;if(d>0.005&&(!best||p>best.p))best={d,p,t:g!=null?`${l} ${fmt(g,1)} → ≈${fmt(g*(1+p),1)} DPS (+${fmt(p*100,0)}%)`:`${l} ${fmt(b)} → ${fmt(c)} DPS (PoB2, +${fmt(p*100,0)}%)`}}
  if(best)return best.t;
- for(const [k,l] of DEF){const d=(o.dopo[k]??0)-(a[k]??0);if(Math.abs(d)>0.005)return `${l} ${fmt(a[k],0)} → ${fmt(o.dopo[k],0)}`}
+ for(const [k,l] of DEF){if(solo&&k!==solo)continue;const d=(o.dopo[k]??0)-(a[k]??0);if(Math.abs(d)>0.005)return `${l} ${fmt(a[k],0)} → ${fmt(o.dopo[k],0)}`}
  return null}
 
 function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,v])=>k.startsWith('dps:')&&v!=null);return list.map(([k,l])=>{
@@ -502,7 +498,7 @@ const debSi=()=>new Set(Object.entries(CFG.deb||{}).filter(([k,v])=>v==='si').ma
 function debTags(oid){const si=debSi();return debCats().filter(c=>si.has(c.id)&&(c.opzioni||[]).includes(oid)).map(c=>c.nome)}
 function renderDeb(){const el=$('#debol');if(!D.deb){el.hidden=true;return}const v=CFG.deb||{};
  el.innerHTML=`<div class="sec-h"><h2 id="debH">Debolezze</h2><span class="small mut">trovate dai tuoi dati · tu confermi o scarti</span></div>
- <p class="small" style="margin:0 0 12px">Quelle che confermi salgono in cima a «Cosa migliorare» con l'etichetta <span class="chip c-deb">risponde a</span>.</p>
+ <p class="small" style="margin:0 0 12px">Quelle che confermi salgono di priorità in «Cosa migliorare» con l'etichetta <span class="chip c-deb">risponde a</span>.</p>
  <div class="dgrid">${debCats().map(c=>{const s=DST[c.stato]||DST.miss,x=v[c.id];return `<div class="dcard${x==='si'?' conf':''}">
  <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><div class="grp">${esc(c.gruppo)}</div><h3>${esc(c.nome)}</h3></div><span class="chip ${s[1]}">${esc(s[0])}</span></div>
  <div><div class="lab">Cosa vedo</div>${c.vedo.map(r=>`<div class="dv"><span>${esc(r.k)}</span><b style="color:${DCOL[r.c]||'var(--ink)'}">${esc(r.v)}</b></div>`).join('')}</div>
@@ -513,6 +509,42 @@ function renderDeb(){const el=$('#debol');if(!D.deb){el.hidden=true;return}const
  <div style="margin-top:12px"><label for="debNota" style="font-weight:700">Altro che senti in gioco</label><p class="small mut" style="margin:2px 0 6px">Una riga libera: la leggo al prossimo aggiornamento e, se si può misurare, diventa una categoria.</p>
  <textarea id="debNota" rows="2" style="width:100%;box-sizing:border-box;background:#14110f;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit" placeholder="es. i servitori muoiono contro i boss dell'Atto 2">${esc(CFG.deb_nota||'')}</textarea></div>
  <p class="small mut" style="margin:10px 0 0">${esc(D.deb.origine)}</p>`}
+/* Ordine di priorità: le regole (classe, motivo) stanno in data/priorita.json; guadagni, livelli e servitori accesi vengono dai dati e dalla Configurazione */
+const prioRegola=id=>D.prio?.voci?.[id]||D.prio?.voci?.[id.replace(/\d+$/,'')]||{};
+const nPunti=o=>+(/\((\d+) punti\)/.exec(o.titolo)||/^(\d+) punt/.exec(o.descrizione||'')||[0,1])[1];
+function prioFatto(o,G){ // motivo per cui l'opzione non serve adesso, oppure null
+ const m=/^(.*) a liv\. (\d+)$/.exec(o.titolo),g=m&&G.find(x=>x.nome===m[1]);
+ if(g&&g.liv>=+m[2])return `già fatto: è a liv. ${g.liv}`;
+ if(g&&g.srvDef[0]>0&&g.srv===0)return 'adesso non lo evochi';
+ const c=(D.pas?.consigliati||[]).find(c=>c.opzione===o.id);if(c&&(CFG.presi||[]).includes(c.id))return 'già preso';
+ return prioRegola(o.id).no||null}
+function prioLista(f){
+ const G=gemList(),cat=debCats(),scartata=id=>CFG.deb?.[id]==='no',ora=[],punti=[],no=[];
+ f.opzioni.forEach((o,i)=>{const v=prioRegola(o.id),t=debTags(o.id),motivo=prioFatto(o,G),g=(v.mostra&&gain(o,v.mostra))||gain(o)||v.guadagno||o.effetto;
+  if(motivo||!g){no.push({o,motivo:motivo||'nessun effetto su danno e difese misurate'});return}
+  const cop=cat.filter(c=>(c.opzioni||[]).includes(o.id));
+  const x={o,t,g,v,i,classe:t.length?0:cop.length&&cop.every(c=>scartata(c.id))?4:v.classe??4,n:v.n??99,attende:v.attende&&!scartata(v.attende)?cat.find(c=>c.id===v.attende&&c.stato!=='ok'):null};
+  if(o.tipo==='passivo'){x.serve=nPunti(o)===1?'1 punto passivo':`${nPunti(o)} punti passivi`;punti.push(x)}
+  else{x.orb=/castone/.test(o.titolo);const l=/ a liv\. (\d+)$/.exec(o.titolo);x.serve=x.orb?"1 Lesser Jeweller's Orb":l?`gemma grezza di liv. ${l[1]}`:'scambio di supporti';ora.push(x)}});
+ const r=cat.find(c=>c.id==='res'),mr=r?.mosse?.[0];
+ if(mr&&r.stato==='critica'&&!scartata('res')&&f===D.up.fasce.find(x=>x.atto==null||x.atto===attoSel))ora.push({equip:true,titolo:`Cambia ${mr.t}`,g:'Chiude il buco più grande nelle resistenze',v:{perche:mr.n},t:CFG.deb?.res==='si'?[r.nome]:[],classe:0,n:0,i:-1,serve:'un oggetto nuovo'});
+ const ord=(a,b)=>a.classe-b.classe||a.n-b.n||a.i-b.i;ora.sort(ord);punti.sort(ord);
+ const alto=[],dopo=[];let orb=false;
+ for(const x of ora){const rinvia=x.attende||(x.orb&&orb);if(!rinvia&&alto.length<(D.prio?.in_cima||5)){alto.push(x);if(x.orb)orb=true}else dopo.push(x)}
+ return {alto,dopo,punti,no}}
+function prioHtml(f,scambio){
+ const {alto,dopo,punti,no}=prioLista(f),min=+String(f.livelli).split('-')[0],liv=CFG.liv??D.stato?.personaggio?.livello,futuro=liv!=null&&liv<min;
+ const riga=(x,n)=>{const o=x.o;return `<button type="button" class="pr"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' data-goequip="1"'}><span class="n">${n}</span><span class="c"><b>${esc(o?o.titolo:x.titolo)}</b>${x.t.length?` <span class="chip c-deb">risponde a: ${esc(x.t.join(', ').toLowerCase())}</span>`:''}<span class="gain">${esc(x.g)}</span><span class="s">${esc(x.v.perche||o?.descrizione||'')}</span><span class="s"><span class="lab">Ti serve:</span> ${esc(x.serve)}${x.attende?` · <span class="w">prima risolvi: ${esc(x.attende.nome.toLowerCase())}</span>`:''}</span></span></button>`};
+ const lista=(L,da=1)=>`<div class="prl">${L.map((x,i)=>riga(x,da+i)).join('')}</div>`;
+ const liberi=CFG.punti,visti=new Set(no.map(x=>x.o.id)),scambi=[...(f.togli||[]),...(f.aggiungi||[])].filter(x=>!visti.has(x.opzione));
+ const vi=()=>debCats().find(c=>c.id==='attr')?.vedo||[],lg=+(/ a liv\. (\d+)$/.exec(f.opzioni.find(o=>o.tipo==='gemma')?.titolo||'')||[])[1],intO=+vi().find(r=>r.k==='Intelligenza')?.v,rq=vi().find(r=>/^Serve per gemme liv/.test(r.k)),intS=rq?+String(rq.v).split('/')[(rq.k.match(/\d+/g)||[]).indexOf(String(lg))]:NaN;
+ return `${D.prio?`<p class="small" style="margin:0 0 12px"><b>Come leggo la priorità.</b> ${esc(D.prio.regola)} <span class="chip ${affChip(D.prio.affidabilita)}">${esc(D.prio.affidabilita)}</span></p>`:''}
+ <h3 class="prh">${futuro?`Dal livello ${esc(min)}, in quest'ordine`:'Fai prima questo'}</h3>${intS>intO?`<p class="small" style="margin:0 0 8px;color:var(--warn)">Prima di tutto ti serve Intelligenza ${esc(intS)}: oggi ne hai ${esc(intO)}. Senza, le gemme non salgono a liv. ${esc(lg)}.</p>`:''}${alto.length?lista(alto):'<p class="small mut">Niente da fare in questa fascia.</p>'}
+ ${punti.length?`<h3 class="prh">Prossimi punti passivi <span class="small mut">${liberi!=null?`${liberi===0?'adesso non ne hai liberi':liberi===1?'ne hai 1 libero':`ne hai ${esc(liberi)} liberi`} · `:''}ordine a parte, perché non tolgono nulla alle gemme</span></h3>${lista(punti.slice(0,3))}`:''}
+ ${dopo.length||punti.length>3?`<details class="fase"><summary>Può aspettare <span class="chip c-off">${dopo.length+Math.max(0,punti.length-3)}</span></summary>${dopo.length?lista(dopo,alto.length+1):''}${punti.length>3?`<h3 class="prh">Altri punti passivi</h3>${lista(punti.slice(3),4)}`:''}</details>`:''}
+ ${no.length||scambi.length?`<details class="fase"><summary>Non serve adesso <span class="chip c-off">${no.length+scambi.length}</span></summary>
+ ${no.map(({o,motivo})=>`<button type="button" class="pr no" data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"><span class="c"><b>${esc(o.titolo)}</b><span class="s">${esc(motivo[0].toUpperCase()+motivo.slice(1))}.</span></span></button>`).join('')}
+ ${scambi.length?`<h3 class="prh">Scambi di gemme da provare</h3>${scambi.map(scambio).join('')}`:''}</details>`:''}`}
 function renderUp(){
  const U=D.up; if(!U){$('#upgrade').innerHTML='<h2 id="upH">Cosa migliorare</h2><p class="mut">Dati non disponibili.</p>';return}
  const ids=U.fasce.map((x,i)=>i).filter(i=>U.fasce[i].atto==null||U.fasce[i].atto===attoSel);
@@ -524,10 +556,7 @@ function renderUp(){
  $('#upgrade').innerHTML=`<div class="sec-h"><h2 id="upH">Cosa migliorare</h2><span class="small mut">${esc(nomeAtto)} · dal tuo build attuale</span></div>
  <div class="tabs" role="tablist">${ids.map(i=>`<button class="tab" role="tab" aria-selected="${i===fascia}" data-f="${i}">Liv. ${esc(U.fasce[i].livelli)}</button>`).join('')}</div>
  ${U.atto_nota?`<p class="small mut" style="margin:-4px 0 10px">${esc(U.atto_nota)}</p>`:''}
- <div class="swap"><div class="col out"><h3>Gemme da togliere o sostituire <span class="chip c-bad">${(f.togli||[]).length}</span></h3>${(f.togli||[]).map(scambio).join('')||'<p class="small mut" style="margin:0">Niente da togliere in questa fascia.</p>'}</div>
- <div class="col in"><h3>Gemme da aggiungere <span class="chip c-ok">${(f.aggiungi||[]).length}</span></h3>${(f.aggiungi||[]).map(scambio).join('')||'<p class="small mut" style="margin:0">Le guide validate non aggiungono gemme in questa fascia.</p>'}</div></div>
- ${U.avviso?`<p class="small" style="margin:0 0 10px;color:var(--warn)">${esc(U.avviso)}</p>`:''}<p class="small" style="margin:0 0 10px">${esc(f.sottotitolo)}</p>
- <div class="opts">${[...f.opzioni].map((o,i)=>({o,i,t:debTags(o.id)})).sort((x,y)=>(y.t.length>0)-(x.t.length>0)||x.i-y.i).map(({o,t})=>{const g=gain(o)||o.effetto;return `<button class="opt" aria-pressed="${o.id===sel}" data-o="${esc(o.id)}"><span><span class="chip ${o.tipo==='passivo'?'c-off':o.tipo==='gemma'?'c-fire':'c-guida'}">${esc(o.tipo)}</span>${t.map(n=>` <span class="chip c-deb">risponde a: ${esc(n.toLowerCase())}</span>`).join('')}</span><b>${esc(o.titolo)}</b><span class="s">${esc(o.descrizione)}</span>${o.nota?`<span class="s" style="color:var(--warn)">${esc(o.nota)}</span>`:''}<span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button>`}).join('')}</div>
+ ${prioHtml(f,scambio)}
  <div class="inl box" id="inl" style="padding:14px"></div>
  <p class="small mut" style="margin:12px 0 0">${esc(U.origine)} ${esc(U.nota)}</p>`;
  renderPanel();
@@ -1065,6 +1094,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(x=q('[data-spf]')){const [k,v]=x.dataset.spf.split(':');SPF[k]=v;ls.set('spf',SPF);spN=20;renderSpettri();return}
  if(q('#spMore')){spN+=20;renderSpLista();return}
  if(q('#spClr')){spQ='';spN=20;$('#spQ').value='';renderSpLista();$('#spQ').focus();return}
+ if(q('[data-goequip]')){const sc=$('#equip');if(sc.classList.contains('collapsed'))setColl(sc,false);sc.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(q('[data-goattr]')){const h=document.getElementById('attrPiano');if(h){const sc=h.closest('section');if(sc&&sc.classList.contains('collapsed'))setColl(sc,false);h.scrollIntoView({behavior:'smooth',block:'start'})}return}
  if(x=q('[data-deb]')){const [id,val]=x.dataset.deb.split(':');CFG.deb={...(CFG.deb||{})};CFG.deb[id]=CFG.deb[id]===val?null:val;saveCfg();renderDeb();renderUp();return}
  if(x=q('[data-preso]')){const id=x.dataset.preso;setPreso(id,!(CFG.presi||[]).includes(id));return}
@@ -1081,16 +1111,16 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bResetOk')){CFG={ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
- if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}
+ if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;fascia=-1;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}
  if(false){const d=document.getElementById('fase-'+a.dataset.fase);if(!d)return;
   document.querySelectorAll('details.fase').forEach(x=>x.open=x===d);d.classList.remove('hl');void d.offsetWidth;d.classList.add('hl');
   d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary').focus({preventScroll:true});return}
  const t=ev.target.closest('button');if(!t)return;
  if(t.dataset.f!=null){fascia=+t.dataset.f;sel=null;ls.set('fascia',fascia);ls.set('sel',sel);renderUp()}
  else if(t.dataset.o){sel=sel===t.dataset.o?null:t.dataset.o;ls.set('sel',sel);
-  document.querySelectorAll('.opt,.it[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===sel));renderPanel();renderPas();renderEquip();
+  document.querySelectorAll('.pr[data-o],.it[data-o]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===sel));renderPanel();renderPas();renderEquip();
   if(sel&&t.closest('#upgrade')&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
- else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.opt,.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
+ else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.pr[data-o],.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
  else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
 document.addEventListener('keydown',ev=>{if(['spQ','gwQ'].includes(ev.target.id)&&ev.key==='Enter')ev.target.blur()});
 document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='spQ'){spQ=t.value;spN=20;renderSpLista();return}if(t.id==='gwQ'){gwQ=t.value;$('#gwClr').hidden=!gwQ;renderGwRis();return}if(t.dataset.gwf){setGw(t.dataset.id,t.dataset.gwf,num(t.value));return}if(t.dataset.spk){setSpir(t.dataset.spk,num(t.value),num(t.dataset.liv));return}if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
@@ -1105,7 +1135,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo'].map(get));D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita'].map(get));D.prio=prio;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;

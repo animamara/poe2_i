@@ -1,10 +1,11 @@
 {
  "schema": "backup_db/v1",
- "data": "2026-12-22T11:55:36.379686+00:00",
+ "data": "2026-12-23T10:18:07.970786+00:00",
  "config": {
   "deb": {
    "mana": "si"
   },
+  "deb_nota": "sono legato da pezzi di equipaggiamento che mi danno statistiche come forza e intelligenza, e per cambiarli ho necessità che ci sia forza e intelligenza adeguate, anche se le altre statistiche sono molto superiori. Questo mi limita\n",
   "fts": {
    "res_fulmine": "2026-12-21T23:11:50.531Z"
   },
@@ -72,85 +73,122 @@
     "srv": 3
    }
   },
+  "gemw": [
+   {
+    "id": "MusterSupport"
+   },
+   {
+    "id": "FeedingFrenzySupport"
+   }
+  ],
   "liv": 30,
+  "ordine": {
+   "main": [
+    "debol",
+    "upgrade",
+    "passivi",
+    "gemme",
+    "serv",
+    "spettri",
+    "atti",
+    "equip",
+    "config",
+    "salva",
+    "guida",
+    "storico"
+   ],
+   "side": [
+    "p-vita",
+    "p-dps",
+    "p-res",
+    "p-cap"
+   ]
+  },
   "possedute": [],
+  "pref": [
+   "Metadata/Monsters/BloodBathers/VaalApparition/SunVaalApparition",
+   "Metadata/Monsters/IgguranRaider/BladeStalker"
+  ],
   "punti": 0,
   "res": {
    "fulmine": 37
   },
-  "ts": "2026-12-22T01:35:00.000Z",
-  "vita": 532,
-  "deb_nota": "sono legato da pezzi di equipaggiamento che mi danno statistiche come forza e intelligenza, e per cambiarli ho necessità che ci sia forza e intelligenza adeguate, anche se le altre statistiche sono molto superiori. Questo mi limita\n"
+  "spir": [
+   {
+    "k": "s:Metadata/Monsters/PlagueBringer/PlagueBringer",
+    "v": 84
+   }
+  ],
+  "ts": "2026-12-22T19:56:27.114Z",
+  "vita": 532
  },
  "livelli": [
   {
+   "data": "2026-12-20",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
    "livello": 24,
-   "data": "2026-12-20",
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 37,
+    "fulmine": 37,
+    "fuoco": 70
+   },
    "ts": "2026-12-20T12:50:25.929Z",
-   "vita": 472,
-   "es": 242,
-   "dps": {
-    "Fireball": 134.8,
-    "Flame Wall": 64.3,
-    "Spark": 67.2
-   },
-   "origine": "configurazione",
-   "res": {
-    "caos": 0,
-    "freddo": 37,
-    "fulmine": 37,
-    "fuoco": 70
-   }
+   "vita": 472
   },
   {
-   "livello": 25,
    "data": "2026-12-20",
-   "ts": "2026-12-20T15:11:37.481Z",
-   "vita": 472,
-   "es": 242,
    "dps": {
     "Fireball": 134.8,
     "Flame Wall": 64.3,
     "Spark": 67.2
    },
+   "es": 242,
+   "livello": 25,
    "origine": "configurazione",
    "res": {
     "caos": 0,
     "freddo": 37,
     "fulmine": 37,
     "fuoco": 70
-   }
+   },
+   "ts": "2026-12-20T15:11:37.481Z",
+   "vita": 472
   },
   {
-   "livello": 26,
    "data": "2026-12-21",
-   "ts": "2026-12-21T02:03:10.629Z",
-   "vita": 480,
-   "es": 242,
    "dps": {
     "Fireball": 134.8,
     "Flame Wall": 64.3,
     "Spark": 67.2
    },
+   "es": 242,
+   "livello": 26,
    "origine": "configurazione",
    "res": {
     "caos": 0,
     "freddo": 37,
     "fulmine": 48,
     "fuoco": 70
-   }
+   },
+   "ts": "2026-12-21T02:03:10.629Z",
+   "vita": 480
   },
   {
-   "livello": 29,
    "data": "2026-12-21",
-   "ts": "2026-12-21T23:11:50.531Z",
-   "vita": 532,
-   "es": 242,
    "dps": {
     "Fireball": 134.8,
     "Flame Wall": 64.3,
     "Spark": 67.2
    },
+   "es": 242,
+   "livello": 29,
    "origine": "configurazione",
    "res": {
     "caos": 0,
@@ -161,10 +199,43 @@
    "spirito": {
     "libero": 16,
     "tot": 197
-   }
+   },
+   "ts": "2026-12-21T23:11:50.531Z",
+   "vita": 532
+  },
+  {
+   "data": "2026-12-22",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
+   "livello": 30,
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 52,
+    "fulmine": 37,
+    "fuoco": 44
+   },
+   "spirito": {
+    "libero": 2,
+    "tot": 197
+   },
+   "ts": "2026-12-22T19:56:27.114Z",
+   "vita": 532
   }
  ],
- "decisioni": [],
- "guide_nuove": [],
- "scelte": []
+ "decisioni": [
+  {
+   "canale": "app",
+   "data": "2026-12-23T10:17:21.461Z",
+   "id_fonte": "rankedboost-minion-infernalist-1.0",
+   "motivo": "Deciso dall'app",
+   "stato": "VALIDATA",
+   "ts": 1798021041452
+  }
+ ],
+ "guide_nuove": []
 }
