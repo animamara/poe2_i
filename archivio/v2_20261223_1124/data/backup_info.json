@@ -1,7 +1,7 @@
 {
  "schema": "backup_info/v1",
- "ultimo": "2026-12-23T10:20:59.827019+00:00",
- "file": "backup/db_20261223_1020.json",
+ "ultimo": "2026-12-23T10:24:13.341771+00:00",
+ "file": "backup/db_20261223_1024.json",
  "dove": [
   "repo",
   "Drive"

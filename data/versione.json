@@ -3,7 +3,8 @@
  "versione": "v5.2 · 23/12/2026",
  "id": "2026-12-23-v5.2",
  "novita": [
-  "Guida: le guide da valutare sono in cima e ogni riga mostra il sito, così Metaroad e Maxroll non si confondono più",
+  "Guida: in alto scegli le basi della build (servitori, elementi, vita, mana o Energy Shield) e l'ordine delle guide si ricalcola",
+  "Guida: ogni guida ha un punteggio e il nome del sito; in vista ci sono solo quelle da valutare per prime, il resto è ripiegato",
   "Cosa migliorare: un solo elenco numerato, dalla mossa più importante in giù, con guadagno, motivo e cosa ti serve",
   "I punti passivi hanno un ordine a parte; il resto è ripiegato in «Può aspettare» e «Non serve adesso», con il motivo",
   "L'ordine si aggiorna quando confermi una debolezza o cambi il livello di una gemma in Configurazione"

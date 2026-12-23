@@ -69,6 +69,12 @@ main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.col
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tab{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
 .tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
+.basi{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--box);margin-bottom:14px}
+.basr{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;margin-top:8px}.basr>span{font-weight:700;font-size:14px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:none;color:var(--mut);font-size:14px}
+.seg button[aria-pressed=true]{border-color:var(--fire);background:#221a14;color:var(--ink);font-weight:700}
+@container main (max-width:560px){.basr{grid-template-columns:76px minmax(0,1fr);gap:8px}.seg button{padding:0 10px;font-size:13px}}
+.gpt{display:inline-block;min-width:34px;margin-right:8px;font-size:20px;font-weight:700;color:#ffb27a}.gperche{display:block;color:var(--ink)}
 .gsito{display:inline-block;padding:1px 8px;margin-right:4px;border:1px solid var(--line);border-radius:6px;background:var(--box2);color:#ffb27a;font-size:13px;font-weight:700}
 .prh{font-size:16px;margin:16px 0 8px}.prh .small{font-weight:400}
 .prl{display:grid;gap:8px}
@@ -873,17 +879,38 @@ const GSTATO={VALIDATA:'c-ok','IN ATTESA':'c-wait',RIFIUTATA:'c-bad',SCADUTA:'c-
 let decisioniApp={}, guideNuove=[], notaGuida=null;
 function guideElenco(){const F=Object.values(D.fonti||{}).filter(f=>/guida|video|tier/i.test(f.tipo||''));
  return F.map(f=>({...f,stato:decisioniApp[f.id]?.stato||f.stato})).concat(guideNuove.map(g=>({id:g.id,titolo:g.nome,autore:'',link:g.link,stato:'IN ATTESA',sintesi:'Aggiunta da te: riassunto in arrivo.'})))}
-/* Prima le guide da valutare (scadute comprese), poi le validate, poi le rifiutate. Una guida appena validata resta dov'era, con il messaggio da copiare */
-const GPERT={alta:0,media:1,bassa:2};
+/* Punteggio 0-100: serve solo a ordinare, valida o rifiuta sempre Giuseppe. Si calcola dai campi di fonti.json, quindi vale anche per le guide aggiunte in seguito */
+const LANCIO_1_0='2026-12-11';
+/* Basi della build scelte da Giuseppe (CFG.basi, salvate nel db). Danno i 50 punti di vicinanza: base scelta come «sì»/«principale» pesa di più, «secondo» di meno; con «no» si tolgono punti se la guida ci punta. criteri in fonti.json: 0 assente, 1 presente, 2 centrale, mancante = non indicato */
+const BASI0={servitori:'si',fuoco:'principale',fulmine:'secondo',freddo:'no',caos:'no',risorsa:null};
+const basi=()=>({...BASI0,...(CFG.basi||{})});
+const BASIK=[['servitori','Servitori',[['si','Sì'],['no','No']]],...[['fuoco','Fuoco'],['fulmine','Fulmine'],['freddo','Freddo'],['caos','Caos']].map(([k,n])=>[k,n,[['principale','Principale'],['secondo','Secondo'],['no','No']]]),['risorsa','Basata su',[['vita','Vita'],['mana','Mana'],['es','Energy Shield']]]];
+const PESO={si:15,principale:25,secondo:10};
+function guidaPunti(g){const c=g.criteri;if(!c)return {p:null,voci:[g.sito&&!g.letta_direttamente?'non riesco a leggerla: senza punteggio':'punteggio dopo la prima lettura']};
+ const B=basi(),voci=[],v=String(g.versione_gioco||''),agg=g.ultimo_aggiornamento||g.data_pubblicazione||'';let p=0,tot=0,pres=0,via=0;
+ const conta=(k,n,w)=>{tot+=w;pres+=w*(c[k]||0)/2;voci.push(`${n}: ${c[k]==null?'non indicato':['no','in parte','sì'][c[k]]}`)};
+ for(const [k,n] of BASIK){if(k==='risorsa')continue;const w=PESO[B[k]];if(w)conta(k,n.toLowerCase(),w);else if(c[k]===2){via+=15;voci.push(`punta su ${n.toLowerCase()}, che non vuoi`)}}
+ if(B.risorsa)conta(B.risorsa,{vita:'vita',mana:'mana',es:'Energy Shield'}[B.risorsa],10);
+ p+=tot?50*pres/tot:0;p-=via;
+ const ver=g.pre_1_0||!/^1\./.test(v)?0:/pre-lancio|anticipazioni|WIP|preview|dal titolo/i.test(v)?12:25;p+=ver;voci.push(ver===25?'per la 1.0':ver?'1.0 non definitiva':'prima della 1.0');
+ if(g.letta_direttamente)p+=10;else voci.push('non letta per intero');
+ if(agg>=LANCIO_1_0){p+=15;voci.push(`del ${+agg.slice(8,10)}/${agg.slice(5,7)}`)}else voci.push(agg?'ferma a prima del lancio':'senza data');
+ if(g.cautela){p-=g.cautela.punti;voci.push(g.cautela.motivo)}
+ return {p:Math.max(0,Math.round(p)),voci}}
+const basiHtml=()=>{const B=basi();return `<div class="basi"><h3 class="prh" style="margin-top:0">Le basi della tua build</h3>${BASIK.map(([k,n,o])=>`<div class="basr"><span id="bs_${k}">${n}</span><div class="seg" role="group" aria-labelledby="bs_${k}">${o.map(([v,l])=>`<button type="button" data-bk="${k}" data-bv="${v}" aria-pressed="${B[k]===v}">${l}</button>`).join('')}</div></div>`).join('')}<p class="small mut" style="margin:8px 0 0">Cambiano solo il punteggio e l'ordine delle guide qui sotto. «Basata su» può restare vuoto: tocca di nuovo la scelta per toglierla.</p></div>`};
 function guidaRiga(g){const aut=g.autore&&!/^non /.test(g.autore)&&g.autore!==g.sito?g.autore:'';
- return `<div class="gd" data-gid="${esc(g.id)}"><div>${g.sito?`<span class="gsito">${esc(g.sito)}</span> `:''}<b>${/^https:\/\//.test(g.link||'')?`<a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.titolo)}</a>`:esc(g.titolo)}</b>${aut?` <span class="small mut">· ${esc(aut)}</span>`:''} <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span>${g.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}${g.uso==='alternativa'?' <span class="chip c-alt">alternativa</span>':''}</div>
+ return `<div class="gd" data-gid="${esc(g.id)}"><div>${`<span class="gpt" title="Punteggio da 0 a 100">${g.pt.p??'–'}</span>`}${g.sito?`<span class="gsito">${esc(g.sito)}</span> `:''}<b>${/^https:\/\//.test(g.link||'')?`<a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.titolo)}</a>`:esc(g.titolo)}</b>${aut?` <span class="small mut">· ${esc(aut)}</span>`:''} <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span>${g.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}${g.uso==='alternativa'?' <span class="chip c-alt">alternativa</span>':''}</div>
  <div class="act">${g.stato!=='VALIDATA'?`<button type="button" class="ok" data-gv="${esc(g.id)}">Valida</button>`:''}${g.stato!=='RIFIUTATA'?`<button type="button" class="no" data-gr="${esc(g.id)}">Rifiuta</button>`:''}</div>
- <div class="sum">${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div>
+ <div class="sum"><span class="gperche">${esc(g.pt.voci.join(' · '))}</span>${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div>
  ${notaGuida===g.id?`<div class="note">Validata. Per farla entrare nel piano scrivimi in chat: <b>«aggiorna il piano con ${esc(g.titolo)}${g.sito?` di ${esc(g.sito)}`:''}»</b> <button type="button" class="btn" data-copy="aggiorna il piano con ${esc(g.titolo)}${g.sito?` di ${esc(g.sito)}`:''}" style="min-height:36px">Copia</button></div>`:''}</div>`}
 function renderGuide(){const el=$('#glist');if(!el)return;
- const L=guideElenco(),gruppo=g=>notaGuida===g.id||g.stato==='IN ATTESA'||g.stato==='SCADUTA'?0:g.stato==='VALIDATA'?1:2;
- const ord=(a,b)=>(a.pre_1_0?1:0)-(b.pre_1_0?1:0)||(GPERT[a.pertinenza_build]??3)-(GPERT[b.pertinenza_build]??3)||String(b.ultimo_aggiornamento||'').localeCompare(String(a.ultimo_aggiornamento||''));
- el.innerHTML=['Da valutare','Validate','Rifiutate'].map((t,i)=>{const G=L.filter(g=>gruppo(g)===i).sort(ord);return G.length?`<h3 class="prh">${t} <span class="chip ${['c-wait','c-ok','c-bad'][i]}">${G.length}</span></h3>${G.map(guidaRiga).join('')}`:''}).join('')}
+ const aperti=new Set([...el.querySelectorAll('details[open]')].map(d=>d.dataset.gg));
+ const L=guideElenco().map(g=>({...g,pt:guidaPunti(g)})).sort((a,b)=>(b.pt.p??-1)-(a.pt.p??-1)||String(b.ultimo_aggiornamento||'').localeCompare(String(a.ultimo_aggiornamento||'')));
+ const val=g=>g.stato==='IN ATTESA'||g.stato==='SCADUTA',da=L.filter(val),alte=da.filter(g=>g.pt.p>=70).slice(0,3),fatta=L.filter(g=>g.id===notaGuida&&!val(g)),altri=L.filter(g=>!fatta.includes(g));
+ const piega=(k,t,c,G)=>G.length?`<details class="fase" data-gg="${k}"${aperti.has(k)?' open':''}><summary>${t} <span class="chip ${c}">${G.length}</span></summary>${G.map(guidaRiga).join('')}</details>`:'';
+ el.innerHTML=basiHtml()+`<p class="small mut" style="margin:0 0 4px">Il punteggio va da 0 a 100: vicina alle tue basi (50), scritta per la 1.0 (25), aggiornata dopo il lancio (15), letta per intero (10). Tolgo punti a quelle poco affidabili. Ordina soltanto: decidi tu cosa validare.</p>
+ ${fatta.map(guidaRiga).join('')}<h3 class="prh">Da valutare per prime <span class="chip c-wait">${alte.length}</span></h3>${alte.map(guidaRiga).join('')||'<p class="small mut" style="margin:0 0 8px">Nessuna guida in attesa arriva a 70 punti: non c\'è niente di urgente da leggere.</p>'}
+ ${piega('altre','Altre in attesa, meno utili','c-off',da.filter(g=>!alte.includes(g)))}${piega('val','Già validate','c-ok',altri.filter(g=>g.stato==='VALIDATA'))}${piega('rif','Rifiutate','c-bad',altri.filter(g=>g.stato==='RIFIUTATA'))}`}
 async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};notaGuida=stato==='VALIDATA'?id:null;renderGuide();renderServ();
  if(DB){try{await DB.doc(`decisioni/${ts}-${id}`).set({id_fonte:id,stato,motivo:'Deciso dall\'app',data:new Date().toISOString(),canale:'app',ts})}catch(e){}}}
 
@@ -1101,6 +1128,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(x=q('[data-spf]')){const [k,v]=x.dataset.spf.split(':');SPF[k]=v;ls.set('spf',SPF);spN=20;renderSpettri();return}
  if(q('#spMore')){spN+=20;renderSpLista();return}
  if(q('#spClr')){spQ='';spN=20;$('#spQ').value='';renderSpLista();$('#spQ').focus();return}
+ if(x=q('[data-bk]')){const k=x.dataset.bk,v=x.dataset.bv;CFG.basi={...basi(),[k]:k==='risorsa'&&basi()[k]===v?null:v};saveCfg();renderGuide();document.querySelector(`[data-bk="${k}"][data-bv="${v}"]`)?.focus({preventScroll:true});return}
  if(q('[data-goequip]')){const sc=$('#equip');if(sc.classList.contains('collapsed'))setColl(sc,false);sc.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(q('[data-goattr]')){const h=document.getElementById('attrPiano');if(h){const sc=h.closest('section');if(sc&&sc.classList.contains('collapsed'))setColl(sc,false);h.scrollIntoView({behavior:'smooth',block:'start'})}return}
  if(x=q('[data-deb]')){const [id,val]=x.dataset.deb.split(':');CFG.deb={...(CFG.deb||{})};CFG.deb[id]=CFG.deb[id]===val?null:val;saveCfg();renderDeb();renderUp();return}
@@ -1113,9 +1141,9 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bExp')){const j=cfgJson();$('#ioBox').innerHTML=`<p class="small mut">Copiato negli appunti: incollalo in chat o tienilo come file.</p><textarea readonly>${esc(j)}</textarea>`;navigator.clipboard?.writeText(j).catch(()=>{});return}
  if(q('#bImp')){$('#ioBox').innerHTML=`<p class="small mut">Incolla una configurazione esportata, oppure scegli il file.</p><textarea id="impTxt" placeholder='{"schema":"config/v1", …}'></textarea><div class="io" style="margin-top:6px"><input type="file" id="impFile" accept=".json,.txt" aria-label="File da importare"><button type="button" class="btn" id="bImpOk">Importa</button></div><p class="small" id="impMsg"></p>`;return}
  if(q('#bImpOk')){try{const c=JSON.parse($('#impTxt').value);if(c.schema!=='config/v1')throw 0;delete c.schema;delete c.esportato;CFG=c;saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Configurazione importata.</p>'}catch(e){$('#impMsg').textContent='Formato non riconosciuto: serve un testo esportato da qui.';$('#impMsg').style.color='var(--badt)'}return}
- if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
+ if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, le basi della build, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
  if(q('#bResetNo')){$('#ioBox').innerHTML='';return}
- if(q('#bResetOk')){CFG={ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
+ if(q('#bResetOk')){CFG={basi:CFG.basi,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
  if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;fascia=-1;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}
