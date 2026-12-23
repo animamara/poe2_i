@@ -192,6 +192,34 @@
     "tot": 197,
     "libero": null
    }
+  },
+  {
+   "livello": 33,
+   "data": "2026-12-23",
+   "origine": "export PoB2",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 171.11,
+    "Infernal Hound": 169.76,
+    "Spark": 296.64,
+    "Fireball": 430.85,
+    "Flame Wall": 39.34,
+    "Unearth": 112.2,
+    "Adorned Scarab": 125.04
+   },
+   "vita": 571.0,
+   "es": 201.0,
+   "res": {
+    "fuoco": 36.0,
+    "freddo": 42.0,
+    "fulmine": 74.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 197,
+    "libero": null
+   },
+   "nota": "penalità Atto 3 (-20%)"
   }
  ]
 }

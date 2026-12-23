@@ -1,0 +1,42 @@
+{
+ "attuale_sc": {
+  "ehp": 1837.0,
+  "dps": 125.0
+ },
+ "scarab_ms": {
+  "ehp": 2826.0,
+  "dps": 76.4
+ },
+ "attuale_ho": {
+  "ehp": 1831.0,
+  "dps": 169.8
+ },
+ "hound_wf": {
+  "ehp": 1414.0,
+  "dps": 169.8
+ },
+ "scarab_army": {
+  "ehp": 2295.0,
+  "dps": 125.0
+ },
+ "attuale_wa": {
+  "ehp": 2255.0,
+  "dps": 17.0
+ },
+ "warrior_rage": {
+  "ehp": 1782.0,
+  "dps": 17.0
+ },
+ "ph_ms": {
+  "ehp": 3820.0,
+  "dps": 107.3
+ },
+ "attuale_ph": {
+  "ehp": 2483.0,
+  "dps": 171.1
+ },
+ "ph_army": {
+  "ehp": 3112.0,
+  "dps": 171.1
+ }
+}

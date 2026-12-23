@@ -1,5 +1,5 @@
 """Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
-Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv30.json tools/pob2_headless/debolezze_req_liv30.json
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv33.json tools/pob2_headless/debolezze_req_liv33.json
 Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
 di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
 scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.
@@ -39,16 +39,16 @@ mosse = [{'t': f"Passivo {c['nome']} ({len(c['path'])} punt{'o' if len(c['path']
 cats.append({'id': 'mana', 'gruppo': 'Risorse', 'nome': 'Mana', 'stato': 'critica' if reg < cost else 'occhio' if reg < cost * 1.2 else 'ok',
   'vedo': [{'k': 'Rigenerazione', 'v': f"{f(reg)} al secondo", 'c': 'ink'}, {'k': 'Spark lanciato di continuo', 'v': f"{f(cost)} al secondo", 'c': 'ink'},
            {'k': 'Saldo', 'v': f"{'+' if reg>=cost else '−'}{f(abs(reg-cost))} al secondo", 'c': 'bad' if reg < cost else 'ok'}, {'k': 'Mana massimo', 'v': f(b['Mana'], 0), 'c': 'ink'}],
-  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'Spark liv. 8: 30,6/s', 'n': 'Il costo di Spark lanciato di continuo sale a 30,6/s con la gemma a liv. 8, 34,2/s a liv. 9, 37,8/s a liv. 10 (PoB2, 21/12): dall\'albero restano pochi nodi di rigenerazione, il resto dovrà venire dagli oggetti.'}], 'opzioni': ['p-manab', 'p-mregen']})
+  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'il costo sale con il livello', 'n': 'Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma circa quanto rigeneri. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo.'}], 'opzioni': ['spark_cd', 'fireball_cc', 'p-manab', 'p-mregen']})
 # Attributi
 I, S = b['Int'], b['Str']; ir = req['int_req']
 cap = st.get('capacita_supporti')  # non nell'export: valori da Configurazione nell'app
 attr1 = [c for c in C if c['nome'] == 'Attribute' and len(c['path']) == 1]
 ib = [c for c in best('Int') if c['nome'] != 'Attribute']
-mosse = [{'t': '«+5 a un attributo» (1 punto)', 'd': '+5 Int o For', 'n': f"{len(attr1)} nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a {f(I+5,0)}, quasi il {ir['9']} che serve per le gemme a liv. 9 (liv. 31)."}]
+mosse = [{'t': '«+5 a un attributo» (1 punto)', 'd': '+5 Int o For', 'n': f"{len(attr1)} nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a {f(I+5,0)}: le gemme a liv. 10 (liv. 36) ne chiedono {ir['10']}."}]
 mosse += [{'t': f"{c['nome']} ({len(c['path'])} punti)", 'd': f"+{f(c['v']['Int']-I,0)} Int", 'n': c['stats'].replace(' · ', ', ') + '.'} for c in ib[:1]]
 # Pezzi che «tengono» gli attributi (nota di Giuseppe 21/12: non può cambiarli senza perdere Forza/Intelligenza richieste)
-RS, RI = req['str_req'], ir['8']
+RS, RI = req['str_req'], ir['9']
 legati = []
 for sl in eq['slot']:
     fz, it = sl['valori'].get('forza', 0), sl['valori'].get('intelligenza', 0)
@@ -56,8 +56,8 @@ for sl in eq['slot']:
     if it and I - it < RI: legati.append((sl, 'Intelligenza', it, RI - (I - it)))
 for sl, at, v, serve in legati:
     mosse.insert(0, {'t': f"{sl['slot']} {sl['nome']}: ti tiene {'la Forza' if at=='Forza' else "l'Intelligenza"}", 'd': f"+{v} {at[:3]}",
-      'n': f"Senza questo pezzo scendi a {f((S if at=='Forza' else I)-v,0)}, sotto i {RS if at=='Forza' else RI} richiesti{'' if at=='Forza' else ' dalle gemme a liv. 8'}: il sostituto deve darne almeno {f(serve,0)}. Ogni punto «+5 {at}» preso nell'albero abbassa questa soglia di 5."})
-cats.append({'id': 'attr', 'gruppo': 'Attributi', 'nome': 'Intelligenza e Forza', 'stato': 'critica' if I < ir['8'] else 'occhio' if I < ir['10'] else 'ok',
+      'n': f"Senza questo pezzo scendi a {f((S if at=='Forza' else I)-v,0)}, sotto i {RS if at=='Forza' else RI} richiesti{'' if at=='Forza' else ' dalle gemme a liv. 9'}: il sostituto deve darne almeno {f(serve,0)}. Ogni punto «+5 {at}» preso nell'albero abbassa questa soglia di 5."})
+cats.append({'id': 'attr', 'gruppo': 'Attributi', 'nome': 'Intelligenza e Forza', 'stato': 'critica' if I < ir['9'] else 'occhio' if I < ir['10'] else 'ok',
   'vedo': [{'k': 'Intelligenza', 'v': f(I, 0), 'c': 'ink'}, {'k': 'Serve per gemme liv. 9 / 10', 'v': f"{ir['9']} / {ir['10']}", 'c': 'warn' if I < ir['10'] else 'ok'},
            {'k': f"Forza (serve {req['str_req']})", 'v': f"{f(S, 0)} · margine {f(S-RS,0)}", 'c': 'warn' if S - RS < 10 else 'ok'},
            {'k': 'Pezzi da cui dipendi per gli attributi', 'v': ', '.join(f"{x[0]['slot']} ({x[1][:3]} +{x[2]})" for x in legati) or 'nessuno', 'c': 'warn' if legati else 'ok'},
@@ -77,7 +77,7 @@ cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': '
 # Danno
 cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
   'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
-  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_rapid', 'spark8', 'fireball8', 'spectre8']})
+  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_rapid', 'spark9', 'fireball9', 'spectre9']})
 # Piano «Attributi dagli oggetti» (mockup approvato da Giuseppe 21/12): attuale / alternativa per slot.
 # Alternative dai dati di PoB2 (Bases, ModItem): Amber Amulet implicito +10-15 For; suffissi For/Int +9-12 (liv. 11), +13-16 (liv. 22).
 SL = {x['k']: x for x in eq['slot']}
@@ -93,17 +93,17 @@ righe = [
  {'k': 'Gloves', 'tipo': 'libera', 'altro': 'fuoco +8, fulmine +10 (runa), mana, critico', 'alt': None, 'nota': 'Libera: diventano da resistenze.'},
  {'k': 'Weapon 1', 'tipo': 'libera', 'altro': 'la runa resta con lo scettro', 'alt': None, 'nota': 'Libera: puoi cambiare scettro senza pensare alla runa.'},
  {'k': 'Amulet', 'tipo': 'riceve', 'altro': '+1 incantesimi, ES +20, fuoco +12', 'alt': {'nome': 'Amber Amulet', 'bonus': '+10-15 Forza', 'altro': 'implicito; deve avere anche +1 incantesimi'}, 'nota': f"Prende la Forza della Cintura. Perdi fuoco +12 (sei al {f(b['FireResist'],0)}%)."},
- {'k': 'Helmet', 'tipo': 'riceve', 'altro': '+1 servitori, fuoco +8, vita, ES', 'alt': {'nome': 'elmo raro', 'bonus': '+13-16 Int', 'altro': 'suffisso (oggetti liv. 22+); deve tenere +1 servitori'}, 'nota': "Prende l'Int di Guanti e Scettro."},
+ {'k': 'Helmet', 'tipo': 'riceve', 'altro': '+1 servitori, fulmine +19, fuoco +10 (runa)', 'alt': {'nome': 'elmo raro', 'bonus': '+13-16 Int', 'altro': 'suffisso (oggetti liv. 22+); deve tenere +1 servitori'}, 'nota': "Havoc Visor dà già +9 Int: un elmo con +13-16 ne darebbe 4-7 in più."},
  {'k': 'Ring 1', 'tipo': 'riceve', 'altro': 'fulmine +28, Destrezza +16 (magico, suffisso già pieno)', 'alt': {'nome': 'anello raro', 'bonus': '+9-12 Forza', 'altro': 'con fulmine ~+28 e Destrezza (ti dà gli slot supporto Destrezza)'}, 'nota': "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo»."},
 ]
 for r in righe:
     sl = SL.get(r['k'], {}); r['slot'] = sl.get('slot', r['k']); r['nome'] = sl.get('nome', '—'); r['bonus'] = bon(r['k'])
 piano = {'righe': righe, 'base_forza': base_f, 'base_int': base_i,
   'totali': [{'n': 'Forza', 'att': S, 'alt': f"{f(base_f+10+9,0)}-{f(base_f+15+12,0)}", 'req': f"{RS} richiesti"},
-             {'n': 'Intelligenza', 'att': I, 'alt': f"{f(base_i+13,0)}-{f(base_i+16,0)}", 'req': f"{RI} per le gemme a liv. 8 ({ir['9']} al liv. 9: serve un altro pezzo)"},
+             {'n': 'Intelligenza', 'att': I, 'alt': f"{f(base_i+13,0)}-{f(base_i+16,0)}", 'req': f"{RI} per le gemme a liv. 9 ({ir['10']} al liv. 10)"},
              {'n': 'Destrezza', 'att': b['Dex'], 'alt': f(b['Dex'],0), 'req': f"{f(b['ReqDex'],0)} richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"}],
   'nota': f"Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = {f(base_f,0)} Forza e {f(base_i,0)} Int di base (classe + albero) più i nuovi pezzi."}
-out = {'attributi': {'forza': S, 'intelligenza': I, 'destrezza': b['Dex'], 'req_forza': RS, 'req_int': b['ReqInt'], 'req_int_gemme8': RI, 'req_destrezza': b['ReqDex'], 'piano': piano},
+out = {'attributi': {'forza': S, 'intelligenza': I, 'destrezza': b['Dex'], 'req_forza': RS, 'req_int': b['ReqInt'], 'req_int_gemme9': RI, 'req_destrezza': b['ReqDex'], 'piano': piano},
   'schema': 'debolezze/v1', 'aggiornato': up['aggiornato'], 'categorie': cats,
   'origine': "Calcolato con PoB2 0.27 sul tuo export (passivi raggiungibili in 1-3 punti, requisiti di attributo delle gemme) e sull'equipaggiamento. Soglie: resistenza critica se più di 20 punti sotto il limite; mana critico se rigeneri meno di quanto consuma Spark lanciato di continuo. Consigli DA VERIFICARE."}
 json.dump(out, open(R / 'debolezze.json', 'w'), ensure_ascii=False, indent=1)

@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (22/12 01:06, PoB2 0.27)",
- "decodificato_il": "2026-12-22T01:09:27.963040Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (23/12 21:54, PoB2 0.27)",
+ "decodificato_il": "2026-12-23T20:57:41.752038Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "Infernalist",
-  "livello": 30,
+  "livello": 33,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -32,31 +32,31 @@
   ]
  },
  "dps_abilita_principale": {
-  "TotalDPS": 218.5479648,
-  "CombinedDPS": 224.56755995321,
+  "TotalDPS": 288.81939428571,
+  "CombinedDPS": 296.63880252152,
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 544.0,
-  "scudo_energia": 242.0,
-  "mana": 310.0,
-  "armatura": 188.0,
-  "evasione": 24.0,
-  "res_fuoco": 44.0,
-  "res_freddo": 52.0,
-  "res_fulmine": 65.0,
+  "vita": 571.0,
+  "scudo_energia": 201.0,
+  "mana": 344.0,
+  "armatura": 262.0,
+  "evasione": 82.0,
+  "res_fuoco": 36.0,
+  "res_freddo": 42.0,
+  "res_fulmine": 74.0,
   "res_caos": 0.0,
-  "ehp_totale": 1381.1723734954
+  "ehp_totale": 1375.2915087141
  },
  "spirito": {
   "totale": 197.0,
   "libero": null,
-  "nota": "Totale da PoB2. PoB2 dice -28 libero (conta lo spettro, non gli Skeletal Warrior): valore reale mancante, inseriscilo in Configurazione."
+  "nota": "Totale da PoB2. PoB2 dice 16 libero (conta lo spettro, non gli Skeletal Warrior): valore reale mancante, inseriscilo in Configurazione."
  },
  "attributi": {
   "for": 59.0,
   "des": 23.0,
-  "int": 53.0
+  "int": 67.0
  },
  "gruppi_abilita": [
   {
@@ -66,13 +66,13 @@
    "gemme": [
     {
      "nome": "Summon Infernal Hound",
-     "livello": 8,
+     "livello": 9,
      "qualita": 0,
      "attiva": true,
      "supporto": false
     },
     {
-     "nome": "Wildfire",
+     "nome": "Elemental Army",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -107,7 +107,7 @@
      "supporto": true
     },
     {
-     "nome": "Rage I",
+     "nome": "Elemental Army",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -122,7 +122,7 @@
    "gemme": [
     {
      "nome": "Flame Wall",
-     "livello": 7,
+     "livello": 8,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -150,7 +150,7 @@
    "gemme": [
     {
      "nome": "Spectre: Adorned Scarab",
-     "livello": 7,
+     "livello": 8,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -178,7 +178,7 @@
    "gemme": [
     {
      "nome": "Raging Spirits",
-     "livello": 7,
+     "livello": 8,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -206,7 +206,7 @@
    "gemme": [
     {
      "nome": "Fireball",
-     "livello": 7,
+     "livello": 8,
      "qualita": 10,
      "attiva": true,
      "supporto": false
@@ -224,6 +224,13 @@
      "qualita": 0,
      "attiva": true,
      "supporto": true
+    },
+    {
+     "nome": "Unleash",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     }
    ]
   },
@@ -234,7 +241,7 @@
    "gemme": [
     {
      "nome": "Unearth",
-     "livello": 6,
+     "livello": 8,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -262,8 +269,8 @@
    "gemme": [
     {
      "nome": "Spark",
-     "livello": 7,
-     "qualita": 0,
+     "livello": 8,
+     "qualita": 5,
      "attiva": true,
      "supporto": false
     },
@@ -280,6 +287,13 @@
      "qualita": 0,
      "attiva": true,
      "supporto": true
+    },
+    {
+     "nome": "Projectile Acceleration",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
     }
    ]
   },
@@ -290,7 +304,7 @@
    "gemme": [
     {
      "nome": "Spectre: Plague Harvester",
-     "livello": 7,
+     "livello": 8,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -304,34 +318,6 @@
     },
     {
      "nome": "Minion Splash I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Skeletal Arsonist",
-     "livello": 6,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Multishot I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Elemental Armament I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -399,32 +385,32 @@
   ],
   "Helmet": [
    "Rarity: RARE",
-   "Agony Salvation",
-   "Twig Circlet",
-   "Energy Shield: 24",
-   "Unique ID: e6d42a2a797c6df733afc67e405dd24fefd9c07828697996e8a98be355fad5e8",
+   "Havoc Visor",
+   "Visored Helm",
+   "Armour: 74",
+   "Evasion: 58",
+   "Unique ID: a6b3c67ca7d45d1f302dbc09a5f837b1c7f75b681bdd9d932cf7fa736275b0e6",
    "Crafted: true",
-   "Prefix: {range:1,0.666667}LocalIncreasedEnergyShieldAndLife1",
-   "Prefix: {range:0,0}LocalIncreasedEnergyShieldAndMana1",
+   "Prefix: {range:1,0.75}LocalBaseArmourAndEvasionRating1",
+   "Prefix: None",
    "Prefix: None",
    "Suffix: {range:0.5}GlobalMinionSpellSkillGemLevel1",
-   "Suffix: {range:0.5}FireResist1",
-   "Suffix: None",
-   "Item Level: 10",
-   "Quality: 4",
+   "Suffix: {range:0.75}LightningResist3",
+   "Suffix: {range:0}Intelligence2",
+   "Item Level: 29",
+   "Quality: 6",
    "Sockets: S",
-   "Rune: Lesser Storm Rune",
-   "LevelReq: 0",
+   "Rune: Lesser Desert Rune",
+   "LevelReq: 16",
    "Implicits: 3",
    "{enchant}{rune}Bonded: +20 to maximum Life",
    "{enchant}{rune}Bonded: +20 to maximum Mana",
-   "{enchant}{rune}+10% to Lightning Resistance",
-   "{tags:defences,resource,life,energy_shield}{prefix}{range:1}(6-13)% increased Energy Shield",
-   "{tags:defences,resource,mana,energy_shield}{prefix}{range:0}(6-13)% increased Energy Shield",
-   "{tags:defences,resource,life,energy_shield}{prefix}{range:0.666667}+(7-10) to maximum Life",
-   "{tags:defences,resource,mana,energy_shield}{prefix}{range:0}+(6-8) to maximum Mana",
+   "{enchant}{rune}+10% to Fire Resistance",
+   "{tags:defences,armour,evasion}{prefix}{range:1}+(9-16) to Armour",
+   "{tags:defences,armour,evasion}{prefix}{range:0.75}+(6-10) to Evasion Rating",
    "{tags:minion,gem}{suffix}+1 to Level of all Minion Skills",
-   "{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}{range:0.5}+(6-10)% to Fire Resistance"
+   "{tags:attribute}{suffix}{range:0}+(9-12) to Intelligence",
+   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{range:0.75}+(16-20)% to Lightning Resistance"
   ],
   "Body Armour": [
    "Rarity: RARE",
@@ -629,30 +615,31 @@
   ],
   "Flask 2": [
    "Rarity: MAGIC",
-   "Aged Greater Mana Flask of the Foliage",
-   "Unique ID: 5dbc6aef97127d8cb7b5fe32559f7e585478b8c67c955a7d313727be0c04f637",
+   "Effervescent Colossal Mana Flask of the Copious",
+   "Unique ID: 26e6c8d818695f11ca8fd480767d13174f2bee854b8a42396aa353b6ed16b3e9",
    "Crafted: true",
-   "Prefix: {range:1}FlaskExtraManaCostsLife1",
-   "Suffix: {range:0.5}FlaskFillChargesPerMinute1",
-   "Item Level: 13",
+   "Prefix: {range:0.667}FlaskPartialInstantRecovery2",
+   "Suffix: {range:0}FlaskExtraCharges2__",
+   "Item Level: 31",
    "Quality: 0",
-   "LevelReq: 10",
+   "LevelReq: 30",
    "Implicits: 0",
-   "{suffix}Gains 0.15 Charges per Second",
-   "{tags:flask,resource,life,mana}{prefix}{range:1}(61-68)% increased Mana Recovered",
-   "{tags:flask,resource,life,mana}{prefix}Removes 15% of Mana Recovered from Life when used"
+   "{tags:flask}{prefix}{range:0.666667}(24-27)% of Recovery applied Instantly",
+   "{tags:flask}{suffix}{range:0}(31-38)% increased maximum Charges"
   ]
  },
  "passivi": {
-  "numero_nodi": 42,
+  "numero_nodi": 47,
   "nodi": [
    "2254",
+   "2732",
    "3242",
    "3823",
    "4456",
    "4739",
    "4748",
    "9642",
+   "11672",
    "13769",
    "14666",
    "15408",
@@ -660,6 +647,7 @@
    "17754",
    "17973",
    "18845",
+   "19125",
    "22314",
    "22691",
    "22820",
@@ -681,13 +669,15 @@
    "44871",
    "46213",
    "47555",
+   "49308",
    "51184",
    "53975",
    "54447",
    "55104",
    "57710",
    "59636",
-   "61027"
+   "61027",
+   "65393"
   ]
  },
  "stats_grezze": {
@@ -812,39 +802,39 @@
   "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
   "valori": {},
   "mancanti": [
-   "tutti i valori in gioco al liv. 30"
+   "tutti i valori in gioco al liv. 33"
   ]
  },
  "discrepanze_pob2": [
   {
    "campo": "dps:Summon Infernal Hound",
-   "pob2": 143.4,
+   "pob2": 169.8,
    "gioco": null,
    "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
   },
   {
    "campo": "spirito_libero",
-   "pob2": -28,
+   "pob2": 16,
    "gioco": null,
    "nota": "PoB2 conta lo spettro (84) ma non gli Skeletal Warrior: serve il valore in gioco"
   }
  ],
  "difese_effettive": {
-  "vita": 544,
-  "scudo_energia": 242,
-  "armatura": 188,
-  "riduzione_fisica_pct": 48,
-  "res_fuoco": 44,
-  "res_freddo": 52,
-  "res_fulmine": 65,
+  "vita": 571,
+  "scudo_energia": 201,
+  "armatura": 262,
+  "riduzione_fisica_pct": 53,
+  "res_fuoco": 36,
+  "res_freddo": 42,
+  "res_fulmine": 74,
   "res_caos": 0,
   "res_max": 75,
-  "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
+  "origine": "PoB2 0.27 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
  },
  "posizione": {
-  "atto": 2,
+  "atto": 3,
   "zona": null,
-  "origine": "config PoB2 di Giuseppe (penalità Atto 2), 21/12"
+  "origine": "config PoB2 di Giuseppe (penalità Atto 3, -20%), 23/12"
  },
  "dps": [
   {
@@ -902,23 +892,22 @@
    "nota": "Non nel build"
   }
  ],
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "ricalcolo_pob2": {
-  "data": "2026-12-22 export code_12122026.txt",
-  "config": "PoB2 0.27, Atto 2 (-10% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
+  "data": "2026-12-23 export code_12122026.txt",
+  "config": "PoB2 0.27, Atto 3 (-20% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
   "dps": {
-   "Summon Infernal Hound": 143.39,
-   "Skeletal Warrior": 18.73,
-   "Flame Wall": 29.78,
-   "Spectre: Adorned Scarab": 103.0,
-   "Raging Spirits": 89.48,
-   "Fireball": 277.01,
-   "Unearth": 67.8,
-   "Spark": 224.47,
-   "Spectre: Plague Harvester": 141.05,
-   "Skeletal Arsonist": 24.36
+   "Summon Infernal Hound": 169.76,
+   "Skeletal Warrior": 17.04,
+   "Flame Wall": 39.34,
+   "Spectre: Adorned Scarab": 125.04,
+   "Raging Spirits": 107.84,
+   "Fireball": 430.85,
+   "Unearth": 112.2,
+   "Spark": 296.64,
+   "Spectre: Plague Harvester": 171.11
   },
-  "nota": "Export pulito, liv. 30. Lo Skeletal Arsonist non è più nell'export (spento per lo Scarab): rimesso nel calcolo solo per confronto."
+  "nota": "Export pulito, liv. 33. Lo Skeletal Arsonist non è più nell'export."
  },
  "dps_gioco": {
   "dps:Spark": null,
@@ -926,7 +915,6 @@
   "dps:Flame Wall": null,
   "dps:Unearth": null,
   "dps:Raging Spirits": null,
-  "dps:Skeletal Arsonist": null,
   "dps:Skeletal Warrior": null,
   "dps:Summon Infernal Hound": null,
   "dps:Spectre: Plague Harvester": null,
@@ -969,34 +957,8 @@
   "origine": "non nel file di export"
  },
  "confronto_precedente": {
-  "data_prima": "2026-12-21",
+  "data_prima": "2026-12-22",
   "prima": {
-   "livello": 29,
-   "difese": {
-    "vita": 532,
-    "scudo_energia": 242,
-    "armatura": 188,
-    "riduzione_fisica_pct": 48,
-    "res_fuoco": 70,
-    "res_freddo": 52,
-    "res_fulmine": 37,
-    "res_caos": 0,
-    "res_max": 75,
-    "origine": "PoB2 0.27 con penalità Atto 2 (-10%), nessuno screenshot nuovo"
-   },
-   "dps_pob2": {
-    "Summon Infernal Hound": 144.92,
-    "Skeletal Warrior": 19.3,
-    "Spectre: Plague Harvester": 141.82,
-    "Spark": 190.35,
-    "Raging Spirits": 73.92,
-    "Fireball": 233.18,
-    "Flame Wall": 24.57,
-    "Skeletal Arsonist": 24.57,
-    "Unearth": 68.87
-   }
-  },
-  "dopo": {
    "livello": 30,
    "difese": {
     "vita": 544,
@@ -1021,6 +983,32 @@
     "Spark": 224.47,
     "Spectre: Plague Harvester": 141.05,
     "Skeletal Arsonist": 24.36
+   }
+  },
+  "dopo": {
+   "livello": 33,
+   "difese": {
+    "vita": 571,
+    "scudo_energia": 201,
+    "armatura": 262,
+    "riduzione_fisica_pct": 53,
+    "res_fuoco": 36,
+    "res_freddo": 42,
+    "res_fulmine": 74,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "PoB2 0.27 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
+   },
+   "dps_pob2": {
+    "Summon Infernal Hound": 169.76,
+    "Skeletal Warrior": 17.04,
+    "Flame Wall": 39.34,
+    "Spectre: Adorned Scarab": 125.04,
+    "Raging Spirits": 107.84,
+    "Fireball": 430.85,
+    "Unearth": 112.2,
+    "Spark": 296.64,
+    "Spectre: Plague Harvester": 171.11
    }
   }
  },
@@ -1058,26 +1046,26 @@
  "spettro": {
   "mostro": "Plague Harvester",
   "id_pob2": "Metadata/Monsters/PlagueBringer/PlagueBringer",
-  "gemma_livello": 7,
+  "gemma_livello": 8,
   "supporti": [
    "Brutality II",
    "Minion Splash I"
   ],
   "spirito_pob2": 84,
-  "dps_pob2": 141.1,
-  "origine": "export PoB2 21/12"
+  "dps_pob2": 171.1,
+  "origine": "export PoB2 23/12"
  },
  "spettri": [
   {
    "mostro": "Adorned Scarab",
-   "gemma_livello": 7,
+   "gemma_livello": 8,
    "supporti": [
     "Rapid Attacks I",
     "Elemental Armament II"
    ],
    "spirito_gioco": 58,
-   "dps_pob2": 103.0,
-   "origine": "export PoB2 22/12 (nel file PoB2 risulta un secondo Plague Harvester: corretto in Scarab)"
+   "dps_pob2": 125.0,
+   "origine": "export PoB2 23/12 (nel file PoB2 risulta un secondo Plague Harvester: corretto in Scarab)"
   }
  ]
 }

@@ -1,8 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v5.8 · 23/12/2026",
- "id": "2026-12-23-v5.8",
+ "versione": "v5.9 · 23/12/2026",
+ "id": "2026-12-23-v5.9",
  "novita": [
+  "Nuovo export del 23/12 sera: liv. 33, Atto 3 (penalità resistenze -20%), Havoc Visor, gemme a liv. 8, Elemental Army su Infernal Hound e Skeletal Warrior, terzo castone su Fireball e Spark, Arsonist tolto",
+  "Tutto ricalcolato con PoB2: riquadro, Cosa migliorare, Gemme, Spettri, Consulta, Debolezze e Storico per livello",
+  "Gemme: su Spark Controlled Destruction al posto di Projectile Acceleration, su Fireball Considered Casting al posto di Unleash (più danno o uguale, meno mana)",
   "Nuova sezione Consulta: scrivi un incantesimo, un servitore, uno spettro o un supporto e vedi cosa dicono le 4 guide per livello, accanto ai supporti migliori calcolati con PoB2",
   "Senza cercare nulla, Consulta mostra i consigli delle guide per la tua fascia di livello; puoi scegliere le altre fasce",
   "«Non citato dalle guide» è diverso da «Non consigliato», che compare solo quando lo scrive una guida",

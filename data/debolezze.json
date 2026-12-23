@@ -1,12 +1,12 @@
 {
  "attributi": {
   "forza": 59.0,
-  "intelligenza": 53.0,
+  "intelligenza": 67.0,
   "destrezza": 23.0,
-  "req_forza": 55,
-  "req_int": 41.0,
-  "req_int_gemme8": 48,
-  "req_destrezza": 7.0,
+  "req_forza": 50,
+  "req_int": 48.0,
+  "req_int_gemme9": 57,
+  "req_destrezza": 15.0,
   "piano": {
    "righe": [
     {
@@ -14,7 +14,7 @@
      "tipo": "libera",
      "altro": "freddo +15, armatura +166, carica fiaschette",
      "alt": null,
-     "nota": "Libera: vita e fuoco (44%, la tua resistenza più bassa).",
+     "nota": "Libera: vita e fuoco (36%, la tua resistenza più bassa).",
      "slot": "Cintura",
      "nome": "Cataclysm Locket",
      "bonus": "+12 Forza"
@@ -58,7 +58,7 @@
       "bonus": "+10-15 Forza",
       "altro": "implicito; deve avere anche +1 incantesimi"
      },
-     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 44%).",
+     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 36%).",
      "slot": "Amuleto",
      "nome": "Kraken Pendant",
      "bonus": "—"
@@ -66,16 +66,16 @@
     {
      "k": "Helmet",
      "tipo": "riceve",
-     "altro": "+1 servitori, fuoco +8, vita, ES",
+     "altro": "+1 servitori, fulmine +19, fuoco +10 (runa)",
      "alt": {
       "nome": "elmo raro",
       "bonus": "+13-16 Int",
       "altro": "suffisso (oggetti liv. 22+); deve tenere +1 servitori"
      },
-     "nota": "Prende l'Int di Guanti e Scettro.",
+     "nota": "Havoc Visor dà già +9 Int: un elmo con +13-16 ne darebbe 4-7 in più.",
      "slot": "Elmo",
-     "nome": "Agony Salvation",
-     "bonus": "—"
+     "nome": "Havoc Visor",
+     "bonus": "+9 Int"
     },
     {
      "k": "Ring 1",
@@ -93,32 +93,32 @@
     }
    ],
    "base_forza": 37.0,
-   "base_int": 40.0,
+   "base_int": 45.0,
    "totali": [
     {
      "n": "Forza",
      "att": 59.0,
      "alt": "56-64",
-     "req": "55 richiesti"
+     "req": "50 richiesti"
     },
     {
      "n": "Intelligenza",
-     "att": 53.0,
-     "alt": "53-56",
-     "req": "48 per le gemme a liv. 8 (57 al liv. 9: serve un altro pezzo)"
+     "att": 67.0,
+     "alt": "58-61",
+     "req": "57 per le gemme a liv. 9 (65 al liv. 10)"
     },
     {
      "n": "Destrezza",
      "att": 23.0,
      "alt": "23",
-     "req": "7 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
+     "req": "15 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
-   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 40 Int di base (classe + albero) più i nuovi pezzi."
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 45 Int di base (classe + albero) più i nuovi pezzi."
   }
  },
  "schema": "debolezze/v1",
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-23",
  "categorie": [
   {
    "id": "res",
@@ -128,17 +128,17 @@
    "vedo": [
     {
      "k": "Freddo",
-     "v": "52% su 75%",
+     "v": "42% su 75%",
      "c": "bad"
     },
     {
      "k": "Fulmine",
-     "v": "65% su 75%",
+     "v": "74% su 75%",
      "c": "warn"
     },
     {
      "k": "Fuoco",
-     "v": "44% su 75%",
+     "v": "36% su 75%",
      "c": "bad"
     },
     {
@@ -151,7 +151,7 @@
     {
      "t": "Amuleto (Kraken Pendant)",
      "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +12, e il fuoco è a 44%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
+     "n": "Oggi dà solo fuoco +12, e il fuoco è a 36%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
     }
    ],
    "opzioni": []
@@ -164,43 +164,45 @@
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "26,0 al secondo",
+     "v": "28,9 al secondo",
      "c": "ink"
     },
     {
      "k": "Spark lanciato di continuo",
-     "v": "27,0 al secondo",
+     "v": "29,4 al secondo",
      "c": "ink"
     },
     {
      "k": "Saldo",
-     "v": "−1,0 al secondo",
+     "v": "−0,5 al secondo",
      "c": "bad"
     },
     {
      "k": "Mana massimo",
-     "v": "310",
+     "v": "344",
      "c": "ink"
     }
    ],
    "mosse": [
     {
+     "t": "Passivo Efficient Casting (1 punto)",
+     "d": "28,9 → 31,0 /s",
+     "n": "15% increased Mana Regeneration Rate, 20% increased Mana Cost Efficiency (nodo 16790)."
+    },
+    {
      "t": "Passivo Mana Regeneration (3 punti)",
-     "d": "26,0 → 28,5 /s",
+     "d": "28,9 → 31,6 /s",
      "n": "10% increased Mana Regeneration Rate (nodo 7971)."
     },
     {
-     "t": "Passivo Mana Regeneration (2 punti)",
-     "d": "26,0 → 27,3 /s",
-     "n": "10% increased Mana Regeneration Rate (nodo 43576)."
-    },
-    {
      "t": "Attenzione quando alzi le gemme",
-     "d": "Spark liv. 8: 30,6/s",
-     "n": "Il costo di Spark lanciato di continuo sale a 30,6/s con la gemma a liv. 8, 34,2/s a liv. 9, 37,8/s a liv. 10 (PoB2, 21/12): dall'albero restano pochi nodi di rigenerazione, il resto dovrà venire dagli oggetti."
+     "d": "il costo sale con il livello",
+     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma circa quanto rigeneri. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
     }
    ],
    "opzioni": [
+    "spark_cd",
+    "fireball_cc",
     "p-manab",
     "p-mregen"
    ]
@@ -209,26 +211,26 @@
    "id": "attr",
    "gruppo": "Attributi",
    "nome": "Intelligenza e Forza",
-   "stato": "occhio",
+   "stato": "ok",
    "vedo": [
     {
      "k": "Intelligenza",
-     "v": "53",
+     "v": "67",
      "c": "ink"
     },
     {
      "k": "Serve per gemme liv. 9 / 10",
      "v": "57 / 65",
-     "c": "warn"
+     "c": "ok"
     },
     {
-     "k": "Forza (serve 55)",
-     "v": "59 · margine 4",
+     "k": "Forza (serve 50)",
+     "v": "59 · margine 9",
      "c": "warn"
     },
     {
      "k": "Pezzi da cui dipendi per gli attributi",
-     "v": "Scettro (Int +6), Guanti (Int +7), Anello 2 (For +10), Cintura (For +12)",
+     "v": "Anello 2 (For +10), Cintura (For +12)",
      "c": "warn"
     },
     {
@@ -241,27 +243,17 @@
     {
      "t": "Cintura Cataclysm Locket: ti tiene la Forza",
      "d": "+12 For",
-     "n": "Senza questo pezzo scendi a 47, sotto i 55 richiesti: il sostituto deve darne almeno 8. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
+     "n": "Senza questo pezzo scendi a 47, sotto i 50 richiesti: il sostituto deve darne almeno 3. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
     },
     {
      "t": "Anello 2 Searing Sapphire Ring of the Wrestler: ti tiene la Forza",
      "d": "+10 For",
-     "n": "Senza questo pezzo scendi a 49, sotto i 55 richiesti: il sostituto deve darne almeno 6. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
-     "t": "Guanti Rift Claw: ti tiene l'Intelligenza",
-     "d": "+7 Int",
-     "n": "Senza questo pezzo scendi a 46, sotto i 48 richiesti dalle gemme a liv. 8: il sostituto deve darne almeno 2. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
-     "t": "Scettro Damnation Grinder: ti tiene l'Intelligenza",
-     "d": "+6 Int",
-     "n": "Senza questo pezzo scendi a 47, sotto i 48 richiesti dalle gemme a liv. 8: il sostituto deve darne almeno 1. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
+     "n": "Senza questo pezzo scendi a 49, sotto i 50 richiesti: il sostituto deve darne almeno 1. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
     },
     {
      "t": "«+5 a un attributo» (1 punto)",
      "d": "+5 Int o For",
-     "n": "11 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 58, quasi il 57 che serve per le gemme a liv. 9 (liv. 31)."
+     "n": "11 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 72: le gemme a liv. 10 (liv. 36) ne chiedono 65."
     },
     {
      "t": "Breath of Ice (3 punti)",
@@ -272,7 +264,7 @@
    "opzioni": [
     "p-int"
    ],
-   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 4 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
+   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 9 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
   },
   {
    "id": "vita",
@@ -282,34 +274,34 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "544",
+     "v": "571",
      "c": "ink"
     },
     {
      "k": "Energy Shield",
-     "v": "242",
+     "v": "201",
      "c": "ink"
     },
     {
      "k": "Armatura / Evasione",
-     "v": "188 / 24",
+     "v": "262 / 82",
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 30",
+     "k": "Riferimento delle guide al liv. 33",
      "v": "manca",
      "c": "miss"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Energy Shield (1 punto, nodo 34006)",
-     "d": "ES 242 → 263",
-     "n": "15% increased maximum Energy Shield."
+     "t": "Passivo Energy Shield (3 punti, nodo 3215)",
+     "d": "ES 201 → 282",
+     "n": "40% increased maximum Energy Shield · 10% reduced maximum Mana."
     },
     {
-     "t": "Passivo Energy Shield (3 punti, nodo 62436)",
-     "d": "ES 242 → 284",
+     "t": "Passivo Energy Shield (2 punti, nodo 62436)",
+     "d": "ES 201 → 235",
      "n": "15% increased maximum Energy Shield."
     }
    ],
@@ -351,17 +343,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "224,5",
+     "v": "296,6",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "277,0",
+     "v": "430,9",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "141,1",
+     "v": "171,1",
      "c": "ink"
     }
    ],
@@ -374,9 +366,9 @@
    ],
    "opzioni": [
     "ph_rapid",
-    "spark8",
-    "fireball8",
-    "spectre8"
+    "spark9",
+    "fireball9",
+    "spectre9"
    ]
   }
  ],

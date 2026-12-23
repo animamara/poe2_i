@@ -304,6 +304,14 @@
     "rankedboost-minion-infernalist-1.0",
     "outputlag-witch-class-1.0"
    ]
+  },
+  {
+   "id": "2026-12-23-liv33",
+   "data": "2026-12-23",
+   "sezione": "stato",
+   "cosa": "Liv. 33, Atto 3: Havoc Visor al posto di Agony Salvation, terzo castone su Fireball (Unleash) e Spark (Projectile Acceleration), Elemental Army su Infernal Hound e Skeletal Warrior, gemme a liv. 8, Arsonist tolto, 5 passivi nuovi (2× efficienza mana, attributo, Potent Incantation, ricompensa Sisters of Garukhan). PoB2: vita 571, ES 201, res 36/42/74/0, Spark 296,6, Fireball 430,9.",
+   "perche": "Nuovo export di Giuseppe. Valori solo PoB2, con la penalità dell'Atto 3 (-20%).",
+   "fonti": []
   }
  ]
 }

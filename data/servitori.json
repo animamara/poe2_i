@@ -6,7 +6,7 @@
   "totale_origine": "PoB2 0.27",
   "usato": null,
   "libero": null,
-  "nota": "PoB2: 197 totale, -28 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
+  "nota": "PoB2: 197 totale, 16 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
  },
  "fonti_spirito": [
   {
@@ -53,7 +53,7 @@
    "ruolo": "prima linea, danno fisico",
    "spirito": 84,
    "spirito_origine": "confermato in gioco (22/12)",
-   "livello": "in uso (gemma liv. 7)",
+   "livello": "in uso (gemma liv. 8)",
    "dove": "Atto 2 (luoghi in PoB2)",
    "note": "Con Brutality II e Minion Splash I. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
    "fonti": [
@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 141.05
+   "dps_pob2": 171.11
   },
   {
    "id": "adorned-scarab",
@@ -73,7 +73,7 @@
    "ruolo": "prima linea, tiene lontani i nemici",
    "spirito": 58,
    "spirito_origine": "in gioco (screenshot 22/12)",
-   "livello": "in uso (gemma liv. 7)",
+   "livello": "in uso (gemma liv. 8)",
    "dove": "Atto 2 (Keth, Serpent Clan Stronghold)",
    "note": "Con Rapid Attacks I ed Elemental Armament II. Con il Plague Harvester fa da tank (Giuseppe, 22/12).",
    "fonti": [
@@ -83,7 +83,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 103.0
+   "dps_pob2": 125.04
   },
   {
    "id": "skeletal-warrior",
@@ -94,7 +94,7 @@
    "spirito_origine": "schermata di gioco 14/12",
    "livello": "in uso (liv. 6, 3 evocati)",
    "dove": "scettro Damnation Grinder",
-   "note": "Con Meat Shield I e Rage I. La prima linea ora è lo spettro.",
+   "note": "Con Meat Shield I ed Elemental Army. La prima linea ora sono gli spettri.",
    "fonti": [
     "mobalytics-aaron-levelling"
    ],
@@ -102,7 +102,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 18.73
+   "dps_pob2": 17.04
   },
   {
    "id": "unearth",
@@ -111,7 +111,7 @@
    "ruolo": "carne da macello",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "in uso (liv. 6)",
+   "livello": "in uso (liv. 8)",
    "dove": "gemma",
    "note": "Con Minion Instability e Brutality I.",
    "fonti": [
@@ -122,7 +122,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 67.8,
+   "dps_pob2": 112.2,
    "dps_gioco": null
   },
   {
@@ -132,9 +132,9 @@
    "ruolo": "danno",
    "spirito": 47,
    "spirito_origine": "schermata di gioco 14/12 (94 per 2), totale invariato al 18/12",
-   "livello": "in borsa (liv. 6): spento per lo Scarab, 22/12",
+   "livello": "tolto dal build (23/12): al suo posto lo Scarab",
    "dove": "gemma",
-   "note": "Con Multishot I ed Elemental Armament I.",
+   "note": "Con Multishot I ed Elemental Armament I quando era montato.",
    "fonti": [
     "mobalytics-aaron-levelling",
     "outputlag-witch-class-1.0"
@@ -143,7 +143,7 @@
    "pre_1_0": false,
    "in_uso": false,
    "consigliato_fase": "atto1",
-   "dps_pob2": 24.36
+   "dps_pob2": null
   },
   {
    "id": "raging-spirits",
@@ -152,7 +152,7 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 7)",
+   "livello": "in uso (liv. 8)",
    "dove": "gemma",
    "note": "Con Elemental Armament I e Prolonged Duration I. DPS per singolo spirito.",
    "fonti": [
@@ -163,7 +163,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 89.48
+   "dps_pob2": 107.84
   },
   {
    "id": "spirits-of-solerai",
@@ -189,9 +189,9 @@
    "ruolo": "danno + esplosione",
    "spirito": null,
    "spirito_origine": "PoB2 0.27 non gli assegna un costo: verifica in gioco",
-   "livello": "in uso (liv. 8)",
+   "livello": "in uso (liv. 9)",
    "dove": "Trial of the Sekhemas",
-   "note": "Con Wildfire e Magnified Area I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "note": "Con Elemental Army e Magnified Area I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0",
@@ -201,7 +201,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 143.39
+   "dps_pob2": 169.76
   },
   {
    "id": "demon-magus",

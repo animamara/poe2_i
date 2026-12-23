@@ -1,23 +1,19 @@
 {
  "schema": "equipaggiamento/v1",
- "aggiornato": "2026-12-20",
+ "aggiornato": "2026-12-23",
  "priorita": [
   {
-   "testo": "Resistenza al freddo (oggi 37% con la penalità dell'Atto 2, limite 75%)",
-   "perche": "Il boss dell'Atto 1 fa danni da freddo",
-   "fonti": [
-    "mobalytics-aaron-levelling"
-   ],
-   "affidabilita": "DA GUIDA",
+   "testo": "Resistenza al fuoco (oggi 36% con la penalità dell'Atto 3, limite 75%): è la più bassa",
+   "perche": "Con l'Atto 3 la penalità passa a -20%: il fuoco è il buco più grande",
+   "fonti": [],
+   "affidabilita": "DA VERIFICARE",
    "pre_1_0": false
   },
   {
-   "testo": "Resistenza al fulmine prima del boss dell'Atto 2 (oggi 27%, limite 75%): è la più bassa",
-   "perche": "Il boss dell'Atto 2 fa danni da fulmine",
-   "fonti": [
-    "mobalytics-aaron-levelling"
-   ],
-   "affidabilita": "DA GUIDA",
+   "testo": "Resistenza al freddo (oggi 42%, limite 75%)",
+   "perche": "Seconda resistenza più bassa",
+   "fonti": [],
+   "affidabilita": "DA VERIFICARE",
    "pre_1_0": false
   },
   {
@@ -65,7 +61,7 @@
   },
   {
    "slot": "Elmo",
-   "attuale": "Agony Salvation, Twig Circlet (24 ES, +1 livello servitori, res fuoco, runa +10% res fulmine)",
+   "attuale": "Havoc Visor, Visored Helm (armatura 74, evasione 58, +1 livello servitori, +9 Int, +19% fulmine, runa +10% fuoco)",
    "cerca": "+ livello dei servitori, vita, resistenze",
    "fonti": [
     "mobalytics-aaron-levelling",
@@ -105,7 +101,7 @@
   },
   {
    "slot": "Amuleto e anelli",
-   "attuale": "Kraken Pendant (+1 incantesimi, ES, res fuoco); Frosted Ruby Ring (res fuoco); Searing Sapphire Ring (res freddo, +Forza)",
+   "attuale": "Kraken Pendant (+1 incantesimi, ES, res fuoco); Tainted Topaz Ring (+28% fulmine, +16 Destrezza); Searing Sapphire Ring (res freddo, +Forza)",
    "cerca": "Resistenze e vita: sono gli slot più facili per chiudere le resistenze; amuleto con + livello servitori",
    "fonti": [
     "metaroad-minion-army-1.0",
@@ -116,7 +112,7 @@
   }
  ],
  "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno.",
- "nota_stato": "Valori PoB2 del 20/12 (liv. 24, penalità Atto 2 -10%): vita 472, ES 242, res fuoco 70 / freddo 37 / fulmine 27 / caos 0. Nessuno screenshot nuovo.",
+ "nota_stato": "Valori PoB2 del 23/12 (liv. 33, penalità Atto 3 -20%): vita 571, ES 201, res fuoco 36 / freddo 42 / fulmine 74 / caos 0. Nessuno screenshot nuovo.",
  "slot": [
   {
    "k": "Weapon 1",
@@ -140,13 +136,12 @@
   {
    "k": "Helmet",
    "slot": "Elmo",
-   "nome": "Agony Salvation",
-   "base": "Twig Circlet",
+   "nome": "Havoc Visor",
+   "base": "Visored Helm",
    "valori": {
-    "es_base": 24,
-    "fulmine": 10,
-    "vita": 9,
-    "fuoco": 8
+    "fuoco": 10,
+    "intelligenza": 9,
+    "fulmine": 19
    }
   },
   {
