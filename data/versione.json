@@ -1,12 +1,13 @@
 {
  "schema": "versione/v1",
- "versione": "v5.4 · 23/12/2026",
- "id": "2026-12-23-v5.4",
+ "versione": "v5.5 · 23/12/2026",
+ "id": "2026-12-23-v5.5",
  "novita": [
+  "Guide: ne uso solo 4, ognuna per una cosa. In Configurazione, sezione Guida, vedi a cosa serve ciascuna e quali consigli ne vengono",
+  "Guide: tutte le altre sono in un archivio chiuso; con «Rivaluta» mi chiedi di confrontarne una con le 4",
+  "Accanto a ogni consiglio c'è scritto da dove viene: il nome della guida, le note di patch, i dati di gioco o il calcolo PoB2",
   "Servitori: ogni servitore ha un ruolo che scegli tu (fino a due) tra aggro, tank, DPS, debuff e distanza; i supporti consigliati seguono il ruolo",
   "Servitori: «Il tuo mix» mostra quali ruoli sono coperti, quali no e cosa aggiungere con il prossimo Spirito",
-  "Infernal Hound: tolti i consigli che aggiungevano castoni, si sbloccano salendo di livello",
-  "Punti passivi: stesso ordine in «Cosa migliorare» e in «Passivi»",
-  "Guida: in alto scegli le basi della build (servitori, elementi, vita, mana o Energy Shield) e l'ordine delle guide si ricalcola"
+  "Infernal Hound: tolti i consigli che aggiungevano castoni, si sbloccano salendo di livello"
  ]
 }

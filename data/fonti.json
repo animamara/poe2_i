@@ -1147,5 +1147,32 @@
     "motivo": "sito di vendita valuta"
    }
   }
- ]
+ ],
+ "guide_in_uso": [
+  {
+   "id": "metaroad-minion-army-1.0",
+   "nome": "Metaroad",
+   "compito": "Percorso generale e ascendenza",
+   "dettaglio": "Quale strada seguire atto per atto, in che ordine prendere l'ascendenza e cosa cercare sugli oggetti."
+  },
+  {
+   "id": "mobalytics-aaron-levelling",
+   "nome": "Mobalytics",
+   "compito": "Missioni e ricompense per atto",
+   "dettaglio": "Quali missioni fare perché danno resistenze, vita, Spirito o punti passivi, e i supporti delle prime gemme."
+  },
+  {
+   "id": "rankedboost-minion-infernalist-1.0",
+   "nome": "RankedBoost",
+   "compito": "Spettri e Spirito",
+   "dettaglio": "Quali spettri montare, quanto Spirito costano e dove trovarne altro."
+  },
+  {
+   "id": "outputlag-witch-class-1.0",
+   "nome": "Outputlag",
+   "compito": "Quando si sbloccano gemme e servitori",
+   "dettaglio": "Da che livello di gemma puoi usare ogni servitore e cosa è cambiato con la 1.0."
+  }
+ ],
+ "regola_guide": "Decisione di Giuseppe, 23/12/2026: alimentano il piano solo le guide in guide_in_uso. Le altre guide stanno in archivio: stato e storico delle decisioni non cambiano. sfida = {id, motivo} su una guida in archivio che batte una delle 4 sul suo compito: solo quella compare in vista."
 }

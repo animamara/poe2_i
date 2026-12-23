@@ -619,8 +619,7 @@
      "titolo": "Raging Spirits a liv. 8",
      "descrizione": "Alza Raging Spirits a liv. 8 (oggi 7 nell'export)",
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
+      "outputlag-witch-class-1.0"
      ],
      "nota": "DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi",
      "dopo": {
@@ -641,8 +640,7 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
-     },
-     "pre_1_0": true
+     }
     },
     {
      "id": "arsonist8",
@@ -651,7 +649,7 @@
      "descrizione": "Alza Skeletal Arsonist a liv. 8 (oggi 6 nell'export)",
      "fonti": [
       "mobalytics-aaron-levelling",
-      "maxroll-minion-army-leveling"
+      "outputlag-witch-class-1.0"
      ],
      "nota": "Il costo in Spirito cambia con il livello: verifica in gioco",
      "dopo": {
@@ -822,13 +820,14 @@
     {
      "gemma": null,
      "titolo": "Flammability (maledizione)",
-     "testo": "Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora.",
+     "testo": "Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora. Nessuna delle 4 guide la cita.",
      "opzione": null,
-     "fonti": [
+     "fonti": [],
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": true,
+     "fonti_archivio": [
       "maxroll-minion-army-leveling"
-     ],
-     "affidabilita": "DA GUIDA",
-     "pre_1_0": true
+     ]
     }
    ]
   },
@@ -1007,8 +1006,7 @@
      "titolo": "Raging Spirits a liv. 9",
      "descrizione": "Alza Raging Spirits a liv. 9 (oggi 7 nell'export)",
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
+      "outputlag-witch-class-1.0"
      ],
      "nota": "DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi",
      "dopo": {
@@ -1029,8 +1027,7 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
-     },
-     "pre_1_0": true
+     }
     },
     {
      "id": "arsonist9",
@@ -1039,7 +1036,7 @@
      "descrizione": "Alza Skeletal Arsonist a liv. 9 (oggi 6 nell'export)",
      "fonti": [
       "mobalytics-aaron-levelling",
-      "maxroll-minion-army-leveling"
+      "outputlag-witch-class-1.0"
      ],
      "nota": "Il costo in Spirito cambia con il livello: verifica in gioco",
      "dopo": {
@@ -1099,27 +1096,29 @@
      "testo": "Terzo slot con un Lesser Jeweller's Orb.",
      "opzione": null,
      "fonti": [
-      "maxroll-minion-army-leveling"
+      "metaroad-minion-army-1.0"
      ],
      "affidabilita": "DA GUIDA"
     },
     {
      "gemma": "arson",
      "titolo": "Fire Penetration su Skeletal Arsonist",
-     "testo": "Terzo slot con un Lesser Jeweller's Orb.",
+     "testo": "Terzo slot con un Lesser Jeweller's Orb. Nessuna delle 4 guide la cita.",
      "opzione": null,
-     "fonti": [
+     "fonti": [],
+     "affidabilita": "DA VERIFICARE",
+     "fonti_archivio": [
       "maxroll-minion-army-leveling"
-     ],
-     "affidabilita": "DA GUIDA"
+     ]
     },
     {
      "gemma": "cleric",
      "titolo": "Skeletal Cleric",
-     "testo": "Solo se gli Arsonist muoiono spesso. Costa Spirito: guarda il libero.",
+     "testo": "Solo con Spirito avanzato: Metaroad lo aggiunge negli Atti 5 e 6.",
      "opzione": null,
      "fonti": [
-      "maxroll-minion-army-leveling"
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "affidabilita": "DA GUIDA"
     }
@@ -1300,8 +1299,7 @@
      "titolo": "Raging Spirits a liv. 10",
      "descrizione": "Alza Raging Spirits a liv. 10 (oggi 7 nell'export)",
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0"
+      "outputlag-witch-class-1.0"
      ],
      "nota": "DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi",
      "dopo": {
@@ -1322,8 +1320,7 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
-     },
-     "pre_1_0": true
+     }
     },
     {
      "id": "arsonist10",
@@ -1332,7 +1329,7 @@
      "descrizione": "Alza Skeletal Arsonist a liv. 10 (oggi 6 nell'export)",
      "fonti": [
       "mobalytics-aaron-levelling",
-      "maxroll-minion-army-leveling"
+      "outputlag-witch-class-1.0"
      ],
      "nota": "Il costo in Spirito cambia con il livello: verifica in gioco",
      "dopo": {

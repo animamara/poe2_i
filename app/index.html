@@ -206,6 +206,8 @@ textarea,select{font:14px/1.4 Inter,system-ui,sans-serif;color:var(--ink);backgr
 select{min-height:44px;font-size:16px}
 textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:13px}
 .glist{display:flex;flex-direction:column;gap:8px}
+.gug{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gu{padding:14px;border:1px solid var(--line);border-left:3px solid var(--fire);border-radius:10px;background:var(--box2);min-width:0}.gu h3{margin:8px 0 4px;font-size:17px}.gu p{margin:0 0 6px}.gu h4{margin:10px 0 2px;font-size:14px}.gu ul{margin:0;padding-left:18px;font-size:14px}.gu .btn{min-height:36px}
+@container main (max-width:680px){.gug{grid-template-columns:minmax(0,1fr)}}
 .gd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--box)}
 .gd .act{display:flex;gap:6px;grid-row:span 2;align-items:center}
 .gd .act button{min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:#221f1c;font-size:13px}
@@ -420,8 +422,14 @@ function resBlock(a,b){const rm=resMax();return RES.map(([k,n])=>{const x=a?.[k]
  return `<div class="res${crit?' crit':''}"${crit?` title="Critica: ${k==='res_caos'?'caos negativo':`${esc(fmt(rm-y,0))} punti sotto il limite`}"`:''}><span>${crit?'<i class="alr" aria-label="critica">⚠</i>':''}${n}</span><div class="rb"><div style="width:${w(y)}%;background:${ok?'var(--ok)':'var(--bad)'}"></div></div><b style="color:${y==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${b&&d!==0?`<span class="mut" style="font-weight:400">${esc(fmt(x,0))} → </span>`:''}${y==null?'–':esc(fmt(y,0))}%</b>${b?`<span class="dd ${d>0?'up':d<0?'dn':'eq'}">${d===0?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),0))}</span>`:''}</div>`}).join('')}
 const affChip=a=>({'DA GUIDA':'c-guida','DA VERIFICARE':'c-verif'}[a]||'c-off');
 /* le fonti si citano con il sito (Giuseppe non riconosceva Metaroad dal nome dell'autore) */
-const sitoDi=id=>{const f=D.fonti?.[id];return f?String(f.sito||f.autore||id).replace(/\s*\(.*$/,''):id};
-const srcLine=ids=>{if(!ids||!ids.length)return'';const n={};return `<span class="src">Fonti: ${ids.map(id=>{const f=D.fonti?.[id],k=sitoDi(id);n[k]=(n[k]||0)+1;const t=esc(k+(n[k]>1?` (${n[k]})`:''));return /^https:\/\//.test(f?.link||'')?`<a href="${esc(f.link)}" target="_blank" rel="noopener" title="${esc(f.titolo)}">${t}</a>`:t}).join(', ')}</span>`};
+const guidaUso=id=>(D.guideUso||[]).find(g=>g.id===id),eGuida=f=>/guida|video|tier/i.test(f?.tipo||'');
+/* le guide in archivio non alimentano i consigli (Giuseppe 23/12): contano le 4 in uso, le note di patch e i dati di gioco */
+const attiva=id=>!!guidaUso(id)||!eGuida(D.fonti?.[id]);
+const sitoDi=id=>{const f=D.fonti?.[id],u=guidaUso(id);if(u)return u.nome;if(!f)return id;return /patch|hotfix|notizie/i.test(f.tipo||'')?'note di patch':/dati|database/i.test(f.tipo||'')?'dati di gioco':String(f.sito||f.autore||id).replace(/\s*\(.*$/,'')};
+const CALC='calcolo PoB2';
+/* da dove viene un consiglio: guide in uso, note di patch, dati di gioco oppure calcolo PoB2 */
+const srcLine=(ids,calc,it)=>{const v=new Map();if(calc)v.set(calc,esc(calc));(ids||[]).filter(attiva).forEach(id=>{const f=D.fonti?.[id],k=sitoDi(id);if(!v.has(k))v.set(k,/^https:\/\//.test(f?.link||'')?`<a href="${esc(f.link)}" target="_blank" rel="noopener" title="${esc(f.titolo)}">${esc(k)}</a>`:esc(k))});
+ if(!v.size)return it?.fonti_archivio?'<span class="src">Da: nessuna delle 4 guide, va provato in gioco</span>':'';return `<span class="src">Da: ${[...v.values()].join(', ')}</span>`};
 const tags=it=>`<span class="chip ${affChip(it.affidabilita)}">${esc(it.affidabilita)}</span>${it.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
 function opt2(id){for(const f of D.up?.fasce||[]){const o=f.opzioni.find(o=>o.id===id);if(o)return o}return null}
 function opt(){if(sel==='__item')return itemOpt();for(const f of D.up?.fasce||[]){const o=f.opzioni.find(o=>o.id===sel);if(o)return o}return null}
@@ -550,7 +558,7 @@ function prioLista(f){
 function ordinePassivi(){const f=(D.up?.fasce||[]).find(x=>x.opzioni.some(o=>o.tipo==='passivo'));if(!f)return{punti:[],no:[]};const {punti,no}=prioLista(f);return{punti,no:no.filter(x=>x.o.tipo==='passivo')}}
 function prioHtml(f,scambio){
  const {alto,dopo,punti,no}=prioLista(f),min=+String(f.livelli).split('-')[0],liv=CFG.liv??D.stato?.personaggio?.livello,futuro=liv!=null&&liv<min;
- const riga=(x,n)=>{const o=x.o;return `<button type="button" class="pr"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' data-goequip="1"'}><span class="n">${n}</span><span class="c"><b>${esc(o?o.titolo:x.titolo)}</b>${x.t.length?` <span class="chip c-deb">risponde a: ${esc(x.t.join(', ').toLowerCase())}</span>`:''}${x.per?.length?` <span class="chip c-off">ruolo: ${esc(x.per.join(', '))}</span>`:''}<span class="gain">${esc(x.g)}</span><span class="s">${esc(x.v.perche||o?.descrizione||'')}</span><span class="s"><span class="lab">Ti serve:</span> ${esc(x.serve)}${x.attende?` · <span class="w">prima risolvi: ${esc(x.attende.nome.toLowerCase())}</span>`:''}</span></span></button>`};
+ const riga=(x,n)=>{const o=x.o;return `<button type="button" class="pr"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' data-goequip="1"'}><span class="n">${n}</span><span class="c"><b>${esc(o?o.titolo:x.titolo)}</b>${x.t.length?` <span class="chip c-deb">risponde a: ${esc(x.t.join(', ').toLowerCase())}</span>`:''}${x.per?.length?` <span class="chip c-off">ruolo: ${esc(x.per.join(', '))}</span>`:''}<span class="gain">${esc(x.g)}</span><span class="s">${esc(x.v.perche||o?.descrizione||'')}</span><span class="s"><span class="lab">Ti serve:</span> ${esc(x.serve)}${x.attende?` · <span class="w">prima risolvi: ${esc(x.attende.nome.toLowerCase())}</span>`:''}</span><span class="s">Da: ${esc(o?[CALC,...new Set((o.fonti||[]).filter(attiva).map(sitoDi))].join(', '):'le tue resistenze')}</span></span></button>`};
  const lista=(L,da=1)=>`<div class="prl">${L.map((x,i)=>riga(x,da+i)).join('')}</div>`;
  const liberi=CFG.punti,visti=new Set(no.map(x=>x.o.id)),scambi=[...(f.togli||[]),...(f.aggiungi||[])].filter(x=>!visti.has(x.opzione));
  const vi=()=>debCats().find(c=>c.id==='attr')?.vedo||[],lg=+(/ a liv\. (\d+)$/.exec(f.opzioni.find(o=>o.tipo==='gemma')?.titolo||'')||[])[1],intO=+vi().find(r=>r.k==='Intelligenza')?.v,rq=vi().find(r=>/^Serve per gemme liv/.test(r.k)),intS=rq?+String(rq.v).split('/')[(rq.k.match(/\d+/g)||[]).indexOf(String(lg))]:NaN;
@@ -568,7 +576,7 @@ function renderUp(){
  if(!ids.length){$('#upgrade').innerHTML=`<div class="sec-h"><h2 id="upH">Cosa migliorare</h2><span class="small mut">${esc(nomeAtto)}</span></div><p class="mut">Nessuna fascia di livello calcolata per ${esc(nomeAtto)}: la preparo quando ci arrivi, con un nuovo export PoB2.</p>`;renderPanel();return}
  if(!ids.includes(fascia))fascia=ids[0];
  const f=U.fasce[fascia];
- const scambio=(x,cls)=>{const o=x.opzione?opt2(x.opzione):null;const g=o?gain(o):null;return `<button type="button" class="it"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' disabled style="cursor:default"'}>${gemIcon(x.gemma,40)}<b>${esc(x.titolo)}</b><span class="s">${esc(x.testo)}</span><span class="${g?'g':'w'}">${esc(g||'Effetto non ancora calcolato con PoB2')}</span><span class="s" style="grid-column:2">${srcLine(x.fonti)} <span class="chip ${affChip(x.affidabilita)}">${esc(x.affidabilita)}</span>${x.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}</span></button>`};
+ const scambio=(x,cls)=>{const o=x.opzione?opt2(x.opzione):null;const g=o?gain(o):null;return `<button type="button" class="it"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' disabled style="cursor:default"'}>${gemIcon(x.gemma,40)}<b>${esc(x.titolo)}</b><span class="s">${esc(x.testo)}</span><span class="${g?'g':'w'}">${esc(g||'Effetto non ancora calcolato con PoB2')}</span><span class="s" style="grid-column:2">${srcLine(x.fonti,x.opzione?CALC:'',x)} <span class="chip ${affChip(x.affidabilita)}">${esc(x.affidabilita)}</span>${x.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}</span></button>`};
  $('#upgrade').innerHTML=`<div class="sec-h"><h2 id="upH">Cosa migliorare</h2><span class="small mut">${esc(nomeAtto)} · dal tuo build attuale</span></div>
  <div class="tabs" role="tablist">${ids.map(i=>`<button class="tab" role="tab" aria-selected="${i===fascia}" data-f="${i}">Liv. ${esc(U.fasce[i].livelli)}</button>`).join('')}</div>
  ${U.atto_nota?`<p class="small mut" style="margin:-4px 0 10px">${esc(U.atto_nota)}</p>`:''}
@@ -580,13 +588,13 @@ function renderUp(){
 function renderAtti(){
  const P=D.piano; if(!P)return;
  const fsel=P.fasi[attoSel-1];const usate=[...new Set((fsel?.passi||[]).flatMap(p=>p.fonti||[]).map(sitoDi))];
- $('#atti').innerHTML=`<div class="sec-h"><h2>Consigli per atto</h2><span class="small mut">Dalle guide validate</span></div>
+ $('#atti').innerHTML=`<div class="sec-h"><h2>Consigli per atto</h2><span class="small mut">dalle 4 guide in uso</span></div>
  ${usate.length>1?`<div class="gf" aria-label="Evidenzia i consigli di una guida"><span class="small mut" style="align-self:center">Evidenzia:</span><button type="button" aria-pressed="${!gfil}" data-gf="">Tutte</button>${usate.map(id=>`<button type="button" aria-pressed="${gfil===id}" data-gf="${esc(id)}">${esc(id)}</button>`).join('')}</div>`:''}
  ${P.fasi.map((f,fi)=>`<details class="fase${fi===attoSel-1?' ctx':''}" id="fase-${esc(f.id)}" ${fi===attoSel-1?'open':''}><summary>${esc(f.nome)}${f.stato==='corrente'?' <span class="chip c-fire">sei qui</span>':''} <span class="small mut" style="font-weight:400">${esc(f.obiettivo||'')}</span></summary>
- ${f.passi.map(p=>`<div class="step${fi===attoSel-1&&gfil?((p.fonti||[]).some(x=>sitoDi(x)===gfil)?' hit':' dim'):''}"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}
- ${(f.scelte||[]).map(sc=>`<div class="step"><div class="t"><b>${esc(sc.titolo)}</b>: ${sc.opzioni.map(o=>esc(o.nome)).join(' · ')}<div class="small mut">${esc(sc.perche||'')}</div></div><div class="tags"><span class="chip c-verif">da scegliere</span></div></div>`).join('')}
+ ${f.passi.map(p=>`<div class="step${fi===attoSel-1&&gfil?((p.fonti||[]).some(x=>sitoDi(x)===gfil)?' hit':' dim'):''}"><div class="t">${esc(p.testo)}${p.nota?`<div class="small mut">${esc(p.nota)}</div>`:''}<div>${srcLine(p.fonti,'',p)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')||'<p class="small mut">Nessuna indicazione dalle guide validate.</p>'}
+ ${(f.scelte||[]).map(sc=>`<div class="step"><div class="t"><b>${esc(sc.titolo)}</b>: ${sc.opzioni.map(o=>esc(o.nome)).join(' · ')}<div class="small mut">${esc(sc.perche||'')}</div>${srcLine([...new Set(sc.opzioni.flatMap(o=>o.fonti||[]))])}</div><div class="tags"><span class="chip c-verif">da scegliere</span></div></div>`).join('')}
  </details>`).join('')}
- ${(P.strade_alternative||[]).map(a=>`<details class="fase alt" id="alt-${esc(a.id)}"><summary><span class="chip c-alt">strada alternativa</span> ${esc(a.titolo)} <span class="small mut" style="font-weight:400">non fa parte del percorso principale</span></summary>
+ ${(P.strade_alternative||[]).filter(a=>attiva(a.fonte)).map(a=>`<details class="fase alt" id="alt-${esc(a.id)}"><summary><span class="chip c-alt">strada alternativa</span> ${esc(a.titolo)} <span class="small mut" style="font-weight:400">non fa parte del percorso principale</span></summary>
  <p class="small" style="margin:6px 0">${esc(a.perche)}</p><p class="small mut" style="margin:0 0 8px">${esc(a.differenze||'')}</p>
  ${a.fasi.map(f=>`<h3 style="font-size:15px;margin:10px 0 4px">${esc(f.nome)}</h3>${f.passi.map(t=>`<div class="step"><div class="t">${esc(t)}</div></div>`).join('')}`).join('')}
  <div style="margin-top:8px">${srcLine([a.fonte])} ${tags(a)}</div></details>`).join('')}`;
@@ -655,7 +663,7 @@ function renderServ(){
  const flag=m=>`<span class="chip ${affChip(m.affidabilita)}">${esc(m.affidabilita)}</span>${m.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}`;
  const tot=sp.totale||0, SS=simStato(sl.tot), used=SS.used;
  const fase=(D.piano?.fasi||[]).find(f=>f.stato==='corrente')?.id;
- const fOk=id=>(decisioniApp[id]?.stato||D.fonti?.[id]?.stato)==='VALIDATA'&&D.fonti?.[id]?.uso!=='alternativa';
+ const fOk=id=>(decisioniApp[id]?.stato||D.fonti?.[id]?.stato)==='VALIDATA'&&attiva(id);
  const okSrc=m=>(m.fonti||[]).filter(fOk);
  const row=m=>`<tr><th scope="row" data-l="Servitore">${esc(m.nome)}${okSrc(m).length?`<br><span class="small mut" style="font-weight:400">${srcLine(okSrc(m))}</span>`:''}</th><td data-l="Ruolo">${esc(m.ruolo)}</td><td data-l="Quando">${esc(m.livello)}</td><td data-l="Spirito" class="r">${cost(m)}</td><td data-l="DPS" class="r">${dps(m)||'<span class="mut">—</span>'}</td><td data-l="Affidabilità">${flag(m)}</td></tr>`;
  const FA=D.piano?.fasi||[],fs=FA[(attoSel||1)-1]||FA.find(f=>f.id===fase)||{},val=rec.filter(m=>okSrc(m).length),nog=rec.filter(m=>!okSrc(m).length);
@@ -671,7 +679,7 @@ function renderServ(){
  ${simHtml(sl.tot,SS)}
  <h3 style="font-size:16px;margin:18px 0 6px">Consigliati dalle guide</h3>
  <table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col">Ruolo</th><th scope="col">Quando</th><th scope="col" class="r">Spirito</th><th scope="col" class="r">DPS</th><th scope="col">Affidabilità</th></tr></thead><tbody>
- <tr><td colspan="6" class="cap">Consigliati in ${esc(fs.nome||'questo atto')} dalle guide che hai validato${now.length?'':': nessun servitore nuovo'}</td></tr>${now.map(row).join('')}
+ <tr><td colspan="6" class="cap">Consigliati in ${esc(fs.nome||'questo atto')} dalle 4 guide in uso${now.length?'':': nessun servitore nuovo'}</td></tr>${now.map(row).join('')}
  </tbody></table>
  ${later.length?`<details class="fase"><summary><span>Negli altri atti (${later.length}) <span class="small mut" style="font-weight:400">${later.map(m=>esc(m.nome)).join(', ')}</span></span></summary><table class="stack"><tbody>${later.map((m,i)=>(i===0||later[i-1].consigliato_fase!==m.consigliato_fase?`<tr><td colspan="6" class="cap" style="padding-top:12px">${esc(fn(m.consigliato_fase))}</td></tr>`:'')+row(m)).join('')}</tbody></table></details>`:''}
  ${nog.length?`<details class="fase"><summary><span>Senza una guida validata (${nog.length}) <span class="small mut" style="font-weight:400">${nog.map(m=>esc(m.nome)).join(', ')}: non entrano nei consigli</span></span></summary><table class="stack"><tbody>${nog.map(row).join('')}</tbody></table></details>`:''}
@@ -708,7 +716,7 @@ function ruoloHtml(g){const S=D.ruoli?.servitori?.[g.id];if(!S)return'';const R=
 /* mix: per ogni ruolo chi lo copre adesso e cosa conviene fare */
 function mixHtml(){if(!D.ruoli)return'';const L=gemList().filter(g=>eServ(g)&&!(D.pg?.gemme?.[g.id]?.servitori&&g.srv===0)),lib=spiritoLibero().libero,lv=spLiv();
  const cand=id=>{const r=(D.spe?.spettri||[]).find(x=>x.id===id);if(!r||montato(r))return'';const s=spirR(r),d=lib!=null?s-lib:null;return `<li><b>${esc(r.nome)}</b> <span class="mut">${esc(s)} Spirito${d>0?`, te ne mancano ${esc(d)}`:d!=null?', ci sta':''} · ${esc(fmt(spAt(r,'d',lv),0))} DPS · vita ${esc(fmt(spAt(r,'v',lv),0))}${r.atto_min!=null?` · Atto ${esc(r.atto_min)}`:''}</span></li>`};
- return `<h3 style="font-size:16px;margin:0 0 4px">Il tuo mix</h3><p class="small" style="margin:0 0 6px">${esc(D.ruoli.mix)} <span class="chip ${affChip(D.ruoli.affidabilita)}">${esc(D.ruoli.affidabilita)}</span></p>
+ return `<h3 style="font-size:16px;margin:0 0 4px">Il tuo mix</h3><p class="small" style="margin:0 0 6px">${esc(D.ruoli.mix)} <span class="chip ${affChip(D.ruoli.affidabilita)}">${esc(D.ruoli.affidabilita)}</span> ${srcLine(['pob2-spectres-data'],CALC)}</p>
  <div class="mix">${RUOLI().map(r=>{const C=L.filter(g=>ruoliDi(g.id).includes(r.id)).map(g=>[g,ruoloDati(g.id,r.id)?.voto??0]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]),mx=Math.max(0,...C.map(x=>x[1])),k=r.candidati.map(cand).join('');
   return `<div class="mixr"><div><b>${esc(r.nome)}</b><span class="small mut">${esc(r.cosa)}</span></div><div><span class="chip ${mx===2?'c-ok':mx?'c-verif':'c-off'}">${mx===2?'coperto':mx?'a metà':'scoperto'}</span> <span class="small">${esc(C.map(([g])=>nomeG(g)).join(', '))}</span></div><div class="small">${esc(mx===2?r.coperto:r.manca)}${k?`<details><summary>Chi lo farebbe meglio</summary><ul>${k}</ul></details>`:''}</div></div>`}).join('')}</div>`}
 let consAp=new Set();
@@ -722,7 +730,7 @@ function mieiHtml(){const L=gemList().filter(eServ),val=g=>(D.serv?.servitori||[
  <div><span class="lab">Spirito${g.srv>1?' per servitore':''}</span>${usaSp?spFld(k,o,b,g.liv,nomeG(g))+(o!=null?`<span class="pob">tuo valore · PoB2 ${esc(b??'non lo indica')}</span>`:b==null?'<span class="pob">PoB2 non lo indica</span>':''):'<span class="val1 mut">—</span>'}</div>
  <div><span class="lab">DPS</span><span class="val1" style="color:var(--fire2)">${esc(fmt(v,1))}</span>${origChip('dps:'+g.nome)}</div>
  ${ruoloHtml(g)}
- ${c?`<div class="cons"><details class="fase" data-cons="${esc(g.id)}"${consAp.has(g.id)?' open':''}><summary><span>${verdetto(c,of,consRuolo(g))}</span>${of||D.ruoli?.servitori?.[g.id]?'':cambio(c)}<span class="small ap-link">perché</span></summary><p class="small" style="margin:4px 0">${esc(c.perche)}</p>${g.id==='hound'&&D.gemme?.avviso?`<p class="small" style="margin:4px 0;color:var(--warn)">${esc(D.gemme.avviso)}</p>`:''}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}${tabCons(c)}<div style="margin:6px 0">${tags(c)}</div></details></div>`:''}</div>`}).join('')}`}
+ ${c?`<div class="cons"><details class="fase" data-cons="${esc(g.id)}"${consAp.has(g.id)?' open':''}><summary><span>${verdetto(c,of,consRuolo(g))}</span>${of||D.ruoli?.servitori?.[g.id]?'':cambio(c)}<span class="small ap-link">perché</span></summary><p class="small" style="margin:4px 0">${esc(c.perche)}</p>${g.id==='hound'&&D.gemme?.avviso?`<p class="small" style="margin:4px 0;color:var(--warn)">${esc(D.gemme.avviso)}</p>`:''}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}${tabCons(c)}<div style="margin:6px 0">${tags(c)} ${srcLine(c.fonti,CALC)}</div></details></div>`:''}</div>`}).join('')}`}
 /* ===== Spettri preferiti: spostati qui dalla sezione Spettri per confrontarli con quelli montati (non contano nello Spirito usato) ===== */
 let prefLv=ls.get('prefLv',null);
 const spLiv=()=>{const E=D.spe,g=gemList().find(x=>x.nome.startsWith('Spectre: '));const L=E?.livelli||[7];return Math.max(L[0],Math.min(L[L.length-1],g?.liv??L[0]))};
@@ -759,7 +767,7 @@ function renderGemme(){
   ${c.togli.length||subito(c).length?`<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">${c.togli.map(x=>`<span class="chip" style="background:#4a1a16;color:var(--badt)">− ${esc(x)}</span>`).join('')}${subito(c).map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}${g.sup.filter(x=>!c.togli.includes(x)).map(x=>`<span class="chip c-off">tieni ${esc(x)}</span>`).join('')}</div>`:''}
   <p class="small" style="margin:8px 0 4px">${esc(c.perche)}</p>${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}
   ${c.sostituire?`<p class="small" style="margin:4px 0;color:var(--warn)">Da sostituire: ${esc(c.sostituire)} <span class="chip ${affChip(c.sostituire_affidabilita)}">${esc(c.sostituire_affidabilita)}</span> ${srcLine(c.sostituire_fonti)}</p>`:''}
-  ${tabCons(c)}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}<div class="small mut">Costo: ${esc(c.costo)}</div>`:'<p class="small mut">Nessun consiglio per questa gemma.</p>'}</div></div>`};
+  ${tabCons(c)}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}<div class="small mut">Costo: ${esc(c.costo)}</div><div>${srcLine(c.fonti,CALC)}</div>`:'<p class="small mut">Nessun consiglio per questa gemma.</p>'}</div></div>`};
  $('#gemme').innerHTML=`<div class="sec-h"><h2>Gemme</h2><span class="small mut">cosa hai montato, cosa tenere o cambiare</span></div>
  <p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
  ${mie.map(card).join('')}
@@ -885,10 +893,10 @@ function renderSalva(){$('#salva').innerHTML=`<div class="sec-h"><h2 id="salH">S
  <li><b>Tu</b>: «Esporta» prima dei cambi grossi (nuova ascendenza, nuovo export). Il testo si può incollare in chat.</li></ol>
  <span class="small">Ultimo backup: <b>${esc(D.bk?.ultimo?new Date(D.bk.ultimo).toLocaleString('it-IT',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):'nessuno ancora')}</b>${D.bk?.dove?' · '+esc(D.bk.dove.join(', ')):''}</span></div>
  <div class="io" style="margin:12px 0 0"><button type="button" class="btn" id="bOrd">Ripristina l'ordine delle sezioni</button></div>`}
-function renderGuida(){$('#guida').innerHTML=`<div class="sec-h"><h2 id="guiH">Guida</h2><span class="small mut">solo le guide validate alimentano il piano</span></div>
+function renderGuida(){$('#guida').innerHTML=`<div class="sec-h"><h2 id="guiH">Guida</h2><span class="small mut">quali guide uso e per cosa</span></div>
  <div class="glist" id="glist"></div>
  <form class="addg" id="addg"><input id="ng_nome" placeholder="Nome della guida" aria-label="Nome della guida"><input id="ng_link" placeholder="Link (https://…)" aria-label="Link della guida"><button class="btn">Aggiungi</button></form>
- <p class="small mut" style="margin:6px 0 0">Una guida aggiunta entra IN ATTESA: la leggo al prossimo giro dell'attività pianificata (o quando me lo chiedi) e scrivo il riassunto.</p>`;
+ <p class="small mut" style="margin:6px 0 0">Una guida aggiunta va in archivio: la leggo al prossimo giro dell'attività pianificata (o quando me lo chiedi) e te la segnalo solo se batte una di quelle in uso.</p>`;
  renderGuide()}
 function gsText(g){const o=ORIG['dps:'+g.nome];if(o?.o==='app')return `APP ≈ ${fmt(o.v,1)} a liv. ${g.liv} (stima, da ${o.da==='gioco'?'valore in gioco':'PoB2'})`;if(o?.nota)return o.nota;return g.dps!=null&&g.pob?'in gioco = PoB2 ×'+fmt(g.dps/g.pob,2):'vuoto: uso PoB2'}
 function updCfgLive(){updStale();const d=D.stato?.difese_effettive||{},rm=resMax();
@@ -905,7 +913,7 @@ function readField(id){const v=num($('#'+id)?.value);if(STK[id])CFG.fts={...CFG.
 
 /* ---------- Guide ---------- */
 const GSTATO={VALIDATA:'c-ok','IN ATTESA':'c-wait',RIFIUTATA:'c-bad',SCADUTA:'c-verif'};
-let decisioniApp={}, guideNuove=[], notaGuida=null;
+let decisioniApp={}, guideNuove=[];
 function guideElenco(){const F=Object.values(D.fonti||{}).filter(f=>/guida|video|tier/i.test(f.tipo||''));
  return F.map(f=>({...f,stato:decisioniApp[f.id]?.stato||f.stato})).concat(guideNuove.map(g=>({id:g.id,titolo:g.nome,autore:'',link:g.link,stato:'IN ATTESA',sintesi:'Aggiunta da te: riassunto in arrivo.'})))}
 /* Punteggio 0-100: serve solo a ordinare, valida o rifiuta sempre Giuseppe. Si calcola dai campi di fonti.json, quindi vale anche per le guide aggiunte in seguito */
@@ -926,21 +934,32 @@ function guidaPunti(g){const c=g.criteri;if(!c)return {p:null,voci:[g.sito&&!g.l
  if(agg>=LANCIO_1_0){p+=15;voci.push(`del ${+agg.slice(8,10)}/${agg.slice(5,7)}`)}else voci.push(agg?'ferma a prima del lancio':'senza data');
  if(g.cautela){p-=g.cautela.punti;voci.push(g.cautela.motivo)}
  return {p:Math.max(0,Math.round(p)),voci}}
-const basiHtml=()=>{const B=basi();return `<div class="basi"><h3 class="prh" style="margin-top:0">Le basi della tua build</h3>${BASIK.map(([k,n,o])=>`<div class="basr"><span id="bs_${k}">${n}</span><div class="seg" role="group" aria-labelledby="bs_${k}">${o.map(([v,l])=>`<button type="button" data-bk="${k}" data-bv="${v}" aria-pressed="${B[k]===v}">${l}</button>`).join('')}</div></div>`).join('')}<p class="small mut" style="margin:8px 0 0">Cambiano solo il punteggio e l'ordine delle guide qui sotto. «Basata su» può restare vuoto: tocca di nuovo la scelta per toglierla.</p></div>`};
-function guidaRiga(g){const aut=g.autore&&!/^non /.test(g.autore)&&g.autore!==g.sito?g.autore:'';
- return `<div class="gd" data-gid="${esc(g.id)}"><div>${`<span class="gpt" title="Punteggio da 0 a 100">${g.pt.p??'–'}</span>`}${g.sito?`<span class="gsito">${esc(g.sito)}</span> `:''}<b>${/^https:\/\//.test(g.link||'')?`<a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.titolo)}</a>`:esc(g.titolo)}</b>${aut?` <span class="small mut">· ${esc(aut)}</span>`:''} <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span>${g.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}${g.uso==='alternativa'?' <span class="chip c-alt">alternativa</span>':''}</div>
- <div class="act">${g.stato!=='VALIDATA'?`<button type="button" class="ok" data-gv="${esc(g.id)}">Valida</button>`:''}${g.stato!=='RIFIUTATA'?`<button type="button" class="no" data-gr="${esc(g.id)}">Rifiuta</button>`:''}</div>
- <div class="sum"><span class="gperche">${esc(g.pt.voci.join(' · '))}</span>${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div>
- ${notaGuida===g.id?`<div class="note">Validata. Per farla entrare nel piano scrivimi in chat: <b>«aggiorna il piano con ${esc(g.titolo)}${g.sito?` di ${esc(g.sito)}`:''}»</b> <button type="button" class="btn" data-copy="aggiorna il piano con ${esc(g.titolo)}${g.sito?` di ${esc(g.sito)}`:''}" style="min-height:36px">Copia</button></div>`:''}</div>`}
+const basiHtml=()=>{const B=basi();return `<div class="basi"><h3 class="prh" style="margin-top:0">Le basi della tua build</h3>${BASIK.map(([k,n,o])=>`<div class="basr"><span id="bs_${k}">${n}</span><div class="seg" role="group" aria-labelledby="bs_${k}">${o.map(([v,l])=>`<button type="button" data-bk="${k}" data-bv="${v}" aria-pressed="${B[k]===v}">${l}</button>`).join('')}</div></div>`).join('')}<p class="small mut" style="margin:8px 0 0">Mi guidano quando confronto le guide e ordinano l'archivio. «Basata su» può restare vuoto: tocca di nuovo la scelta per toglierla.</p></div>`};
+/* tutti i consigli che citano una guida, divisi per sezione */
+function usiGuida(id){const U=[],c=(sez,T)=>{const L=T.filter(x=>(x[1]||[]).includes(id)).map(x=>x[0]);if(L.length)U.push([sez,L])};
+ (D.piano?.fasi||[]).forEach(f=>c(f.nome,[...f.passi.map(p=>[p.testo,p.fonti]),...(f.scelte||[]).flatMap(s=>s.opzioni.map(o=>[s.titolo+': '+o.nome,o.fonti]))]));
+ c('Servitori',[...(D.serv?.servitori||[]).map(m=>[m.nome,m.fonti]),...(D.serv?.fonti_spirito||[]).map(m=>['Spirito: '+m.nome+(m.valore?` (+${m.valore})`:''),m.fonti])]);
+ c('Equipaggiamento',[...(D.eq?.priorita||[]).map(p=>[p.testo,p.fonti]),...(D.eq?.per_slot||[]).map(s=>[s.slot+': '+s.cerca,s.fonti])]);
+ const up=(D.up?.fasce||[]).flatMap(f=>[...f.opzioni,...(f.togli||[]),...(f.aggiungi||[])].map(o=>[o.titolo,o.fonti]));c('Cosa migliorare',up);return U}
+const nomeGuida=g=>/^https:\/\//.test(g.link||'')?`<a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.titolo)}</a>`:esc(g.titolo);
+function guidaCarta(u,i){const g=guideElenco().find(x=>x.id===u.id);if(!g)return'';const U=usiGuida(u.id),n=U.reduce((s,x)=>s+x[1].length,0);
+ return `<div class="gu" data-gid="${esc(u.id)}"><div class="gsito">${esc(u.nome)}</div><h3>${esc(u.compito)}</h3><p class="small">${esc(u.dettaglio)}</p>
+ <p class="small mut">${nomeGuida(g)}${g.ultimo_aggiornamento?` · aggiornata il ${esc(g.ultimo_aggiornamento.split('-').reverse().slice(0,2).join('/'))}`:''} · per la ${esc(String(g.versione_gioco||'').replace(/\s*\(.*$/,''))}</p>
+ ${g.stato!=='VALIDATA'?`<p class="small"><span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span> ${g.stato==='RIFIUTATA'?'I suoi consigli vanno sostituiti: lo faccio al prossimo aggiornamento.':'Va riletta prima di fidarsi.'} <button type="button" class="btn" data-gv="${esc(g.id)}">Valida</button></p>`:''}
+ <details class="fase" data-gg="u-${esc(u.id)}"><summary><span class="ap-link">Vedi i ${esc(n)} consigli che la usano</span></summary>${U.map(([s,L])=>`<h4>${esc(s)} <span class="mut">${L.length}</span></h4><ul>${L.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</details></div>`}
+function guidaRiga(g){const aut=g.autore&&!/^non /.test(g.autore)&&g.autore!==g.sito?g.autore:'',riv=(CFG.rivaluta||[]).includes(g.id);
+ return `<div class="gd" data-gid="${esc(g.id)}"><div><span class="gpt" title="Punteggio da 0 a 100">${g.pt.p??'–'}</span>${g.sito?`<span class="gsito">${esc(g.sito)}</span> `:''}<b>${nomeGuida(g)}</b>${aut?` <span class="small mut">· ${esc(aut)}</span>`:''}${g.stato==='IN ATTESA'?'':` <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span>`}${g.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}</div>
+ <div class="act"><button type="button" class="${riv?'ok':''}" data-griv="${esc(g.id)}" aria-pressed="${riv}">${riv?'Da rivalutare ✓':'Rivaluta'}</button>${g.stato!=='RIFIUTATA'?`<button type="button" class="no" data-gr="${esc(g.id)}">Rifiuta</button>`:''}</div>
+ <div class="sum"><span class="gperche">${esc(g.pt.voci.join(' · '))}</span>${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div></div>`}
 function renderGuide(){const el=$('#glist');if(!el)return;
- const aperti=new Set([...el.querySelectorAll('details[open]')].map(d=>d.dataset.gg));
- const L=guideElenco().map(g=>({...g,pt:guidaPunti(g)})).sort((a,b)=>(b.pt.p??-1)-(a.pt.p??-1)||String(b.ultimo_aggiornamento||'').localeCompare(String(a.ultimo_aggiornamento||'')));
- const val=g=>g.stato==='IN ATTESA'||g.stato==='SCADUTA',da=L.filter(val),alte=da.filter(g=>g.pt.p>=70).slice(0,3),fatta=L.filter(g=>g.id===notaGuida&&!val(g)),altri=L.filter(g=>!fatta.includes(g));
- const piega=(k,t,c,G)=>G.length?`<details class="fase" data-gg="${k}"${aperti.has(k)?' open':''}><summary>${t} <span class="chip ${c}">${G.length}</span></summary>${G.map(guidaRiga).join('')}</details>`:'';
- el.innerHTML=basiHtml()+`<p class="small mut" style="margin:0 0 4px">Il punteggio va da 0 a 100: vicina alle tue basi (50), scritta per la 1.0 (25), aggiornata dopo il lancio (15), letta per intero (10). Tolgo punti a quelle poco affidabili. Ordina soltanto: decidi tu cosa validare.</p>
- ${fatta.map(guidaRiga).join('')}<h3 class="prh">Da valutare per prime <span class="chip c-wait">${alte.length}</span></h3>${alte.map(guidaRiga).join('')||'<p class="small mut" style="margin:0 0 8px">Nessuna guida in attesa arriva a 70 punti: non c\'è niente di urgente da leggere.</p>'}
- ${piega('altre','Altre in attesa, meno utili','c-off',da.filter(g=>!alte.includes(g)))}${piega('val','Già validate','c-ok',altri.filter(g=>g.stato==='VALIDATA'))}${piega('rif','Rifiutate','c-bad',altri.filter(g=>g.stato==='RIFIUTATA'))}`}
-async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};notaGuida=stato==='VALIDATA'?id:null;renderGuide();renderServ();
+ const aperti=new Set([...el.querySelectorAll('details[open]')].map(d=>d.dataset.gg)),op=k=>`data-gg="${k}"${aperti.has(k)?' open':''}`;
+ const A=guideElenco().filter(g=>!guidaUso(g.id)).map(g=>({...g,pt:guidaPunti(g)})).sort((a,b)=>(a.stato==='RIFIUTATA')-(b.stato==='RIFIUTATA')||(b.pt.p??-1)-(a.pt.p??-1)),sf=A.filter(g=>g.sfida&&g.stato!=='RIFIUTATA');
+ el.innerHTML=basiHtml()+`<h3 class="prh">Le ${(D.guideUso||[]).length} guide che uso, ognuna per una cosa</h3><div class="gug">${(D.guideUso||[]).map(guidaCarta).join('')}</div>
+ <p class="small" style="margin:12px 0"><b>Cosa non viene dalle guide.</b> I numeri e quasi tutto «Cosa migliorare», i passivi e i supporti sono calcolo PoB2 sul tuo personaggio. Note di patch e dati di gioco correggono le guide quando sono superate. Accanto a ogni consiglio trovi scritto «Da:».</p>
+ ${sf.length?`<h3 class="prh">Può battere una delle guide in uso</h3>${sf.map(g=>`<p class="small">Al posto di <b>${esc(guidaUso(g.sfida.id)?.nome||'')}</b>: ${esc(g.sfida.motivo)}</p>${guidaRiga(g)}`).join('')}`:''}
+ <details class="fase" ${op('arch')}><summary>Archivio guide <span class="chip c-off">${A.length}</span></summary><p class="small mut" style="margin:0 0 8px">Non alimentano nessun consiglio. Il punteggio da 0 a 100 dice quanto sono vicine alle tue basi, aggiornate e lette per intero. «Rivaluta» mi chiede di confrontarla con le ${(D.guideUso||[]).length} in uso al prossimo aggiornamento.</p>${A.map(guidaRiga).join('')}</details>`;
+ el.querySelectorAll('.gu details').forEach(d=>{if(aperti.has(d.dataset.gg))d.open=true})}
+async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};renderGuide();renderServ();
  if(DB){try{await DB.doc(`decisioni/${ts}-${id}`).set({id_fonte:id,stato,motivo:'Deciso dall\'app',data:new Date().toISOString(),canale:'app',ts})}catch(e){}}}
 
 /* ---------- Passivi ---------- */
@@ -949,7 +968,7 @@ function renderPas(){const P=D.pas;const el=$('#passivi');if(!P){el.hidden=true;
  const {punti,no}=ordinePassivi();
  const scheda=(o,n,g,perche,cls='')=>{const c=P.consigliati.find(c=>c.opzione===o.id)||{titolo:o.titolo.replace(/^Passiv[oi] /,''),nodi:[],punti:nPunti(o),descrizione:o.descrizione},last=c.nodi[c.nodi.length-1],preso=(CFG.presi||[]).includes(o.id);
   return `<button type="button" class="pcard${cls}" aria-pressed="${sel===o.id}" data-o="${esc(o.id)}">${last?nodeImg(last,52):'<span></span>'}<b>${n?`${n}. `:''}${esc(c.titolo)}</b><span class="side"><span class="small mut">${c.punti?esc(c.punti)+' punt'+(c.punti>1?'i':'o'):''}</span></span><span class="stats">${esc((last?.stats||[]).join(' · ')||c.descrizione)}${c.nodi.length>1?`<br><span class="mut">Percorso: ${esc(c.nodi.map(n=>n.nome).join(' → '))}</span>`:''}${perche?`<br>${esc(perche)}`:''}</span>${g?`<span class="gain">${esc(g)}</span>`:''}</button><div class="presoRow"><button type="button" data-preso="${esc(o.id)}" aria-pressed="${preso}">${preso?'Preso in gioco ✓ (tocca per togliere)':'Segna come preso'}</button></div>${sel===o.id?'<div class="box pp" style="padding:12px"></div>':''}`};
- const body=ptab==='cons'?`<p class="small mut" style="margin:0 0 12px">Stesso ordine di «Cosa migliorare», dal più importante in giù. Valori di PoB2 sul tuo albero: tocca una scheda per il prima → dopo. <span class="chip c-verif">DA VERIFICARE</span></p><div class="plist">${punti.map((x,i)=>scheda(x.o,i+1,x.g,x.v.perche)).join('')}</div>${no.length?`<details class="fase"${no.some(x=>x.o.id===sel)?' open':''}><summary>Non serve adesso <span class="chip c-off">${no.length}</span></summary><div class="plist">${no.map(x=>scheda(x.o,0,'',x.motivo[0].toUpperCase()+x.motivo.slice(1)+'.')).join('')}</div></details>`:''}`
+ const body=ptab==='cons'?`<p class="small mut" style="margin:0 0 12px">Stesso ordine di «Cosa migliorare», dal più importante in giù. Vengono dal calcolo PoB2 sul tuo albero, non da una guida: tocca una scheda per il prima → dopo. <span class="chip c-verif">DA VERIFICARE</span></p><div class="plist">${punti.map((x,i)=>scheda(x.o,i+1,x.g,x.v.perche)).join('')}</div>${no.length?`<details class="fase"${no.some(x=>x.o.id===sel)?' open':''}><summary>Non serve adesso <span class="chip c-off">${no.length}</span></summary><div class="plist">${no.map(x=>scheda(x.o,0,'',x.motivo[0].toUpperCase()+x.motivo.slice(1)+'.')).join('')}</div></details>`:''}`
  :`<p class="small mut" style="margin:0 0 6px">Raggruppati per effetto, con il totale del gruppo. Bordo spesso = Notable, verde = ricompensa missione.</p>${(CFG.presi||[]).length?`<details class="grp" open><summary>${nodeImg(presiNodi(CFG.presi).slice(-1)[0],30)}Presi in gioco, non ancora nell'export <span class="chip o-a">${presiNodi(CFG.presi).length}</span><span class="tot">il motore dell'app li conta nei DPS (APP)</span></summary>${presiNodi(CFG.presi).map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span><span class="chip o-a">APP</span></div>`).join('')}</details>`:''}${P.gruppi.map((g,i)=>`<details class="grp"${i<2?' open':''}><summary>${nodeImg(g.nodi[0],30)}${esc(g.nome)} <span class="chip c-off">${g.nodi.length}</span><span class="tot">${esc(g.totale.join(' · '))}</span></summary>${g.nodi.map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span>${n.tipo==='Notable'?'<span class="chip c-fire">Notable</span>':n.tipo==='missione'?'<span class="chip c-ok">missione</span>':''}</div>`).join('')}</details>`).join('')}`;
  el.innerHTML=`<div class="sec-h"><h2 id="pasH">Passivi</h2><span class="small mut">${esc(P.presi)} presi${CFG.punti!=null?` · ${esc(CFG.punti)} da spendere`:''}</span></div>
  <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="${ptab==='cons'}" data-pt="cons">Consigliati</button><button type="button" class="tab" role="tab" aria-selected="${ptab==='presi'}" data-pt="presi">Presi (${esc(P.presi)})</button></div>${body}
@@ -1127,7 +1146,7 @@ function sumHtml(id){const A=D.up?.attuale||{},n=v=>v==null?'–':esc(fmt(v,0)),
  if(id==='equip'){const a=D.deb?.attributi;return `Res ${RK.map(([k,l])=>`<b style="color:${rc(A['res_'+k])}">${n(A['res_'+k])}</b>`).join('/')}${a?` · ${B('For',esc(Math.round(a.forza))+'/'+esc(a.req_forza),a.forza-a.req_forza<5?'#f0c96a':'')} · ${B('Int',esc(Math.round(a.intelligenza)))}`:''}`}
  if(id==='config'){const sp=spiritoLibero();return [CFG.liv!=null?B('Liv.',esc(CFG.liv)):'',B('Vita',n(A.vita)),B('ES',n(A.es)),sp.libero!=null?B('Spirito libero',esc(sp.libero),sp.libero<0?'var(--badt)':'var(--okt)'):''].filter(Boolean).join(' · ')}
  if(id==='salva')return D.bk?.ultimo?`Ultimo backup <b>${esc(new Date(D.bk.ultimo).toLocaleDateString('it-IT',{day:'2-digit',month:'2-digit'}))}</b>`:'';
- if(id==='guida'){const L=guideElenco(),c=x=>L.filter(g=>g.stato===x).length;return `<b>${c('VALIDATA')}</b> validate · <b>${c('IN ATTESA')}</b> in attesa${c('SCADUTA')?` · <b>${c('SCADUTA')}</b> scadute`:''}`}
+ if(id==='guida'){const n=(D.guideUso||[]).length;return `<b>${n}</b> in uso · <b>${guideElenco().length-n}</b> in archivio`}
  if(id==='storico'){const m=new Map((D.sl?.righe||[]).map(r=>[r.livello,r]));Object.values(livelliDb||{}).forEach(r=>m.set(r.livello,r));const R=[...m.values()].sort((a,b)=>b.livello-a.livello);const r=R[0];return r?`${esc(R.length)} livelli · ultimo ${B('liv.',esc(r.livello))} · vita ${n(r.vita)} · ES ${n(r.es)}`:''}
  return ''}
 function updSums(){document.querySelectorAll('main>section.box').forEach(sec=>{const h=sec.querySelector(':scope>.sec-h');if(!h||['serv','spettri','upgrade','passivi'].includes(sec.id))return;
@@ -1165,6 +1184,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(x=q('[data-deb]')){const [id,val]=x.dataset.deb.split(':');CFG.deb={...(CFG.deb||{})};CFG.deb[id]=CFG.deb[id]===val?null:val;saveCfg();renderDeb();renderUp();renderPas();return}
  if(x=q('[data-preso]')){const id=x.dataset.preso;setPreso(id,!(CFG.presi||[]).includes(id));return}
  if(x=q('[data-gf]')){gfil=x.dataset.gf||null;renderAtti();return}
+ if(x=q('[data-griv]')){const id=x.dataset.griv,R=CFG.rivaluta||[];CFG.rivaluta=R.includes(id)?R.filter(y=>y!==id):[...R,id];saveCfg();renderGuide();document.querySelector(`[data-griv="${id}"]`)?.focus({preventScroll:true});return}
  if(x=q('[data-gv]')){decidi(x.dataset.gv,'VALIDATA');return}
  if(x=q('[data-gr]')){decidi(x.dataset.gr,'RIFIUTATA');return}
  if(x=q('[data-copy]')){const t=x.dataset.copy;navigator.clipboard?.writeText(t).then(()=>x.textContent='Copiato',()=>x.textContent='Seleziona e copia');return}
@@ -1174,7 +1194,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bImpOk')){try{const c=JSON.parse($('#impTxt').value);if(c.schema!=='config/v1')throw 0;delete c.schema;delete c.esportato;CFG=c;saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Configurazione importata.</p>'}catch(e){$('#impMsg').textContent='Formato non riconosciuto: serve un testo esportato da qui.';$('#impMsg').style.color='var(--badt)'}return}
  if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, le basi della build, i ruoli dei servitori, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
  if(q('#bResetNo')){$('#ioBox').innerHTML='';return}
- if(q('#bResetOk')){CFG={basi:CFG.basi,ruoli:CFG.ruoli,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
+ if(q('#bResetOk')){CFG={basi:CFG.basi,ruoli:CFG.ruoli,rivaluta:CFG.rivaluta,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
  if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;fascia=-1;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}
@@ -1203,7 +1223,7 @@ setBg(ls.get('bg',true));
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
  const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli'].map(get));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
- D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
+ D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.guideUso=fo?.guide_in_uso||[];D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;
  attoSel=CFG.atto??st?.posizione?.atto??Math.max(1,(pi?.fasi||[]).findIndex(f=>f.stato==='corrente')+1);
  applyCfg();renderAll();initDb();

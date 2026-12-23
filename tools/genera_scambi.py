@@ -21,12 +21,12 @@ TOGLI = {
 }
 AGGIUNGI = {
     'f26': [
-        {'gemma': None, 'titolo': 'Flammability (maledizione)', 'testo': 'Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora.', 'opzione': None, 'fonti': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA GUIDA', 'pre_1_0': True},
+        {'gemma': None, 'titolo': 'Flammability (maledizione)', 'testo': 'Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora.', 'opzione': None, 'fonti': [], 'fonti_archivio': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA VERIFICARE', 'pre_1_0': True},
     ],
     'f31': [
-        {'gemma': 'rs', 'titolo': 'Feeding Frenzy su Raging Spirits', 'testo': "Terzo slot con un Lesser Jeweller's Orb.", 'opzione': None, 'fonti': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA GUIDA'},
-        {'gemma': 'arson', 'titolo': 'Fire Penetration su Skeletal Arsonist', 'testo': "Terzo slot con un Lesser Jeweller's Orb.", 'opzione': None, 'fonti': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA GUIDA'},
-        {'gemma': 'cleric', 'titolo': 'Skeletal Cleric', 'testo': 'Solo se gli Arsonist muoiono spesso. Costa Spirito: guarda il libero.', 'opzione': None, 'fonti': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA GUIDA'},
+        {'gemma': 'rs', 'titolo': 'Feeding Frenzy su Raging Spirits', 'testo': "Terzo slot con un Lesser Jeweller's Orb.", 'opzione': None, 'fonti': ['metaroad-minion-army-1.0'], 'affidabilita': 'DA GUIDA'},
+        {'gemma': 'arson', 'titolo': 'Fire Penetration su Skeletal Arsonist', 'testo': "Terzo slot con un Lesser Jeweller's Orb.", 'opzione': None, 'fonti': [], 'fonti_archivio': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'cleric', 'titolo': 'Skeletal Cleric', 'testo': 'Solo con Spirito avanzato: Metaroad lo aggiunge negli Atti 5 e 6.', 'opzione': None, 'fonti': ['metaroad-minion-army-1.0', 'rankedboost-minion-infernalist-1.0'], 'affidabilita': 'DA GUIDA'},
     ],
 }
 for fa in up['fasce']:

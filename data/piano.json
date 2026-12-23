@@ -2,7 +2,7 @@
  "schema": "piano/v1",
  "aggiornato": "2026-12-23",
  "livello_riferimento": 30,
- "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
+ "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano. Dal 23/12 tra le guide contano solo le 4 in fonti.json guide_in_uso.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
  "prossimo_livello": {
   "livello": 31,
@@ -90,7 +90,7 @@
      "pre_1_0": false,
      "fonti": [
       "mobalytics-aaron-levelling",
-      "maxroll-minion-army-leveling"
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
      "nota": null
@@ -135,21 +135,20 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0",
-      "outputlag-witch-class-1.0"
+      "outputlag-witch-class-1.0",
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
      "nota": "Outputlag Witch Guide 1.0: gemma tier 4, da prendere quando hai Spirito. Conflitto con Volcano risolto: la guida di classe dello stesso autore (16/12) la usa come gemma. Ce l'hai già."
     },
     {
      "id": "a1-vendor",
-     "testo": "Controlla il venditore a ogni livello: res. freddo e fulmine, vita",
+     "testo": "Guarda i venditori ogni pochi livelli: uno scettro con livelli dei servitori vale più degli altri. Le rune minori tappano le resistenze",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "mobalytics-aaron-levelling"
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "difesa",
      "nota": null
@@ -214,8 +213,8 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-best-minion-1.0",
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0",
       "poevault-patch-classi"
      ],
      "tipo": "ascendenza",
@@ -224,13 +223,14 @@
     {
      "id": "a2-flamm",
      "testo": "Flammability al posto di Enfeeble",
-     "affidabilita": "DA GUIDA",
+     "affidabilita": "DA VERIFICARE",
      "pre_1_0": true,
-     "fonti": [
-      "maxroll-minion-army-leveling"
-     ],
+     "fonti": [],
      "tipo": "gemma",
-     "nota": null
+     "nota": "Nessuna delle 4 guide in uso ne parla: viene da una guida precedente alla 1.0. Non è nemmeno nei dati di PoB2, quindi controlla in gioco che esista.",
+     "fonti_archivio": [
+      "maxroll-minion-army-leveling"
+     ]
     }
    ]
   },
@@ -328,7 +328,6 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "outputlag-best-minion-1.0",
       "outputlag-witch-class-1.0",
       "metaroad-minion-army-1.0",
       "rankedboost-minion-infernalist-1.0"
@@ -374,7 +373,6 @@
        "fonti": [
         "ggg-patch-1.0.0",
         "poevault-patch-classi",
-        "maxroll-minion-army-leveling",
         "metaroad-minion-army-1.0",
         "rankedboost-minion-infernalist-1.0"
        ],
@@ -392,9 +390,8 @@
        "nome": "Demon Magus (Vassal of K'Tash)",
        "sotto": "nuovo in 1.0",
        "pro": [
-        "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag",
         "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)",
-        "È la prima scelta di entrambe le guide 1.0 appena validate"
+        "È la prima scelta di Metaroad e di RankedBoost"
        ],
        "contro": [
         "Il mana è già la tua debolezza e Metaroad avverte che in campagna è poco: provalo prima di contarci"
@@ -402,7 +399,6 @@
        "affidabilita": "DA GUIDA",
        "pre_1_0": false,
        "fonti": [
-        "outputlag-best-minion-1.0",
         "poevault-patch-classi",
         "ggg-patch-1.0.0c",
         "outputlag-witch-class-1.0",
@@ -432,7 +428,6 @@
        "affidabilita": "DA GUIDA",
        "pre_1_0": false,
        "fonti": [
-        "maxroll-minion-army-leveling",
         "outputlag-witch-class-1.0",
         "poevault-patch-classi",
         "rankedboost-minion-infernalist-1.0"
@@ -568,7 +563,6 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army",
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "difesa",
@@ -580,12 +574,11 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling",
       "outputlag-witch-class-1.0",
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "ascendenza",
-     "nota": "In 1.0 riserva il 33% della vita (prima 25%). RankedBoost lo prende con la terza prova, dopo Altered Flesh. Maxroll lo metteva prima, ma è una guida pre-1.0."
+     "nota": "In 1.0 riserva il 33% della vita (prima 25%). RankedBoost lo prende con la terza prova, dopo Altered Flesh."
     },
     {
      "id": "m-harvester",
@@ -601,40 +594,39 @@
     },
     {
      "id": "m-es",
-     "testo": "Energy Shield con Grim Feast (servono circa 400 ES)",
+     "testo": "Energy Shield come difesa principale: elmo, corazza, guanti e amuleto",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army",
-      "maxroll-minion-army-leveling"
+      "rankedboost-minion-infernalist-1.0",
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "difesa",
      "nota": null
     },
     {
      "id": "m-block",
-     "testo": "Scudo o focus con blocco",
+     "testo": "Scudo con blocco, insieme all'Energy Shield",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army",
-      "outputlag-best-minion-1.0"
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "difesa",
      "nota": null
     },
     {
      "id": "m-beidat-hand",
-     "testo": "Beidat's Hand solo con 2000+ vita e circa 60% res. al caos",
+     "testo": "Beidat's Hand con la quarta prova, in endgame: dà Energy Shield dalla vita",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "maxroll-minion-army",
-      "rankedboost-minion-infernalist-1.0"
+      "rankedboost-minion-infernalist-1.0",
+      "outputlag-witch-class-1.0"
      ],
      "tipo": "ascendenza",
-     "nota": "RankedBoost (1.0) lo mette per ultimo, con la quarta prova."
+     "nota": "Riserva un altro 33% della vita, oltre a quello di Beidat's Will."
     },
     {
      "id": "m-detonate",
@@ -642,11 +634,10 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army",
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Per RankedBoost Flame Wall serve solo per salire di livello. Maxroll (pre-1.0) lo teneva come alternativa."
+     "nota": "Per RankedBoost Flame Wall serve solo per salire di livello."
     }
    ]
   }

@@ -16,7 +16,7 @@ def vals(r):
 A=vals(R['attuale']); d=lambda k,n: vals(R[k])['dps:'+n]
 FB_HIT=[g['dps']-g['dot'] for g in R['attuale']['gruppi'] if g['nome']=='Fireball'][0]
 fmt=lambda v: f"{v:.1f}".replace('.',',')
-M='maxroll-minion-army-leveling'; OL='outputlag-best-minion-1.0'; AA='mobalytics-aaron-levelling'
+OL='outputlag-witch-class-1.0'; AA='mobalytics-aaron-levelling'
 DPSN=['Spark','Fireball','Flame Wall','Unearth','Raging Spirits','Skeletal Arsonist','Skeletal Warrior',HO,SP,SC]
 GIOCO={'dps:'+n:None for n in DPSN}
 SPARK_MURO=d('spark_senza_muro','Spark')
@@ -34,7 +34,7 @@ SPEC_LIV="Lo Spirito dello spettro dipende dal mostro (84 per Plague Harvester),
 def gem(L):
     out=[]
     for n,k,nm,f in [(SP,'spectre','Spectre: Plague Harvester',[]),(SC,'scarab','Spectre: Adorned Scarab',[]),('Spark','spark','Spark',[]),('Flame Wall','wall','Flame Wall',[]),('Fireball','fireball','Fireball',[]),('Unearth','unearth','Unearth',[]),
-                     ('Raging Spirits','rs','Raging Spirits',[M,OL]),('Skeletal Arsonist','arsonist','Skeletal Arsonist',[AA,M]),('Skeletal Warrior','warrior','Skeletal Warrior',[])]:
+                     ('Raging Spirits','rs','Raging Spirits',[OL]),('Skeletal Arsonist','arsonist','Skeletal Arsonist',[AA,OL]),('Skeletal Warrior','warrior','Skeletal Warrior',[])]:
         if OGGI[n]>=L: continue
         out.append(o(f'{k}{L}','gemma',f'{nm} a liv. {L}',f'Alza {nm} a liv. {L} (oggi {OGGI[n]} nell\'export)',f,
           {'rs':'DPS per singolo spirito: PoB2 non calcola quanti spiriti evochi','arsonist':'Il costo in Spirito cambia con il livello: verifica in gioco','wall':WALL_NOTA,'spectre':SPEC_LIV,'scarab':'Lo Spirito dello spettro dipende dal mostro (58 in gioco per Adorned Scarab), non dal livello della gemma.',

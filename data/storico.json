@@ -278,6 +278,19 @@
     "metaroad-minion-army-1.0",
     "rankedboost-minion-infernalist-1.0"
    ]
+  },
+  {
+   "id": "2026-12-23-4guide",
+   "data": "2026-12-23",
+   "sezione": "fonti",
+   "cosa": "Il piano usa solo 4 guide: Metaroad, Mobalytics, RankedBoost, Outputlag (Witch Guide). Le altre sono in archivio.",
+   "perche": "Decisione di Giuseppe: le guide erano troppe",
+   "fonti": [
+    "metaroad-minion-army-1.0",
+    "mobalytics-aaron-levelling",
+    "rankedboost-minion-infernalist-1.0",
+    "outputlag-witch-class-1.0"
+   ]
   }
  ]
 }
