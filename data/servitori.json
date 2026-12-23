@@ -1,6 +1,6 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "spirito": {
   "totale": 197,
   "totale_origine": "PoB2 0.27",
@@ -21,7 +21,16 @@
    "nome": "Azak Bog (Atto 3)",
    "valore": 30,
    "fonti": [
-    "mobalytics-aaron-levelling"
+    "mobalytics-aaron-levelling",
+    "rankedboost-minion-infernalist-1.0"
+   ],
+   "affidabilita": "DA GUIDA"
+  },
+  {
+   "nome": "Blighted Crypt (Atto 5)",
+   "valore": 40,
+   "fonti": [
+    "rankedboost-minion-infernalist-1.0"
    ],
    "affidabilita": "DA GUIDA"
   },
@@ -211,12 +220,14 @@
     "poevault-patch-classi",
     "outputlag-best-minion-1.0",
     "ggg-patch-1.0.0c",
-    "outputlag-witch-class-1.0"
+    "outputlag-witch-class-1.0",
+    "metaroad-minion-army-1.0",
+    "rankedboost-minion-infernalist-1.0"
    ],
-   "affidabilita": "DA VERIFICARE",
+   "affidabilita": "DA GUIDA",
    "pre_1_0": false,
    "in_uso": false,
-   "consigliato_fase": "atto2"
+   "consigliato_fase": "atto3"
   },
   {
    "id": "priest-of-the-sun",
@@ -239,23 +250,45 @@
    "consigliato_fase": "atto3"
   },
   {
-   "id": "vaal-guard",
-   "nome": "Vaal Guard",
-   "tipo": "spettro",
-   "ruolo": "danno (bombe)",
-   "spirito": null,
-   "spirito_origine": null,
-   "livello": "Atti 2-3",
-   "dove": "Utzaal",
-   "note": "Spettro d'attacco: regge meglio la correzione 1.0 rispetto agli spettri da incantesimo (Outputlag).",
+   "id": "ravenous-swarm",
+   "nome": "Ravenous Swarm",
+   "tipo": "gemma",
+   "ruolo": "danno, sciame",
+   "spirito": 30,
+   "spirito_origine": "RankedBoost 1.0",
+   "livello": "dopo Azak Bog",
+   "dove": "gemma",
+   "note": "Le guide lo prendono nell'Atto 2: a te conviene quando arrivano i 30 Spirito di Azak Bog.",
    "fonti": [
-    "outputlag-best-minion-1.0",
-    "outputlag-witch-class-1.0"
+    "metaroad-minion-army-1.0",
+    "rankedboost-minion-infernalist-1.0"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
    "in_uso": false,
    "consigliato_fase": "atto3"
+  },
+  {
+   "id": "vaal-guard",
+   "nome": "Vaal Guard",
+   "tipo": "spettro",
+   "ruolo": "danno di fuoco a distanza (granate)",
+   "spirito": 32,
+   "spirito_origine": "guide 1.0 (Metaroad, RankedBoost); PoB2 dice 50: verifica in gioco",
+   "livello": "fine Atto 3, liv. 40-43",
+   "dove": "Utzaal",
+   "note": "È quella che lancia granate. DPS PoB2 con la gemma a liv. 7. Ha metà della vita del Plague Harvester: tienila dietro.",
+   "fonti": [
+    "outputlag-best-minion-1.0",
+    "outputlag-witch-class-1.0",
+    "metaroad-minion-army-1.0",
+    "rankedboost-minion-infernalist-1.0"
+   ],
+   "affidabilita": "DA GUIDA",
+   "pre_1_0": false,
+   "in_uso": false,
+   "consigliato_fase": "atto3",
+   "dps_pob2": 250.4
   },
   {
    "id": "skeletal-cleric",
@@ -264,17 +297,18 @@
    "ruolo": "supporto (cura servitori)",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "gemma liv. 13 (opzionale)",
+   "livello": "Atti 5-6 (gemma liv. 13)",
    "dove": "gemma",
-   "note": "In 1.0 20% di danno ridotto (prima 40%). Solo se gli Arsonist muoiono spesso.",
+   "note": "In 1.0 20% di danno ridotto (prima 40%). Metaroad ne usa uno o due per curare i servitori.",
    "fonti": [
     "maxroll-minion-army-leveling",
-    "poevault-patch-classi"
+    "poevault-patch-classi",
+    "metaroad-minion-army-1.0"
    ],
    "affidabilita": "DA GUIDA",
-   "pre_1_0": true,
+   "pre_1_0": false,
    "in_uso": false,
-   "consigliato_fase": "atto3"
+   "consigliato_fase": "atto5"
   },
   {
    "id": "storm-mage",

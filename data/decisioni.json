@@ -136,6 +136,20 @@
    "motivo": "Fonte ufficiale: validata di default",
    "data": "2026-12-22",
    "canale": "regola"
+  },
+  {
+   "id_fonte": "rankedboost-minion-infernalist-1.0",
+   "stato": "VALIDATA",
+   "motivo": "Validata da Giuseppe dall'app",
+   "data": "2026-12-23",
+   "canale": "app"
+  },
+  {
+   "id_fonte": "metaroad-minion-army-1.0",
+   "stato": "VALIDATA",
+   "motivo": "Validata da Giuseppe dall'app",
+   "data": "2026-12-23",
+   "canale": "app"
   }
  ]
 }

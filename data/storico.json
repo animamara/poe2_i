@@ -267,6 +267,17 @@
    "fonti": [
     "ggg-patch-1.0.0c-hotfix"
    ]
+  },
+  {
+   "id": "2026-12-23-metaroad-rankedboost",
+   "data": "2026-12-23",
+   "sezione": "percorso",
+   "cosa": "Consigli per atto aggiornati con Metaroad e RankedBoost: Golden Tomb (Atto 2); Vaal Guard con granate, Ravenous Swarm e fuoco al 75% (Atto 3); Vaal Guard in più (Atto 4); +40 Spirito e Skeletal Cleric (Atto 5); Beidat's Will spostato alle mappe; nuovo ordine consigliato per l'ascendenza. Tolto lo Skeletal Cleric dall'Atto 3.",
+   "perche": "Giuseppe ha validato le due guide il 23/12 dall'app: sono scritte per la 1.0 e sostituiscono diverse voci PRE_1.0.",
+   "fonti": [
+    "metaroad-minion-army-1.0",
+    "rankedboost-minion-infernalist-1.0"
+   ]
   }
  ]
 }

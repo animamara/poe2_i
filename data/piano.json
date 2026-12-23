@@ -1,6 +1,6 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-23",
  "livello_riferimento": 30,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano.",
  "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
@@ -186,6 +186,29 @@
      "nota": null
     },
     {
+     "id": "a2-tomb",
+     "testo": "The Golden Tomb (in The Lost City): missione secondaria che dà una gemma Spirito grezza più alta e il primo Lesser Jeweller's Orb",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "Sono proprio le due cose che servono ai primi posti di «Cosa migliorare». Il livello della gemma la guida non lo dice."
+    },
+    {
+     "id": "a2-scettro",
+     "testo": "A ogni venditore cerca livelli delle abilità dei servitori su scettro, elmo e amuleto, poi Spirito su armatura e amuleto",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "servitore",
+     "nota": null
+    },
+    {
      "id": "a2-ascend",
      "testo": "Trial of the Sekhemas: primi 2 punti ascendenza (vedi scelta)",
      "affidabilita": "DA GUIDA",
@@ -216,7 +239,7 @@
    "nome": "Atto 3",
    "livelli": "dato mancante",
    "stato": "futuro",
-   "obiettivo": "Priest of the Sun come spettro, res. al fuoco, più Spirito.",
+   "obiettivo": "Res. al fuoco verso il 75%, altri 30 Spirito e Vaal Guard con granate a Utzaal.",
    "passi": [
     {
      "id": "a3-jiquani",
@@ -235,10 +258,46 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "mobalytics-aaron-levelling"
+      "mobalytics-aaron-levelling",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "spirito",
      "nota": null
+    },
+    {
+     "id": "a3-swarm",
+     "testo": "Ravenous Swarm con i 30 Spirito di Azak Bog",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "servitore",
+     "nota": "Le guide lo prendono già nell'Atto 2, ma con i tuoi due spettri lo Spirito è quasi finito."
+    },
+    {
+     "id": "a3-fuoco",
+     "testo": "Porta la res. al fuoco verso il 75% prima di prendere Altered Flesh",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "difesa",
+     "nota": "Il nodo sposta sul fuoco parte dei danni fisici, freddo e fulmine. Tieni anche un Dousing Charm, perché puoi prendere fuoco."
+    },
+    {
+     "id": "a3-pain",
+     "testo": "Pain Offering con Meat Shield II ed Elemental Army, sui boss",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "Ha bisogno di uno scheletro vicino: ti bastano gli Skeletal Warrior dello scettro."
     },
     {
      "id": "a3-venom",
@@ -265,44 +324,35 @@
     },
     {
      "id": "a3-vaal",
-     "testo": "Alternativa: Vaal Guard come spettri negli Atti 2-3 (spettri d'attacco, meno colpiti dalla correzione 1.0)",
+     "testo": "Vaal Guard che lancia granate (a Utzaal, fine atto): spettro di fuoco da 32 Spirito l'uno",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
       "outputlag-best-minion-1.0",
-      "outputlag-witch-class-1.0"
+      "outputlag-witch-class-1.0",
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Outputlag: gli spettri d'attacco recuperano danno grazie al danno fisso aggiuntivo; quelli da incantesimo no."
+     "nota": "Le due guide passano a questi spettri verso il liv. 40-43 e ne usano 4 o 5. PoB2, con la gemma a liv. 7: 250 DPS contro i 141 del Plague Harvester, ma metà della vita. PoB2 indica 50 Spirito, non 32: controllalo in gioco. Tieni il Plague Harvester davanti e aggiungi le Vaal Guard dietro."
     },
     {
      "id": "a3-jeweller",
-     "testo": "Primi Lesser Jeweller's Orb: terzo slot su Raging Spirits (Feeding Frenzy) e Arsonist (Fire Penetration)",
+     "testo": "Feeding Frenzy I su Raging Spirits (e su Ravenous Swarm, se lo usi)",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling"
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": null
-    },
-    {
-     "id": "a3-cleric",
-     "testo": "Skeletal Cleric solo se gli Arsonist muoiono spesso",
-     "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
-     "fonti": [
-      "maxroll-minion-army-leveling"
-     ],
-     "tipo": "servitore",
-     "nota": null
+     "nota": "È un supporto di tier 3: montalo quando lo trovi. Le guide mettono il secondo Lesser Jeweller's Orb su Skeletal Arsonist, che tu ora non usi: per il tuo orb segui «Cosa migliorare»."
     }
    ],
    "scelte": [
     {
      "id": "a3-seconda-ascendenza",
      "titolo": "Prossimi 2 punti ascendenza",
-     "perche": "Infernal Hound è già preso. Le guide validate mettono dopo Altered Flesh e Beidat's Will; il Demon Magus è la novità della 1.0.",
+     "perche": "Infernal Hound è già preso. RankedBoost mette Demon Magus e poi Altered Flesh; Metaroad mette Demon Magus, il segugio e poi Altered Flesh. A te mancano quindi questi due.",
      "categoria": "ascendenza",
      "opzioni": [
       {
@@ -311,18 +361,22 @@
        "sotto": "15% del danno fisico subito diventa fuoco",
        "pro": [
         "Difensivo, in linea con il tuo punto debole",
-        "In 1.0 converte in fuoco, che puoi portare al 75%, e non più in caos"
+        "In 1.0 converte in fuoco, che puoi portare al 75%, e non più in caos",
+        "RankedBoost lo prende proprio nell'Atto 3, Metaroad con la terza prova"
        ],
        "contro": [
         "Funziona bene solo con la res. al fuoco alta: al liv. 30 sei al 44% (PoB2), da rialzare prima",
-        "Percentuale letta da una copia delle note di patch, non dalla pagina ufficiale"
+        "Percentuale letta da una copia delle note di patch, non dalla pagina ufficiale",
+        "RankedBoost aggiunge che anche il 20% dei danni da freddo e fulmine diventa fuoco: senza res. al fuoco peggiora"
        ],
-       "affidabilita": "DA VERIFICARE",
+       "affidabilita": "DA GUIDA",
        "pre_1_0": false,
        "fonti": [
         "ggg-patch-1.0.0",
         "poevault-patch-classi",
-        "maxroll-minion-army-leveling"
+        "maxroll-minion-army-leveling",
+        "metaroad-minion-army-1.0",
+        "rankedboost-minion-infernalist-1.0"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -339,18 +393,21 @@
        "sotto": "nuovo in 1.0",
        "pro": [
         "Prima scelta della versione 1.0 di Helm Breaker secondo Outputlag",
-        "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)"
+        "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)",
+        "È la prima scelta di entrambe le guide 1.0 appena validate"
        ],
        "contro": [
-        "Meccanica nuova, pochi dati"
+        "Il mana è già la tua debolezza e Metaroad avverte che in campagna è poco: provalo prima di contarci"
        ],
-       "affidabilita": "DA VERIFICARE",
+       "affidabilita": "DA GUIDA",
        "pre_1_0": false,
        "fonti": [
         "outputlag-best-minion-1.0",
         "poevault-patch-classi",
         "ggg-patch-1.0.0c",
-        "outputlag-witch-class-1.0"
+        "outputlag-witch-class-1.0",
+        "metaroad-minion-army-1.0",
+        "rankedboost-minion-infernalist-1.0"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -369,14 +426,16 @@
         "Lo Spirito è quasi tutto occupato: aprirebbe spazio a un altro servitore"
        ],
        "contro": [
-        "In 1.0 riserva il 33% della vita (prima 25%): pesante, la difesa è il tuo punto debole"
+        "In 1.0 riserva il 33% della vita (prima 25%): pesante, la difesa è il tuo punto debole",
+        "RankedBoost lo rimanda alle prime mappe"
        ],
        "affidabilita": "DA GUIDA",
-       "pre_1_0": true,
+       "pre_1_0": false,
        "fonti": [
         "maxroll-minion-army-leveling",
         "outputlag-witch-class-1.0",
-        "poevault-patch-classi"
+        "poevault-patch-classi",
+        "rankedboost-minion-infernalist-1.0"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -396,19 +455,40 @@
    "nome": "Atto 4",
    "livelli": "dato mancante",
    "stato": "futuro",
-   "obiettivo": "Nessuna fonte validata dà indicazioni specifiche per l'Atto 4.",
+   "obiettivo": "Più Vaal Guard man mano che trovi Spirito.",
    "passi": [
     {
-     "id": "a4-ascend",
-     "testo": "Punti ascendenza 3-4: Beidat's Will (più Spirito massimo)",
+     "id": "a4-vaal",
+     "testo": "Una Vaal Guard in più ogni 32 Spirito liberi",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army-leveling",
-      "outputlag-witch-class-1.0"
+      "rankedboost-minion-infernalist-1.0"
      ],
-     "tipo": "ascendenza",
-     "nota": "In 1.0 i nodi Beidat riservano il 33% della vita (prima 25%): confermato anche da Outputlag Witch Guide 1.0."
+     "tipo": "servitore",
+     "nota": null
+    },
+    {
+     "id": "a4-bind",
+     "testo": "Supporti di Bind Spectre per le Vaal Guard: Feeding Frenzy I, Multishot II, Brutality II, Chaos Attunement",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "Multishot II chiede uno slot Destrezza: controlla la capacità supporti."
+    },
+    {
+     "id": "a4-vuln",
+     "testo": "Vulnerability sui boss al posto di Frost Bomb",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": false,
+     "fonti": [
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "gemma",
+     "nota": "Aumenta il danno fisico, quello del Plague Harvester. Per i tuoi incantesimi di fuoco resta migliore Elemental Weakness: scegli in base a chi fa più danno."
     },
     {
      "id": "a4-covenant",
@@ -428,8 +508,31 @@
    "nome": "Atto 5",
    "livelli": "dato mancante",
    "stato": "futuro",
-   "obiettivo": "Nuovo in 1.0. Nessuna fonte validata dà indicazioni specifiche.",
-   "passi": []
+   "obiettivo": "Ultimi 40 Spirito permanenti e un servitore che cura gli altri.",
+   "passi": [
+    {
+     "id": "a5-blighted",
+     "testo": "The Blighted Revulsion nella Blighted Crypt: +40 Spirito",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "spirito",
+     "nota": "Sono gli ultimi punti permanenti: non saltarla."
+    },
+    {
+     "id": "a5-cleric",
+     "testo": "Uno o due Skeletal Cleric per curare i servitori",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0"
+     ],
+     "tipo": "servitore",
+     "nota": "Metaroad li aggiunge tra gli Atti 5 e 6."
+    }
+   ]
   },
   {
    "id": "atto6",
@@ -461,14 +564,40 @@
    "passi": [
     {
      "id": "m-res",
-     "testo": "Res. elementali al 75% e caos al 60% o più",
+     "testo": "Res. elementali al 75%, il fuoco per primo, e caos a circa 60%",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army"
+      "maxroll-minion-army",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "difesa",
      "nota": null
+    },
+    {
+     "id": "m-beidat-will",
+     "testo": "Beidat's Will (più Spirito massimo) alle prime mappe",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "maxroll-minion-army-leveling",
+      "outputlag-witch-class-1.0",
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "ascendenza",
+     "nota": "In 1.0 riserva il 33% della vita (prima 25%). RankedBoost lo prende con la terza prova, dopo Altered Flesh. Maxroll lo metteva prima, ma è una guida pre-1.0."
+    },
+    {
+     "id": "m-harvester",
+     "testo": "Passa a 3 o 4 Plague Harvester (84 Spirito l'uno) quando lo Spirito basta",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "rankedboost-minion-infernalist-1.0",
+      "metaroad-minion-army-1.0"
+     ],
+     "tipo": "servitore",
+     "nota": "RankedBoost: almeno 3, meglio 4. Metaroad lo fa solo al liv. 92. Serve Minion Splash II o una cintura con danno ad area per i servitori."
     },
     {
      "id": "m-es",
@@ -501,21 +630,23 @@
      "pre_1_0": true,
      "fonti": [
       "maxroll-minion-army-leveling",
-      "maxroll-minion-army"
+      "maxroll-minion-army",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "ascendenza",
-     "nota": null
+     "nota": "RankedBoost (1.0) lo mette per ultimo, con la quarta prova."
     },
     {
      "id": "m-detonate",
-     "testo": "Detonate Dead o Flame Wall come abilità d'endgame",
+     "testo": "Detonate Dead lanciato dal Demon Magus, con la gemma non oltre il liv. 12",
      "affidabilita": "DA GUIDA",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
-      "maxroll-minion-army"
+      "maxroll-minion-army",
+      "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "gemma",
-     "nota": null
+     "nota": "Per RankedBoost Flame Wall serve solo per salire di livello. Maxroll (pre-1.0) lo teneva come alternativa."
     }
    ]
   }
@@ -530,21 +661,6 @@
    "testo": "Infernal Covenant con 3 aure (Beidat, Ghorr, K'Tash)",
    "fonte": "aoeah-minion-1.0",
    "nota": "Fonte IN ATTESA, scritta prima del lancio"
-  },
-  {
-   "testo": "Vaal Guard con granate a 32 Spirito l'uno dall'Atto 3 (4-5 insieme), poi più Plague Harvester",
-   "fonte": "rankedboost-minion-infernalist-1.0",
-   "nota": "Fonte IN ATTESA; lo dice anche ConquestCapped, IN ATTESA"
-  },
-  {
-   "testo": "Skeletal Cleric negli Atti 5-6 per curare i servitori",
-   "fonte": "metaroad-minion-army-1.0",
-   "nota": "Fonte IN ATTESA"
-  },
-  {
-   "testo": "Ravenous Swarm (30 Spirito) come secondo sciame",
-   "fonte": "timesaver-ravenous-swarm-1.0",
-   "nota": "Fonte IN ATTESA"
   }
  ],
  "archivio_prossimo_livello_8": {
