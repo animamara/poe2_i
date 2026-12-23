@@ -69,6 +69,7 @@ main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.col
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tab{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--box);color:var(--mut);font-size:14px}
 .tab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#221a14;font-weight:700}
+.gsito{display:inline-block;padding:1px 8px;margin-right:4px;border:1px solid var(--line);border-radius:6px;background:var(--box2);color:#ffb27a;font-size:13px;font-weight:700}
 .prh{font-size:16px;margin:16px 0 8px}.prh .small{font-weight:400}
 .prl{display:grid;gap:8px}
 .pr{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;width:100%;text-align:left;padding:12px;border-radius:10px;background:var(--box);border:1px solid var(--line);color:inherit}
@@ -872,11 +873,17 @@ const GSTATO={VALIDATA:'c-ok','IN ATTESA':'c-wait',RIFIUTATA:'c-bad',SCADUTA:'c-
 let decisioniApp={}, guideNuove=[], notaGuida=null;
 function guideElenco(){const F=Object.values(D.fonti||{}).filter(f=>/guida|video|tier/i.test(f.tipo||''));
  return F.map(f=>({...f,stato:decisioniApp[f.id]?.stato||f.stato})).concat(guideNuove.map(g=>({id:g.id,titolo:g.nome,autore:'',link:g.link,stato:'IN ATTESA',sintesi:'Aggiunta da te: riassunto in arrivo.'})))}
-function renderGuide(){const L=guideElenco().sort((a,b)=>({VALIDATA:0,'IN ATTESA':1,SCADUTA:2,RIFIUTATA:3}[a.stato]??4)-({VALIDATA:0,'IN ATTESA':1,SCADUTA:2,RIFIUTATA:3}[b.stato]??4));const el=$('#glist');if(!el)return;
- el.innerHTML=L.map(g=>`<div class="gd"><div><b>${/^https:\/\//.test(g.link||'')?`<a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.titolo)}</a>`:esc(g.titolo)}</b> <span class="small mut">· ${esc(g.autore&&!/^non /.test(g.autore)?g.autore:g.sito||'')}</span> <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span>${g.uso==='alternativa'?' <span class="chip c-alt">alternativa</span>':''}</div>
+/* Prima le guide da valutare (scadute comprese), poi le validate, poi le rifiutate. Una guida appena validata resta dov'era, con il messaggio da copiare */
+const GPERT={alta:0,media:1,bassa:2};
+function guidaRiga(g){const aut=g.autore&&!/^non /.test(g.autore)&&g.autore!==g.sito?g.autore:'';
+ return `<div class="gd" data-gid="${esc(g.id)}"><div>${g.sito?`<span class="gsito">${esc(g.sito)}</span> `:''}<b>${/^https:\/\//.test(g.link||'')?`<a href="${esc(g.link)}" target="_blank" rel="noopener">${esc(g.titolo)}</a>`:esc(g.titolo)}</b>${aut?` <span class="small mut">· ${esc(aut)}</span>`:''} <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span>${g.pre_1_0?' <span class="chip c-pre">PRE_1.0</span>':''}${g.uso==='alternativa'?' <span class="chip c-alt">alternativa</span>':''}</div>
  <div class="act">${g.stato!=='VALIDATA'?`<button type="button" class="ok" data-gv="${esc(g.id)}">Valida</button>`:''}${g.stato!=='RIFIUTATA'?`<button type="button" class="no" data-gr="${esc(g.id)}">Rifiuta</button>`:''}</div>
  <div class="sum">${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div>
- ${notaGuida===g.id?`<div class="note">Validata. Per farla entrare nel piano scrivimi in chat: <b>«aggiorna il piano con ${esc(g.titolo)}»</b> <button type="button" class="btn" data-copy="aggiorna il piano con ${esc(g.titolo)}" style="min-height:36px">Copia</button></div>`:''}</div>`).join('')}
+ ${notaGuida===g.id?`<div class="note">Validata. Per farla entrare nel piano scrivimi in chat: <b>«aggiorna il piano con ${esc(g.titolo)}${g.sito?` di ${esc(g.sito)}`:''}»</b> <button type="button" class="btn" data-copy="aggiorna il piano con ${esc(g.titolo)}${g.sito?` di ${esc(g.sito)}`:''}" style="min-height:36px">Copia</button></div>`:''}</div>`}
+function renderGuide(){const el=$('#glist');if(!el)return;
+ const L=guideElenco(),gruppo=g=>notaGuida===g.id||g.stato==='IN ATTESA'||g.stato==='SCADUTA'?0:g.stato==='VALIDATA'?1:2;
+ const ord=(a,b)=>(a.pre_1_0?1:0)-(b.pre_1_0?1:0)||(GPERT[a.pertinenza_build]??3)-(GPERT[b.pertinenza_build]??3)||String(b.ultimo_aggiornamento||'').localeCompare(String(a.ultimo_aggiornamento||''));
+ el.innerHTML=['Da valutare','Validate','Rifiutate'].map((t,i)=>{const G=L.filter(g=>gruppo(g)===i).sort(ord);return G.length?`<h3 class="prh">${t} <span class="chip ${['c-wait','c-ok','c-bad'][i]}">${G.length}</span></h3>${G.map(guidaRiga).join('')}`:''}).join('')}
 async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};notaGuida=stato==='VALIDATA'?id:null;renderGuide();renderServ();
  if(DB){try{await DB.doc(`decisioni/${ts}-${id}`).set({id_fonte:id,stato,motivo:'Deciso dall\'app',data:new Date().toISOString(),canale:'app',ts})}catch(e){}}}
 

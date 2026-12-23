@@ -1,6 +1,6 @@
 {
  "schema": "backup_db/v1",
- "data": "2026-12-23T10:18:07.970786+00:00",
+ "data": "2026-12-23T10:20:59.827019+00:00",
  "config": {
   "deb": {
    "mana": "si"
@@ -235,6 +235,14 @@
    "motivo": "Deciso dall'app",
    "stato": "VALIDATA",
    "ts": 1798021041452
+  },
+  {
+   "canale": "app",
+   "data": "2026-12-23T10:20:41.085Z",
+   "id_fonte": "metaroad-minion-army-1.0",
+   "motivo": "Deciso dall'app",
+   "stato": "VALIDATA",
+   "ts": 1798021241081
   }
  ],
  "guide_nuove": []
