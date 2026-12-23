@@ -206,6 +206,9 @@ textarea,select{font:14px/1.4 Inter,system-ui,sans-serif;color:var(--ink);backgr
 select{min-height:44px;font-size:16px}
 textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:13px}
 .glist{display:flex;flex-direction:column;gap:8px}
+.cst{display:grid;grid-template-columns:26px 40px minmax(0,1fr) auto;gap:4px 12px;align-items:start;padding:12px 0;border-top:1px solid var(--line2)}.cst .n{font-size:18px;font-weight:700;color:#ffb27a}.cst .sup,.cg b{color:var(--fire3)}.cst .gain,.cg .gain{font-size:14px;font-weight:700;color:var(--okt)}
+.cst.primo{border:1px solid var(--fire);border-radius:10px;padding:12px;background:var(--box2)}.cg{margin:8px 0;padding:10px 12px;border-left:3px solid var(--fire);background:var(--box2);border-radius:0 8px 8px 0}
+@container main (max-width:560px){.cst{grid-template-columns:22px 40px minmax(0,1fr)}.cst .btn{grid-column:3;justify-self:start}}
 .gug{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gu{padding:14px;border:1px solid var(--line);border-left:3px solid var(--fire);border-radius:10px;background:var(--box2);min-width:0}.gu h3{margin:8px 0 4px;font-size:17px}.gu p{margin:0 0 6px}.gu h4{margin:10px 0 2px;font-size:14px}.gu ul{margin:0;padding-left:18px;font-size:14px}.gu .btn{min-height:36px}
 @container main (max-width:680px){.gug{grid-template-columns:minmax(0,1fr)}}
 .gd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--box)}
@@ -413,7 +416,7 @@ const DEF2=DEF.filter(([k])=>!k.startsWith('res_'));
 const RES=[['res_fuoco','Fuoco'],['res_freddo','Freddo'],['res_fulmine','Fulmine'],['res_caos','Caos']];
 const resMax=()=>D.stato?.difese_effettive?.res_max||75;
 const CAPK=[['str','Forza','For'],['dex','Destrezza','Des'],['int','Intelligenza','Int']];
-const DEFCAP={str:[9,9],dex:[1,1],int:[4,10],liv:24};/* capacità supporti in gioco, Giuseppe 20/12 */
+const DEFCAP={str:[9,9],dex:[1,4],int:[4,10],liv:24};/* capacità supporti in gioco, Giuseppe 20/12 */
 const capV=k=>[CFG.cap?.[k+'_u']??DEFCAP[k][0],CFG.cap?.[k+'_m']??DEFCAP[k][1]];
 function capBlock(){return `<h3 style="font-size:15px">Capacità supporti <span class="cap">· usati / massimo · ⚠ piena: non puoi aggiungere supporti di quel tipo</span></h3>`+CAPK.map(([k,n,sn])=>{const [u,m]=capV(k),full=u>=m;
  return `<div class="res${full?' crit':''}"${full?` title="Piena: per un supporto in più servono più punti in ${esc(n)}; non togliere oggetti con ${esc(n)}"`:''}><span>${full?'<i class="alr" aria-label="piena">⚠</i>':''}${sn}</span><div class="rb"><div style="width:${m?Math.min(100,u/m*100):0}%;background:${full?'var(--bad)':'var(--ok)'}"></div></div><b style="color:${full?'var(--badt)':'var(--okt)'}">${esc(u)}/${esc(m)}</b></div>`}).join('')}
@@ -537,27 +540,46 @@ function prioFatto(o,G){ // motivo per cui l'opzione non serve adesso, oppure nu
  if(g&&g.liv>=+m[2])return `già fatto: è a liv. ${g.liv}`;
  if(g&&g.srvDef[0]>0&&g.srv===0)return 'adesso non lo evochi';
  if((CFG.presi||[]).includes(o.id))return 'già preso';
+ if(o.castone){const s=G.find(x=>x.id===o.castone.gemma);if((CFG.castoni||[]).includes(o.id)||s?.sup.includes(o.castone.supporto))return 'già fatto';
+  if(s&&s.srvDef?.[0]>0&&s.srv===0)return 'adesso non lo evochi';
+  if((CFG.castoni||[]).some(id=>opt2(id)?.castone?.gemma===o.castone.gemma))return 'il 3° castone di questa gemma è già usato';
+  if(s&&D.ruoli?.servitori?.[s.id]&&consRuolo(s)?.terzo!==o.castone.supporto)return `vale se ${nomeG(s)} ha un altro ruolo`}
  const r=prioRegola(o.id),q=r.compreso;if(q&&CFG.deb?.[q.debolezza]!=='no')return q.perche;
  return r.no||null}
 function prioLista(f){
- const G=gemList(),cat=debCats(),scartata=id=>CFG.deb?.[id]==='no',ora=[],punti=[],no=[];
+ const G=gemList(),cat=debCats(),scartata=id=>CFG.deb?.[id]==='no',ora=[],punti=[],castoni=[],no=[];
  f.opzioni.forEach((o,i)=>{const v=prioRegola(o.id),t=debTags(o.id),motivo=prioFatto(o,G),g=(v.mostra&&gain(o,v.mostra))||gain(o)||v.guadagno||o.effetto;
   if(motivo||!g){no.push({o,motivo:motivo||'nessun effetto su danno e difese misurate'});return}
   const cop=cat.filter(c=>(c.opzioni||[]).includes(o.id));
   const fuori=v.ruoli&&!ruoliDi(v.servitore).some(k=>v.ruoli.includes(k)),per=v.ruoli&&!fuori?ruoliDi(v.servitore).filter(k=>v.ruoli.includes(k)).map(ruoloN):[];
   const x={o,t,g,v,i,per,classe:fuori?4:t.length?0:cop.length&&cop.every(c=>scartata(c.id))?4:v.classe??4,n:v.n??99,attende:v.attende&&!scartata(v.attende)?cat.find(c=>c.id===v.attende&&c.stato!=='ok'):null};
   if(o.tipo==='passivo'){x.serve=nPunti(o)===1?'1 punto passivo':`${nPunti(o)} punti passivi`;punti.push(x)}
-  else{x.orb=/castone/.test(o.titolo);const l=/ a liv\. (\d+)$/.exec(o.titolo);x.serve=x.orb?"1 Lesser Jeweller's Orb":l?`gemma grezza di liv. ${l[1]}`:'scambio di supporti';ora.push(x)}});
+  else if(o.castone){x.serve="1 Lesser Jeweller's Orb";castoni.push(x)}
+  else{const l=/ a liv\. (\d+)$/.exec(o.titolo);x.serve=l?`gemma grezza di liv. ${l[1]}`:'scambio di supporti';ora.push(x)}});
  const r=cat.find(c=>c.id==='res'),mr=r?.mosse?.[0];
  if(mr&&r.stato==='critica'&&!scartata('res')&&f===D.up.fasce.find(x=>x.atto==null||x.atto===attoSel))ora.push({equip:true,titolo:`Cambia ${mr.t}`,g:'Chiude il buco più grande nelle resistenze',v:{perche:mr.n},t:CFG.deb?.res==='si'?[r.nome]:[],classe:0,n:0,i:-1,serve:'un oggetto nuovo'});
- const ord=(a,b)=>a.classe-b.classe||a.n-b.n||a.i-b.i;ora.sort(ord);punti.sort(ord);
- const alto=[],dopo=[];let orb=false;
- for(const x of ora){const rinvia=x.attende||(x.orb&&orb);if(!rinvia&&alto.length<(D.prio?.in_cima||5)){alto.push(x);if(x.orb)orb=true}else dopo.push(x)}
- return {alto,dopo,punti,no}}
+ const ord=(a,b)=>a.classe-b.classe||a.n-b.n||a.i-b.i;ora.sort(ord);punti.sort(ord);castoni.sort(ord);
+ const alto=[],dopo=[];
+ for(const x of ora){if(!x.attende&&alto.length<(D.prio?.in_cima||5))alto.push(x);else dopo.push(x)}
+ return {alto,dopo,punti,castoni,no}}
 /* ordine dei passivi: unico per «Cosa migliorare» e «Passivi» */
 function ordinePassivi(){const f=(D.up?.fasce||[]).find(x=>x.opzioni.some(o=>o.tipo==='passivo'));if(!f)return{punti:[],no:[]};const {punti,no}=prioLista(f);return{punti,no:no.filter(x=>x.o.tipo==='passivo')}}
+/* castoni: un solo ordine per «Cosa migliorare» e «Gemme» (Giuseppe 23/12) */
+function ordineCastoni(){const f=(D.up?.fasce||[]).find(x=>x.opzioni.some(o=>o.castone));if(!f)return{castoni:[],no:[]};const L=prioLista(f);return{castoni:L.castoni,no:L.no.filter(x=>x.o.castone)}}
+const chipAttr=k=>{const [u,m]=capV(k);return u>=m?`<span class="chip c-bad">${ATTRN[k]} ${esc(u)}/${esc(m)}: piena, libera prima uno slot</span>`:`<span class="chip c-off">${ATTRN[k]}: ${esc(m-u)} slot liberi</span>`};
+const altreHtml=x=>(x.v.altre||[]).length?`<div class="small mut">Perché non altro: ${x.v.altre.map(([n,p])=>`<b>${esc(n)}</b> ${esc(p)}`).join('; ')}.</div>`:'';
+function castoniHtml(){const {castoni}=ordineCastoni(),fatti=(CFG.castoni||[]).map(opt2).filter(Boolean),G=gemList();if(!castoni.length&&!fatti.length)return'';
+ const nome=o=>{const g=G.find(g=>g.id===o.castone.gemma);return g?nomeG(g):o.titolo.replace(/^3° castone |:.*$/g,'')};
+ return `<h3 id="castH" class="prh" style="margin-top:0;scroll-margin-top:16px">Dove usare il prossimo castone</h3>
+ <p class="small mut" style="margin:0 0 8px">Ogni Lesser Jeweller's Orb apre il 3° castone di una gemma. Parti dalla prima riga. Quando l'hai fatto, segnalo e passa avanti la successiva. <span class="chip c-verif">DA VERIFICARE</span> ${srcLine([],CALC)}</p>
+ ${castoni.map((x,i)=>`<div class="cst${i?'':' primo'}"><span class="n">${i+1}</span>${gemIcon(x.o.castone.gemma,40)}<div><b>${esc(nome(x.o))}</b> <span class="mut">→ metti</span> <b class="sup">${esc(x.o.castone.supporto)}</b> ${chipAttr(x.o.castone.attr)}<div class="gain">${esc(x.g)}</div><div class="small">${esc(x.v.perche||'')}</div>${altreHtml(x)}</div><button type="button" class="btn" data-cast="${esc(x.o.id)}">Fatto</button></div>`).join('')}
+ ${fatti.length?`<p class="small" style="margin:8px 0">Già fatti: ${fatti.map(o=>`<b>${esc(nome(o))}</b> con ${esc(o.castone.supporto)} <button type="button" class="ap-link" data-cast="${esc(o.id)}">annulla</button>`).join(' · ')}. I DPS si aggiornano con il prossimo export PoB2.</p>`:''}
+ <p class="small mut" style="margin:8px 0 18px">Fuori dall'elenco: Infernal Hound, i suoi castoni si sbloccano salendo di livello; Skeletal Warrior, viene dallo scettro e non so se l'orb funziona.</p>`}
+/* lo stesso consiglio dentro la scheda della gemma */
+function castoneGemma(g){const L=ordineCastoni().castoni,i=L.findIndex(x=>x.o.castone.gemma===g.id);if(i<0){const f=(CFG.castoni||[]).map(opt2).find(o=>o?.castone?.gemma===g.id);return f?`<div class="cg">3° castone: <b>${esc(f.castone.supporto)}</b>, fatto</div>`:''}
+ const x=L[i];return `<div class="cg"><span class="lab">3° castone · ${i?`${i+1}° della lista`:'il primo da aprire'}</span><div>Metti <b>${esc(x.o.castone.supporto)}</b> ${chipAttr(x.o.castone.attr)}</div><div class="gain">${esc(x.g)}</div>${altreHtml(x)}</div>`}
 function prioHtml(f,scambio){
- const {alto,dopo,punti,no}=prioLista(f),min=+String(f.livelli).split('-')[0],liv=CFG.liv??D.stato?.personaggio?.livello,futuro=liv!=null&&liv<min;
+ const {alto,dopo,punti,castoni,no}=prioLista(f),min=+String(f.livelli).split('-')[0],liv=CFG.liv??D.stato?.personaggio?.livello,futuro=liv!=null&&liv<min;
  const riga=(x,n)=>{const o=x.o;return `<button type="button" class="pr"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' data-goequip="1"'}><span class="n">${n}</span><span class="c"><b>${esc(o?o.titolo:x.titolo)}</b>${x.t.length?` <span class="chip c-deb">risponde a: ${esc(x.t.join(', ').toLowerCase())}</span>`:''}${x.per?.length?` <span class="chip c-off">ruolo: ${esc(x.per.join(', '))}</span>`:''}<span class="gain">${esc(x.g)}</span><span class="s">${esc(x.v.perche||o?.descrizione||'')}</span><span class="s"><span class="lab">Ti serve:</span> ${esc(x.serve)}${x.attende?` · <span class="w">prima risolvi: ${esc(x.attende.nome.toLowerCase())}</span>`:''}</span><span class="s">Da: ${esc(o?[CALC,...new Set((o.fonti||[]).filter(attiva).map(sitoDi))].join(', '):'le tue resistenze')}</span></span></button>`};
  const lista=(L,da=1)=>`<div class="prl">${L.map((x,i)=>riga(x,da+i)).join('')}</div>`;
  const liberi=CFG.punti,visti=new Set(no.map(x=>x.o.id)),scambi=[...(f.togli||[]),...(f.aggiungi||[])].filter(x=>!visti.has(x.opzione));
@@ -565,6 +587,7 @@ function prioHtml(f,scambio){
  return `${D.prio?`<p class="small" style="margin:0 0 12px"><b>Come leggo la priorità.</b> ${esc(D.prio.regola)} <span class="chip ${affChip(D.prio.affidabilita)}">${esc(D.prio.affidabilita)}</span></p>`:''}
  <h3 class="prh">${futuro?`Dal livello ${esc(min)}, in quest'ordine`:'Fai prima questo'}</h3>${intS>intO?`<p class="small" style="margin:0 0 8px;color:var(--warn)">Prima di tutto ti serve Intelligenza ${esc(intS)}: oggi ne hai ${esc(intO)}. Senza, le gemme non salgono a liv. ${esc(lg)}.</p>`:''}${alto.length?lista(alto):'<p class="small mut">Niente da fare in questa fascia.</p>'}
  ${punti.length?`<h3 class="prh">Prossimi punti passivi <span class="small mut">${liberi!=null?`${liberi===0?'adesso non ne hai liberi':liberi===1?'ne hai 1 libero':`ne hai ${esc(liberi)} liberi`} · `:''}ordine a parte, perché non tolgono nulla alle gemme</span></h3>${lista(punti.slice(0,3))}`:''}
+ ${castoni.length?`<h3 class="prh">Prossimi castoni <span class="small mut">ogni Lesser Jeweller's Orb apre il 3° castone di una gemma · <button type="button" class="ap-link" data-gocast="1">tutto l'elenco in Gemme</button></span></h3>${lista(castoni.slice(0,3))}`:''}
  ${dopo.length||punti.length>3?`<details class="fase"><summary>Può aspettare <span class="chip c-off">${dopo.length+Math.max(0,punti.length-3)}</span></summary>${dopo.length?lista(dopo,alto.length+1):''}${punti.length>3?`<h3 class="prh">Altri punti passivi</h3>${lista(punti.slice(3),4)}`:''}</details>`:''}
  ${no.length||scambi.length?`<details class="fase"><summary>Non serve adesso <span class="chip c-off">${no.length+scambi.length}</span></summary>
  ${no.map(({o,motivo})=>`<button type="button" class="pr no" data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"><span class="c"><b>${esc(o.titolo)}</b><span class="s">${esc(motivo[0].toUpperCase()+motivo.slice(1))}.</span></span></button>`).join('')}
@@ -706,10 +729,10 @@ const ruoliDi=id=>CFG.ruoli?.[id]??D.ruoli?.servitori?.[id]?.base??[];
 const ruoloDati=(id,r)=>D.ruoli?.servitori?.[id]?.ruoli?.[r];
 const VOTO=[['non adatto','c-bad'],['a metà','c-verif'],['adatto','c-ok']],ATTRN={str:'Forza',dex:'Destrezza',int:'Intelligenza'};
 /* consiglio sui supporti del primo ruolo scelto: vale nell'etichetta Tieni/Modifica; ignora ciò che è già montato */
-function consRuolo(g,rs){const S=D.ruoli?.servitori?.[g.id];if(!S)return null;const x=S.ruoli[(rs||ruoliDi(g.id))[0]]||{};return {togli:x.metti&&g.sup.includes(x.togli)&&!g.sup.includes(x.metti)?x.togli:null,metti:x.metti,terzo:x.terzo&&!g.sup.includes(x.terzo)?x.terzo:null}}
+function consRuolo(g,rs){const S=D.ruoli?.servitori?.[g.id];if(!S)return null;const x=S.ruoli[(rs||ruoliDi(g.id))[0]]||{};return {togli:x.metti&&g.sup.includes(x.togli)&&!g.sup.includes(x.metti)?x.togli:null,metti:x.metti,terzo:x.terzo&&!g.sup.includes(x.terzo)&&!(CFG.castoni||[]).some(id=>opt2(id)?.castone?.gemma===g.id)?x.terzo:null}}
 function ruoloHtml(g){const S=D.ruoli?.servitori?.[g.id];if(!S)return'';const R=ruoliDi(g.id);
  const riga=id=>{const x=ruoloDati(g.id,id);if(!x)return'';const V=VOTO[x.voto],[u,m]=x.attr?capV(x.attr):[0,1];
-  const fatto=(x.metti&&g.sup.includes(x.metti))||(x.terzo&&g.sup.includes(x.terzo));
+  const usato=(CFG.castoni||[]).map(opt2).find(o=>o?.castone?.gemma===g.id)?.castone.supporto,fatto=(x.metti&&g.sup.includes(x.metti))||(x.terzo&&(g.sup.includes(x.terzo)||usato===x.terzo));
   const s=fatto?`<b>${esc(x.metti||x.terzo)}</b> è già montato.`:x.metti?`Metti <b>${esc(x.metti)}</b> al posto di ${esc(x.togli)}: ${esc(x.effetto)}.`:x.terzo?`Col 3° castone aggiungi <b>${esc(x.terzo)}</b> (${esc(ATTRN[x.attr])}${u>=m?', ora piena':''}): ${esc(x.effetto)}.`:'';
   return `<div class="rr"><span><b>${esc(ruoloN(id))}</b> <span class="chip ${V[1]}">${V[0]}</span></span><span class="small">${esc(x.perche)}${s?` ${s}`:''}</span></div>`};
  return `<div class="ruo"><span class="lab">Ruolo</span><div class="seg" role="group" aria-label="Ruolo di ${esc(nomeG(g))}, fino a due">${RUOLI().map(r=>`<button type="button" data-ruo="${esc(g.id)}:${esc(r.id)}" aria-pressed="${R.includes(r.id)}" title="${esc(r.cosa)}">${esc(r.nome)}</button>`).join('')}</div>${R.length?R.map(riga).join(''):'<p class="small mut" style="margin:6px 0 0">Scegli almeno un ruolo per avere un consiglio.</p>'}${S.nota?`<p class="small mut" style="margin:6px 0 0">${esc(S.nota)}</p>`:''}</div>`}
@@ -765,11 +788,12 @@ function renderGemme(){
   ${supHtml(g.sup)}<div class="gnum" style="margin-bottom:0"><span class="n">${esc(fmt(v,1))}</span> <span class="mut">DPS${origChip('dps:'+g.nome)}</span></div></div>
   <div><div class="lab"><span>Consiglio</span>${c?`<span>${tags(c)}</span>`:''}</div>${c?`<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${verdetto(c)}${cambio(c)}</div>
   ${c.togli.length||subito(c).length?`<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">${c.togli.map(x=>`<span class="chip" style="background:#4a1a16;color:var(--badt)">− ${esc(x)}</span>`).join('')}${subito(c).map(x=>`<span class="chip c-fire">+ ${esc(x)}</span>`).join('')}${g.sup.filter(x=>!c.togli.includes(x)).map(x=>`<span class="chip c-off">tieni ${esc(x)}</span>`).join('')}</div>`:''}
-  <p class="small" style="margin:8px 0 4px">${esc(c.perche)}</p>${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}
+  ${castoneGemma(g)}<p class="small" style="margin:8px 0 4px">${esc(c.perche)}</p>${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}
   ${c.sostituire?`<p class="small" style="margin:4px 0;color:var(--warn)">Da sostituire: ${esc(c.sostituire)} <span class="chip ${affChip(c.sostituire_affidabilita)}">${esc(c.sostituire_affidabilita)}</span> ${srcLine(c.sostituire_fonti)}</p>`:''}
   ${tabCons(c)}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}<div class="small mut">Costo: ${esc(c.costo)}</div><div>${srcLine(c.fonti,CALC)}</div>`:'<p class="small mut">Nessun consiglio per questa gemma.</p>'}</div></div>`};
  $('#gemme').innerHTML=`<div class="sec-h"><h2>Gemme</h2><span class="small mut">cosa hai montato, cosa tenere o cambiare</span></div>
  <p class="small" style="margin:0 0 12px">${esc(G.capacita?.testo||'')}</p>
+ ${castoniHtml()}
  ${mie.map(card).join('')}
  ${gwHtml()}
  <h3 style="font-size:16px;margin:18px 0 4px">Servitori e gemme con Spirito <span class="cap">· in breve, i dettagli sono in <button type="button" class="ap-link" data-goserv="1">Servitori</button></span></h3>
@@ -1178,6 +1202,8 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#spMore')){spN+=20;renderSpLista();return}
  if(q('#spClr')){spQ='';spN=20;$('#spQ').value='';renderSpLista();$('#spQ').focus();return}
  if(x=q('[data-bk]')){const k=x.dataset.bk,v=x.dataset.bv;CFG.basi={...basi(),[k]:k==='risorsa'&&basi()[k]===v?null:v};saveCfg();renderGuide();document.querySelector(`[data-bk="${k}"][data-bv="${v}"]`)?.focus({preventScroll:true});return}
+ if(x=q('[data-cast]')){const id=x.dataset.cast,C=CFG.castoni||[];CFG.castoni=C.includes(id)?C.filter(y=>y!==id):[...C,id];saveCfg();renderUp();renderGemme();renderServ();$('#gemme [data-cast]')?.focus({preventScroll:true});return}
+ if(q('[data-gocast]')){const sc=$('#gemme');if(sc.classList.contains('collapsed'))setColl(sc,false);$('#castH')?.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(x=q('[data-ruo]')){const [id,k]=x.dataset.ruo.split(':'),R=ruoliDi(id),n=R.includes(k)?R.filter(y=>y!==k):[...R,k].slice(-2);CFG.ruoli={...CFG.ruoli,[id]:n};saveCfg();renderServ();renderUp();renderGemme();document.querySelector(`[data-ruo="${id}:${k}"]`)?.focus({preventScroll:true});return}
  if(q('[data-goequip]')){const sc=$('#equip');if(sc.classList.contains('collapsed'))setColl(sc,false);sc.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(q('[data-goattr]')){const h=document.getElementById('attrPiano');if(h){const sc=h.closest('section');if(sc&&sc.classList.contains('collapsed'))setColl(sc,false);h.scrollIntoView({behavior:'smooth',block:'start'})}return}

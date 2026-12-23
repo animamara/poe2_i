@@ -3,7 +3,7 @@
  "regola": "Prima il buco nelle resistenze e i problemi che hai confermato in «Debolezze», poi i servitori che ti fanno da scudo, poi il danno delle abilità che usi di più.",
  "affidabilita": "DA VERIFICARE",
  "in_cima": 6,
- "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata.",
+ "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata. Le opzioni con castone {gemma, supporto, attr} in upgrade.json hanno un ordine a parte, unico per «Cosa migliorare» e «Gemme»; per i servitori vale solo il supporto del primo ruolo (terzo in data/ruoli.json). altre = supporti alternativi con il motivo per cui non sono i primi.",
  "voci": {
   "spectre": {
    "classe": 2,
@@ -25,39 +25,23 @@
    "n": 2,
    "perche": "Un solo livello migliora tre abilità: il muro e i colpi di Spark e Fireball che lo attraversano."
   },
-  "spark_unleash": {
-   "classe": 3,
-   "n": 3,
-   "perche": "È il guadagno più grande su Spark, l'abilità che usi di più. Dopo averla montata controlla il mana."
-  },
   "spark": {
    "classe": 3,
    "n": 4,
    "attende": "mana",
    "perche": "Più danno, ma ogni livello di Spark costa più mana e la rigenerazione è già sotto il consumo."
   },
-  "fireball_unleash": {
-   "classe": 3,
-   "n": 5,
-   "perche": "Stesso orb di Spark, su un'abilità che usi meno."
-  },
   "ph_rapid": {
    "classe": 3,
-   "n": 8,
-   "perche": "Più danno dal Plague Harvester, ma non lo rende più resistente. Usa uno slot Destrezza.",
-   "servitore": "spectre",
-   "ruoli": [
-    "dps"
-   ]
+   "n": 3,
+   "perche": "Per un Plague Harvester usato per il danno: attacca più spesso.",
+   "servitore": "spectre"
   },
   "scarab_la": {
    "classe": 3,
-   "n": 9,
-   "perche": "Più danno dallo Scarab, ma non lo rende più resistente. Usa uno slot Destrezza.",
-   "servitore": "scarab",
-   "ruoli": [
-    "dps"
-   ]
+   "n": 4,
+   "perche": "Per uno Scarab usato per il danno.",
+   "servitore": "scarab"
   },
   "rs": {
    "classe": 4,
@@ -152,25 +136,80 @@
   },
   "ph_army": {
    "classe": 3,
-   "n": 6,
+   "n": 3,
    "servitore": "spectre",
-   "ruoli": [
-    "aggro",
-    "tank"
-   ],
    "guadagno": "Vita effettiva +25% (PoB2)",
-   "perche": "Oggi la prima linea regge e muore poco: usa qui l'orb solo se inizia a cadere."
+   "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
   },
   "scarab_army": {
    "classe": 3,
-   "n": 7,
+   "n": 4,
    "servitore": "scarab",
-   "ruoli": [
-    "aggro",
-    "tank"
-   ],
    "guadagno": "Vita effettiva +25% (PoB2)",
-   "perche": "Oggi la prima linea regge e muore poco: usa qui l'orb solo se inizia a cadere."
+   "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
+  },
+  "spark_cd": {
+   "classe": 3,
+   "n": 1,
+   "perche": "Spark è l'abilità che usi di più e il suo mana è già al limite: questo supporto alza il danno senza aumentare il costo. Ne serve una seconda copia: quella che hai è su Fireball.",
+   "altre": [
+    [
+     "Unleash",
+     "+18%, ma il consumo di mana sale da 27 a 40 al secondo e ne rigeneri 26"
+    ]
+   ]
+  },
+  "fireball_cc": {
+   "classe": 3,
+   "n": 2,
+   "perche": "È il tuo colpo per i boss: lancio più lento, ma consumo di mana al secondo uguale a oggi.",
+   "altre": [
+    [
+     "Unleash",
+     "+17%, ma il consumo di mana sale da 26 a 39 al secondo"
+    ],
+    [
+     "Minion Pact I",
+     "+31%, ma a ogni lancio toglie a un servitore tanta vita quanta ne hai tu: indebolisce la prima linea"
+    ]
+   ]
+  },
+  "ph_ms": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "guadagno": "Vita effettiva +54%, DPS −38% (PoB2)",
+   "perche": "Per un Plague Harvester usato come tank."
+  },
+  "scarab_ms": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva +54%, DPS −39% (PoB2)",
+   "perche": "Per uno Scarab usato come tank."
+  },
+  "rs_fa": {
+   "classe": 4,
+   "n": 1,
+   "servitore": "rs",
+   "perche": "Alza il danno di ogni spirito. Chiede Forza: lo scambio Rage I → Elemental Army sul Warrior ne libera uno slot.",
+   "altre": [
+    [
+     "Rapid Attacks I",
+     "+13%, chiede Destrezza invece di Forza"
+    ]
+   ]
+  },
+  "unearth_cc": {
+   "classe": 4,
+   "n": 2,
+   "servitore": "unearth",
+   "perche": "È un danno di contorno: dopo gli incantesimi e la prima linea."
+  },
+  "wall_cc": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Il muro da solo fa poco danno: conta per quello che aggiunge a Spark e Fireball, che qui non cambia."
   }
  }
 }

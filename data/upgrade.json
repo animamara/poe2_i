@@ -290,6 +290,70 @@
      }
     },
     {
+     "id": "spark_cd",
+     "tipo": "supporto",
+     "titolo": "3° castone Spark: Controlled Destruction",
+     "descrizione": "Aggiunge Controlled Destruction (Int, tier 1): +30% danno, ma Spark non fa più colpi critici. Il costo in mana non cambia",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 29.78,
+      "dps:Spectre: Adorned Scarab": 103.0,
+      "dps:Raging Spirits": 89.48,
+      "dps:Fireball": 277.01,
+      "dps:Unearth": 67.8,
+      "dps:Spark": 263.5,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "spark",
+      "supporto": "Controlled Destruction",
+      "attr": "int"
+     }
+    },
+    {
+     "id": "fireball_cc",
+     "tipo": "supporto",
+     "titolo": "3° castone Fireball: Considered Casting",
+     "descrizione": "Aggiunge Considered Casting (Int, tier 2): +35% danno, lancio più lento del 15%",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 29.78,
+      "dps:Spectre: Adorned Scarab": 103.0,
+      "dps:Raging Spirits": 89.48,
+      "dps:Fireball": 328.2,
+      "dps:Unearth": 67.8,
+      "dps:Spark": 224.47,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "fireball",
+      "supporto": "Considered Casting",
+      "attr": "int"
+     }
+    },
+    {
      "id": "ph_army",
      "tipo": "supporto",
      "titolo": "3° castone Plague Harvester: Elemental Army",
@@ -314,13 +378,18 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "spectre",
+      "supporto": "Elemental Army",
+      "attr": "int"
      }
     },
     {
-     "id": "scarab_army",
+     "id": "ph_ms",
      "tipo": "supporto",
-     "titolo": "3° castone Adorned Scarab: Elemental Army",
-     "descrizione": "Aggiunge Elemental Army (Int, tier 1): vita effettiva 1.579 → 1.970, DPS invariato",
+     "titolo": "3° castone Plague Harvester: Meat Shield I",
+     "descrizione": "Aggiunge Meat Shield I (Forza, tier 1): vita effettiva 2.134 → 3.283, DPS 141,1 → 87,7",
      "fonti": [],
      "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
      "dopo": {
@@ -332,7 +401,7 @@
       "dps:Fireball": 277.01,
       "dps:Unearth": 67.8,
       "dps:Spark": 224.47,
-      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Spectre: Plague Harvester": 87.7,
       "dps:Skeletal Arsonist": 24.36,
       "vita": 544.0,
       "es": 242.0,
@@ -341,60 +410,11 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
-     }
-    },
-    {
-     "id": "spark_unleash",
-     "tipo": "supporto",
-     "titolo": "3° castone Spark: Unleash",
-     "descrizione": "Aggiunge Unleash (Int, tier 2): lo Spark si ricarica di sigilli e si ripete al lancio",
-     "fonti": [],
-     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai. È l'abilità che usi di più.",
-     "dopo": {
-      "dps:Summon Infernal Hound": 143.39,
-      "dps:Skeletal Warrior": 18.73,
-      "dps:Flame Wall": 29.78,
-      "dps:Spectre: Adorned Scarab": 103.0,
-      "dps:Raging Spirits": 89.48,
-      "dps:Fireball": 277.01,
-      "dps:Unearth": 67.8,
-      "dps:Spark": 264.23,
-      "dps:Spectre: Plague Harvester": 141.05,
-      "dps:Skeletal Arsonist": 24.36,
-      "vita": 544.0,
-      "es": 242.0,
-      "res_fuoco": 44.0,
-      "res_freddo": 52.0,
-      "res_fulmine": 65.0,
-      "res_caos": 0.0,
-      "spirito_libero": null
-     }
-    },
-    {
-     "id": "fireball_unleash",
-     "tipo": "supporto",
-     "titolo": "3° castone Fireball: Unleash",
-     "descrizione": "Aggiunge Unleash (Int, tier 2) a Fireball",
-     "fonti": [],
-     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
-     "dopo": {
-      "dps:Summon Infernal Hound": 143.39,
-      "dps:Skeletal Warrior": 18.73,
-      "dps:Flame Wall": 29.78,
-      "dps:Spectre: Adorned Scarab": 103.0,
-      "dps:Raging Spirits": 89.48,
-      "dps:Fireball": 323.74,
-      "dps:Unearth": 67.8,
-      "dps:Spark": 224.47,
-      "dps:Spectre: Plague Harvester": 141.05,
-      "dps:Skeletal Arsonist": 24.36,
-      "vita": 544.0,
-      "es": 242.0,
-      "res_fuoco": 44.0,
-      "res_freddo": 52.0,
-      "res_fulmine": 65.0,
-      "res_caos": 0.0,
-      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "spectre",
+      "supporto": "Meat Shield I",
+      "attr": "str"
      }
     },
     {
@@ -422,6 +442,75 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "spectre",
+      "supporto": "Rapid Attacks I",
+      "attr": "dex"
+     }
+    },
+    {
+     "id": "scarab_army",
+     "tipo": "supporto",
+     "titolo": "3° castone Adorned Scarab: Elemental Army",
+     "descrizione": "Aggiunge Elemental Army (Int, tier 1): vita effettiva 1.579 → 1.970, DPS invariato",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 29.78,
+      "dps:Spectre: Adorned Scarab": 103.0,
+      "dps:Raging Spirits": 89.48,
+      "dps:Fireball": 277.01,
+      "dps:Unearth": 67.8,
+      "dps:Spark": 224.47,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "scarab",
+      "supporto": "Elemental Army",
+      "attr": "int"
+     }
+    },
+    {
+     "id": "scarab_ms",
+     "tipo": "supporto",
+     "titolo": "3° castone Adorned Scarab: Meat Shield I",
+     "descrizione": "Aggiunge Meat Shield I (Forza, tier 1): vita effettiva 1.579 → 2.429, DPS 103,0 → 62,9",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 29.78,
+      "dps:Spectre: Adorned Scarab": 62.9,
+      "dps:Raging Spirits": 89.48,
+      "dps:Fireball": 277.01,
+      "dps:Unearth": 67.8,
+      "dps:Spark": 224.47,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "scarab",
+      "supporto": "Meat Shield I",
+      "attr": "str"
      }
     },
     {
@@ -449,6 +538,107 @@
       "res_fulmine": 65.0,
       "res_caos": 0.0,
       "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "scarab",
+      "supporto": "Lightning Attunement",
+      "attr": "dex"
+     }
+    },
+    {
+     "id": "rs_fa",
+     "tipo": "supporto",
+     "titolo": "3° castone Raging Spirits: Fire Attunement",
+     "descrizione": "Aggiunge Fire Attunement (Forza, tier 1): +25% del danno come fuoco",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 29.78,
+      "dps:Spectre: Adorned Scarab": 103.0,
+      "dps:Raging Spirits": 118.3,
+      "dps:Fireball": 277.01,
+      "dps:Unearth": 67.8,
+      "dps:Spark": 224.47,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "rs",
+      "supporto": "Fire Attunement",
+      "attr": "str"
+     }
+    },
+    {
+     "id": "unearth_cc",
+     "tipo": "supporto",
+     "titolo": "3° castone Unearth: Considered Casting",
+     "descrizione": "Aggiunge Considered Casting (Int, tier 2): più danno, lancio più lento",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 29.78,
+      "dps:Spectre: Adorned Scarab": 103.0,
+      "dps:Raging Spirits": 89.48,
+      "dps:Fireball": 277.01,
+      "dps:Unearth": 83.3,
+      "dps:Spark": 224.47,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "unearth",
+      "supporto": "Considered Casting",
+      "attr": "int"
+     }
+    },
+    {
+     "id": "wall_cc",
+     "tipo": "supporto",
+     "titolo": "3° castone Flame Wall: Considered Casting",
+     "descrizione": "Aggiunge Considered Casting (Int, tier 2): alza il danno del muro, non quello che il muro aggiunge ai proiettili",
+     "fonti": [],
+     "nota": "Terzo castone (Lesser Jeweller's Orb): aggiungi un supporto senza togliere quelli che hai.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 143.39,
+      "dps:Skeletal Warrior": 18.73,
+      "dps:Flame Wall": 40.1,
+      "dps:Spectre: Adorned Scarab": 103.0,
+      "dps:Raging Spirits": 89.48,
+      "dps:Fireball": 277.01,
+      "dps:Unearth": 67.8,
+      "dps:Spark": 224.47,
+      "dps:Spectre: Plague Harvester": 141.05,
+      "dps:Skeletal Arsonist": 24.36,
+      "vita": 544.0,
+      "es": 242.0,
+      "res_fuoco": 44.0,
+      "res_freddo": 52.0,
+      "res_fulmine": 65.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     },
+     "castone": {
+      "gemma": "flamewall",
+      "supporto": "Considered Casting",
+      "attr": "int"
      }
     },
     {
