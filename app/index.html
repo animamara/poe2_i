@@ -888,7 +888,7 @@ function cnMontati(o){const n=o.sp?'Spectre: '+o.sp.nome:o.key.slice(2);return g
 /* colonna PoB2 */
 function cnCombo(p,c,t,liv){if(!c)return'';const costi=[...c.sup,...(c.terzo?[c.terzo]:[])].map(id=>[id,D.cp.costi?.[id]]).filter(x=>x[1]);
  return `<div class="cnc"><span class="lab">${t}</span><div class="supg">${c.sup.map(cnChipP).join('')}</div><div class="small">DPS ${esc(fmt(p.dps0,0))} → <b style="color:var(--fire2);font-size:17px">${esc(fmt(c.dps,0))}</b> ${cnPct(c.dps,p.dps0)}${c.mana!=null?` <span class="mut">· mana ${esc(fmt(c.mana,0))}/s, ne rigeneri ${esc(fmt(p.regen,0))}</span>`:''}${p.ehp0&&c.ehp&&Math.abs(c.ehp/p.ehp0-1)>.01?` <span class="mut">· vita effettiva</span> ${cnPct(c.ehp,p.ehp0)}`:''}</div>
- ${c.terzo?`<div class="small">Con il 3° castone: <button type="button" class="ap-link" data-cn="u:${esc(c.terzo)}">${esc(cnSup(c.terzo)?.nome||'')}</button>, ${esc(fmt(c.dps3,0))} DPS</div>`:''}
+ ${c.terzo?`<div class="small">${p===D.cp.voci['g:Summon Infernal Hound']?'Quando salendo di livello si sblocca il 3° castone (non si aggiunge con gli orb)':'Con il 3° castone'}: <button type="button" class="ap-link" data-cn="u:${esc(c.terzo)}">${esc(cnSup(c.terzo)?.nome||'')}</button>, ${esc(fmt(c.dps3,0))} DPS</div>`:''}
  ${costi.length?`<ul class="small cnk">${costi.map(([id,x])=>`<li><b>${esc(cnSup(id).nome)}</b>: ${esc(x)}</li>`).join('')}</ul>`:''}</div>`}
 function cnPob(o){const p=o.p,g=cnMontati(o),L=D.spe?.livelli||[];
  const mont=g?`<p class="small" style="margin:0 0 8px"><b>Ora hai:</b> ${esc(g.sup.join(' + ')||'nessun supporto')} · gemma liv. ${esc(g.liv)}${D.pg?.gemme?.[g.id]?.servitori&&g.srv===0?' · ora spento':''}</p>`:'';
