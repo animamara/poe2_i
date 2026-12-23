@@ -24,7 +24,7 @@ ORIG=("Ricalcolo PoB2 0.27 (albero 1.0) sul tuo export del 22/12 notte (liv. 30,
       "Spark principale con i proiettili che attraversano Flame Wall, spettri Plague Harvester (Brutality II + Minion Splash I) e Adorned Scarab (Rapid Attacks I + Elemental Armament II), Infernal Hound (Wildfire + Magnified Area I). "
       "Ogni opzione è calcolata da sola rispetto al build attuale.")
 def o(id,tipo,titolo,desc,fonti=None,nota=None,pre=False):
-    x={'id':id,'tipo':tipo,'titolo':titolo,'descrizione':desc,'fonti':fonti or [],'nota':nota,'dopo':vals(R[id])}
+    x={'id':id,'tipo':tipo,'titolo':titolo,'descrizione':desc,'fonti':fonti or [],'nota':nota,'dopo':vals(R.get(id,R['attuale']))}
     x['dopo']['spirito_libero']=None
     if pre: x['pre_1_0']=True
     return x
@@ -53,13 +53,14 @@ fasce=[
     o('p-es2','passivo','Passivo Energy Shield','1 punto: +15% Energy Shield massimo'),
     o('p-es3','passivo','Passivi Energy Shield (3 punti)','+5 a un attributo + 2× Energy Shield 15%'),
     o('p-mregen','passivo','Passivi Mana Regeneration (2 punti)','+5 a un attributo + 10% rigenerazione mana',[],"Mana: vedi l'effetto sotto; il DPS non cambia."),
-    o('hound_army','supporto','3° castone Infernal Hound: Elemental Army','Aggiunge Elemental Army (Int, tier 1) a Wildfire + Magnified Area: resistenze 75/30/30 al segugio, vita effettiva 1.242 → 1.606 (+29%), DPS invariato',[],CAST+" Il segugio è tra i servitori che muoiono più spesso (Giuseppe, 22/12). Verifica che l'orb si possa usare su un'abilità dell'ascendenza."),
-    o('hound_brut2','supporto','3° castone Infernal Hound: Brutality II','Aggiunge Brutality II (Forza): più danno fisico al colpo del segugio',[],CAST+" PoB2 calcola solo il colpo del segugio: DA VERIFICARE."),
+    o('hound_army_scambio','supporto','Infernal Hound: Elemental Army al posto di Wildfire','Scambio Intelligenza per Intelligenza (tier 1): resistenze del segugio 75/30/30, vita effettiva 1.242 → 1.606, DPS invariato',[],"I castoni del segugio si sbloccano salendo di livello: qui non serve nessun orb. Perdi la propagazione dell'incendio."),  # stessi DPS di oggi: servitore_supporti.py + servitore_difesa.lua
+    o('warrior_army_scambio','supporto','Skeletal Warrior: Elemental Army al posto di Rage I','Resistenze 30/30/30, vita effettiva 1.806 → 2.286, DPS invariato in PoB2 (che non conta la rabbia accumulata)',[],'Libera uno slot Forza e ne usa uno Intelligenza.'),  # stessi DPS di oggi: servitore_supporti.py + servitore_difesa.lua
+    o('ph_army','supporto','3° castone Plague Harvester: Elemental Army','Aggiunge Elemental Army (Int, tier 1): vita effettiva 2.134 → 2.672, DPS invariato',[],CAST),  # stessi DPS di oggi: servitore_supporti.py + servitore_difesa.lua
+    o('scarab_army','supporto','3° castone Adorned Scarab: Elemental Army','Aggiunge Elemental Army (Int, tier 1): vita effettiva 1.579 → 1.970, DPS invariato',[],CAST),  # stessi DPS di oggi: servitore_supporti.py + servitore_difesa.lua
     o('spark_unleash','supporto','3° castone Spark: Unleash','Aggiunge Unleash (Int, tier 2): lo Spark si ricarica di sigilli e si ripete al lancio',[],CAST+" È l'abilità che usi di più."),
     o('fireball_unleash','supporto','3° castone Fireball: Unleash','Aggiunge Unleash (Int, tier 2) a Fireball',[],CAST),
     o('ph_rapid','supporto','3° castone Plague Harvester: Rapid Attacks I','Aggiunge Rapid Attacks I (Destrezza, tier 1): attacca più spesso',[],CAST),
-    o('scarab_la','supporto','3° castone Adorned Scarab: Lightning Attunement','Aggiunge Lightning Attunement (Destrezza, tier 1)',[],CAST),
-    o('warrior_army','supporto','3° castone Skeletal Warrior: Elemental Army','Aggiunge Elemental Army (Int): resistenze 30/30/30, vita effettiva +27%, DPS invariato',[],CAST+" Il Warrior viene dallo scettro: verifica che l'orb si possa usare.")]+gem(8)+[
+    o('scarab_la','supporto','3° castone Adorned Scarab: Lightning Attunement','Aggiunge Lightning Attunement (Destrezza, tier 1)',[],CAST)]+gem(8)+[
     o('mp_fireball','supporto','Minion Pact su Fireball invece che su Spark','Sposta Minion Pact I da Spark a Fireball',[],"Stessa percentuale (+30%). Spark è l'abilità principale: lo perdi lì."),
     o('ars_senza_multishot','supporto','Arsonist senza Multishot (contro i boss)','Togli Multishot I: 1 bomba per lancio invece di 3, ma ognuna fa più del doppio',[],MS_NOTA),
     o('fw_ignite_ca','supporto','Flame Wall: Concentrated Area al posto di Prolonged Duration','Tieni Ignite I, togli Prolonged Duration I (libera 1 Forza), metti Concentrated Area (1 Intelligenza)',[],CA_NOTA)]},
@@ -102,13 +103,11 @@ G.update({'schema':'gemme/v3','aggiornato':'2026-12-21','stima_gioco':False,
  'capacita':{'testo':"Capacità supporti: con il Topaz Ring hai 4 slot Destrezza (Giuseppe, 22/12); Forza e Intelligenza dall'ultimo dato inserito (20/12: Forza 9/9, Intelligenza 4/10). Aggiornale in Configurazione. Consiglio solo supporti di tier 1-2."},
  'avviso':"Infernal Hound: PoB2 0.27 calcola solo il colpo del segugio. Non conta l'aura che incendia i nemici vicini né l'esplosione a comando, e non cambia con il livello della gemma (8, 9 e 10 danno lo stesso valore). I consigli sui suoi supporti sono quindi DA VERIFICARE in gioco.",
  'consigli':[
-  c('Infernal Hound','Danno + ignite (ascendenza Loyal Hellhound)',['Wildfire','Magnified Area I'],[],[],H0,H0,
-    "Il segugio incendia i nemici vicini: i supporti che contano sono quelli per l'ignite e l'area, che PoB2 non misura. In PoB2 nessun supporto alza il colpo rispetto a oggi (tabella sotto). "
-    "Tieni Wildfire + Magnified Area I (diffondono l'ignite e allargano l'area). Searing Flame I abbassa il colpo in PoB2 ma rinforza l'ignite: provalo in gioco al posto di Magnified Area se il segugio sembra debole sui boss. "
-    "Fire Exposure non cambia il segugio ma abbassa la resistenza al fuoco del nemico per tutto il resto del build: utile quando avrai un supporto Int libero. Meat Shield II lo rende più resistente ma dimezza il danno.",
+  c('Infernal Hound','Danno + ignite (ascendenza Loyal Hellhound)',['Wildfire','Magnified Area I'],['Wildfire'],['Elemental Army'],H0,H0,
+    "Il segugio incendia i nemici vicini e sta in prima linea, ma muore spesso. I suoi castoni si sbloccano salendo di livello, non con gli orb. Scambio consigliato adesso: Elemental Army al posto di Wildfire (Int per Int), vita effettiva da 1.242 a 1.606 e stesso DPS. Più avanti, con Forza e tier 4, Fire Exposure lo trasforma in un vero debuff: abbassa la resistenza al fuoco dei nemici per tutta la build. Searing Flame I rinforza l'incendio ma abbassa il colpo in PoB2.",
     "Spirito: PoB2 0.27 non gli assegna un costo, verifica in gioco",chiave=HO,tabella=HOUND_TAB),
   c('Plague Harvester (spettro)','Prima linea (Bind Spectre)',['Brutality II','Minion Splash I'],[],['Rapid Attacks I (3° castone)'],SP0,d('ph_rapid',SP),
-    f"Brutality II è giusto: il Plague Harvester fa danno fisico. Con un terzo castone, Rapid Attacks I lo porta da {fmt(SP0)} a {fmt(d('ph_rapid',SP))}. "
+    f"Brutality II è giusto: il Plague Harvester fa danno fisico. Se lo vuoi per il danno, con un terzo castone Rapid Attacks I lo porta da {fmt(SP0)} a {fmt(d('ph_rapid',SP))}. "
     f"Il livello della gemma conta molto: liv. 8 = {fmt(d('spectre8',SP))}, liv. 9 = {fmt(d('spectre9',SP))}.",
     "84 Spirito (confermato in gioco)",chiave=SP,tabella=SPEC_TAB,
     prossimo_passo=f"Spectre liv. 8 (adesso): {fmt(SP0)} → {fmt(d('spectre8',SP))} DPS PoB2."),

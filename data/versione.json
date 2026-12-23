@@ -1,11 +1,12 @@
 {
  "schema": "versione/v1",
- "versione": "v5.3 · 23/12/2026",
- "id": "2026-12-23-v5.3",
+ "versione": "v5.4 · 23/12/2026",
+ "id": "2026-12-23-v5.4",
  "novita": [
-  "Consigli per atto e Servitori aggiornati con Metaroad e RankedBoost, le due guide che hai validato oggi. Le fonti ora si citano con il nome del sito",
-  "Guida: in alto scegli le basi della build (servitori, elementi, vita, mana o Energy Shield) e l'ordine delle guide si ricalcola",
-  "Guida: ogni guida ha un punteggio e il nome del sito; in vista ci sono solo quelle da valutare per prime, il resto è ripiegato",
-  "Cosa migliorare: un solo elenco numerato, dalla mossa più importante in giù, con guadagno, motivo e cosa ti serve"
+  "Servitori: ogni servitore ha un ruolo che scegli tu (fino a due) tra aggro, tank, DPS, debuff e distanza; i supporti consigliati seguono il ruolo",
+  "Servitori: «Il tuo mix» mostra quali ruoli sono coperti, quali no e cosa aggiungere con il prossimo Spirito",
+  "Infernal Hound: tolti i consigli che aggiungevano castoni, si sbloccano salendo di livello",
+  "Punti passivi: stesso ordine in «Cosa migliorare» e in «Passivi»",
+  "Guida: in alto scegli le basi della build (servitori, elementi, vita, mana o Energy Shield) e l'ordine delle guide si ricalcola"
  ]
 }

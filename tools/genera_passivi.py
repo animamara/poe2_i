@@ -93,7 +93,7 @@ for i, n in N.items():
         c = str(c['id'])
         VICINI.setdefault(i, set()).add(c)
         VICINI.setdefault(c, set()).add(i)
-PERCORSI = {'p-potd': ['3823'], 'p-potent': [x for x in ['33254', '55104', '19125'] if x not in presi], 'p-es2': ['34006'], 'p-es3': ['11672', '34006', '48030'], 'p-mregen': ['8616', '43576'], 'p-arcane': ['8616', '43576', '7971']}
+PERCORSI = {'p-potd': ['3823'], 'p-potent': [x for x in ['33254', '55104', '19125'] if x not in presi], 'p-es2': ['34006'], 'p-es3': ['11672', '34006', '48030'], 'p-mregen': ['8616', '43576'], 'p-int': ['8616'], 'p-manab': ['8616', '43576', '7971'], 'p-arcane': ['8616', '43576', '7971']}
 adiacenti = set().union(*(VICINI.get(i, set()) for i in presi)) - set(presi)
 for i in adiacenti:
     if N.get(i, {}).get('name') == 'Spell and Minion Damage':

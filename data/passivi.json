@@ -591,6 +591,62 @@
     }
    ],
    "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-int",
+   "titolo": "«+5 a un attributo» su Intelligenza",
+   "descrizione": "1 punto: 11 nodi così accanto al tuo albero, scegli Intelligenza",
+   "nota": null,
+   "punti": 1,
+   "nodi": [
+    {
+     "id": 8616,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-manab",
+   "titolo": "Mana Regeneration (3 punti)",
+   "descrizione": "3 punti: +5 a un attributo, poi 2× Mana Regeneration 10%",
+   "nota": null,
+   "punti": 3,
+   "nodi": [
+    {
+     "id": 8616,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 43576,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 7971,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
   }
  ]
 }

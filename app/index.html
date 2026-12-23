@@ -73,6 +73,10 @@ main>section.collapsed>.sec-h:has(>.csum)>span.small:not(.csum),main>section.col
 .basr{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;margin-top:8px}.basr>span{font-weight:700;font-size:14px}
 .seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:none;color:var(--mut);font-size:14px}
 .seg button[aria-pressed=true]{border-color:var(--fire);background:#221a14;color:var(--ink);font-weight:700}
+.ruo{grid-column:1/-1}.rr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 14px;margin-top:8px;align-items:start}
+.mixr{display:grid;grid-template-columns:170px 200px minmax(0,1fr);gap:4px 14px;padding:10px 0;border-top:1px solid var(--line2)}.mixr>div:first-child b,.mixr>div:first-child span{display:block}
+.mixr summary{min-height:36px;display:flex;align-items:center;cursor:pointer;color:var(--fire3)}.mixr ul{margin:0;padding-left:18px}
+@container main (max-width:760px){.mixr,.rr{grid-template-columns:minmax(0,1fr)}}
 @container main (max-width:560px){.basr{grid-template-columns:76px minmax(0,1fr);gap:8px}.seg button{padding:0 10px;font-size:13px}}
 .gpt{display:inline-block;min-width:34px;margin-right:8px;font-size:20px;font-weight:700;color:#ffb27a}.gperche{display:block;color:var(--ink)}
 .gsito{display:inline-block;padding:1px 8px;margin-right:4px;border:1px solid var(--line);border-radius:6px;background:var(--box2);color:#ffb27a;font-size:13px;font-weight:700}
@@ -524,14 +528,16 @@ function prioFatto(o,G){ // motivo per cui l'opzione non serve adesso, oppure nu
  const m=/^(.*) a liv\. (\d+)$/.exec(o.titolo),g=m&&G.find(x=>x.nome===m[1]);
  if(g&&g.liv>=+m[2])return `già fatto: è a liv. ${g.liv}`;
  if(g&&g.srvDef[0]>0&&g.srv===0)return 'adesso non lo evochi';
- const c=(D.pas?.consigliati||[]).find(c=>c.opzione===o.id);if(c&&(CFG.presi||[]).includes(c.id))return 'già preso';
- return prioRegola(o.id).no||null}
+ if((CFG.presi||[]).includes(o.id))return 'già preso';
+ const r=prioRegola(o.id),q=r.compreso;if(q&&CFG.deb?.[q.debolezza]!=='no')return q.perche;
+ return r.no||null}
 function prioLista(f){
  const G=gemList(),cat=debCats(),scartata=id=>CFG.deb?.[id]==='no',ora=[],punti=[],no=[];
  f.opzioni.forEach((o,i)=>{const v=prioRegola(o.id),t=debTags(o.id),motivo=prioFatto(o,G),g=(v.mostra&&gain(o,v.mostra))||gain(o)||v.guadagno||o.effetto;
   if(motivo||!g){no.push({o,motivo:motivo||'nessun effetto su danno e difese misurate'});return}
   const cop=cat.filter(c=>(c.opzioni||[]).includes(o.id));
-  const x={o,t,g,v,i,classe:t.length?0:cop.length&&cop.every(c=>scartata(c.id))?4:v.classe??4,n:v.n??99,attende:v.attende&&!scartata(v.attende)?cat.find(c=>c.id===v.attende&&c.stato!=='ok'):null};
+  const fuori=v.ruoli&&!ruoliDi(v.servitore).some(k=>v.ruoli.includes(k)),per=v.ruoli&&!fuori?ruoliDi(v.servitore).filter(k=>v.ruoli.includes(k)).map(ruoloN):[];
+  const x={o,t,g,v,i,per,classe:fuori?4:t.length?0:cop.length&&cop.every(c=>scartata(c.id))?4:v.classe??4,n:v.n??99,attende:v.attende&&!scartata(v.attende)?cat.find(c=>c.id===v.attende&&c.stato!=='ok'):null};
   if(o.tipo==='passivo'){x.serve=nPunti(o)===1?'1 punto passivo':`${nPunti(o)} punti passivi`;punti.push(x)}
   else{x.orb=/castone/.test(o.titolo);const l=/ a liv\. (\d+)$/.exec(o.titolo);x.serve=x.orb?"1 Lesser Jeweller's Orb":l?`gemma grezza di liv. ${l[1]}`:'scambio di supporti';ora.push(x)}});
  const r=cat.find(c=>c.id==='res'),mr=r?.mosse?.[0];
@@ -540,9 +546,11 @@ function prioLista(f){
  const alto=[],dopo=[];let orb=false;
  for(const x of ora){const rinvia=x.attende||(x.orb&&orb);if(!rinvia&&alto.length<(D.prio?.in_cima||5)){alto.push(x);if(x.orb)orb=true}else dopo.push(x)}
  return {alto,dopo,punti,no}}
+/* ordine dei passivi: unico per «Cosa migliorare» e «Passivi» */
+function ordinePassivi(){const f=(D.up?.fasce||[]).find(x=>x.opzioni.some(o=>o.tipo==='passivo'));if(!f)return{punti:[],no:[]};const {punti,no}=prioLista(f);return{punti,no:no.filter(x=>x.o.tipo==='passivo')}}
 function prioHtml(f,scambio){
  const {alto,dopo,punti,no}=prioLista(f),min=+String(f.livelli).split('-')[0],liv=CFG.liv??D.stato?.personaggio?.livello,futuro=liv!=null&&liv<min;
- const riga=(x,n)=>{const o=x.o;return `<button type="button" class="pr"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' data-goequip="1"'}><span class="n">${n}</span><span class="c"><b>${esc(o?o.titolo:x.titolo)}</b>${x.t.length?` <span class="chip c-deb">risponde a: ${esc(x.t.join(', ').toLowerCase())}</span>`:''}<span class="gain">${esc(x.g)}</span><span class="s">${esc(x.v.perche||o?.descrizione||'')}</span><span class="s"><span class="lab">Ti serve:</span> ${esc(x.serve)}${x.attende?` · <span class="w">prima risolvi: ${esc(x.attende.nome.toLowerCase())}</span>`:''}</span></span></button>`};
+ const riga=(x,n)=>{const o=x.o;return `<button type="button" class="pr"${o?` data-o="${esc(o.id)}" aria-pressed="${o.id===sel}"`:' data-goequip="1"'}><span class="n">${n}</span><span class="c"><b>${esc(o?o.titolo:x.titolo)}</b>${x.t.length?` <span class="chip c-deb">risponde a: ${esc(x.t.join(', ').toLowerCase())}</span>`:''}${x.per?.length?` <span class="chip c-off">ruolo: ${esc(x.per.join(', '))}</span>`:''}<span class="gain">${esc(x.g)}</span><span class="s">${esc(x.v.perche||o?.descrizione||'')}</span><span class="s"><span class="lab">Ti serve:</span> ${esc(x.serve)}${x.attende?` · <span class="w">prima risolvi: ${esc(x.attende.nome.toLowerCase())}</span>`:''}</span></span></button>`};
  const lista=(L,da=1)=>`<div class="prl">${L.map((x,i)=>riga(x,da+i)).join('')}</div>`;
  const liberi=CFG.punti,visti=new Set(no.map(x=>x.o.id)),scambi=[...(f.togli||[]),...(f.aggiungi||[])].filter(x=>!visti.has(x.opzione));
  const vi=()=>debCats().find(c=>c.id==='attr')?.vedo||[],lg=+(/ a liv\. (\d+)$/.exec(f.opzioni.find(o=>o.tipo==='gemma')?.titolo||'')||[])[1],intO=+vi().find(r=>r.k==='Intelligenza')?.v,rq=vi().find(r=>/^Serve per gemme liv/.test(r.k)),intS=rq?+String(rq.v).split('/')[(rq.k.match(/\d+/g)||[]).indexOf(String(lg))]:NaN;
@@ -657,6 +665,7 @@ function renderServ(){
  const fk=document.activeElement?.dataset?.spk,fp=fk?[document.activeElement.selectionStart,document.activeElement.selectionEnd]:null;
  $('#serv').innerHTML=`<div class="sec-h"><h2>Servitori</h2><span class="small">${SS.diff?'<span class="chip c-verif">simulazione</span> ':''}Spirito <b>${esc(tot?used:'–')}</b> usato / <b>${esc(tot||'–')}</b> · <b style="color:${tot&&tot-used<0?'var(--badt)':'var(--okt)'}">${esc(tot?tot-used:'–')}</b> libero</span></div>
  ${tot?`<div class="spbar${used>tot?' over':''}" role="img" aria-label="Spirito usato ${esc(used)} su ${esc(tot)}"><div style="width:${Math.min(100,used/tot*100)}%;background:${used>tot?'var(--badt)':'var(--fire)'}"></div></div>`:''}
+ ${mixHtml()}
  ${mieiHtml()}
  ${prefHtml()}
  ${simHtml(sl.tot,SS)}
@@ -675,25 +684,45 @@ const eServ=g=>g.id in SRVID;
 const nomeG=g=>g.nome.replace(/^Spectre: |^Summon /,'');
 const consDi=g=>(D.gemme?.consigli||[]).find(c=>c.chiave_gioco==='dps:'+g.nome);
 const futuri=c=>c.supporti.filter(x=>/3° castone/.test(x)),subito=c=>c.supporti.filter(x=>!/3° castone/.test(x));
-function verdetto(c,of){if(of)return'<span class="chip c-off">Spento</span>';if(!c)return'<span class="chip c-off">nessun consiglio</span>';const f=futuri(c).map(x=>x.replace(/ *\(3° castone\)/,''));
- return (c.togli.length||subito(c).length?'<span class="chip c-verif">Modifica</span>':'<span class="chip c-ok">Tieni</span>')+(f.length?` <span class="small">col 3° castone aggiungi <b>${esc(f.join(', '))}</b></span>`:'')}
+function verdetto(c,of,R){if(of)return'<span class="chip c-off">Spento</span>';if(!c)return'<span class="chip c-off">nessun consiglio</span>';const f=R?[R.terzo].filter(Boolean):futuri(c).map(x=>x.replace(/ *\(3° castone\)/,'')),cam=R?R.togli:c.togli.length||subito(c).length;
+ return (cam?`<span class="chip c-verif">Modifica</span>${R?` <span class="small">metti <b>${esc(R.metti)}</b> al posto di ${esc(R.togli)}</span>`:''}`:'<span class="chip c-ok">Tieni</span>')+(f.length?` <span class="small">col 3° castone aggiungi <b>${esc(f.join(', '))}</b></span>`:'')}
 /* «prossimo passo» solo se la gemma non è già a quel livello */
 const passo=(c,g)=>{const m=String(c?.prossimo_passo||'').match(/liv\. (\d+)/);return c?.prossimo_passo&&!(m&&g&&g.liv>=+m[1])?c.prossimo_passo:''};
 const tabCons=c=>c.tabella?`<details class="fase" style="margin:6px 0"><summary><span class="small">${esc(c.tabella.testo)}</span></summary><table class="stack"><thead><tr><th scope="col">Caso</th><th scope="col" class="r">DPS PoB2</th></tr></thead><tbody>${c.tabella.righe.map(r=>`<tr><th scope="row" data-l="Caso">${esc(r.caso)}</th><td data-l="DPS PoB2" class="r">${esc(fmt(r.dps,1))}</td></tr>`).join('')}</tbody></table></details>`:'';
 const cambio=c=>{const pct=(c.dps_pob2_dopo/c.dps_pob2_prima-1)*100;return Math.abs(pct)>=.5?`<span class="small">PoB2 ${esc(fmt(c.dps_pob2_prima,1))} → <b>${esc(fmt(c.dps_pob2_dopo,1))}</b> <b class="${pct>0?'up':'dn'}">${pct>0?'+':'−'}${esc(fmt(Math.abs(pct),0))}%</b></span>`:''};
 const oggiDps=g=>{const k='dps:'+g.nome,v=D.up?.gioco?.[k]??D.up?.attuale?.[k];return v==null?null:v};
 const supHtml=L=>`<div class="supg">${L.length?L.map(x=>`<span>${esc(x)}</span>`).join(''):'<i class="small mut">nessuno</i>'}</div>`;
+/* ruolo di ogni servitore (Giuseppe 23/12): fino a due, scelti da lui e salvati in CFG.ruoli {id gemma: [ruoli]}; consigli in data/ruoli.json */
+const RUOLI=()=>D.ruoli?.ruoli||[],ruoloN=id=>RUOLI().find(r=>r.id===id)?.nome||id;
+const ruoliDi=id=>CFG.ruoli?.[id]??D.ruoli?.servitori?.[id]?.base??[];
+const ruoloDati=(id,r)=>D.ruoli?.servitori?.[id]?.ruoli?.[r];
+const VOTO=[['non adatto','c-bad'],['a metà','c-verif'],['adatto','c-ok']],ATTRN={str:'Forza',dex:'Destrezza',int:'Intelligenza'};
+/* consiglio sui supporti del primo ruolo scelto: vale nell'etichetta Tieni/Modifica; ignora ciò che è già montato */
+function consRuolo(g,rs){const S=D.ruoli?.servitori?.[g.id];if(!S)return null;const x=S.ruoli[(rs||ruoliDi(g.id))[0]]||{};return {togli:x.metti&&g.sup.includes(x.togli)&&!g.sup.includes(x.metti)?x.togli:null,metti:x.metti,terzo:x.terzo&&!g.sup.includes(x.terzo)?x.terzo:null}}
+function ruoloHtml(g){const S=D.ruoli?.servitori?.[g.id];if(!S)return'';const R=ruoliDi(g.id);
+ const riga=id=>{const x=ruoloDati(g.id,id);if(!x)return'';const V=VOTO[x.voto],[u,m]=x.attr?capV(x.attr):[0,1];
+  const fatto=(x.metti&&g.sup.includes(x.metti))||(x.terzo&&g.sup.includes(x.terzo));
+  const s=fatto?`<b>${esc(x.metti||x.terzo)}</b> è già montato.`:x.metti?`Metti <b>${esc(x.metti)}</b> al posto di ${esc(x.togli)}: ${esc(x.effetto)}.`:x.terzo?`Col 3° castone aggiungi <b>${esc(x.terzo)}</b> (${esc(ATTRN[x.attr])}${u>=m?', ora piena':''}): ${esc(x.effetto)}.`:'';
+  return `<div class="rr"><span><b>${esc(ruoloN(id))}</b> <span class="chip ${V[1]}">${V[0]}</span></span><span class="small">${esc(x.perche)}${s?` ${s}`:''}</span></div>`};
+ return `<div class="ruo"><span class="lab">Ruolo</span><div class="seg" role="group" aria-label="Ruolo di ${esc(nomeG(g))}, fino a due">${RUOLI().map(r=>`<button type="button" data-ruo="${esc(g.id)}:${esc(r.id)}" aria-pressed="${R.includes(r.id)}" title="${esc(r.cosa)}">${esc(r.nome)}</button>`).join('')}</div>${R.length?R.map(riga).join(''):'<p class="small mut" style="margin:6px 0 0">Scegli almeno un ruolo per avere un consiglio.</p>'}${S.nota?`<p class="small mut" style="margin:6px 0 0">${esc(S.nota)}</p>`:''}</div>`}
+/* mix: per ogni ruolo chi lo copre adesso e cosa conviene fare */
+function mixHtml(){if(!D.ruoli)return'';const L=gemList().filter(g=>eServ(g)&&!(D.pg?.gemme?.[g.id]?.servitori&&g.srv===0)),lib=spiritoLibero().libero,lv=spLiv();
+ const cand=id=>{const r=(D.spe?.spettri||[]).find(x=>x.id===id);if(!r||montato(r))return'';const s=spirR(r),d=lib!=null?s-lib:null;return `<li><b>${esc(r.nome)}</b> <span class="mut">${esc(s)} Spirito${d>0?`, te ne mancano ${esc(d)}`:d!=null?', ci sta':''} · ${esc(fmt(spAt(r,'d',lv),0))} DPS · vita ${esc(fmt(spAt(r,'v',lv),0))}${r.atto_min!=null?` · Atto ${esc(r.atto_min)}`:''}</span></li>`};
+ return `<h3 style="font-size:16px;margin:0 0 4px">Il tuo mix</h3><p class="small" style="margin:0 0 6px">${esc(D.ruoli.mix)} <span class="chip ${affChip(D.ruoli.affidabilita)}">${esc(D.ruoli.affidabilita)}</span></p>
+ <div class="mix">${RUOLI().map(r=>{const C=L.filter(g=>ruoliDi(g.id).includes(r.id)).map(g=>[g,ruoloDati(g.id,r.id)?.voto??0]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]),mx=Math.max(0,...C.map(x=>x[1])),k=r.candidati.map(cand).join('');
+  return `<div class="mixr"><div><b>${esc(r.nome)}</b><span class="small mut">${esc(r.cosa)}</span></div><div><span class="chip ${mx===2?'c-ok':mx?'c-verif':'c-off'}">${mx===2?'coperto':mx?'a metà':'scoperto'}</span> <span class="small">${esc(C.map(([g])=>nomeG(g)).join(', '))}</span></div><div class="small">${esc(mx===2?r.coperto:r.manca)}${k?`<details><summary>Chi lo farebbe meglio</summary><ul>${k}</ul></details>`:''}</div></div>`}).join('')}</div>`}
 let consAp=new Set();
 function mieiHtml(){const L=gemList().filter(eServ),val=g=>(D.serv?.servitori||[]).find(m=>m.id===SRVID[g.id]);
  const spento=g=>!!D.pg?.gemme?.[g.id]?.servitori&&g.srv===0;L.sort((a,b)=>spento(a)-spento(b));
- return `<h3 style="font-size:16px;margin:0 0 4px">I tuoi servitori e i loro supporti</h3>
- <p class="small mut" style="margin:0 0 8px">Lo Spirito si può correggere con il valore che vedi in gioco: vale ovunque nell'app. Campo vuoto = PoB2.</p>
+ return `<h3 style="font-size:16px;margin:20px 0 4px">I tuoi servitori e i loro supporti</h3>
+ <p class="small mut" style="margin:0 0 8px">Lo Spirito si può correggere con il valore che vedi in gioco: vale ovunque nell'app. Campo vuoto = PoB2. Il ruolo lo scegli tu, fino a due per servitore: il primo che scegli decide i supporti consigliati.</p>
  ${L.map(g=>{const c=consDi(g),m=val(g),k=spKey(g),o=spOver(k,g.liv),b=costoBase(g),v=oggiDps(g),of=spento(g),p=passo(c,g),usaSp=b!=null||g.id==='hound';
- return `<div class="mn${of?' off':''}"><div class="who">${gemIcon(g.id,44)}<div><b>${esc(nomeG(g))}</b> <span class="small mut">liv. ${esc(g.liv)}${g.srv>1?` · ×${esc(g.srv)}${g.free?` (${esc(g.free)} dallo scettro)`:''}`:''}</span>${of?' <span class="chip c-off">spento</span>':''}<div class="small mut">${g.nome.startsWith('Spectre')?'spettro · ':''}${esc(m?.ruolo||c?.ruolo||'')}</div></div></div>
+ return `<div class="mn${of?' off':''}"><div class="who">${gemIcon(g.id,44)}<div><b>${esc(nomeG(g))}</b> <span class="small mut">liv. ${esc(g.liv)}${g.srv>1?` · ×${esc(g.srv)}${g.free?` (${esc(g.free)} dallo scettro)`:''}`:''}</span>${of?' <span class="chip c-off">spento</span>':''}<div class="small mut">${g.nome.startsWith('Spectre')?'spettro · ':''}${esc(ruoliDi(g.id).map(ruoloN).join(' + ')||m?.ruolo||c?.ruolo||'')}</div></div></div>
  <div class="sups"><span class="lab">Supporti montati</span>${supHtml(g.sup)}</div>
  <div><span class="lab">Spirito${g.srv>1?' per servitore':''}</span>${usaSp?spFld(k,o,b,g.liv,nomeG(g))+(o!=null?`<span class="pob">tuo valore · PoB2 ${esc(b??'non lo indica')}</span>`:b==null?'<span class="pob">PoB2 non lo indica</span>':''):'<span class="val1 mut">—</span>'}</div>
  <div><span class="lab">DPS</span><span class="val1" style="color:var(--fire2)">${esc(fmt(v,1))}</span>${origChip('dps:'+g.nome)}</div>
- ${c?`<div class="cons"><details class="fase" data-cons="${esc(g.id)}"${consAp.has(g.id)?' open':''}><summary><span>${verdetto(c,of)}</span>${of?'':cambio(c)}<span class="small ap-link">perché</span></summary><p class="small" style="margin:4px 0">${esc(c.perche)}</p>${g.id==='hound'&&D.gemme?.avviso?`<p class="small" style="margin:4px 0;color:var(--warn)">${esc(D.gemme.avviso)}</p>`:''}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}${tabCons(c)}<div style="margin:6px 0">${tags(c)}</div></details></div>`:''}</div>`}).join('')}`}
+ ${ruoloHtml(g)}
+ ${c?`<div class="cons"><details class="fase" data-cons="${esc(g.id)}"${consAp.has(g.id)?' open':''}><summary><span>${verdetto(c,of,consRuolo(g))}</span>${of||D.ruoli?.servitori?.[g.id]?'':cambio(c)}<span class="small ap-link">perché</span></summary><p class="small" style="margin:4px 0">${esc(c.perche)}</p>${g.id==='hound'&&D.gemme?.avviso?`<p class="small" style="margin:4px 0;color:var(--warn)">${esc(D.gemme.avviso)}</p>`:''}${c.nota?`<p class="small mut" style="margin:4px 0">${esc(c.nota)}</p>`:''}${p?`<p class="small" style="margin:4px 0;color:var(--warn)">Prossimo passo: ${esc(p)}</p>`:''}${tabCons(c)}<div style="margin:6px 0">${tags(c)}</div></details></div>`:''}</div>`}).join('')}`}
 /* ===== Spettri preferiti: spostati qui dalla sezione Spettri per confrontarli con quelli montati (non contano nello Spirito usato) ===== */
 let prefLv=ls.get('prefLv',null);
 const spLiv=()=>{const E=D.spe,g=gemList().find(x=>x.nome.startsWith('Spectre: '));const L=E?.livelli||[7];return Math.max(L[0],Math.min(L[L.length-1],g?.liv??L[0]))};
@@ -736,7 +765,7 @@ function renderGemme(){
  ${mie.map(card).join('')}
  ${gwHtml()}
  <h3 style="font-size:16px;margin:18px 0 4px">Servitori e gemme con Spirito <span class="cap">· in breve, i dettagli sono in <button type="button" class="ap-link" data-goserv="1">Servitori</button></span></h3>
- ${srv.map(g=>{const c=consDi(g),s=costoGem(g);return `<div class="gb">${gemIcon(g.id,32)}<span><b>${esc(nomeG(g))}</b> <span class="small mut">liv. ${esc(g.liv)}${s?` · ${esc(s)} Spirito`:''}${D.pg?.gemme?.[g.id]?.servitori&&g.srv===0?' · spento':''}</span><br><span class="small">${esc(g.sup.join(' + ')||'nessun supporto')}</span></span><span>${verdetto(c,D.pg?.gemme?.[g.id]?.servitori&&g.srv===0)}</span></div>`}).join('')}
+ ${srv.map(g=>{const c=consDi(g),s=costoGem(g);return `<div class="gb">${gemIcon(g.id,32)}<span><b>${esc(nomeG(g))}</b> <span class="small mut">liv. ${esc(g.liv)}${s?` · ${esc(s)} Spirito`:''}${D.pg?.gemme?.[g.id]?.servitori&&g.srv===0?' · spento':''}</span><br><span class="small">${esc(g.sup.join(' + ')||'nessun supporto')}</span></span><span>${verdetto(c,D.pg?.gemme?.[g.id]?.servitori&&g.srv===0,consRuolo(g))}</span></div>`}).join('')}
  ${G.minion_pact?`<h3 style="margin:16px 0 6px">${esc(G.minion_pact.testo)}</h3><table class="stack"><thead><tr><th scope="col">Abilità</th><th scope="col" class="r">Senza</th><th scope="col" class="r">Con Minion Pact</th><th scope="col" class="r">Guadagno</th></tr></thead><tbody>${[...G.minion_pact.righe].sort((a,b)=>(b.con-b.senza)-(a.con-a.senza)).map(r=>`<tr><th scope="row" data-l="Abilità">${esc(r.abilita)}</th><td data-l="Senza" class="r">${esc(fmt(r.senza))}</td><td data-l="Con Minion Pact" class="r"><b style="color:var(--fire2)">${esc(fmt(r.con))}</b></td><td data-l="Guadagno" class="r">${r.con>r.senza?'+'+esc(fmt(r.con-r.senza))+' DPS':'<span class="mut">nessuno</span>'}</td></tr>`).join('')}</tbody></table>`:''}
  ${G.minion_instability?`<h3 style="margin:16px 0 6px">${esc(G.minion_instability.testo)}</h3><table class="stack"><thead><tr><th scope="col">Servitore</th><th scope="col" class="r">Vita</th><th scope="col" class="r">Esplosione</th><th scope="col">Nota</th></tr></thead><tbody>${G.minion_instability.righe.map(r=>`<tr><th scope="row" data-l="Servitore">${esc(r.servitore)}</th><td data-l="Vita" class="r">${esc(r.vita)}</td><td data-l="Esplosione" class="r"><b style="color:var(--fire2)">${esc(r.esplosione)}</b></td><td data-l="Nota">${esc(r.nota||'')}</td></tr>`).join('')}</tbody></table>`:''}
  <p class="small mut" style="margin:10px 0 0">${esc(G.origine)} ${esc(G.nota)}</p>`;
@@ -917,9 +946,10 @@ async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};
 /* ---------- Passivi ---------- */
 const nodeImg=(n,sz)=>n?.icona?`<img src="${esc(n.icona)}" alt="" width="${sz}" height="${sz}" style="border-radius:50%;border:${n.tipo==='Notable'?3:2}px solid ${n.tipo==='missione'?'#7fd18b':'#b08550'};flex:none">`:`<span style="width:${sz}px;height:${sz}px;border-radius:50%;border:2px solid ${n?.tipo==='missione'?'#7fd18b':'#b08550'};background:#1a1714;display:inline-block;flex:none"></span>`;
 function renderPas(){const P=D.pas;const el=$('#passivi');if(!P){el.hidden=true;return}
- const opzById=id=>{for(const f of D.up?.fasce||[])for(const o of f.opzioni)if(o.id===id)return o;return null};
- const body=ptab==='cons'?`<p class="small mut" style="margin:0 0 12px">Per i prossimi punti, calcolati con PoB2 sul tuo albero. Tocca una scheda per il prima → dopo. <span class="chip c-verif">DA VERIFICARE</span></p><div class="plist">${P.consigliati.map(c=>{const o=opzById(c.opzione);const g=o?gain(o):null;const last=c.nodi[c.nodi.length-1];
-  return `<button type="button" class="pcard" aria-pressed="${sel===c.opzione}" data-o="${esc(c.opzione)}">${nodeImg(last,52)}<b>${esc(c.titolo)}</b><span class="side"><span class="small mut">${c.punti?esc(c.punti)+' punt'+(c.punti>1?'i':'o'):''}</span></span><span class="stats">${esc((last?.stats||[]).join(' · ')||c.descrizione)}${c.nodi.length>1?`<br><span class="mut">Percorso: ${esc(c.nodi.map(n=>n.nome).join(' → '))}</span>`:''}</span><span class="gain ${g?'':'z'}">${esc(g||'nessun effetto su DPS e difese misurate')}</span></button><div class="presoRow"><button type="button" data-preso="${esc(c.opzione)}" aria-pressed="${(CFG.presi||[]).includes(c.opzione)}">${(CFG.presi||[]).includes(c.opzione)?'Preso in gioco ✓ (tocca per togliere)':'Segna come preso'}</button></div>${sel===c.opzione?'<div class="box pp" style="padding:12px"></div>':''}`}).join('')}</div>`
+ const {punti,no}=ordinePassivi();
+ const scheda=(o,n,g,perche,cls='')=>{const c=P.consigliati.find(c=>c.opzione===o.id)||{titolo:o.titolo.replace(/^Passiv[oi] /,''),nodi:[],punti:nPunti(o),descrizione:o.descrizione},last=c.nodi[c.nodi.length-1],preso=(CFG.presi||[]).includes(o.id);
+  return `<button type="button" class="pcard${cls}" aria-pressed="${sel===o.id}" data-o="${esc(o.id)}">${last?nodeImg(last,52):'<span></span>'}<b>${n?`${n}. `:''}${esc(c.titolo)}</b><span class="side"><span class="small mut">${c.punti?esc(c.punti)+' punt'+(c.punti>1?'i':'o'):''}</span></span><span class="stats">${esc((last?.stats||[]).join(' · ')||c.descrizione)}${c.nodi.length>1?`<br><span class="mut">Percorso: ${esc(c.nodi.map(n=>n.nome).join(' → '))}</span>`:''}${perche?`<br>${esc(perche)}`:''}</span>${g?`<span class="gain">${esc(g)}</span>`:''}</button><div class="presoRow"><button type="button" data-preso="${esc(o.id)}" aria-pressed="${preso}">${preso?'Preso in gioco ✓ (tocca per togliere)':'Segna come preso'}</button></div>${sel===o.id?'<div class="box pp" style="padding:12px"></div>':''}`};
+ const body=ptab==='cons'?`<p class="small mut" style="margin:0 0 12px">Stesso ordine di «Cosa migliorare», dal più importante in giù. Valori di PoB2 sul tuo albero: tocca una scheda per il prima → dopo. <span class="chip c-verif">DA VERIFICARE</span></p><div class="plist">${punti.map((x,i)=>scheda(x.o,i+1,x.g,x.v.perche)).join('')}</div>${no.length?`<details class="fase"${no.some(x=>x.o.id===sel)?' open':''}><summary>Non serve adesso <span class="chip c-off">${no.length}</span></summary><div class="plist">${no.map(x=>scheda(x.o,0,'',x.motivo[0].toUpperCase()+x.motivo.slice(1)+'.')).join('')}</div></details>`:''}`
  :`<p class="small mut" style="margin:0 0 6px">Raggruppati per effetto, con il totale del gruppo. Bordo spesso = Notable, verde = ricompensa missione.</p>${(CFG.presi||[]).length?`<details class="grp" open><summary>${nodeImg(presiNodi(CFG.presi).slice(-1)[0],30)}Presi in gioco, non ancora nell'export <span class="chip o-a">${presiNodi(CFG.presi).length}</span><span class="tot">il motore dell'app li conta nei DPS (APP)</span></summary>${presiNodi(CFG.presi).map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span><span class="chip o-a">APP</span></div>`).join('')}</details>`:''}${P.gruppi.map((g,i)=>`<details class="grp"${i<2?' open':''}><summary>${nodeImg(g.nodi[0],30)}${esc(g.nome)} <span class="chip c-off">${g.nodi.length}</span><span class="tot">${esc(g.totale.join(' · '))}</span></summary>${g.nodi.map(n=>`<div class="prow">${nodeImg(n,34)}<span class="t"><b>${esc(n.nome)}</b><span>${esc(n.stats.join(' · '))}</span></span>${n.tipo==='Notable'?'<span class="chip c-fire">Notable</span>':n.tipo==='missione'?'<span class="chip c-ok">missione</span>':''}</div>`).join('')}</details>`).join('')}`;
  el.innerHTML=`<div class="sec-h"><h2 id="pasH">Passivi</h2><span class="small mut">${esc(P.presi)} presi${CFG.punti!=null?` · ${esc(CFG.punti)} da spendere`:''}</span></div>
  <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="${ptab==='cons'}" data-pt="cons">Consigliati</button><button type="button" class="tab" role="tab" aria-selected="${ptab==='presi'}" data-pt="presi">Presi (${esc(P.presi)})</button></div>${body}
@@ -1091,7 +1121,7 @@ function sumHtml(id){const A=D.up?.attuale||{},n=v=>v==null?'–':esc(fmt(v,0)),
  if(id==='debol'){const L=debCats();const cr=L.filter(c=>c.stato==='critica').map(c=>c.gruppo==='Difesa'||c.gruppo==='Risorse'?c.nome:c.nome),oc=L.filter(c=>c.stato==='occhio').map(c=>c.nome);
   return [cr.length?B('Critiche:',esc(cr.join(', ')),'var(--badt)'):'',oc.length?B("Da tenere d'occhio:",esc(oc.join(', ')),'#f0c96a'):''].filter(Boolean).join(' · ')||'nessuna debolezza aperta'}
  if(id==='upgrade'){const f=(D.up?.fasce||[])[0];if(!f)return'';const o=f.opzioni?.[0];return `${B('Fascia',esc(f.livelli))} · ${esc((f.opzioni||[]).length)} opzioni${o?` · prima: <b>${esc(o.titolo)}</b>`:''}`}
- if(id==='passivi'){const P=D.pas;if(!P)return'';const c=P.consigliati?.[0];return `${B('Presi',esc(P.presi))}${CFG.punti!=null?' · '+B('da spendere',esc(CFG.punti)):''}${c?` · consigliato: <b>${esc(c.titolo)}</b>`:''}`}
+ if(id==='passivi'){const P=D.pas;if(!P)return'';const c=ordinePassivi().punti[0]?.o;return `${B('Presi',esc(P.presi))}${CFG.punti!=null?' · '+B('da spendere',esc(CFG.punti)):''}${c?` · consigliato: <b>${esc(c.titolo)}</b>`:''}`}
  if(id==='gemme'){const n=(D.gemme?.consigli||[]).length;return n?`<b>${esc(n)}</b> consigli`:''}
  if(id==='atti'){const f=D.piano?.fasi?.[attoSel-1];return f?`<b>${esc(f.nome||('Atto '+attoSel))}</b> · ${esc((f.passi||[]).length)} consigli`:''}
  if(id==='equip'){const a=D.deb?.attributi;return `Res ${RK.map(([k,l])=>`<b style="color:${rc(A['res_'+k])}">${n(A['res_'+k])}</b>`).join('/')}${a?` · ${B('For',esc(Math.round(a.forza))+'/'+esc(a.req_forza),a.forza-a.req_forza<5?'#f0c96a':'')} · ${B('Int',esc(Math.round(a.intelligenza)))}`:''}`}
@@ -1129,9 +1159,10 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#spMore')){spN+=20;renderSpLista();return}
  if(q('#spClr')){spQ='';spN=20;$('#spQ').value='';renderSpLista();$('#spQ').focus();return}
  if(x=q('[data-bk]')){const k=x.dataset.bk,v=x.dataset.bv;CFG.basi={...basi(),[k]:k==='risorsa'&&basi()[k]===v?null:v};saveCfg();renderGuide();document.querySelector(`[data-bk="${k}"][data-bv="${v}"]`)?.focus({preventScroll:true});return}
+ if(x=q('[data-ruo]')){const [id,k]=x.dataset.ruo.split(':'),R=ruoliDi(id),n=R.includes(k)?R.filter(y=>y!==k):[...R,k].slice(-2);CFG.ruoli={...CFG.ruoli,[id]:n};saveCfg();renderServ();renderUp();renderGemme();document.querySelector(`[data-ruo="${id}:${k}"]`)?.focus({preventScroll:true});return}
  if(q('[data-goequip]')){const sc=$('#equip');if(sc.classList.contains('collapsed'))setColl(sc,false);sc.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(q('[data-goattr]')){const h=document.getElementById('attrPiano');if(h){const sc=h.closest('section');if(sc&&sc.classList.contains('collapsed'))setColl(sc,false);h.scrollIntoView({behavior:'smooth',block:'start'})}return}
- if(x=q('[data-deb]')){const [id,val]=x.dataset.deb.split(':');CFG.deb={...(CFG.deb||{})};CFG.deb[id]=CFG.deb[id]===val?null:val;saveCfg();renderDeb();renderUp();return}
+ if(x=q('[data-deb]')){const [id,val]=x.dataset.deb.split(':');CFG.deb={...(CFG.deb||{})};CFG.deb[id]=CFG.deb[id]===val?null:val;saveCfg();renderDeb();renderUp();renderPas();return}
  if(x=q('[data-preso]')){const id=x.dataset.preso;setPreso(id,!(CFG.presi||[]).includes(id));return}
  if(x=q('[data-gf]')){gfil=x.dataset.gf||null;renderAtti();return}
  if(x=q('[data-gv]')){decidi(x.dataset.gv,'VALIDATA');return}
@@ -1141,9 +1172,9 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bExp')){const j=cfgJson();$('#ioBox').innerHTML=`<p class="small mut">Copiato negli appunti: incollalo in chat o tienilo come file.</p><textarea readonly>${esc(j)}</textarea>`;navigator.clipboard?.writeText(j).catch(()=>{});return}
  if(q('#bImp')){$('#ioBox').innerHTML=`<p class="small mut">Incolla una configurazione esportata, oppure scegli il file.</p><textarea id="impTxt" placeholder='{"schema":"config/v1", …}'></textarea><div class="io" style="margin-top:6px"><input type="file" id="impFile" accept=".json,.txt" aria-label="File da importare"><button type="button" class="btn" id="bImpOk">Importa</button></div><p class="small" id="impMsg"></p>`;return}
  if(q('#bImpOk')){try{const c=JSON.parse($('#impTxt').value);if(c.schema!=='config/v1')throw 0;delete c.schema;delete c.esportato;CFG=c;saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Configurazione importata.</p>'}catch(e){$('#impMsg').textContent='Formato non riconosciuto: serve un testo esportato da qui.';$('#impMsg').style.color='var(--badt)'}return}
- if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, le basi della build, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
+ if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, le basi della build, i ruoli dei servitori, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
  if(q('#bResetNo')){$('#ioBox').innerHTML='';return}
- if(q('#bResetOk')){CFG={basi:CFG.basi,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
+ if(q('#bResetOk')){CFG={basi:CFG.basi,ruoli:CFG.ruoli,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
  if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;fascia=-1;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}
@@ -1170,7 +1201,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita'].map(get));D.prio=prio;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli'].map(get));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;

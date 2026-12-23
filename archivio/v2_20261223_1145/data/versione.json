@@ -1,0 +1,12 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.4 · 23/12/2026",
+ "id": "2026-12-23-v5.4",
+ "novita": [
+  "Servitori: ogni servitore ha un ruolo che scegli tu (fino a due) tra aggro, tank, DPS, debuff e distanza; i supporti consigliati seguono il ruolo",
+  "Servitori: «Il tuo mix» mostra quali ruoli sono coperti, quali no e cosa aggiungere con il prossimo Spirito",
+  "Infernal Hound: tolti i consigli che aggiungevano castoni, si sbloccano salendo di livello",
+  "Punti passivi: stesso ordine in «Cosa migliorare» e in «Passivi»",
+  "Guida: in alto scegli le basi della build (servitori, elementi, vita, mana o Energy Shield) e l'ordine delle guide si ricalcola"
+ ]
+}

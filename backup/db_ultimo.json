@@ -1,6 +1,6 @@
 {
  "schema": "backup_db/v1",
- "data": "2026-12-23T10:27:10.329366+00:00",
+ "data": "2026-12-23T10:45:10.411315+00:00",
  "config": {
   "deb": {
    "mana": "si"
@@ -140,7 +140,8 @@
     "fuoco": 70
    },
    "ts": "2026-12-20T12:50:25.929Z",
-   "vita": 472
+   "vita": 472,
+   "id": "24"
   },
   {
    "data": "2026-12-20",
@@ -159,7 +160,8 @@
     "fuoco": 70
    },
    "ts": "2026-12-20T15:11:37.481Z",
-   "vita": 472
+   "vita": 472,
+   "id": "25"
   },
   {
    "data": "2026-12-21",
@@ -178,7 +180,8 @@
     "fuoco": 70
    },
    "ts": "2026-12-21T02:03:10.629Z",
-   "vita": 480
+   "vita": 480,
+   "id": "26"
   },
   {
    "data": "2026-12-21",
@@ -201,7 +204,8 @@
     "tot": 197
    },
    "ts": "2026-12-21T23:11:50.531Z",
-   "vita": 532
+   "vita": 532,
+   "id": "29"
   },
   {
    "data": "2026-12-22",
@@ -224,7 +228,8 @@
     "tot": 197
    },
    "ts": "2026-12-22T19:56:27.114Z",
-   "vita": 532
+   "vita": 532,
+   "id": "30"
   }
  ],
  "decisioni": [
@@ -234,7 +239,8 @@
    "id_fonte": "rankedboost-minion-infernalist-1.0",
    "motivo": "Deciso dall'app",
    "stato": "VALIDATA",
-   "ts": 1798021041452
+   "ts": 1798021041452,
+   "id": "1798021041452-rankedboost-minion-infernalist-1.0"
   },
   {
    "canale": "app",
@@ -242,7 +248,8 @@
    "id_fonte": "metaroad-minion-army-1.0",
    "motivo": "Deciso dall'app",
    "stato": "VALIDATA",
-   "ts": 1798021241081
+   "ts": 1798021241081,
+   "id": "1798021241081-metaroad-minion-army-1.0"
   }
  ],
  "guide_nuove": []

@@ -15,12 +15,16 @@
     "Wildfire",
     "Magnified Area I"
    ],
-   "togli": [],
-   "supporti": [],
+   "togli": [
+    "Wildfire"
+   ],
+   "supporti": [
+    "Elemental Army"
+   ],
    "dps_pob2_prima": 143.39,
    "dps_pob2_dopo": 143.39,
    "chiave_gioco": "dps:Summon Infernal Hound",
-   "perche": "Il segugio incendia i nemici vicini: i supporti che contano sono quelli per l'ignite e l'area, che PoB2 non misura. In PoB2 nessun supporto alza il colpo rispetto a oggi (tabella sotto). Tieni Wildfire + Magnified Area I (diffondono l'ignite e allargano l'area). Searing Flame I abbassa il colpo in PoB2 ma rinforza l'ignite: provalo in gioco al posto di Magnified Area se il segugio sembra debole sui boss. Fire Exposure non cambia il segugio ma abbassa la resistenza al fuoco del nemico per tutto il resto del build: utile quando avrai un supporto Int libero. Meat Shield II lo rende più resistente ma dimezza il danno.",
+   "perche": "Il segugio incendia i nemici vicini e sta in prima linea, ma muore spesso. I suoi castoni si sbloccano salendo di livello, non con gli orb. Scambio consigliato adesso: Elemental Army al posto di Wildfire (Int per Int), vita effettiva da 1.242 a 1.606 e stesso DPS. Più avanti, con Forza e tier 4, Fire Exposure lo trasforma in un vero debuff: abbassa la resistenza al fuoco dei nemici per tutta la build. Searing Flame I rinforza l'incendio ma abbassa il colpo in PoB2.",
    "costo": "Spirito: PoB2 0.27 non gli assegna un costo, verifica in gioco",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -77,7 +81,7 @@
    "dps_pob2_prima": 141.05,
    "dps_pob2_dopo": 161.4,
    "chiave_gioco": "dps:Spectre: Plague Harvester",
-   "perche": "Brutality II è giusto: il Plague Harvester fa danno fisico. Con un terzo castone, Rapid Attacks I lo porta da 141,1 a 161,4. Il livello della gemma conta molto: liv. 8 = 173,7, liv. 9 = 210,5.",
+   "perche": "Brutality II è giusto: il Plague Harvester fa danno fisico. Se lo vuoi per il danno, con un terzo castone Rapid Attacks I lo porta da 141,1 a 161,4. Il livello della gemma conta molto: liv. 8 = 173,7, liv. 9 = 210,5.",
    "costo": "84 Spirito (confermato in gioco)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
