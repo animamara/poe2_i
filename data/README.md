@@ -13,6 +13,7 @@ Per aggiornare piano, stato o fonti basta ripubblicare i file JSON: l'interfacci
 | `livelli.json` | livelli/v1 | vista livello per livello: passivo consigliato + alternative (PoB2), upgrade gemme, consigli delle guide | Claude (`tools/genera_livelli.py` + `tools/pob2_headless/driver_passivi.py`) |
 | `spettri.json` | spettri/v2 | 433 spettri: DPS e vita per livello gemma 7-14 (`l.d`, `l.v`), con il migliore dei due abbinamenti di supporti montati (`sup`) | `tools/genera_spettri.py` da `pob2_headless/spettri_livelli.lua` |
 | `gemme_catalogo.json` | gemme_catalogo/v1 | 774 gemme incidibili: DPS da sole per livello, effetto (`eff`) sulle abilità montate | `tools/genera_gemme_catalogo.py` da `pob2_headless/gemme_catalogo.lua` |
+| `crafting.json` | crafting/v1 | pagina Crafting: per pezzo e fascia base, magico, raro, completamento, verdetto sul pezzo attuale (`fascia_verdetti`), interventi `subito` | `tools/genera_crafting.py` (dati PoB2 + guide con `uso: crafting`) |
 | `storico.json` | storico/v1 | modifiche al piano e decisioni | Claude |
 
 ## Database dell'artifact (capacità `db`)

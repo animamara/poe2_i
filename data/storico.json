@@ -312,6 +312,17 @@
    "cosa": "Liv. 33, Atto 3: Havoc Visor al posto di Agony Salvation, terzo castone su Fireball (Unleash) e Spark (Projectile Acceleration), Elemental Army su Infernal Hound e Skeletal Warrior, gemme a liv. 8, Arsonist tolto, 5 passivi nuovi (2× efficienza mana, attributo, Potent Incantation, ricompensa Sisters of Garukhan). PoB2: vita 571, ES 201, res 36/42/74/0, Spark 296,6, Fireball 430,9.",
    "perche": "Nuovo export di Giuseppe. Valori solo PoB2, con la penalità dell'Atto 3 (-20%).",
    "fonti": []
+  },
+  {
+   "id": "2026-12-24-crafting",
+   "data": "2026-12-24",
+   "sezione": "crafting",
+   "cosa": "Nuova pagina Crafting: per 9 pezzi e 4 fasce di livello base, passaggio a magico e a raro, completamento e rune",
+   "perche": "Richiesta di Giuseppe, mock approvato in chat. Valori da PoB2, passi dalle due guide validate.",
+   "fonti": [
+    "rankedboost-crafting-1.0",
+    "outputlag-crafting-1.0"
+   ]
   }
  ]
 }

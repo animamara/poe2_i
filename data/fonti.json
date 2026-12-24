@@ -1,6 +1,6 @@
 {
  "schema": "fonti/v1",
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-24",
  "versione_gioco_corrente": "1.0.0c Hotfix 5",
  "regole": {
   "scadenza_giorni": 21,
@@ -1146,6 +1146,66 @@
     "punti": 20,
     "motivo": "sito di vendita valuta"
    }
+  },
+  {
+   "id": "rankedboost-crafting-1.0",
+   "titolo": "Path of Exile 2 Crafting (Patch 1.0), percorsi per pezzo",
+   "autore": "non indicato",
+   "sito": "rankedboost.com",
+   "link": "https://rankedboost.com/path-of-exile-2/crafting/",
+   "data_pubblicazione": "2026-12-03",
+   "ultimo_aggiornamento": "2026-12-21",
+   "sintesi": "Un percorso per ogni pezzo: Transmutation, Augmentation, poi essenza su armature e gioielli o Regal su armi e focus, infine due Exalted Orb. Dice quando ricominciare con un'altra base.",
+   "avvisi": [
+    "I percorsi economici partono da oggetti di livello 45-65: per i livelli più bassi i passi sono adattati (DA VERIFICARE)."
+   ],
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "VALIDATA",
+   "versione_gioco": "1.0",
+   "tipo": "guida crafting",
+   "uso": "crafting",
+   "alimenta": [
+    "crafting"
+   ],
+   "pertinenza_build": "media",
+   "ultima_verifica": "2026-12-24",
+   "ultima_decisione": {
+    "ts": "2026-12-24T11:55:22Z",
+    "stato": "VALIDATA",
+    "canale": "chat",
+    "motivo": "Validata da Giuseppe in chat: solo per la pagina Crafting"
+   }
+  },
+  {
+   "id": "outputlag-crafting-1.0",
+   "titolo": "PoE2 How to Craft: 1.0 Crafting Guide for Leveling",
+   "autore": "Outputlag",
+   "sito": "outputlag.com",
+   "link": "https://outputlag.com/guides/path-of-exile-2-how-to-craft-1-0-crafting-guide/",
+   "data_pubblicazione": "2026-12-11",
+   "ultimo_aggiornamento": "2026-12-16",
+   "sintesi": "Crafting durante la campagna: base nuova, Transmutation, Augmentation, Regal o Lesser Essence. Essenze di resistenza su armature, cinture e gioielli; orb Greater, Divine e Vaal da tenere per le mappe.",
+   "avvisi": [],
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "VALIDATA",
+   "versione_gioco": "1.0",
+   "tipo": "guida crafting",
+   "uso": "crafting",
+   "alimenta": [
+    "crafting"
+   ],
+   "pertinenza_build": "media",
+   "ultima_verifica": "2026-12-24",
+   "ultima_decisione": {
+    "ts": "2026-12-24T11:55:22Z",
+    "stato": "VALIDATA",
+    "canale": "chat",
+    "motivo": "Validata da Giuseppe in chat: solo per la pagina Crafting"
+   }
   }
  ],
  "guide_in_uso": [
@@ -1174,5 +1234,6 @@
    "dettaglio": "Da che livello di gemma puoi usare ogni servitore e cosa è cambiato con la 1.0."
   }
  ],
- "regola_guide": "Decisione di Giuseppe, 23/12/2026: alimentano il piano solo le guide in guide_in_uso. Le altre guide stanno in archivio: stato e storico delle decisioni non cambiano. sfida = {id, motivo} su una guida in archivio che batte una delle 4 sul suo compito: solo quella compare in vista."
+ "regola_guide": "Decisione di Giuseppe, 23/12/2026: alimentano il piano solo le guide in guide_in_uso. Le altre guide stanno in archivio: stato e storico delle decisioni non cambiano. sfida = {id, motivo} su una guida in archivio che batte una delle 4 sul suo compito: solo quella compare in vista.",
+ "regola_crafting": "Decisione di Giuseppe, 24/12/2026: la pagina Crafting usa solo le fonti con uso='crafting'. Non contano tra le 4 guide in uso e non stanno in archivio."
 }

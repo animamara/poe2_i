@@ -1,0 +1,294 @@
+{
+ "schema": "gemme/v3",
+ "aggiornato": "2026-12-23",
+ "stima_gioco": false,
+ "origine": "Ricalcolo PoB2 0.27 sul tuo export del 23/12 sera (liv. 33), Atto 3, nemico senza resistenze, Spark attraverso Flame Wall.",
+ "capacita": {
+  "testo": "Capacità supporti: con il Topaz Ring hai 4 slot Destrezza (Giuseppe, 22/12); Forza e Intelligenza dall'ultimo dato inserito. Aggiornale in Configurazione. Intelligenza 67 con l'Havoc Visor (PoB2). Consiglio solo supporti di tier 1-2."
+ },
+ "avviso": "Infernal Hound: PoB2 0.27 calcola solo il colpo del segugio. Non conta l'aura che incendia i nemici vicini né l'esplosione a comando. I consigli sui suoi supporti sono quindi DA VERIFICARE in gioco.",
+ "consigli": [
+  {
+   "gemma": "Infernal Hound",
+   "ruolo": "Prima linea + debuff (ascendenza Loyal Hellhound)",
+   "supporti_attuali": [
+    "Elemental Army",
+    "Magnified Area I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 169.76,
+   "dps_pob2_dopo": 169.76,
+   "chiave_gioco": "dps:Summon Infernal Hound",
+   "perche": "Scambio fatto: Elemental Army al posto di Wildfire gli dà resistenze 75/30/30 e più vita effettiva. I castoni si sbloccano salendo di livello, non con gli orb. Più avanti, con Forza e tier 4, Fire Exposure lo trasforma in un vero debuff: abbassa la resistenza al fuoco dei nemici per tutta la build.",
+   "costo": "Spirito: PoB2 0.27 non gli assegna un costo, verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "tabella": {
+    "testo": "Infernal Hound: supporti provati in PoB2 (DPS del colpo di un segugio)",
+    "righe": [
+     {
+      "caso": "Oggi: Elemental Army + Magnified Area I",
+      "dps": 169.8
+     },
+     {
+      "caso": "Wildfire al posto di Elemental Army (prima)",
+      "dps": 169.8
+     },
+     {
+      "caso": "Senza Magnified Area",
+      "dps": 169.8
+     },
+     {
+      "caso": "Brutality II al posto di Magnified Area",
+      "dps": 228.6
+     },
+     {
+      "caso": "Searing Flame I al posto di Magnified Area",
+      "dps": 149.8
+     },
+     {
+      "caso": "Searing Flame II al posto di Magnified Area",
+      "dps": 131.3
+     },
+     {
+      "caso": "Fire Exposure al posto di Magnified Area",
+      "dps": 169.8
+     },
+     {
+      "caso": "Elemental Armament II al posto di Magnified Area",
+      "dps": 169.8
+     },
+     {
+      "caso": "Meat Shield II al posto di Magnified Area",
+      "dps": 92.8
+     }
+    ]
+   }
+  },
+  {
+   "gemma": "Plague Harvester (spettro)",
+   "ruolo": "Aggro, prima linea (Bind Spectre)",
+   "supporti_attuali": [
+    "Brutality II",
+    "Minion Splash I"
+   ],
+   "togli": [],
+   "supporti": [
+    "Rapid Attacks I (3° castone)"
+   ],
+   "dps_pob2_prima": 171.11,
+   "dps_pob2_dopo": 195.79,
+   "chiave_gioco": "dps:Spectre: Plague Harvester",
+   "perche": "Brutality II è giusto: il Plague Harvester fa danno fisico. Con un terzo castone Rapid Attacks I lo porta da 171,1 a 195,8. La gemma a liv. 9 (puoi già: liv. 31 e 57 Int) = 207,8.",
+   "costo": "84 Spirito (confermato in gioco)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "tabella": {
+    "testo": "Spettro Plague Harvester: supporti provati in PoB2 al posto di Minion Splash I (bersaglio singolo)",
+    "righe": [
+     {
+      "caso": "Oggi: Brutality II + Minion Splash I",
+      "dps": 171.1
+     },
+     {
+      "caso": "Rage I al posto di Minion Splash",
+      "dps": 171.1
+     },
+     {
+      "caso": "Meat Shield I al posto di Minion Splash",
+      "dps": 107.3
+     },
+     {
+      "caso": "Spettro liv. 9 (stessi supporti, adesso)",
+      "dps": 207.8
+     },
+     {
+      "caso": "Spettro liv. 10",
+      "dps": 246.8
+     },
+     {
+      "caso": "Spettro liv. 11",
+      "dps": 291.3
+     }
+    ]
+   },
+   "prossimo_passo": "Spectre liv. 9 (adesso): 171,1 → 207,8 DPS PoB2."
+  },
+  {
+   "gemma": "Adorned Scarab (spettro)",
+   "ruolo": "Aggro con il Plague Harvester",
+   "supporti_attuali": [
+    "Rapid Attacks I",
+    "Elemental Armament II"
+   ],
+   "togli": [],
+   "supporti": [
+    "Brutality II (3° castone)"
+   ],
+   "dps_pob2_prima": 125.04,
+   "dps_pob2_dopo": 167.19,
+   "chiave_gioco": "dps:Spectre: Adorned Scarab",
+   "perche": "Con il Plague Harvester tiene lontani i nemici (Giuseppe, 22/12). Muore poco. Un terzo castone con Brutality II lo porta a 167,2. Gemma liv. 9 = 153,1.",
+   "costo": "58 Spirito (in gioco)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spectre liv. 9 (adesso): 125,0 → 153,1 DPS PoB2."
+  },
+  {
+   "gemma": "Spark",
+   "ruolo": "Abilità principale (attraverso Flame Wall)",
+   "supporti_attuali": [
+    "Rapid Casting I",
+    "Minion Pact I",
+    "Projectile Acceleration"
+   ],
+   "togli": [
+    "Projectile Acceleration"
+   ],
+   "supporti": [
+    "Controlled Destruction"
+   ],
+   "dps_pob2_prima": 296.64,
+   "dps_pob2_dopo": 345.41,
+   "chiave_gioco": "dps:Spark",
+   "perche": "Nel terzo castone Projectile Acceleration rende i proiettili più veloci ma in PoB2 non aggiunge danno (nessun guadagno). Controlled Destruction al suo posto: 296,6 → 345,4 e consumo di mana più basso (Spark non fa più critici). Passare attraverso Flame Wall lo porta da 157,9 a 296,6. Minion Pact vale +30,5%.",
+   "costo": "mana a lancio + vita di un servitore (Minion Pact). Lanciato di continuo consuma circa quanto rigeneri (29 al secondo)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spark liv. 9 (adesso): 296,6 → 318,8 DPS PoB2."
+  },
+  {
+   "gemma": "Flame Wall",
+   "ruolo": "Muro: rinforza Spark e Fireball, evoca spiriti",
+   "supporti_attuali": [
+    "Ignite I",
+    "Prolonged Duration I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 39.34,
+   "dps_pob2_dopo": 39.34,
+   "chiave_gioco": "dps:Flame Wall",
+   "perche": "Il valore del muro sta nel danno che aggiunge ai proiettili. Flame Wall liv. 9 porta Spark a 309,0 e Fireball a 438,3.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Flame Wall liv. 9 (adesso): muro 39,3 → 47,7.",
+   "nota": "Concentrated Area dimezza l'area del muro: è più facile mancarlo con i proiettili e Raging Spirits può evocare meno spiriti. PoB2 non cambia il bonus ai proiettili. DA VERIFICARE in gioco."
+  },
+  {
+   "gemma": "Fireball",
+   "ruolo": "Boss e situazioni difficili",
+   "supporti_attuali": [
+    "Controlled Destruction",
+    "Fire Attunement",
+    "Unleash"
+   ],
+   "togli": [
+    "Unleash"
+   ],
+   "supporti": [
+    "Considered Casting"
+   ],
+   "dps_pob2_prima": 430.85,
+   "dps_pob2_dopo": 435.16,
+   "chiave_gioco": "dps:Fireball",
+   "perche": "Il terzo castone con Unleash vale +17,6% (366,4 → 430,9), ma alza il costo in mana del 50%: lanciata di continuo consuma più mana di quanto ne rigeneri. Considered Casting al suo posto dà 435,2 con un consumo di mana più basso, lanciando più piano.",
+   "costo": "mana a lancio (+50% con Unleash)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Fireball liv. 9 (adesso): 430,9 → 490,1 DPS PoB2."
+  },
+  {
+   "gemma": "Unearth",
+   "ruolo": "Carne da macello e danno fisico",
+   "supporti_attuali": [
+    "Minion Instability",
+    "Brutality I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 112.2,
+   "dps_pob2_dopo": 112.2,
+   "chiave_gioco": "dps:Unearth",
+   "perche": "A posto. Brutality vale +29,5%.",
+   "costo": "un supporto di Intelligenza e uno di Forza",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Unearth liv. 9 (adesso): 112,2 → 134,2 DPS PoB2."
+  },
+  {
+   "gemma": "Raging Spirits",
+   "ruolo": "Danno (servitori a tempo)",
+   "supporti_attuali": [
+    "Elemental Armament I",
+    "Prolonged Duration I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 107.84,
+   "dps_pob2_dopo": 107.84,
+   "chiave_gioco": "dps:Raging Spirits",
+   "perche": "A posto. Minion Pact non si applica.",
+   "costo": "30 Spirito",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Raging Spirits liv. 9 (adesso): 107,8 → 132,0 DPS per spirito.",
+   "nota": "PoB2 non calcola quanti spiriti evochi: il DPS è per singolo spirito."
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "ruolo": "Tank secondario (3 guerrieri, scettro Damnation Grinder)",
+   "supporti_attuali": [
+    "Meat Shield I",
+    "Elemental Army"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 17.04,
+   "dps_pob2_dopo": 17.04,
+   "chiave_gioco": "dps:Skeletal Warrior",
+   "perche": "Scambio fatto: Elemental Army al posto di Rage I gli dà resistenze 30/30/30 e più vita effettiva. La prima linea ora sono gli spettri. Se ti serve Spirito, il guerriero a pagamento (il terzo) è il primo da togliere.",
+   "costo": "Spirito: verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "difensivo": true
+  }
+ ],
+ "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco.",
+ "minion_pact": {
+  "testo": "Dove rende Minion Pact (PoB2, stesso build, spostando solo il supporto)",
+  "righe": [
+   {
+    "abilita": "Spark",
+    "senza": 227.37,
+    "con": 296.64
+   },
+   {
+    "abilita": "Fireball",
+    "senza": 430.85,
+    "con": 561.84
+   },
+   {
+    "abilita": "Unearth",
+    "senza": 112.2,
+    "con": 152.32
+   },
+   {
+    "abilita": "Flame Wall",
+    "senza": 39.34,
+    "con": 52.83
+   }
+  ]
+ }
+}

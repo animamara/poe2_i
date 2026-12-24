@@ -1,0 +1,10 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.10 · 24/12/2026",
+ "id": "2026-12-24-v5.10",
+ "novita": [
+  "Nuova pagina Crafting: per ogni pezzo quale base prendere, quali orb usare per arrivare a magico e a raro, come completarlo e quando fermarti, per fascia di livello",
+  "«Subito»: due essenze e due rune sui pezzi che hai già, con l'effetto sul fuoco",
+  "RankedBoost e Outputlag (crafting) validate: in Guida hanno una voce a parte, solo per questa pagina"
+ ]
+}

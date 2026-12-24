@@ -175,7 +175,8 @@ details.fase.hl{animation:hl 1.2s ease-out}
 .views{display:flex;gap:8px;flex-wrap:wrap}
 .vtab{min-height:48px;padding:0 20px;border-radius:24px;border:1px solid var(--line);background:rgba(28,27,25,.75);color:var(--mut);font-size:15px;font-weight:600}
 .vtab[aria-selected=true]{border-color:var(--fire);color:var(--ink);background:#2a1a10}
-body[data-view=piano] .v-conf,body[data-view=piano] .v-storico,body[data-view=conf] .v-piano,body[data-view=conf] .v-storico,body[data-view=storico] .v-piano,body[data-view=storico] .v-conf{display:none!important}
+body[data-view=piano] .v-conf,body[data-view=piano] .v-storico,body[data-view=conf] .v-piano,body[data-view=conf] .v-storico,body[data-view=storico] .v-piano,body[data-view=storico] .v-conf,body[data-view=crafting] .v-piano,body[data-view=crafting] .v-conf,body[data-view=crafting] .v-storico,body:not([data-view=crafting]) .v-craft,body[data-view=crafting] #panel,body[data-view=crafting] #collAll{display:none!important}
+body[data-view=crafting] .cols{grid-template-columns:minmax(0,1fr)}
 body:not([data-view=piano]) #tl{display:none}
 .c-ok{background:#1f3a26;color:var(--okt)}.c-bad{background:#4a1d1a;color:var(--badt)}.c-wait{background:#3a3326;color:#e8d6a8}
 .saved{font-size:13px;color:var(--okt)}
@@ -268,7 +269,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 .btn[disabled]{opacity:.45;cursor:not-allowed}
 @media(max-width:1100px){.cfg-top,.resg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
- .views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.vtab{padding:0 6px;font-size:13px}
+ .views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.vtab{padding:0 6px;font-size:13px}
  .fld{padding:8px}.num{gap:4px}.num button{width:36px}.num input{font-size:20px;padding:0 2px}.cfg-top,.resg{gap:8px}
  .gems{grid-template-columns:minmax(0,1fr)}
  .val{grid-template-columns:minmax(0,1fr)}
@@ -372,6 +373,39 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
 .cnl small{display:block;font-size:11px}#cnRis>.btn{margin-bottom:2px}
 @container main (max-width:680px){.cng{grid-template-columns:minmax(0,1fr)}.cng>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:14px}.cnf{grid-template-columns:minmax(0,1fr)}.cnfh{display:none}.cnf>div:nth-child(2)::before{content:"Guide";display:block;font-size:12px;color:var(--mut);font-weight:600}.cnf>div:nth-child(3)::before{content:"PoB2 (tier 1-2)";display:block;font-size:12px;color:var(--mut);font-weight:600}.cnl{grid-template-columns:repeat(4,minmax(0,1fr))}.cnn{min-height:44px}#consulta .supg button{min-height:36px}}
 @container main (max-width:560px){.gwf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gwf>:last-child{grid-column:1/-1}.gwr{grid-template-columns:44px minmax(0,1fr)}.gwr>:last-child{grid-column:2;text-align:left}}
+
+/* ---------- Crafting (24/12) ---------- */
+#craft{display:flex;flex-direction:column;gap:20px;--mag:#8fa8ff;--rar:#f2e07a}
+#craft p{margin:0}#craft .yes{color:var(--okt)}#craft .nop{color:var(--badt)}
+.crs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px 14px;position:sticky;top:8px;z-index:5;background:rgba(24,22,20,.94)}
+.crs div{display:flex;flex-direction:column}.crs b{font:700 26px/1.1 'Space Grotesk',sans-serif}.crs span{font-size:13px;color:var(--mut)}
+.crq label{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 12px;align-items:center;min-height:52px;padding:8px 0;border-top:1px solid var(--line2);cursor:pointer}
+.crq input{width:22px;height:22px;accent-color:var(--fire)}.crq small{display:block;color:var(--mut);font-size:14px}.crq b{color:var(--okt);white-space:nowrap}
+.crc{display:grid;grid-template-columns:330px minmax(0,1fr);gap:18px;align-items:start}
+.crl{display:flex;flex-direction:column;gap:8px}
+.cri{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;align-items:center;text-align:left;background:var(--box);border:1px solid var(--line);border-radius:12px;padding:8px 12px 8px 8px}
+.cri[aria-pressed=true]{border-color:var(--fire);background:#2a1c13}.cri b,.cri small{display:block}.cri small{color:var(--mut);font-size:13px;line-height:1.35}
+.cra{display:grid;place-items:center;background:radial-gradient(circle at 50% 38%,#4a3a2a,#1a1613 72%);border:1px solid #6b5132;border-radius:8px;aspect-ratio:1}
+.cra img{width:78%;height:78%;object-fit:contain;display:block}
+.crv{font-size:13px;font-weight:700}.crv.rifai{color:var(--fire3)}.crv.ora{color:var(--okt)}.crv.tieni{color:var(--mut)}.crv.occhio{color:var(--warn)}
+.crt{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:start;margin-bottom:16px}.crt h2{font-size:28px;margin-bottom:4px}
+#crDet{scroll-margin-top:110px}
+.crp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.crp>li{border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:12px;background:var(--box2);display:flex;flex-direction:column;gap:8px}
+.crp h3{color:var(--c)}.crp .orb{font-weight:700}.crp ul{margin:0;padding-left:18px}.crp .stop{margin-top:auto;padding-top:8px;border-top:1px solid var(--line2);font-size:14px;color:var(--mut)}.crp .stop b{color:var(--badt)}
+.crb{display:flex;flex-direction:column;gap:2px;font-size:15px}.crb .cra{width:64px;margin-bottom:4px}.crb+.crb{border-top:1px solid var(--line2);padding-top:8px}
+.crw{border:1px solid #8a6a2a;border-radius:10px;padding:10px 12px;color:var(--warn);font-size:15px}.crt+.crw{margin-bottom:14px}
+.crk{font-size:18px;border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--box2)}
+.cr3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cr3>div{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--box2)}.cr3 h3{margin-bottom:8px}#craft .cr3 p+p{margin-top:6px}
+#craft summary{cursor:pointer;font:600 20px 'Space Grotesk',sans-serif;min-height:44px;display:flex;align-items:center;justify-content:space-between}#craft summary::after{content:'▾';color:var(--mut)}#craft details[open]>summary::after{content:'▴'}
+.crx{border-collapse:collapse;width:100%;font-size:15px}.crx th,.crx td{text-align:left;padding:10px 12px 10px 0;border-top:1px solid var(--line2);vertical-align:top}.crx th{color:var(--mut);font-weight:600}
+@container main (max-width:1060px){.crs{grid-template-columns:repeat(7,minmax(0,1fr)) auto}.crs div:last-child b{font-size:20px;line-height:29px}.crp{grid-template-columns:repeat(2,minmax(0,1fr))}.crc{grid-template-columns:270px minmax(0,1fr)}}
+@container main (max-width:760px){.crs{grid-template-columns:repeat(4,minmax(0,1fr));padding:10px 14px}.crs b{font-size:19px}.crs div:last-child b{font-size:15px;line-height:21px}
+ .crc,.cr3,.crp{grid-template-columns:minmax(0,1fr)}.crl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cri{grid-template-columns:minmax(0,1fr);gap:6px;padding:8px;text-align:center;justify-items:center;align-content:start}.cri .cra{width:60px}.cri small{display:none}
+ .crt{grid-template-columns:84px minmax(0,1fr);gap:12px}.crt h2{font-size:23px}
+ .crq label{grid-template-columns:28px minmax(0,1fr)}.crq b{grid-column:2}
+ .crx thead{display:none}.crx tr{display:block;padding:10px 0;border-top:1px solid var(--line2)}.crx td{display:block;border:0;padding:2px 0}.crx td:first-child{font-weight:700}.crx td[data-l]::before{content:attr(data-l) ": ";color:var(--mut)}#crDet{scroll-margin-top:140px}}
 </style>
 </head>
 <body>
@@ -382,7 +416,7 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
   <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
  </header>
  <div id="newver" class="newver" hidden role="status"></div>
- <div class="views" role="tablist" aria-label="Vista"><button type="button" class="vtab" role="tab" data-v="piano">Piano</button><button type="button" class="vtab" role="tab" data-v="conf">Configurazione</button><button type="button" class="vtab" role="tab" data-v="storico">Storico per livello</button><button type="button" class="vtab all" id="collAll">Comprimi tutto</button></div>
+ <div class="views" role="tablist" aria-label="Vista"><button type="button" class="vtab" role="tab" data-v="piano">Piano</button><button type="button" class="vtab" role="tab" data-v="crafting">Crafting</button><button type="button" class="vtab" role="tab" data-v="conf">Configurazione</button><button type="button" class="vtab" role="tab" data-v="storico">Storico per livello</button><button type="button" class="vtab all" id="collAll">Comprimi tutto</button></div>
  <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
  <div class="cols">
   <main>
@@ -399,6 +433,7 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
    <section class="box v-conf" id="salva" aria-labelledby="salH"></section>
    <section class="box v-conf" id="guida" aria-labelledby="guiH"></section>
    <section class="box v-storico" id="storico"></section>
+   <div class="v-craft" id="craft"></div>
    <div class="foot" id="foot"></div>
   </main>
   <aside id="panel" aria-label="Valori del personaggio">
@@ -437,7 +472,8 @@ const affChip=a=>({'DA GUIDA':'c-guida','DA VERIFICARE':'c-verif'}[a]||'c-off');
 /* le fonti si citano con il sito (Giuseppe non riconosceva Metaroad dal nome dell'autore) */
 const guidaUso=id=>(D.guideUso||[]).find(g=>g.id===id),eGuida=f=>/guida|video|tier/i.test(f?.tipo||'');
 /* le guide in archivio non alimentano i consigli (Giuseppe 23/12): contano le 4 in uso, le note di patch e i dati di gioco */
-const attiva=id=>!!guidaUso(id)||!eGuida(D.fonti?.[id]);
+const eCraft=f=>f?.uso==='crafting';
+const attiva=id=>!!guidaUso(id)||eCraft(D.fonti?.[id])||!eGuida(D.fonti?.[id]);
 const sitoDi=id=>{const f=D.fonti?.[id],u=guidaUso(id);if(u)return u.nome;if(!f)return id;return /patch|hotfix|notizie/i.test(f.tipo||'')?'note di patch':/dati|database/i.test(f.tipo||'')?'dati di gioco':String(f.sito||f.autore||id).replace(/\s*\(.*$/,'')};
 const CALC='calcolo PoB2';
 /* da dove viene un consiglio: guide in uso, note di patch, dati di gioco oppure calcolo PoB2 */
@@ -986,7 +1022,7 @@ function saveCfg(){CFG.ts=new Date().toISOString();ls.set('cfg',CFG);applyCfg();
   try{await DB.doc('config/attuale').set(JSON.parse(JSON.stringify(CFG)));
    const liv=CFG.liv??D.stato?.personaggio?.livello;if(liv!=null){const gl=gemList();await DB.doc('livelli/'+liv).set({livello:liv,data:new Date().toISOString().slice(0,10),origine:'configurazione',dps:Object.fromEntries(gl.filter(x=>x.dps!=null).map(x=>[x.nome,x.dps])),vita:D.up.attuale.vita,es:D.up.attuale.es,spirito:(()=>{const x=spiritoLibero();return {tot:x.tot,libero:x.libero}})(),res:Object.fromEntries(RK.map(([k])=>[k,D.up.attuale['res_'+k]])),ts:CFG.ts})}
    if(el)el.textContent='Salvato · '+new Date().toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}catch(e){if(el)el.textContent='Non salvato online: riprova'}},700)}
-function refreshAll(){applyOrd();applyCfg();renderPanel();renderDeb();renderUp();renderCnRis();renderGemme();renderServ();renderPas();renderEquip();renderTl()}
+function refreshAll(){applyOrd();applyCfg();renderPanel();renderDeb();renderUp();renderCnRis();renderGemme();renderServ();renderPas();renderEquip();renderTl();renderCraft()}
 
 /* ---------- Configurazione ---------- */
 const stepper=(id,v,ph,dec)=>`<div class="num"><button type="button" data-st="${id}" data-d="-1" aria-label="meno">−</button><input id="${id}" inputmode="${dec?'decimal':'numeric'}" value="${v??''}" placeholder="${esc(ph??'')}"><button type="button" data-st="${id}" data-d="1" aria-label="più">+</button></div>`;
@@ -1084,13 +1120,14 @@ function guidaRiga(g){const aut=g.autore&&!/^non /.test(g.autore)&&g.autore!==g.
  <div class="sum"><span class="gperche">${esc(g.pt.voci.join(' · '))}</span>${esc((g.sintesi||'').slice(0,170))}${(g.sintesi||'').length>170?'…':''}</div></div>`}
 function renderGuide(){const el=$('#glist');if(!el)return;
  const aperti=new Set([...el.querySelectorAll('details[open]')].map(d=>d.dataset.gg)),op=k=>`data-gg="${k}"${aperti.has(k)?' open':''}`;
- const A=guideElenco().filter(g=>!guidaUso(g.id)).map(g=>({...g,pt:guidaPunti(g)})).sort((a,b)=>(a.stato==='RIFIUTATA')-(b.stato==='RIFIUTATA')||(b.pt.p??-1)-(a.pt.p??-1)),sf=A.filter(g=>g.sfida&&g.stato!=='RIFIUTATA');
+ const K=guideElenco().filter(eCraft),A=guideElenco().filter(g=>!guidaUso(g.id)&&!eCraft(g)).map(g=>({...g,pt:guidaPunti(g)})).sort((a,b)=>(a.stato==='RIFIUTATA')-(b.stato==='RIFIUTATA')||(b.pt.p??-1)-(a.pt.p??-1)),sf=A.filter(g=>g.sfida&&g.stato!=='RIFIUTATA');
  el.innerHTML=basiHtml()+`<h3 class="prh">Le ${(D.guideUso||[]).length} guide che uso, ognuna per una cosa</h3><div class="gug">${(D.guideUso||[]).map(guidaCarta).join('')}</div>
  <p class="small" style="margin:12px 0"><b>Cosa non viene dalle guide.</b> I numeri e quasi tutto «Cosa migliorare», i passivi e i supporti sono calcolo PoB2 sul tuo personaggio. Note di patch e dati di gioco correggono le guide quando sono superate. Accanto a ogni consiglio trovi scritto «Da:».</p>
+ ${K.length?`<h3 class="prh">Solo per la pagina Crafting</h3>${K.map(g=>`<div class="gd" data-gid="${esc(g.id)}"><div><span class="gsito">${esc(g.sito)}</span> <b>${nomeGuida(g)}</b> <span class="chip ${GSTATO[g.stato]||'c-off'}">${esc(g.stato)}</span></div><div class="act">${g.stato!=='VALIDATA'?`<button type="button" class="ok" data-gv="${esc(g.id)}">Valida</button>`:''}${g.stato!=='RIFIUTATA'?`<button type="button" class="no" data-gr="${esc(g.id)}">Rifiuta</button>`:''}</div><div class="sum">${esc(g.sintesi)}</div></div>`).join('')}`:''}
  ${sf.length?`<h3 class="prh">Può battere una delle guide in uso</h3>${sf.map(g=>`<p class="small">Al posto di <b>${esc(guidaUso(g.sfida.id)?.nome||'')}</b>: ${esc(g.sfida.motivo)}</p>${guidaRiga(g)}`).join('')}`:''}
  <details class="fase" ${op('arch')}><summary>Archivio guide <span class="chip c-off">${A.length}</span></summary><p class="small mut" style="margin:0 0 8px">Non alimentano nessun consiglio. Il punteggio da 0 a 100 dice quanto sono vicine alle tue basi, aggiornate e lette per intero. «Rivaluta» mi chiede di confrontarla con le ${(D.guideUso||[]).length} in uso al prossimo aggiornamento.</p>${A.map(guidaRiga).join('')}</details>`;
  el.querySelectorAll('.gu details').forEach(d=>{if(aperti.has(d.dataset.gg))d.open=true})}
-async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};renderGuide();renderServ();
+async function decidi(id,stato){const ts=Date.now();decisioniApp[id]={stato,ts};renderGuide();renderServ();renderCraft();
  if(DB){try{await DB.doc(`decisioni/${ts}-${id}`).set({id_fonte:id,stato,motivo:'Deciso dall\'app',data:new Date().toISOString(),canale:'app',ts})}catch(e){}}}
 
 /* ---------- Passivi ---------- */
@@ -1164,6 +1201,53 @@ function renderEquip(){const E=D.eq;if(!E)return;const a=D.up?.attuale||{},rm=re
  ${E.priorita.map(p=>`<div class="step"><div class="t">${esc(p.testo)}<div class="small mut">${esc(p.perche)}</div><div>${srcLine(p.fonti)}</div></div><div class="tags">${tags(p)}</div></div>`).join('')}`;
  const pp=$('#equip .pp');if(pp)pp.innerHTML=panelHtml()}
 
+/* ---------- Crafting (24/12): data/crafting.json da tools/genera_crafting.py ---------- */
+let crF=null,crP=ls.get('crP','guanti'),crOn=new Set(ls.get('crOn',[]));
+const crKey=n=>n.toLowerCase().replace(/[^a-z]+/g,'_');
+const crArt=k=>`<span class="cra">${D.craft.img[k]?`<img src="${esc(D.craft.img[k])}" alt="">`:''}</span>`;
+const crLiv=()=>CFG.liv??D.stato?.personaggio?.livello??1;
+const crOra=()=>{const F=D.craft.fasce,l=crLiv();let i=0;F.forEach((f,j)=>{if(l>=f.da)i=j});return i};
+const crImg=(p,i)=>p.percorsi[i]?crKey(p.percorsi[i].basi[0].n):p.img0;
+const crStato=id=>decisioniApp[id]?.stato||D.fonti?.[id]?.stato;
+const crImp=s=>s.replace(/Grants Skill: Level \(1-20\) Skeletal Warrior Minion/,'evoca gli Skeletal Warrior; nessun requisito').replace(/\+\((.+?)\)% to all Elemental Resistances/,'+$1% a tutte le resistenze elementali').replace(/\+\((.+?)\)% to Fire Resistance/,'+$1% fuoco').replace(/\+\((.+?)\) to Spirit/,'+$1 Spirito').replace(/\+\((.+?)\) to maximum Life/,'+$1 vita').replace(/\+\((.+?)\) to Armour/,'+$1 armatura').replace(/\((.+?)\)% increased Charm Charges gained/,'+$1% cariche dei ciondoli').replace(/\((.+?)\)% reduced Charm Charges used/,'-$1% cariche usate dai ciondoli');
+const crUl=x=>`<ul>${x.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
+/* il riquadro usa gli stessi valori del Piano; le spunte sommano solo le resistenze */
+function renderCrStat(){const el=$('#crStat');if(!el)return;const A=D.up?.attuale||{},rm=resMax(),T=D.deb?.attributi||{},sp=spiritoLibero();
+ const r=(k,n)=>{let lo=A['res_'+k],hi=lo;if(lo==null)return [n,'–'];D.craft.subito.forEach(q=>{if(q.res===k&&crOn.has(q.id)){lo+=q.da;hi+=q.a}});lo=Math.min(rm,lo);hi=Math.min(rm,hi);return [n,lo===hi?fmt(lo,0)+'%':`${fmt(lo,0)}-${fmt(hi,0)}%`,lo>=rm?'yes':'nop']};
+ el.innerHTML=[...RES.map(([k,n])=>r(k.slice(4),n)),['Vita',fmt(A.vita,0)],['Scudo (ES)',fmt(A.es,0)],['Spirito libero',sp.libero!=null?fmt(sp.libero,0):'–'],['For / Int / Des',[T.forza,T.intelligenza,T.destrezza].map(v=>fmt(v,0)).join('/')]].map(([n,v,c])=>`<div><b class="${c||''}">${esc(v)}</b><span>${esc(n)}</span></div>`).join('')}
+function renderCrDet(){const el=$('#crDet');if(!el)return;const C=D.craft,p=C.pezzi.find(x=>x.k===crP),r=p.percorsi[crF],qui=crF===crOra()&&crF===C.fascia_verdetti,T=D.deb?.attributi||{},att={For:T.forza,Int:T.intelligenza,Des:T.destrezza};
+ let h=`<div class="crt">${crArt(crImg(p,crF))}<div><h2>${esc(p.nome)}</h2><p class="mut">Ora: ${esc(p.ora)}, livello oggetto ${esc(p.liv.join(' e '))}</p>${qui?`<p class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</p><p>${esc(p.verdetto[2])}</p>`:''}</div></div>`;
+ if(!r)h+=`<p class="crk">${esc(p.niente)}</p>`;
+ else{if(r.w)h+=`<p class="crw">${esc(r.w)}</p>`;
+  const G=crF<2?['Greater',18,75,12]:['Perfect',22,90,15],k=p.k,rune=['anelli','amuleto','cintura'].includes(k)?'Niente rune su questo pezzo.':k==='scettro'?`Poi runa di Intelligenza o Forza (${G[0]} Resolve o Robust, +${G[3]}).`:`Poi runa: ${G[0]} Desert, Glacial o Storm (+${G[1]}% a una resistenza)${k==='focus'?'':` o ${G[0]} Body (+${G[2]} vita)`}.`;
+  h+=`<ol class="crp">
+  <li style="--c:#d9d4ca"><h3>Base bianca</h3><p class="orb">Livello oggetto ${esc(r.il)} o più</p>${r.basi.map(b=>`<div class="crb">${crArt(crKey(b.n))}<b>${esc(b.n)}</b><span class="mut">${esc([b.d,b.imp&&crImp(b.imp),b.liv?'dal livello '+b.liv:''].filter(Boolean).join(', '))}</span>${b.rq.length?`<span>${b.rq.map(([n,v])=>{const ok=att[n]==null||att[n]>=v;return `<span class="${ok?'yes':'nop'}">${esc(n)} ${esc(v)}${ok?' ok':`, te ne mancano ${esc(fmt(v-att[n],0))}`}</span>`}).join(' · ')}</span>`:''}</div>`).join('')}</li>
+  <li style="--c:var(--mag)"><h3>Magico</h3><p class="orb">Transmutation, poi Augmentation</p>${crUl(r.m)}<p class="stop"><b>Fermati se:</b> ${esc(r.ma)}</p></li>
+  <li style="--c:var(--rar)"><h3>Raro</h3><p class="orb">${esc(r.r[0])}</p>${crUl([r.r[1]])}<p class="small"><b>In alternativa:</b> ${esc(r.alt[0])}, ${esc(r.alt[1])}</p><p class="stop">${esc(r.ra)}</p></li>
+  <li style="--c:var(--fire3)"><h3>Completa</h3><p class="orb">Fino a 2 Exalted Orb</p>${crUl([r.x])}<p class="small">${esc(rune)}</p><p class="stop"><b>Fermati</b> appena il pezzo ha ciò che ti serve.</p></li></ol>`}
+ el.innerHTML=h+`<div style="margin-top:14px">${srcLine(r?C.fonti:[],'PoB2')}${r?' <span class="chip c-verif">DA VERIFICARE</span> <span class="small mut">passi delle guide adattati al tuo livello</span>':''}</div>`}
+function renderCrLista(){const el=$('#crLista');if(!el)return;const C=D.craft,qui=crF===crOra()&&crF===C.fascia_verdetti;
+ el.innerHTML=C.pezzi.map(p=>`<button type="button" class="cri" data-crp="${esc(p.k)}" aria-pressed="${p.k===crP}">${crArt(crImg(p,crF))}<span><b>${esc(p.nome)}</b><small>${esc(p.ora)}</small>${qui?`<span class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</span>`:''}</span></button>`).join('');
+ $('#crFasce').innerHTML=C.fasce.map((f,i)=>`<button type="button" data-crf="${i}" aria-pressed="${i===crF}">${esc(f.nome)}</button>`).join('');
+ $('#crNota').textContent=(crF===crOra()?'Sei qui. ':'')+C.fasce[crF].nota}
+function renderCraft(){const el=$('#craft'),C=D.craft;if(!C){el.innerHTML='<p class="box">I dati del crafting non si sono caricati: ricarica la pagina.</p>';return}
+ if(crF==null)crF=crOra();const ko=C.fonti.filter(id=>crStato(id)!=='VALIDATA');
+ el.innerHTML=`<section class="box crs" id="crStat" aria-label="Valori attuali"></section>
+ ${ko.length?`<p class="crw">${esc(ko.map(sitoDi).join(' e '))}: fonte non più validata. I passi qui sotto vanno rivisti prima di seguirli.</p>`:''}
+ ${C.subito.length?`<section class="box crq"><div class="sec-h"><h2>Subito, sui pezzi che hai già</h2><span class="small mut">Spunta e guarda il fuoco in alto</span></div>${C.subito.map(q=>`<label><input type="checkbox" data-crq="${esc(q.id)}"${crOn.has(q.id)?' checked':''}><span>${esc(q.t)}<small>${esc(q.d)}</small></span><b>${esc(q.res)} +${esc(q.da===q.a?q.da:q.da+'-'+q.a)}%</b></label>`).join('')}<div style="margin-top:10px">${srcLine([],'PoB2')} <span class="chip c-verif">DA VERIFICARE</span></div></section>`:''}
+ <section class="box"><div class="sec-h"><h2>Rifare un pezzo</h2><span class="small mut" id="crNota"></span></div><div class="seg" id="crFasce" role="group" aria-label="Fascia di livello"></div></section>
+ <div class="crc"><div class="crl" id="crLista" role="group" aria-label="Pezzi"></div><section class="box" id="crDet" aria-live="polite"></section></div>
+ <section class="box"><div class="sec-h"><h2>Tre modi per arrivare a raro</h2></div><div class="cr3">
+  <div><h3>Essenza</h3><p><span class="yes">Pro:</span> un affisso è garantito e i due che hai restano.</p><p><span class="nop">Contro:</span> fino al livello 40 trovi soprattutto le Lesser, con valori bassi.</p><p class="mut small">Per armature, anelli, amuleto e cintura.</p></div>
+  <div><h3>Regal Orb</h3><p><span class="yes">Pro:</span> economico, e può dare un affisso che nessuna essenza dà.</p><p><span class="nop">Contro:</span> l'affisso è casuale.</p><p class="mut small">Per scettro e focus.</p></div>
+  <div><h3>Comprare o riciclare</h3><p><span class="yes">Pro:</span> sai già cosa ottieni; al banco di riforgia 3 pezzi uguali ne danno uno nuovo.</p><p><span class="nop">Contro:</span> dipende dai prezzi e da cosa trovi.</p><p class="mut small">Se due basi di fila vanno male.</p></div></div></section>
+ <details class="box"><summary>Dove le guide non concordano</summary><table class="crx"><thead><tr><th>Tema</th><th>RankedBoost</th><th>Outputlag</th><th>Scelta qui</th></tr></thead><tbody>
+  <tr><td>Da magico a raro</td><td data-l="RankedBoost">Essenza su armature e gioielli, Regal su armi e focus</td><td data-l="Outputlag">Regal o Lesser Essence; essenza di resistenza su armature, cinture e gioielli</td><td data-l="Scelta">Essenza dove esiste quella giusta, Regal su scettro e focus</td></tr>
+  <tr><td>Orb Greater</td><td data-l="RankedBoost">Sì per Transmutation e Regal sullo scettro di campagna (oggetto liv. 55)</td><td data-l="Outputlag">No su oggetti di livello basso: tienili per le mappe</td><td data-l="Scelta">No fino al 54, poi solo sullo scettro</td></tr>
+  <tr><td>Exalted Orb</td><td data-l="RankedBoost">Due per pezzo, poi stop</td><td data-l="Outputlag">Solo se ne hai in più</td><td data-l="Scelta">Massimo due, solo se il raro ha già l'affisso chiave</td></tr></tbody></table></details>
+ <p class="small mut">Le probabilità degli affissi non sono disponibili. Immagini degli oggetti: Grinding Gear Games, da poe2db.</p>`;
+ renderCrStat();renderCrLista();renderCrDet()}
+
 /* ---------- Viste ---------- */
 function renderView(){document.querySelectorAll('.vtab').forEach(t=>t.setAttribute('aria-selected',t.dataset.v===view));document.body.dataset.view=view;ls.set('view',view);collLbl()}
 function cfgJson(){return JSON.stringify({schema:'config/v1',esportato:new Date().toISOString(),...CFG},null,1)}
@@ -1173,7 +1257,7 @@ async function initDb(){try{if(!window.claude?.use)return;const db=await window.
  else if(CFG.ts){db.doc('config/attuale').set(JSON.parse(JSON.stringify(CFG))).catch(()=>{})}
  const L=await db.collection('livelli').get();L.docs.forEach(d=>{const r=d.data();livelliDb[r.livello]=r});renderSto();
  const Dd=await db.collection('decisioni').get();Dd.docs.map(d=>d.data()).sort((a,b)=>(a.ts||0)-(b.ts||0)).forEach(d=>{decisioniApp[d.id_fonte]={stato:d.stato,ts:d.ts}});
- const G=await db.collection('guide_nuove').get();guideNuove=G.docs.map(d=>d.data());renderGuide();renderServ();
+ const G=await db.collection('guide_nuove').get();guideNuove=G.docs.map(d=>d.data());renderGuide();renderServ();renderCraft();
 }catch(e){}}
 
 /* ===== Motore dell'app (v4): DPS stimato da livello gemme e passivi presi, tarato su PoB2 (data/motore.json) ===== */
@@ -1253,7 +1337,7 @@ function renderSpettri(){const el=$('#spettri');if(!D.spe){el.hidden=true;return
 function renderAll(){
  const p=D.stato?.personaggio||{}, pos=D.stato?.posizione||{};
  const lv=CFG.liv??p.livello, at=CFG.atto??pos.atto;$('#title').innerHTML=`${esc(p.nome||'Eliha')} <span>· ${esc(p.classe||'')} liv. ${esc(lv??'?')}${at!=null?' · Atto '+esc(at):''}</span>`;
- applyOrd();renderPanel();renderTl();renderDeb();renderUp();renderPas();renderConsulta();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderView();renderVer();
+ applyOrd();renderPanel();renderTl();renderDeb();renderUp();renderPas();renderConsulta();renderGemme();renderServ();renderSpettri();renderAtti();renderEquip();renderCfg();renderSto();renderCraft();renderView();renderVer();
  $('#foot').textContent=`DPS e difese da Path of Building PoE2 sul tuo export; resistenze verificate con la schermata di gioco. Consigli per atto ed equipaggiamento solo da fonti validate. Aggiornato ${D.up?.aggiornato||''}. App ${D.ver?.versione||''}.`;
 }
 const collSt=ls.get('coll',{});
@@ -1278,7 +1362,7 @@ function sumHtml(id){const A=D.up?.attuale||{},n=v=>v==null?'–':esc(fmt(v,0)),
  if(id==='equip'){const a=D.deb?.attributi;return `Res ${RK.map(([k,l])=>`<b style="color:${rc(A['res_'+k])}">${n(A['res_'+k])}</b>`).join('/')}${a?` · ${B('For',esc(Math.round(a.forza))+'/'+esc(a.req_forza),a.forza-a.req_forza<5?'#f0c96a':'')} · ${B('Int',esc(Math.round(a.intelligenza)))}`:''}`}
  if(id==='config'){const sp=spiritoLibero();return [CFG.liv!=null?B('Liv.',esc(CFG.liv)):'',B('Vita',n(A.vita)),B('ES',n(A.es)),sp.libero!=null?B('Spirito libero',esc(sp.libero),sp.libero<0?'var(--badt)':'var(--okt)'):''].filter(Boolean).join(' · ')}
  if(id==='salva')return D.bk?.ultimo?`Ultimo backup <b>${esc(new Date(D.bk.ultimo).toLocaleDateString('it-IT',{day:'2-digit',month:'2-digit'}))}</b>`:'';
- if(id==='guida'){const n=(D.guideUso||[]).length;return `<b>${n}</b> in uso · <b>${guideElenco().length-n}</b> in archivio`}
+ if(id==='guida'){const n=(D.guideUso||[]).length;return `<b>${n}</b> in uso · <b>${guideElenco().filter(eCraft).length}</b> per il crafting · <b>${guideElenco().filter(g=>!guidaUso(g.id)&&!eCraft(g)).length}</b> in archivio`}
  if(id==='storico'){const m=new Map((D.sl?.righe||[]).map(r=>[r.livello,r]));Object.values(livelliDb||{}).forEach(r=>m.set(r.livello,r));const R=[...m.values()].sort((a,b)=>b.livello-a.livello);const r=R[0];return r?`${esc(R.length)} livelli · ultimo ${B('liv.',esc(r.livello))} · vita ${n(r.vita)} · ES ${n(r.es)}`:''}
  return ''}
 function updSums(){document.querySelectorAll('main>section.box').forEach(sec=>{const h=sec.querySelector(':scope>.sec-h');if(!h||['serv','spettri','upgrade','passivi'].includes(sec.id))return;
@@ -1307,6 +1391,8 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#simAdd')){const v=$('#simAddSel')?.value;if(!v)return;const liv=num($('#simAddLiv')?.value)||1;const o=v.startsWith('s:')?{tipo:'spettro',id:v,nome:v.slice(2)}:{tipo:'gemma',id:v,liv};CFG.possedute=[...(CFG.possedute||[]),o];saveCfg();renderServ();return}
  if(q('#verOk')){ls.set('verVista',D.ver?.id);$('#newver').hidden=true;return}
  if(q('#collAll')){const secs=[...document.querySelectorAll('main>section.box')].filter(x=>x.offsetParent);const chiudi=secs.some(x=>!x.classList.contains('collapsed'));secs.forEach(x=>setColl(x,chiudi));collLbl();return}
+ if(x=q('[data-crp]')){crP=x.dataset.crp;ls.set('crP',crP);renderCrLista();renderCrDet();document.querySelector(`[data-crp="${crP}"]`)?.focus({preventScroll:true});if($('main').clientWidth<=760)$('#crDet').scrollIntoView({block:'start'});return}
+ if(x=q('[data-crf]')){crF=+x.dataset.crf;renderCrLista();renderCrDet();document.querySelector(`[data-crf="${crF}"]`)?.focus({preventScroll:true});return}
  if(x=q('.vtab')){view=x.dataset.v;renderView();scrollTo({top:0});return}
  if(x=q('[data-st]')){const i=$('#'+x.dataset.st);i.value=(num(i.value)??num(i.placeholder)??0)+Number(x.dataset.d);readField(i.id);return}
  if(x=q('[data-pt]')){ptab=x.dataset.pt;renderPas();return}
@@ -1349,7 +1435,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
 document.addEventListener('keydown',ev=>{if(['spQ','gwQ','cnQ'].includes(ev.target.id)&&ev.key==='Enter')ev.target.blur()});
 document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='spQ'){spQ=t.value;spN=20;renderSpLista();return}if(t.id==='cnQ'){cnQ=t.value;cnSel=null;renderCnRis();return}if(t.id==='gwQ'){gwQ=t.value;$('#gwClr').hidden=!gwQ;renderGwRis();return}if(t.dataset.gwf){setGw(t.dataset.id,t.dataset.gwf,num(t.value));return}if(t.dataset.spk){setSpir(t.dataset.spk,num(t.value),num(t.dataset.liv));return}if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
  if(t.id==='itxt'){itemTxt=t.value;ls.set('itemTxt',itemTxt);const io=itemOpt();$('#itLetto').innerHTML=io?tagsOf(io.nv):'<span class="z">incolla un oggetto</span>';const b=$('#equip [data-o="__item"]');if(b)b.disabled=!io;if(sel==='__item')renderPanel()}});
-document.addEventListener('change',ev=>{const t=ev.target;if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
+document.addEventListener('change',ev=>{const t=ev.target;if(t.dataset.crq){t.checked?crOn.add(t.dataset.crq):crOn.delete(t.dataset.crq);ls.set('crOn',[...crOn]);renderCrStat();return}if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
  if(t.id==='impFile'&&t.files?.[0]){t.files[0].text().then(x=>{$('#impTxt').value=x})}});
 document.addEventListener('toggle',ev=>{const k=ev.target.dataset?.cons;if(k)ev.target.open?consAp.add(k):consAp.delete(k)},true);
 document.addEventListener('submit',async ev=>{if(ev.target.id!=='addg')return;ev.preventDefault();const n=$('#ng_nome').value.trim(),l=$('#ng_link').value.trim();if(!n)return;
@@ -1359,7 +1445,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo,cg,cp]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli','consulta_guide','consulta_pob2'].map(get));D.cg=cg;D.cp=cp;D.cpSup=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.id,g]));D.cpNome=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.nome,g.id]));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo,cg,cp,cr]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli','consulta_guide','consulta_pob2','crafting'].map(get));D.craft=cr;D.cg=cg;D.cp=cp;D.cpSup=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.id,g]));D.cpNome=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.nome,g.id]));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.guideUso=fo?.guide_in_uso||[];D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;

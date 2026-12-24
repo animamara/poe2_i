@@ -1,0 +1,182 @@
+{
+ "schema": "priorita/v1",
+ "regola": "Prima il buco nelle resistenze e i problemi che hai confermato in «Debolezze», poi i servitori che ti fanno da scudo, poi il danno delle abilità che usi di più.",
+ "affidabilita": "DA VERIFICARE",
+ "in_cima": 6,
+ "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata. Le opzioni con castone {gemma, supporto, attr} in upgrade.json hanno un ordine a parte, unico per «Cosa migliorare» e «Gemme»; per i servitori vale solo il supporto del primo ruolo (terzo in data/ruoli.json). altre = supporti alternativi con il motivo per cui non sono i primi.",
+ "voci": {
+  "spectre": {
+   "classe": 2,
+   "n": 1,
+   "perche": "È la tua prima linea insieme allo Scarab: diventa più resistente e fa più danno, senza costare altro Spirito."
+  },
+  "scarab": {
+   "classe": 2,
+   "n": 2,
+   "perche": "È l'altro servitore che prende i colpi al posto tuo: più vita e più danno, stesso Spirito."
+  },
+  "fireball": {
+   "classe": 3,
+   "n": 1,
+   "perche": "È il tuo colpo più forte sul bersaglio singolo, quello per i boss. Con 67 Intelligenza puoi già portarla a liv. 9."
+  },
+  "wall": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Un solo livello migliora tre abilità: il muro e i colpi di Spark e Fireball che lo attraversano."
+  },
+  "spark": {
+   "classe": 3,
+   "n": 4,
+   "attende": "mana",
+   "perche": "Più danno, ma ogni livello di Spark costa più mana e la rigenerazione è già sotto il consumo."
+  },
+  "ph_rapid": {
+   "classe": 3,
+   "n": 3,
+   "perche": "Per un Plague Harvester usato per il danno: attacca più spesso.",
+   "servitore": "spectre"
+  },
+  "scarab_la": {
+   "classe": 3,
+   "n": 5,
+   "perche": "Per uno Scarab usato per il danno: +35% in PoB2. Chiede Destrezza: con il Topaz Ring hai gli slot.",
+   "servitore": "scarab"
+  },
+  "rs": {
+   "classe": 4,
+   "n": 1,
+   "perche": "Aiuta, ma è un danno di contorno."
+  },
+  "unearth": {
+   "classe": 4,
+   "n": 2,
+   "perche": "Aiuta, ma è un danno di contorno."
+  },
+  "p-manab": {
+   "classe": 1,
+   "n": 2,
+   "guadagno": "Mana 28,9 → 31,0 al secondo",
+   "perche": "Spark lanciato di continuo consuma 29,4 mana al secondo e ne rigeneri 28,9: con un solo punto (Efficient Casting) torni in positivo."
+  },
+  "p-int": {
+   "no": "hai già 67 Intelligenza (Havoc Visor e il nodo attributo): bastano per le gemme fino a liv. 10"
+  },
+  "p-es2": {
+   "classe": 2,
+   "n": 1,
+   "perche": "Un solo punto per avere più scudo: la difesa è il tuo punto debole."
+  },
+  "p-smd": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Alza poco, ma quasi tutto: incantesimi e servitori insieme.",
+   "mostra": "dps:Spark"
+  },
+  "p-es3": {
+   "classe": 4,
+   "n": 1,
+   "perche": "Completa il passivo Energy Shield da un punto qui sopra.",
+   "mostra": "es"
+  },
+  "p-mregen": {
+   "no": "sono i primi due punti del passivo Mana Regeneration da 3 punti"
+  },
+  "warrior": {
+   "no": "il livello lo decide lo scettro, alzare la gemma non cambia nulla"
+  },
+  "mp_fireball": {
+   "no": "guadagni su Fireball ma perdi il 23% su Spark, che usi di più"
+  },
+  "fw_ignite_ca": {
+   "no": "il muro fa più danno ma l'area si dimezza, e i proiettili lo mancano più facilmente"
+  },
+  "ph_army": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "guadagno": "Vita effettiva +25% (PoB2)",
+   "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
+  },
+  "scarab_army": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva +25% (PoB2)",
+   "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
+  },
+  "spark_cd": {
+   "classe": 1,
+   "n": 1,
+   "perche": "Projectile Acceleration, che hai messo nel terzo castone, in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 16% e abbassa il consumo da 29,4 a 25,9 mana al secondo (ne rigeneri 28,9). Non serve un orb: usi il castone che hai già.",
+   "altre": [
+    [
+     "Projectile Acceleration (oggi)",
+     "proiettili più veloci, nessun danno in più in PoB2"
+    ],
+    [
+     "Unleash",
+     "più danno, ma il consumo di mana sale del 50%"
+    ]
+   ]
+  },
+  "fireball_cc": {
+   "classe": 1,
+   "n": 3,
+   "perche": "Unleash costa il 50% di mana in più: Fireball lanciata di continuo consuma 35,3 al secondo e ne rigeneri 28,9. Considered Casting al suo posto dà lo stesso danno (435 contro 431) con 22,5 al secondo, lanciando più piano.",
+   "altre": [
+    [
+     "Unleash (oggi)",
+     "+18% di danno, ma il consumo di mana sale da 23,8 a 35,3 al secondo"
+    ],
+    [
+     "Minion Pact I",
+     "a ogni lancio toglie a un servitore tanta vita quanta ne hai tu: indebolisce la prima linea"
+    ]
+   ]
+  },
+  "ph_ms": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "guadagno": "Vita effettiva +54%, DPS −37% (PoB2)",
+   "perche": "Per un Plague Harvester usato come tank."
+  },
+  "scarab_ms": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva +54%, DPS −39% (PoB2)",
+   "perche": "Per uno Scarab usato come tank."
+  },
+  "rs_fa": {
+   "classe": 4,
+   "n": 1,
+   "servitore": "rs",
+   "perche": "Alza il danno di ogni spirito. Chiede Forza: lo scambio Rage I → Elemental Army sul Warrior ne ha liberato uno slot.",
+   "altre": [
+    [
+     "Rapid Attacks I",
+     "+13%, chiede Destrezza invece di Forza"
+    ]
+   ]
+  },
+  "unearth_cc": {
+   "classe": 4,
+   "n": 2,
+   "servitore": "unearth",
+   "perche": "È un danno di contorno: dopo gli incantesimi e la prima linea."
+  },
+  "wall_cc": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Il muro da solo fa poco danno: conta per quello che aggiunge a Spark e Fireball, che qui non cambia."
+  },
+  "scarab_brut2": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "perche": "Per uno Scarab usato per il danno: +34% in PoB2. Chiede Forza."
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
  "schema": "backup_db/v1",
- "data": "2026-12-23T11:33:54.578255+00:00",
+ "data": "2026-12-24T11:59:20.173527+00:00",
  "config": {
   "basi": {
    "caos": "no",
@@ -24,7 +24,7 @@
    },
    "fireball": {
     "dps": 134.8,
-    "liv": 7,
+    "liv": 8,
     "rif": {
      "liv": {
       "Fireball": 7,
@@ -40,7 +40,7 @@
    },
    "flamewall": {
     "dps": 64.3,
-    "liv": 7,
+    "liv": 8,
     "rif": {
      "liv": {
       "Fireball": 7,
@@ -55,11 +55,11 @@
     }
    },
    "rs": {
-    "liv": 7
+    "liv": 8
    },
    "spark": {
     "dps": 67.2,
-    "liv": 7,
+    "liv": 8,
     "rif": {
      "liv": {
       "Fireball": 6,
@@ -89,7 +89,7 @@
     "id": "FeedingFrenzySupport"
    }
   ],
-  "liv": 30,
+  "liv": 33,
   "ordine": {
    "main": [
     "debol",
@@ -127,11 +127,12 @@
     "v": 84
    }
   ],
-  "ts": "2026-12-23T11:05:32.622Z",
+  "ts": "2026-12-23T21:30:00.000Z",
   "vita": 532
  },
  "livelli": [
   {
+   "id": "24",
    "data": "2026-12-20",
    "dps": {
     "Fireball": 134.8,
@@ -151,6 +152,7 @@
    "vita": 472
   },
   {
+   "id": "25",
    "data": "2026-12-20",
    "dps": {
     "Fireball": 134.8,
@@ -170,6 +172,7 @@
    "vita": 472
   },
   {
+   "id": "26",
    "data": "2026-12-21",
    "dps": {
     "Fireball": 134.8,
@@ -189,6 +192,7 @@
    "vita": 480
   },
   {
+   "id": "29",
    "data": "2026-12-21",
    "dps": {
     "Fireball": 134.8,
@@ -212,6 +216,7 @@
    "vita": 532
   },
   {
+   "id": "30",
    "data": "2026-12-23",
    "dps": {
     "Fireball": 134.8,
@@ -237,6 +242,7 @@
  ],
  "decisioni": [
   {
+   "id": "1798021041452-rankedboost-minion-infernalist-1.0",
    "canale": "app",
    "data": "2026-12-23T10:17:21.461Z",
    "id_fonte": "rankedboost-minion-infernalist-1.0",
@@ -245,6 +251,7 @@
    "ts": 1798021041452
   },
   {
+   "id": "1798021241081-metaroad-minion-army-1.0",
    "canale": "app",
    "data": "2026-12-23T10:20:41.085Z",
    "id_fonte": "metaroad-minion-army-1.0",

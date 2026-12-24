@@ -150,6 +150,22 @@
    "motivo": "Validata da Giuseppe dall'app",
    "data": "2026-12-23",
    "canale": "app"
+  },
+  {
+   "id_fonte": "rankedboost-crafting-1.0",
+   "stato": "VALIDATA",
+   "uso": "crafting",
+   "motivo": "Validata da Giuseppe in chat: solo per la pagina Crafting",
+   "data": "2026-12-24",
+   "canale": "chat"
+  },
+  {
+   "id_fonte": "outputlag-crafting-1.0",
+   "stato": "VALIDATA",
+   "uso": "crafting",
+   "motivo": "Validata da Giuseppe in chat: solo per la pagina Crafting",
+   "data": "2026-12-24",
+   "canale": "chat"
   }
  ]
 }
