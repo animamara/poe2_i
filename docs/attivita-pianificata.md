@@ -82,3 +82,4 @@ Il punteggio ordina solo l'archivio: vedi «Quattro guide in uso».
 - La pagina Crafting usa solo rankedboost-crafting-1.0 e outputlag-crafting-1.0 (`uso: "crafting"` in fonti.json), validate da Giuseppe il 24/12. Non sono tra le 4 guide in uso e non vanno in archivio. Ricontrollale come le altre validate; se una scade o viene rifiutata la pagina mostra un avviso.
 - A ogni export rileggi in tools/genera_crafting.py i verdetti sui pezzi, l'elenco `subito`, i pezzi indossati e `fascia_verdetti`, poi rilancialo: `python3 tools/genera_crafting.py /tmp/pob` (scarica da solo dati PoB2 e immagini).
 - Conta il livello OGGETTO: soglie 33, 41, 46, 55, 60, 65. Le probabilità degli affissi non sono disponibili: non inventarle.
+- Riquadro «Orb dai pezzi che non usi» (v5.11): data/recupero.json. Le voci DA VERIFICARE diventano confermate solo con la prova in gioco di Giuseppe o una fonte validata.

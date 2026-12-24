@@ -1206,6 +1206,54 @@
     "canale": "chat",
     "motivo": "Validata da Giuseppe in chat: solo per la pagina Crafting"
    }
+  },
+  {
+   "id": "exiletr-vendor-salvage",
+   "titolo": "Vendor (Economy)",
+   "autore": "non indicato",
+   "sito": "exiletr.com",
+   "link": "https://exiletr.com/wiki/vendor?lang=en",
+   "versione_gioco": "non indicata",
+   "data_pubblicazione": null,
+   "ultimo_aggiornamento": null,
+   "sintesi": "Quanti frammenti dà ogni rarità disincantando dal mercante. La pagina «Salvage Bench» dello stesso sito dice che cosa rende lo smontaggio.",
+   "avvisi": [
+    "Non indica la versione del gioco: le quantità sono DA VERIFICARE."
+   ],
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "tipo": "guida crafting",
+   "uso": "crafting",
+   "alimenta": [
+    "recupero"
+   ],
+   "pertinenza_build": "media",
+   "ultima_verifica": "2026-12-24"
+  },
+  {
+   "id": "conquestcapped-crafting-1.0",
+   "titolo": "PoE 2 Crafting Guide for Beginners",
+   "autore": "Dmitro",
+   "sito": "conquestcapped.com",
+   "link": "https://conquestcapped.com/guides/path-of-exile-2/crafting/",
+   "versione_gioco": "1.0",
+   "data_pubblicazione": "2026-12-13",
+   "ultimo_aggiornamento": "2026-12-13",
+   "sintesi": "Che cosa fanno i banchi nella 1.0: Salvage Bench e Forgemaster's Bench (3 pezzi uguali ne danno uno nuovo).",
+   "avvisi": [],
+   "ufficiale": false,
+   "letta_direttamente": true,
+   "pre_1_0": false,
+   "stato": "IN ATTESA",
+   "tipo": "guida crafting",
+   "uso": "crafting",
+   "alimenta": [
+    "recupero"
+   ],
+   "pertinenza_build": "media",
+   "ultima_verifica": "2026-12-24"
   }
  ],
  "guide_in_uso": [

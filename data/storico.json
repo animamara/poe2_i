@@ -323,6 +323,18 @@
     "rankedboost-crafting-1.0",
     "outputlag-crafting-1.0"
    ]
+  },
+  {
+   "id": "2026-12-24-recupero",
+   "data": "2026-12-24",
+   "sezione": "guida",
+   "cosa": "Nuovo riquadro in Guida: orb dai pezzi che non usi. In Crafting il banco per i 3 pezzi uguali ora ha il nome della 1.0 (Forgemaster's Bench).",
+   "perche": "Richiesta di Giuseppe in chat.",
+   "fonti": [
+    "outputlag-crafting-1.0",
+    "exiletr-vendor-salvage",
+    "conquestcapped-crafting-1.0"
+   ]
   }
  ]
 }
