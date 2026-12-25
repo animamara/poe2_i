@@ -2,9 +2,9 @@
  "attributi": {
   "forza": 59.0,
   "intelligenza": 72.0,
-  "destrezza": 23.0,
+  "destrezza": 21.0,
   "req_forza": 50,
-  "req_int": 48.0,
+  "req_int": 57.0,
   "req_int_gemme9": 57,
   "req_destrezza": 15.0,
   "piano": {
@@ -88,7 +88,7 @@
      },
      "nota": "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo».",
      "slot": "Anello 1",
-     "nome": "Tainted Topaz Ring of the Fox",
+     "nome": "Cobalt Topaz Ring of the Fox",
      "bonus": "—"
     }
    ],
@@ -109,8 +109,8 @@
     },
     {
      "n": "Destrezza",
-     "att": 23.0,
-     "alt": "23",
+     "att": 21.0,
+     "alt": "21",
      "req": "15 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
@@ -160,38 +160,38 @@
    "id": "mana",
    "gruppo": "Risorse",
    "nome": "Mana",
-   "stato": "occhio",
+   "stato": "ok",
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "32,2 al secondo",
+     "v": "39,4 al secondo",
      "c": "ink"
     },
     {
      "k": "Spark lanciato di continuo",
-     "v": "27,0 al secondo",
+     "v": "28,8 al secondo",
      "c": "ink"
     },
     {
      "k": "Saldo",
-     "v": "+5,2 al secondo",
+     "v": "+10,6 al secondo",
      "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "358",
+     "v": "394",
      "c": "ink"
     }
    ],
    "mosse": [
     {
      "t": "Passivo Mana Regeneration (3 punti)",
-     "d": "32,2 → 35,1 /s",
+     "d": "39,4 → 42,6 /s",
      "n": "10% increased Mana Regeneration Rate (nodo 7971)."
     },
     {
      "t": "Passivo Mana Regeneration (2 punti)",
-     "d": "32,2 → 33,7 /s",
+     "d": "39,4 → 41,0 /s",
      "n": "10% increased Mana Regeneration Rate (nodo 43576)."
     },
     {
@@ -203,8 +203,7 @@
    "opzioni": [
     "spark_cd",
     "fireball_cc",
-    "p-manab",
-    "p-mregen"
+    "p-manab"
    ]
   },
   {
@@ -274,7 +273,7 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "583",
+     "v": "619",
      "c": "ink"
     },
     {
@@ -288,7 +287,7 @@
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 34",
+     "k": "Riferimento delle guide al liv. 37",
      "v": "manca",
      "c": "miss"
     }
@@ -306,7 +305,9 @@
     }
    ],
    "opzioni": [
-    "p-es2"
+    "p-esA",
+    "p-esB",
+    "p-esC"
    ]
   },
   {
@@ -328,9 +329,9 @@
    ],
    "mosse": [
     {
-     "t": "Il terzo Skeletal Warrior (a pagamento)",
-     "d": "+25 Spirito",
-     "n": "La prima linea ora è il Plague Harvester: è il primo da togliere se lo Spirito non basta."
+     "t": "Spirito libero in gioco",
+     "d": "da inserire",
+     "n": "PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione."
     }
    ],
    "opzioni": []
@@ -343,17 +344,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "313,0",
+     "v": "348,4",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "496,8",
+     "v": "504,3",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "170,2",
+     "v": "203,5",
      "c": "ink"
     }
    ],
@@ -365,10 +366,10 @@
     }
    ],
    "opzioni": [
-    "ph_rapid",
-    "spark9",
+    "ph_muster",
+    "scarab9",
     "fireball9",
-    "spectre9"
+    "p-smd2"
    ]
   }
  ],

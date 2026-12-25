@@ -1,5 +1,5 @@
 """Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
-Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv34.json tools/pob2_headless/debolezze_req_liv34.json
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv37.json tools/pob2_headless/debolezze_req_liv37.json
 Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
 di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
 scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.
@@ -39,7 +39,7 @@ mosse = [{'t': f"Passivo {c['nome']} ({len(c['path'])} punt{'o' if len(c['path']
 cats.append({'id': 'mana', 'gruppo': 'Risorse', 'nome': 'Mana', 'stato': 'critica' if reg < cost else 'occhio' if reg < cost * 1.2 else 'ok',
   'vedo': [{'k': 'Rigenerazione', 'v': f"{f(reg)} al secondo", 'c': 'ink'}, {'k': 'Spark lanciato di continuo', 'v': f"{f(cost)} al secondo", 'c': 'ink'},
            {'k': 'Saldo', 'v': f"{'+' if reg>=cost else '−'}{f(abs(reg-cost))} al secondo", 'c': 'bad' if reg < cost else 'ok'}, {'k': 'Mana massimo', 'v': f(b['Mana'], 0), 'c': 'ink'}],
-  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'il costo sale con il livello', 'n': 'Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma circa quanto rigeneri. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo.'}], 'opzioni': ['spark_cd', 'fireball_cc', 'p-manab', 'p-mregen']})
+  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'il costo sale con il livello', 'n': 'Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma circa quanto rigeneri. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo.'}], 'opzioni': ['spark_cd', 'fireball_cc', 'p-manab']})
 # Attributi
 I, S = b['Int'], b['Str']; ir = req['int_req']
 cap = st.get('capacita_supporti')  # non nell'export: valori da Configurazione nell'app
@@ -70,14 +70,14 @@ mosse = [{'t': f"Passivo Energy Shield ({len(c['path'])} punt{'o' if len(c['path
 cats.append({'id': 'vita', 'gruppo': 'Difesa', 'nome': 'Vita ed Energy Shield', 'stato': 'occhio',
   'vedo': [{'k': 'Vita', 'v': f(A['vita'], 0), 'c': 'ink'}, {'k': 'Energy Shield', 'v': f(A['es'], 0), 'c': 'ink'}, {'k': 'Armatura / Evasione', 'v': f"{f(b['Armour'],0)} / {f(st['difese'].get('evasione') or 0,0)}", 'c': 'warn'},
            {'k': f"Riferimento delle guide al liv. {st['personaggio']['livello']}", 'v': 'manca', 'c': 'miss'}],
-  'mosse': mosse, 'opzioni': ['p-es2']})
+  'mosse': mosse, 'opzioni': ['p-esA', 'p-esB', 'p-esC']})
 # Spirito (calcolato nell'app dalla Configurazione)
 cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': 'app', 'vedo': [{'k': 'Totale (PoB2)', 'v': f(b['Spirit'], 0), 'c': 'ink'}, {'k': 'Libero', 'v': 'sp', 'c': 'sp'}],
-  'mosse': [{'t': 'Il terzo Skeletal Warrior (a pagamento)', 'd': '+25 Spirito', 'n': 'La prima linea ora è il Plague Harvester: è il primo da togliere se lo Spirito non basta.'}], 'opzioni': []})
+  'mosse': [{'t': 'Spirito libero in gioco', 'd': 'da inserire', 'n': 'PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione.'}], 'opzioni': []})
 # Danno
 cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
   'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
-  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_rapid', 'spark9', 'fireball9', 'spectre9']})
+  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_muster', 'scarab9', 'fireball9', 'p-smd2']})
 # Piano «Attributi dagli oggetti» (mockup approvato da Giuseppe 21/12): attuale / alternativa per slot.
 # Alternative dai dati di PoB2 (Bases, ModItem): Amber Amulet implicito +10-15 For; suffissi For/Int +9-12 (liv. 11), +13-16 (liv. 22).
 SL = {x['k']: x for x in eq['slot']}

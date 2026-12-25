@@ -1,11 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v5.16 · 25/12/2026",
- "id": "2026-12-25-v5.16",
+ "versione": "v5.17 · 25/12/2026",
+ "id": "2026-12-25-v5.17",
  "novita": [
-  "Pagina Crafting: per ogni pezzo e fascia un riquadro «Indispensabile per lavorarlo» con base, livello oggetto e affisso minimo, e una tabella con tutti i pezzi",
-  "Pagina Crafting: nuova sezione «Colori del filtro oggetti», cosa significa ogni colore del filtro Eliha_Infernalist e cosa fare con il pezzo",
-  "Supporti tier 3 che hai: Muster sul Plague Harvester (al posto di Minion Splash I) e Feeding Frenzy I sui Raging Spirits (al posto di Prolonged Duration I), in Cosa migliorare e in Gemme",
-  "Nuovo export del 25/12: liv. 34, ricalcolato con PoB2 0.28 (patch 1.0.1). Fireball e Flame Wall salgono, Raging Spirits scende"
+  "Nuovo export del 25/12 sera: liv. 37, Meat Shield I sull'Infernal Hound, Feeding Frenzy I sui Raging Spirits, Ignite II su Flame Wall",
+  "Gemme grezze IX: in Cosa migliorare e in Gemme l'ordine in cui usarle (Adorned Scarab, Fireball, Raging Spirits, Unearth)",
+  "6 punti passivi: opzioni di difesa (Insightfulness + Energy Shield, Melding, Taut Flesh) e di danno (Emboldening Lead)",
+  "Infernal Hound: confronto Meat Shield I / Brutality II con vita effettiva e DPS"
  ]
 }

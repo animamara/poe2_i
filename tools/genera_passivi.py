@@ -93,7 +93,9 @@ for i, n in N.items():
         c = str(c['id'])
         VICINI.setdefault(i, set()).add(c)
         VICINI.setdefault(c, set()).add(i)
-PERCORSI = {'p-potd': ['3823'], 'p-potent': [x for x in ['33254', '55104', '19125'] if x not in presi], 'p-es2': ['34006'], 'p-es3': ['11672', '34006', '48030'], 'p-mregen': ['8616', '43576'], 'p-int': ['8616'], 'p-manab': ['8616', '43576', '7971'], 'p-arcane': ['8616', '43576', '7971']}
+PERCORSI = {'p-potd': ['3823'], 'p-potent': [x for x in ['33254', '55104', '19125'] if x not in presi], 'p-es2': ['34006'], 'p-es3': ['11672', '34006', '48030'], 'p-mregen': ['8616', '43576'], 'p-int': ['8616'], 'p-manab': ['8616', '43576', '7971'], 'p-arcane': ['8616', '43576', '7971'],
+            'p-esA': ['48030', '41372', '6715', '116', '62436', '34006'], 'p-esB': ['48030', '62436', '3215', '41372', '6715', '116'],
+            'p-esC': ['48030', '41372', '6715', '58090', '34367', '48774'], 'p-smd2': ['34058', '36286', '14033', '34553']}
 adiacenti = set().union(*(VICINI.get(i, set()) for i in presi)) - set(presi)
 for i in adiacenti:
     if N.get(i, {}).get('name') == 'Spell and Minion Damage':

@@ -51,7 +51,7 @@ med = statistics.median([r['dps'] for r in righe if r['dps']])
 for r in righe: r['anomalo'] = bool(r['dps'] and r['dps'] > 10 * med)
 righe.sort(key=lambda r: -(r['dps'] or 0))
 json.dump(dict(schema='spettri/v2', aggiornato=data, fonte='pob2-spectres-data', livelli=LIVELLI, set_supporti=SET,
-    base=dict(build='liv. 34 (export 25/12, PoB2 0.28)', gemma='Spectre (Bind Spectre) liv. 7-14',
+    base=dict(build='liv. 37 (export 25/12 sera, PoB2 0.28)', gemma='Spectre (Bind Spectre) liv. 7-14',
               supporti='per ogni spettro il migliore tra i due abbinamenti che usi: ' + ' oppure '.join(SET),
               nemico='senza resistenze, Atto 3', nota='DPS di un singolo spettro calcolato da PoB2 0.27 con il tuo build. Le abilità che PoB2 non sa calcolare non contano.'),
     mediana_dps=round(med, 1), attuale=att, spettri=righe), open(out, 'w'), ensure_ascii=False, separators=(',', ':'))

@@ -248,6 +248,35 @@
     "libero": null
    },
    "nota": "PoB2 0.28 (patch 1.0.1), penalità Atto 3"
+  },
+  {
+   "livello": 37,
+   "data": "2026-12-25",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 203.51,
+    "Infernal Hound": 117.04,
+    "Spark": 348.39,
+    "Fireball": 504.34,
+    "Flame Wall": 56.59,
+    "Unearth": 107.94,
+    "Adorned Scarab": 120.11,
+    "Raging Spirits": 96.05
+   },
+   "vita": 619.0,
+   "es": 201.0,
+   "res": {
+    "fuoco": 36.0,
+    "freddo": 42.0,
+    "fulmine": 74.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 197,
+    "libero": null
+   },
+   "nota": "PoB2 0.28, penalità Atto 3; Hound con Meat Shield I, 6 punti liberi"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "aggiornato": "2026-12-25",
  "spirito": {
   "totale": 197,
-  "totale_origine": "PoB2 0.27",
+  "totale_origine": "PoB2 0.28",
   "usato": null,
   "libero": null,
   "nota": "PoB2: 197 totale, 16 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
@@ -53,7 +53,7 @@
    "ruolo": "prima linea, danno fisico",
    "spirito": 84,
    "spirito_origine": "confermato in gioco (22/12)",
-   "livello": "in uso (gemma liv. 8)",
+   "livello": "in uso (gemma liv. 9)",
    "dove": "Atto 2 (luoghi in PoB2)",
    "note": "Con Brutality II, Minion Splash I ed Elemental Army. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
    "fonti": [
@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 170.16
+   "dps_pob2": 203.51
   },
   {
    "id": "adorned-scarab",
@@ -83,7 +83,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 123.9
+   "dps_pob2": 120.11
   },
   {
    "id": "skeletal-warrior",
@@ -92,7 +92,7 @@
    "ruolo": "tank secondario",
    "spirito": 25,
    "spirito_origine": "schermata di gioco 14/12",
-   "livello": "in uso (liv. 6, 3 evocati)",
+   "livello": "in uso (liv. 6, 2 gratis dallo scettro)",
    "dove": "scettro Damnation Grinder",
    "note": "Con Meat Shield I ed Elemental Army. La prima linea ora sono gli spettri.",
    "fonti": [
@@ -102,7 +102,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 16.49
+   "dps_pob2": 14.82
   },
   {
    "id": "unearth",
@@ -122,7 +122,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 112.68,
+   "dps_pob2": 107.94,
    "dps_gioco": null
   },
   {
@@ -154,7 +154,7 @@
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
    "livello": "in uso (liv. 8)",
    "dove": "gemma",
-   "note": "Con Elemental Armament I e Prolonged Duration I. DPS per singolo spirito.",
+   "note": "Con Elemental Armament I e Feeding Frenzy I. DPS per singolo spirito.",
    "fonti": [
     "outputlag-witch-class-1.0",
     "metaroad-minion-army-1.0"
@@ -163,7 +163,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 74.11
+   "dps_pob2": 96.05
   },
   {
    "id": "spirits-of-solerai",
@@ -188,10 +188,10 @@
    "tipo": "ascendenza",
    "ruolo": "danno + esplosione",
    "spirito": null,
-   "spirito_origine": "PoB2 0.27 non gli assegna un costo: verifica in gioco",
-   "livello": "in uso (liv. 9)",
+   "spirito_origine": "PoB2 0.28 non gli assegna un costo: verifica in gioco",
+   "livello": "in uso (liv. 10)",
    "dove": "Trial of the Sekhemas",
-   "note": "Con Elemental Army e Magnified Area I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "note": "Con Elemental Army, Magnified Area I e Meat Shield I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0",
@@ -201,7 +201,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 167.9
+   "dps_pob2": 117.04
   },
   {
    "id": "demon-magus",

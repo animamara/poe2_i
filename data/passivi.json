@@ -2,8 +2,8 @@
  "schema": "passivi/v1",
  "aggiornato": "2026-12-25",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 34,
- "presi": 48,
+ "livello": 37,
+ "presi": 49,
  "gruppi": [
   {
    "id": "quest",
@@ -50,6 +50,13 @@
      "stats": [
       "+10% to Lightning Resistance"
      ],
+     "icona": null
+    },
+    {
+     "id": 52660,
+     "nome": "Venom Draught",
+     "tipo": "missione",
+     "stats": [],
      "icona": null
     }
    ],
@@ -250,8 +257,8 @@
      "nome": "Potent Incantation",
      "tipo": "Notable",
      "stats": [
-      "25% increased Spell Damage",
-      "25% increased Mana Cost Efficiency while on Low Mana"
+      "30% increased Spell Damage",
+      "5% reduced Cast Speed"
      ],
      "icona": "img/passivi/damagespells.png"
     },
@@ -284,8 +291,8 @@
     }
    ],
    "totale": [
-    "55% increased Spell Damage",
-    "25% increased Mana Cost Efficiency while on Low Mana"
+    "60% increased Spell Damage",
+    "5% reduced Cast Speed"
    ]
   },
   {
@@ -297,7 +304,6 @@
      "nome": "Breath of Fire",
      "tipo": "Notable",
      "stats": [
-      "15% increased Fire Damage",
       "Damage Penetrates 15% Fire Resistance",
       "+10 to Strength"
      ],
@@ -305,27 +311,24 @@
     },
     {
      "id": 41573,
-     "nome": "Fire Penetration and Fire Damage",
+     "nome": "Fire Penetration",
      "tipo": "Piccolo",
      "stats": [
-      "8% increased Fire Damage",
       "Damage Penetrates 6% Fire Resistance"
      ],
      "icona": "img/passivi/firedamagenode.png"
     },
     {
      "id": 42127,
-     "nome": "Fire Penetration and Fire Damage",
+     "nome": "Fire Penetration",
      "tipo": "Piccolo",
      "stats": [
-      "8% increased Fire Damage",
       "Damage Penetrates 6% Fire Resistance"
      ],
      "icona": "img/passivi/firedamagenode.png"
     }
    ],
    "totale": [
-    "31% increased Fire Damage",
     "Damage Penetrates 27% Fire Resistance",
     "+10 to Strength"
    ]
@@ -597,69 +600,12 @@
    "affidabilita": "DA VERIFICARE"
   },
   {
-   "opzione": "p-smd",
-   "titolo": "Spell and Minion Damage",
-   "descrizione": "1 punto: più danno a incantesimi e servitori",
-   "nota": null,
-   "punti": 1,
+   "opzione": "p-esA",
+   "titolo": "Insightfulness + Energy Shield, difesa (6 punti)",
+   "descrizione": "Insightfulness, 3 nodi Energy Shield e rigenerazione mana, 2 nodi Energy Shield 15%",
+   "nota": "Entro 6 punti non ci sono nodi di vita né di resistenze: la difesa possibile è l'Energy Shield.",
+   "punti": 6,
    "nodi": [
-    {
-     "id": 1755,
-     "nome": "Spell and Minion Damage",
-     "tipo": "Piccolo",
-     "stats": [
-      "8% increased Spell Damage",
-      "Minions deal 8% increased Damage"
-     ],
-     "icona": "img/passivi/miniondamageblue.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-es2",
-   "titolo": "Energy Shield",
-   "descrizione": "1 punto: +15% Energy Shield massimo",
-   "nota": null,
-   "punti": 1,
-   "nodi": [
-    {
-     "id": 34006,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-es3",
-   "titolo": "Passivi Energy Shield (2 punti)",
-   "descrizione": "2× Energy Shield 15%",
-   "nota": null,
-   "punti": 3,
-   "nodi": [
-    {
-     "id": 11672,
-     "nome": "Attribute",
-     "tipo": "Piccolo",
-     "stats": [
-      "+5 to any Attribute"
-     ],
-     "icona": "img/passivi/plusattribute.png"
-    },
-    {
-     "id": 34006,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
     {
      "id": 48030,
      "nome": "Energy Shield",
@@ -668,19 +614,137 @@
       "15% increased maximum Energy Shield"
      ],
      "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 41372,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 6715,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 116,
+     "nome": "Insightfulness",
+     "tipo": "Notable",
+     "stats": [
+      "18% increased maximum Energy Shield",
+      "12% increased Mana Regeneration Rate",
+      "6% increased Intelligence"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 62436,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 34006,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
     }
    ],
    "affidabilita": "DA VERIFICARE"
   },
   {
-   "opzione": "p-mregen",
-   "titolo": "Passivi Mana Regeneration (2 punti)",
-   "descrizione": "+5 a un attributo + 10% rigenerazione mana",
-   "nota": "Mana: vedi l'effetto sotto; il DPS non cambia.",
-   "punti": 2,
+   "opzione": "p-esB",
+   "titolo": "Melding + Insightfulness, più Energy Shield (6 punti)",
+   "descrizione": "Come sopra ma con Melding (+40% Energy Shield, -10% mana massimo) al posto di un nodo Energy Shield 15%",
+   "nota": "Mana massimo -39; la rigenerazione resta circa uguale.",
+   "punti": 6,
    "nodi": [
     {
-     "id": 8616,
+     "id": 48030,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 62436,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 3215,
+     "nome": "Melding",
+     "tipo": "Notable",
+     "stats": [
+      "40% increased maximum Energy Shield",
+      "10% reduced maximum Mana"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 41372,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 6715,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 116,
+     "nome": "Insightfulness",
+     "tipo": "Notable",
+     "stats": [
+      "18% increased maximum Energy Shield",
+      "12% increased Mana Regeneration Rate",
+      "6% increased Intelligence"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-smd2",
+   "titolo": "Emboldening Lead, danno di servitori e incantesimi (4 punti)",
+   "descrizione": "2× Spell and Minion Damage (10%) e Emboldening Lead (servitori +30% danno se hai colpito di recente)",
+   "nota": "Con i 2 punti che restano: 2 nodi Energy Shield 15% (+34 ES). PoB2 considera che tu abbia colpito di recente.",
+   "punti": 4,
+   "nodi": [
+    {
+     "id": 34058,
      "nome": "Attribute",
      "tipo": "Piccolo",
      "stats": [
@@ -689,13 +753,99 @@
      "icona": "img/passivi/plusattribute.png"
     },
     {
-     "id": 43576,
-     "nome": "Mana Regeneration",
+     "id": 36286,
+     "nome": "Spell and Minion Damage",
      "tipo": "Piccolo",
      "stats": [
-      "10% increased Mana Regeneration Rate"
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
      ],
-     "icona": "img/passivi/manaregeneration.png"
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 14033,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 34553,
+     "nome": "Emboldening Lead",
+     "tipo": "Notable",
+     "stats": [
+      "Minions deal 30% increased Damage if you've Hit Recently"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-esC",
+   "titolo": "Taut Flesh + Energy Shield (6 punti)",
+   "descrizione": "Taut Flesh (20% del danno fisico subito recuperato come vita), 2 nodi Life Recoup, 3 nodi Energy Shield",
+   "nota": "PoB2 non calcola il recupero di vita: il guadagno vero è più alto di quello mostrato.",
+   "punti": 6,
+   "nodi": [
+    {
+     "id": 48030,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 41372,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 6715,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 58090,
+     "nome": "Life Recoup",
+     "tipo": "Piccolo",
+     "stats": [
+      "4% of Damage taken Recouped as Life"
+     ],
+     "icona": "img/passivi/liferecoupnode.png"
+    },
+    {
+     "id": 34367,
+     "nome": "Life Recoup",
+     "tipo": "Piccolo",
+     "stats": [
+      "4% of Damage taken Recouped as Life"
+     ],
+     "icona": "img/passivi/liferecoupnode.png"
+    },
+    {
+     "id": 48774,
+     "nome": "Taut Flesh",
+     "tipo": "Notable",
+     "stats": [
+      "20% of Physical Damage taken Recouped as Life"
+     ],
+     "icona": "img/passivi/liferecoupnotable.png"
     }
    ],
    "affidabilita": "DA VERIFICARE"
