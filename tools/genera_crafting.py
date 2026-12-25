@@ -4,6 +4,9 @@ Uso: pip install lupa; python3 tools/genera_crafting.py [cartella dati PoB2]
 Da rilanciare a ogni export: nomi e livelli dei pezzi vengono da data/stato.json.
 Basi, valori degli affissi, essenze e rune vengono dai file src/Data di Path of Building PoE2.
 I passi vengono dalle due guide in FONTI (validate da Giuseppe il 24/12/2026).
+Indispensabili (campo `ind`, richiesta di Giuseppe del 25/12): quali affissi servono per andare avanti viene dalle
+pagine per pezzo di RankedBoost; il valore minimo e' una scelta nostra, il secondo tier migliore disponibile al livello
+oggetto (DA VERIFICARE). I numeri T sono quelli mostrati dal gioco (T1 = migliore), controllati su uno screenshot.
 VERDETTI va riletto a mano quando Eliha cambia fascia o pezzi.
 PoB2 non contiene i pesi reali degli affissi (tutti 1): non calcolare probabilita'.
 """
@@ -55,6 +58,39 @@ def base(slot,name):
     if a.get('EnergyShield'): d.append(f"ES {a['EnergyShield']}")
     rq=[[n,q[k]] for k,n in(('str','For'),('int','Int'),('dex','Des')) if k in q]
     return dict(n=name,liv=q.get('level',0),d=', '.join(d),rq=rq,imp=(x.get('implicit') or '').replace('Has (1-3) Charm Slot','').strip())
+def livelli(slot,g):
+    r=[]
+    for k,x in M.items():
+        if x.get('group')!=G[g] or 'Essence' in k: continue
+        w=next((b for a,b in zip(x['weightKey'],x['weightVal']) if a in TG[slot]+['default']),0)
+        m=re.search(r'\((\d+)-(\d+)\)|(\d+)',x['1'])
+        if w: r.append((x['level'],int(m[1] or m[3])))
+    return sorted(r)
+def minimo(slot,g,il,almeno=0,top=False):
+    '''(valore minimo, tier in gioco) accettabile a quel livello oggetto'''
+    t=livelli(slot,g); u=[i for i,(l,v) in enumerate(t) if l<=il]
+    i=u[-1] if top or len(u)<2 else u[-2]
+    while t[i][1]<almeno and i<u[-1]: i+=1
+    return t[i][1],len(t)-i
+NOMI={'vita':'vita +{}','fuoco':'una resistenza che ti manca +{}%','es':'Energy Shield +{}','spirito':'Spirito +{}','vel':'velocità di movimento {}%','spiritopct':'Spirito +{}%','alleati':'danno alleati +{}%','servw':'+{} livelli servitori','serv':'+{} livelli servitori','inc':'+{} livelli incantesimi','dinc':'danno incantesimi +{}% (more)','forza':'Forza +{}'}
+STESSA="Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia."
+PREF="Meglio una di queste basi, ma qui conta di più il livello oggetto."
+# affissi: [chiave, minimo assoluto, solo il tier migliore]
+IND={'scettro':("È l'unica base che ti dà gli Skeletal Warrior.",[['spiritopct',34,0],['servw',0,1],['alleati',0,0]],"Mana, critico o velocità degli alleati, Intelligenza.","Per indossarlo servono 134 Spirito in totale, come il tuo."),
+ 'focus':("Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",[['dinc',13,0],['inc',0,1]],"Energy Shield, mana, velocità di lancio o critico da soli.",None),
+ 'elmo':(STESSA,[['serv',0,1]],"Vita, Energy Shield o resistenze senza i livelli servitori.",None),
+ 'corazza':(STESSA,[['spirito',34,0]],"Vita, Energy Shield o resistenze senza Spirito.","Per indossarla serve almeno lo Spirito della tua (33)."),
+ 'guanti':(STESSA,[['vita',0,0],['fuoco',0,0],['es',0,0]],"Danni agli attacchi, precisione, furto di vita o mana, Destrezza.",None),
+ 'stivali':(STESSA,[['vel',0,1]],"Qualsiasi altra cosa senza la velocità.",None),
+ 'amuleto':(PREF,[['serv',0,1],['inc',0,1],['spirito',0,0]],"Mana, precisione, rarità, livelli di altre abilità.",None),
+ 'anelli':(PREF,[['fuoco',0,0],['vita',0,0]],"Danni agli attacchi, precisione, evasione, rarità.",None),
+ 'cintura':(PREF,[['vita',0,0],['fuoco',0,0]],"Cariche o recupero delle fiasche, spine, Stun Threshold.","Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove.")}
+def indispensabili(s,il):
+    base,aff,no,veste=IND[s]; il=41 if s=='amuleto' and il==46 else il
+    r=[]
+    for g,m,top in aff:
+        v,t=minimo(s,g,il,m,top); r.append([NOMI[g].format(v).replace('+1 livelli','+1 livello'),t])
+    return {'base':base,'il':il,'aff':r,'no':no,**({'veste':veste} if veste else {})}
 IL=[33,46,60,65]
 def tier(i): return ['Lesser ','','Greater ','Greater '][i]
 def es_(kind,i,slot):
@@ -80,13 +116,13 @@ for s,bs in bases.items():
         F=es_('Insulation',i,s) if s!='scettro' else None
         res=f"resistenze fino a +{v('fuoco')}%" if s!='scettro' else ''
         if s=='scettro':
-            r['m']=[f"+{v('servw')} livelli servitori",f"oppure Spirito +{v('spiritopct')}%"]; r['ma']='Nessuno dei due: nuova base.'
+            r['m']=[f"+{v('servw')} livelli servitori",f"oppure Spirito +{v('spiritopct')}%",f"oppure danno alleati +{v('alleati')}%"]; r['ma']='Nessuno dei tre: nuova base.'
             r['r']=['Regal Orb',f"Spirito, livelli servitori o danno alleati +{v('alleati')}%"]; r['ra']='Se non esce nessuno dei tre, non spendere gli Exalted.'
             r['alt']=[tier(i)+'Essence of Command',f"danno alleati +{ess((tier(i)+'Essence of Command'),s)}% garantito, al posto del Regal"]
             r['x']=f"Spirito +{v('spiritopct')}%, vita servitori +{v('vitaserv')}%"
             r['w']='Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.'
         elif s=='focus':
-            r['m']=[f"danno incantesimi +{v('dinc')}% (more)",f"oppure +{v('inc')} livello incantesimi"]; r['ma']='Nessuno dei due: nuova base.'
+            r['m']=[f"danno incantesimi +{v('dinc')}% (more)",f"oppure +{v('inc')} livello incantesimi"]; r['ma']='Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.'
             r['r']=['Regal Orb','il secondo dei due, se manca']; r['ra']='Senza danno né livelli, non spendere gli Exalted.'
             r['alt']=[F[0],f"fuoco +{F[1]}% garantito, al posto del Regal"]; r['x']=f"{res}, rigenerazione mana +{v('mana')}%"
         else:
@@ -94,17 +130,18 @@ for s,bs in bases.items():
             r['ra']='Se la vita è già uscita, usa un\'essenza di resistenza.' if L else 'Se il fuoco è già uscito, usa Thawing (freddo) o Grounding (fulmine).'
             r['alt']=[F[0],f"fuoco +{F[1]}% garantito, se ti serve più della vita"] if L else ['Regal Orb','affisso a caso, se hai finito le essenze']
             r['x']=res+'; vita e resistenze chiudono il pezzo'
-            r['ma']='Nessun affisso utile: nuova base.'
+            r['ma']='Senza uno degli affissi indispensabili: nuova base.'
             if i==0 and s!='anelli':
                 r['r']=['Lesser Essence of Thawing o Insulation',f"freddo o fuoco +{F[1]}% garantito"]; r['ra']='Scegli la resistenza più bassa che il pezzo non ha già.'
                 r['alt']=[L[0],f"vita +{L[1]}: a questi livelli rende meno di un affisso normale (fino a +{v('vita')})"]
             if s=='elmo': r['m']=[f"+{v('serv')} livelli servitori"]; r['ma']='Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.'; r['x']=res
-            if s=='corazza': r['m']=[f"Spirito +{v('spirito')}",f"oppure {res}"]; r['x']=f"{res}, ES +{v('es')}"; r['w']='La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.'
+            if s=='corazza': r['m']=[f"Spirito +{v('spirito')}",f"poi {res}"]; r['ma']='Senza Spirito: nuova base.'; r['x']=f"{res}, ES +{v('es')}"; r['w']='La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.'
             if s=='guanti': r['m']=[f"vita +{v('vita')}",f"oppure ES +{v('es')}",f"oppure {res}"]; r['x']=res; 
             if s=='stivali': r['m']=[f"velocità di movimento {v('vel')}%"]; r['ma']='Senza velocità: nuova base, e tieni l\'essenza.'; r['x']=res
             if s=='amuleto': r['m']=[f"+{v('serv')} livelli servitori",f"oppure Spirito +{v('spirito')}",f"oppure +{v('inc')} livelli incantesimi"]; r['x']=f"{res}, tutte +{v('tutte')}%"
             if s=='anelli': r['m']=[f"vita +{v('vita')}",f"oppure {res}"]; r['r']=[F[0],f"fuoco +{F[1]}% garantito"]; r['ra']='Se il fuoco è già uscito, usa Thawing (freddo) o Grounding (fulmine).'; r['alt']=[L[0],f"vita +{L[1]} garantita"] if L else ['Regal Orb','affisso a caso, se hai finito le essenze']; r['x']=f"{res}, Forza +{v('forza')}"; r['w']='Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.'
             if s=='cintura': r['m']=[f"vita +{v('vita')}",f"oppure Forza +{v('forza')}",f"oppure {res}"]; r['x']=res; r['w']='La tua dà +12 Forza e ne usi quasi tutta per i supporti.'
+        r['ind']=indispensabili(s,il)
         out[s].append(r)
 
 stato=json.load(open(R+'/data/stato.json')); EQ=stato['equipaggiamento']; RES=stato['difese_effettive']
@@ -148,7 +185,7 @@ if mancano:
     for v in json.load(open(P+'base_items.json')).values():
         if v.get('name') in mancano and v.get('visual_identity'): art.setdefault(v['name'],v['visual_identity']['dds_file'])
     for n in mancano: scarica('https://cdn.poe2db.tw/image/'+art[n].replace('.dds','.webp'),f'{R}/app/img/pezzi/{chiave(n)}.webp')
-json.dump({'schema':'crafting/v1','aggiornato':'2026-12-24','fonti':FONTI,
+json.dump({'schema':'crafting/v1','aggiornato':'2026-12-25','fonti':FONTI,
  'fasce':[{'nome':n,'da':d,'nota':t} for n,d,t in (
   ('33-40',33,'Novità sugli oggetti dal livello 33: velocità 20%, vita fino a +79.'),
   ('41-54',41,'Dal livello oggetto 41: +2 ai servitori su elmo e amuleto. Dal 46: velocità 25%.'),

@@ -1,6 +1,6 @@
 {
  "schema": "crafting/v1",
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-25",
  "fonti": [
   "rankedboost-crafting-1.0",
   "outputlag-crafting-1.0"
@@ -120,12 +120,31 @@
       "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
      ],
      "x": "resistenze fino a +16-20%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +60-79",
       "oppure ES +36-41",
       "oppure resistenze fino a +16-20%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "vita +40",
+        6
+       ],
+       [
+        "una resistenza che ti manca +11%",
+        7
+       ],
+       [
+        "Energy Shield +31",
+        4
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
     },
     {
      "il": 46,
@@ -169,12 +188,31 @@
       "fuoco +21-25% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +21-25%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +100-119",
       "oppure ES +42-47",
       "oppure resistenze fino a +21-25%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "vita +80",
+        4
+       ],
+       [
+        "una resistenza che ti manca +16%",
+        6
+       ],
+       [
+        "Energy Shield +36",
+        3
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
     },
     {
      "il": 60,
@@ -218,12 +256,31 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +140-159",
       "oppure ES +48-60",
       "oppure resistenze fino a +31-35%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "vita +120",
+        2
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "Energy Shield +42",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
     },
     {
      "il": 65,
@@ -267,12 +324,31 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +140-159",
       "oppure ES +48-60",
       "oppure resistenze fino a +31-35%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "vita +120",
+        2
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "Energy Shield +42",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
     }
    ]
   },
@@ -311,7 +387,7 @@
       "danno incantesimi +16-17% (more)",
       "oppure +1 livello incantesimi"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
      "r": [
       "Regal Orb",
       "il secondo dei due, se manca"
@@ -321,7 +397,22 @@
       "Lesser Essence of Insulation",
       "fuoco +11-15% garantito, al posto del Regal"
      ],
-     "x": "resistenze fino a +16-20%, rigenerazione mana +30-39%"
+     "x": "resistenze fino a +16-20%, rigenerazione mana +30-39%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "danno incantesimi +13% (more)",
+        4
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
     },
     {
      "il": 46,
@@ -343,7 +434,7 @@
       "danno incantesimi +18-19% (more)",
       "oppure +1 livello incantesimi"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
      "r": [
       "Regal Orb",
       "il secondo dei due, se manca"
@@ -353,7 +444,22 @@
       "Essence of Insulation",
       "fuoco +21-25% garantito, al posto del Regal"
      ],
-     "x": "resistenze fino a +21-25%, rigenerazione mana +40-49%"
+     "x": "resistenze fino a +21-25%, rigenerazione mana +40-49%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "danno incantesimi +16% (more)",
+        3
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
     },
     {
      "il": 60,
@@ -375,7 +481,7 @@
       "danno incantesimi +20-21% (more)",
       "oppure +1 livello incantesimi"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
      "r": [
       "Regal Orb",
       "il secondo dei due, se manca"
@@ -385,7 +491,22 @@
       "Greater Essence of Insulation",
       "fuoco +31-35% garantito, al posto del Regal"
      ],
-     "x": "resistenze fino a +31-35%, rigenerazione mana +50-59%"
+     "x": "resistenze fino a +31-35%, rigenerazione mana +50-59%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "danno incantesimi +18% (more)",
+        2
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
     },
     {
      "il": 65,
@@ -407,7 +528,7 @@
       "danno incantesimi +20-21% (more)",
       "oppure +1 livello incantesimi"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
      "r": [
       "Regal Orb",
       "il secondo dei due, se manca"
@@ -417,7 +538,22 @@
       "Greater Essence of Insulation",
       "fuoco +31-35% garantito, al posto del Regal"
      ],
-     "x": "resistenze fino a +31-35%, rigenerazione mana +50-59%"
+     "x": "resistenze fino a +31-35%, rigenerazione mana +50-59%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "danno incantesimi +18% (more)",
+        2
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
     }
    ]
   },
@@ -481,7 +617,18 @@
      "ma": "Senza velocità: nuova base, e tieni l'essenza.",
      "m": [
       "velocità di movimento 20%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "velocità di movimento 20%",
+        4
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
     },
     {
      "il": 46,
@@ -528,7 +675,18 @@
      "ma": "Senza velocità: nuova base, e tieni l'essenza.",
      "m": [
       "velocità di movimento 25%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "velocità di movimento 25%",
+        3
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
     },
     {
      "il": 60,
@@ -575,7 +733,18 @@
      "ma": "Senza velocità: nuova base, e tieni l'essenza.",
      "m": [
       "velocità di movimento 25%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "velocità di movimento 25%",
+        3
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
     },
     {
      "il": 65,
@@ -622,7 +791,18 @@
      "ma": "Senza velocità: nuova base, e tieni l'essenza.",
      "m": [
       "velocità di movimento 30%"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "velocità di movimento 30%",
+        2
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
     }
    ]
   },
@@ -683,12 +863,24 @@
       "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
      ],
      "x": "resistenze fino a +16-20%, ES +36-41",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza Spirito: nuova base.",
      "m": [
       "Spirito +38-42",
-      "oppure resistenze fino a +16-20%"
+      "poi resistenze fino a +16-20%"
      ],
-     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie."
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "Spirito +34",
+        7
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
     },
     {
      "il": 46,
@@ -732,12 +924,24 @@
       "fuoco +21-25% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +21-25%, ES +42-47",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza Spirito: nuova base.",
      "m": [
       "Spirito +43-46",
-      "oppure resistenze fino a +21-25%"
+      "poi resistenze fino a +21-25%"
      ],
-     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie."
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "Spirito +38",
+        6
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
     },
     {
      "il": 60,
@@ -781,12 +985,24 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%, ES +61-73",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza Spirito: nuova base.",
      "m": [
       "Spirito +51-53",
-      "oppure resistenze fino a +31-35%"
+      "poi resistenze fino a +31-35%"
      ],
-     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie."
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "Spirito +47",
+        4
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
     },
     {
      "il": 65,
@@ -830,12 +1046,24 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%, ES +74-80",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza Spirito: nuova base.",
      "m": [
       "Spirito +54-56",
-      "oppure resistenze fino a +31-35%"
+      "poi resistenze fino a +31-35%"
      ],
-     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie."
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "Spirito +51",
+        3
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
     }
    ]
   },
@@ -882,13 +1110,29 @@
       "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
      ],
      "x": "resistenze fino a +16-20%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +60-79",
       "oppure Forza +17-20",
       "oppure resistenze fino a +16-20%"
      ],
-     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti."
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 33,
+      "aff": [
+       [
+        "vita +40",
+        7
+       ],
+       [
+        "una resistenza che ti manca +11%",
+        7
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
     },
     {
      "il": 46,
@@ -918,13 +1162,29 @@
       "fuoco +21-25% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +21-25%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +100-119",
       "oppure Forza +21-24",
       "oppure resistenze fino a +21-25%"
      ],
-     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti."
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 46,
+      "aff": [
+       [
+        "vita +80",
+        5
+       ],
+       [
+        "una resistenza che ti manca +16%",
+        6
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
     },
     {
      "il": 60,
@@ -954,13 +1214,29 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +140-159",
       "oppure Forza +25-27",
       "oppure resistenze fino a +31-35%"
      ],
-     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti."
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 60,
+      "aff": [
+       [
+        "vita +120",
+        3
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
     },
     {
      "il": 65,
@@ -990,13 +1266,29 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +160-179",
       "oppure Forza +25-27",
       "oppure resistenze fino a +31-35%"
      ],
-     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti."
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 65,
+      "aff": [
+       [
+        "vita +140",
+        2
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
     }
    ]
   },
@@ -1028,9 +1320,10 @@
      ],
      "m": [
       "+2 livelli servitori",
-      "oppure Spirito +39-44%"
+      "oppure Spirito +39-44%",
+      "oppure danno alleati +55-64%"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei tre: nuova base.",
      "r": [
       "Regal Orb",
       "Spirito, livelli servitori o danno alleati +55-64%"
@@ -1041,7 +1334,27 @@
       "danno alleati +35-44% garantito, al posto del Regal"
      ],
      "x": "Spirito +39-44%, vita servitori +31-35%",
-     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli."
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 33,
+      "aff": [
+       [
+        "Spirito +39%",
+        5
+       ],
+       [
+        "+2 livelli servitori",
+        3
+       ],
+       [
+        "danno alleati +45%",
+        6
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
     },
     {
      "il": 46,
@@ -1056,9 +1369,10 @@
      ],
      "m": [
       "+2 livelli servitori",
-      "oppure Spirito +45-50%"
+      "oppure Spirito +45-50%",
+      "oppure danno alleati +65-74%"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei tre: nuova base.",
      "r": [
       "Regal Orb",
       "Spirito, livelli servitori o danno alleati +65-74%"
@@ -1069,7 +1383,27 @@
       "danno alleati +55-64% garantito, al posto del Regal"
      ],
      "x": "Spirito +45-50%, vita servitori +31-35%",
-     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli."
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 46,
+      "aff": [
+       [
+        "Spirito +39%",
+        5
+       ],
+       [
+        "+2 livelli servitori",
+        3
+       ],
+       [
+        "danno alleati +55%",
+        5
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
     },
     {
      "il": 60,
@@ -1084,9 +1418,10 @@
      ],
      "m": [
       "+3 livelli servitori",
-      "oppure Spirito +51-55%"
+      "oppure Spirito +51-55%",
+      "oppure danno alleati +75-89%"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei tre: nuova base.",
      "r": [
       "Regal Orb",
       "Spirito, livelli servitori o danno alleati +75-89%"
@@ -1097,7 +1432,27 @@
       "danno alleati +75-89% garantito, al posto del Regal"
      ],
      "x": "Spirito +51-55%, vita servitori +36-40%",
-     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli."
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 60,
+      "aff": [
+       [
+        "Spirito +45%",
+        4
+       ],
+       [
+        "+3 livelli servitori",
+        2
+       ],
+       [
+        "danno alleati +65%",
+        4
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
     },
     {
      "il": 65,
@@ -1112,9 +1467,10 @@
      ],
      "m": [
       "+3 livelli servitori",
-      "oppure Spirito +51-55%"
+      "oppure Spirito +51-55%",
+      "oppure danno alleati +75-89%"
      ],
-     "ma": "Nessuno dei due: nuova base.",
+     "ma": "Nessuno dei tre: nuova base.",
      "r": [
       "Regal Orb",
       "Spirito, livelli servitori o danno alleati +75-89%"
@@ -1125,7 +1481,27 @@
       "danno alleati +75-89% garantito, al posto del Regal"
      ],
      "x": "Spirito +51-55%, vita servitori +41-45%",
-     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli."
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 65,
+      "aff": [
+       [
+        "Spirito +45%",
+        4
+       ],
+       [
+        "+3 livelli servitori",
+        2
+       ],
+       [
+        "danno alleati +65%",
+        4
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
     }
    ]
   },
@@ -1174,12 +1550,27 @@
       "vita +80-99 garantita"
      ],
      "x": "resistenze fino a +21-25%, Forza +21-24",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +100-119",
       "oppure resistenze fino a +21-25%"
      ],
-     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove."
+     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 46,
+      "aff": [
+       [
+        "una resistenza che ti manca +16%",
+        6
+       ],
+       [
+        "vita +80",
+        3
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, evasione, rarità."
+     }
     },
     {
      "il": 60,
@@ -1209,12 +1600,27 @@
       "affisso a caso, se hai finito le essenze"
      ],
      "x": "resistenze fino a +31-35%, Forza +25-27",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +120-139",
       "oppure resistenze fino a +31-35%"
      ],
-     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove."
+     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 60,
+      "aff": [
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "vita +100",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, evasione, rarità."
+     }
     },
     {
      "il": 65,
@@ -1244,12 +1650,27 @@
       "affisso a caso, se hai finito le essenze"
      ],
      "x": "resistenze fino a +31-35%, Forza +25-27",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "vita +120-139",
       "oppure resistenze fino a +31-35%"
      ],
-     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove."
+     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 65,
+      "aff": [
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "vita +100",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, evasione, rarità."
+     }
     }
    ]
   },
@@ -1314,7 +1735,18 @@
      "ma": "Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.",
      "m": [
       "+2 livelli servitori"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        1
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
+     }
     },
     {
      "il": 60,
@@ -1361,7 +1793,18 @@
      "ma": "Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.",
      "m": [
       "+2 livelli servitori"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        1
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
+     }
     },
     {
      "il": 65,
@@ -1408,7 +1851,18 @@
      "ma": "Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.",
      "m": [
       "+2 livelli servitori"
-     ]
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        1
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
+     }
     }
    ]
   },
@@ -1456,12 +1910,31 @@
       "fuoco +21-25% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +21-25%, tutte +9-11%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "+2 livelli servitori",
       "oppure Spirito +43-46",
       "oppure +2 livelli incantesimi"
-     ]
+     ],
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 41,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        2
+       ],
+       [
+        "+2 livelli incantesimi",
+        2
+       ],
+       [
+        "Spirito +34",
+        4
+       ]
+      ],
+      "no": "Mana, precisione, rarità, livelli di altre abilità."
+     }
     },
     {
      "il": 60,
@@ -1491,12 +1964,31 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%, tutte +12-14%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "+2 livelli servitori",
       "oppure Spirito +47-50",
       "oppure +2 livelli incantesimi"
-     ]
+     ],
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 60,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        2
+       ],
+       [
+        "+2 livelli incantesimi",
+        2
+       ],
+       [
+        "Spirito +43",
+        2
+       ]
+      ],
+      "no": "Mana, precisione, rarità, livelli di altre abilità."
+     }
     },
     {
      "il": 65,
@@ -1526,12 +2018,31 @@
       "fuoco +31-35% garantito, se ti serve più della vita"
      ],
      "x": "resistenze fino a +31-35%, tutte +12-14%",
-     "ma": "Nessun affisso utile: nuova base.",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
      "m": [
       "+2 livelli servitori",
       "oppure Spirito +47-50",
       "oppure +2 livelli incantesimi"
-     ]
+     ],
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 65,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        2
+       ],
+       [
+        "+2 livelli incantesimi",
+        2
+       ],
+       [
+        "Spirito +43",
+        2
+       ]
+      ],
+      "no": "Mana, precisione, rarità, livelli di altre abilità."
+     }
     }
    ]
   }

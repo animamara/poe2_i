@@ -390,6 +390,16 @@
    "cosa": "Nuova sezione in Crafting: filtro oggetti attivo e significato dei colori",
    "perche": "Richiesta di Giuseppe in chat. Colori letti dal file del filtro.",
    "fonti": []
+  },
+  {
+   "id": "2026-12-25-indispensabili",
+   "data": "2026-12-25",
+   "sezione": "crafting",
+   "cosa": "Aggiunti i requisiti indispensabili per lavorare un pezzo: base, livello oggetto, affisso minimo. Corazza: senza Spirito si ricomincia. Scettro: vale anche il danno degli alleati. Focus: la guida concede un Regal Orb prima di arrendersi.",
+   "perche": "Richiesta di Giuseppe in chat. Affissi dalle pagine per pezzo di RankedBoost, valori minimi scelti da Claude sui tier di PoB2 (DA VERIFICARE).",
+   "fonti": [
+    "rankedboost-crafting-1.0"
+   ]
   }
  ]
 }

@@ -402,13 +402,15 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
 .crk{font-size:18px;border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--box2)}
 .cr3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cr3>div{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--box2)}.cr3 h3{margin-bottom:8px}#craft .cr3 p+p{margin-top:6px}
 #craft summary{cursor:pointer;font:600 20px 'Space Grotesk',sans-serif;min-height:44px;display:flex;align-items:center;justify-content:space-between}#craft summary::after{content:'▾';color:var(--mut)}#craft details[open]>summary::after{content:'▴'}
+.cri2{border:2px solid var(--fire);border-radius:12px;background:#2a1c13;padding:14px 16px;margin-bottom:14px}.cri2 h3{margin:0 0 6px;font-size:18px}
+.cri2 dl{display:grid;grid-template-columns:140px minmax(0,1fr);gap:0 14px;margin:0}.cri2 dt,.cri2 dd{margin:0;padding:8px 0;border-top:1px solid var(--line)}.cri2 dt{font-weight:700}.cri2 dd b{color:var(--okt)}.crt1{color:var(--mut);font-size:13px;white-space:nowrap}
 .crfl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.crfr{display:grid;grid-template-columns:210px minmax(0,1fr);gap:4px 16px;align-items:start;padding:12px 0;border-top:1px solid var(--line2)}
 .crfe{display:flex;align-items:center;gap:8px;min-width:0}.crfe span{padding:3px 10px;border:2px solid;font:600 15px/1.35 inherit;font-size:15px;overflow-wrap:anywhere}.crfe svg{flex:none;width:18px;height:18px}
 #craft .crfr p{font-size:15px;color:var(--mut)}#craft .crfr p.crft{color:inherit;font-weight:700;font-size:16px}
 .crx{border-collapse:collapse;width:100%;font-size:15px}.crx th,.crx td{text-align:left;padding:10px 12px 10px 0;border-top:1px solid var(--line2);vertical-align:top}.crx th{color:var(--mut);font-weight:600}
 @container main (max-width:1060px){.crs{grid-template-columns:repeat(7,minmax(0,1fr)) auto}.crs div:last-child b{font-size:20px;line-height:29px}.crp{grid-template-columns:repeat(2,minmax(0,1fr))}.crc{grid-template-columns:270px minmax(0,1fr)}}
 @container main (max-width:1060px){.crfl{grid-template-columns:minmax(0,1fr)}}
-@container main (max-width:560px){.crfr{grid-template-columns:minmax(0,1fr);gap:6px}}
+@container main (max-width:560px){.cri2 dl{grid-template-columns:minmax(0,1fr)}.cri2 dd{border-top:0;padding-top:0}.cri2 dt{padding-bottom:2px}.crfr{grid-template-columns:minmax(0,1fr);gap:6px}}
 @container main (max-width:760px){.crs{grid-template-columns:repeat(4,minmax(0,1fr));padding:10px 14px}.crs b{font-size:19px}.crs div:last-child b{font-size:15px;line-height:21px}
  .crc,.cr3,.crp{grid-template-columns:minmax(0,1fr)}.crl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
  .cri{grid-template-columns:minmax(0,1fr);gap:6px;padding:8px;text-align:center;justify-items:center;align-content:start}.cri .cra{width:60px}.cri small{display:none}
@@ -1228,20 +1230,31 @@ const crUl=x=>`<ul>${x.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`;
 function renderCrStat(){const el=$('#crStat');if(!el)return;const A=D.up?.attuale||{},rm=resMax(),T=D.deb?.attributi||{},sp=spiritoLibero();
  const r=(k,n)=>{let lo=A['res_'+k],hi=lo;if(lo==null)return [n,'–'];D.craft.subito.forEach(q=>{if(q.res===k&&crOn.has(q.id)){lo+=q.da;hi+=q.a}});lo=Math.min(rm,lo);hi=Math.min(rm,hi);return [n,lo===hi?fmt(lo,0)+'%':`${fmt(lo,0)}-${fmt(hi,0)}%`,lo>=rm?'yes':'nop']};
  el.innerHTML=[...RES.map(([k,n])=>r(k.slice(4),n)),['Vita',fmt(A.vita,0)],['Scudo (ES)',fmt(A.es,0)],['Spirito libero',sp.libero!=null?fmt(sp.libero,0):'–'],['For / Int / Des',[T.forza,T.intelligenza,T.destrezza].map(v=>fmt(v,0)).join('/')]].map(([n,v,c])=>`<div><b class="${c||''}">${esc(v)}</b><span>${esc(n)}</span></div>`).join('')}
+/* requisiti minimi per lavorare un pezzo (Giuseppe 25/12): campo ind di data/crafting.json */
+const crManca=()=>{const A=D.up?.attuale||{},rm=resMax();return RES.filter(([k])=>k!=='res_caos'&&A[k]!=null&&A[k]<rm-4).sort((a,b)=>A[a[0]]-A[b[0]]).map(([,n])=>n.toLowerCase())};
+const crAff=(i,tier=true)=>{const m=crManca();return i.aff.map(([t,n])=>`<b>${esc(t)}</b>${n>1?' o più':''}${tier?` <span class="crt1">(T${esc(n)}${n>1?' o meglio':''})</span>`:''}${t.startsWith('una resistenza')&&m.length?` <span class="mut">(${esc(m.join(', '))})</span>`:''}`).join(', oppure ')};
+const crInd=(p,r)=>{const i=r.ind;if(!i)return '';return `<div class="cri2"><h3>Indispensabile per lavorarlo</h3><p class="small mut" style="margin-bottom:8px">Se manca una di queste tre cose, lascialo perdere.</p><dl>
+ <dt>1. Base</dt><dd>${esc(r.basi.map(b=>b.n).join(' o '))}. <span class="mut">${esc(i.base)}</span></dd>
+ <dt>2. Livello oggetto</dt><dd><b>${esc(i.il)}</b> o più</dd>
+ <dt>3. Da magico, ${i.aff.length>1?'almeno uno':'per forza'}</dt><dd>${crAff(i)}</dd>
+ <dt>Non basta</dt><dd class="mut">${esc(i.no)}</dd>${i.veste?`<dt>Attenzione</dt><dd class="nop">${esc(i.veste)}</dd>`:''}</dl>
+ <p class="small mut" style="margin-top:8px">Ha un solo affisso? Prova prima un Orb of Augmentation. È già raro? Valgono le stesse regole, e deve avere un posto libero (massimo 3 prefissi e 3 suffissi). T1 è il tier migliore, come lo mostra il gioco. Gli affissi vengono da RankedBoost, i valori minimi li ho scelti io sui dati di PoB2.</p></div>`};
+const crBreve=()=>`<details class="box" id="crBreve"><summary>Indispensabili di tutti i pezzi, fascia ${esc(D.craft.fasce[crF].nome)}</summary><table class="crx"><thead><tr><th>Pezzo</th><th>Base</th><th>Livello oggetto</th><th>Da magico deve avere</th></tr></thead><tbody>${D.craft.pezzi.map(p=>{const r=p.percorsi[crF];return `<tr><td><b>${esc(p.nome)}</b></td>${r?.ind?`<td data-l="Base">${esc(r.basi.map(b=>b.n).join(' o '))}</td><td data-l="Livello oggetto">${esc(r.ind.il)}+</td><td data-l="Deve avere">${crAff(r.ind,false)}</td>`:`<td colspan="3" class="mut">Non serve una base nuova in questa fascia.</td>`}</tr>`}).join('')}</tbody></table></details>`;
 function renderCrDet(){const el=$('#crDet');if(!el)return;const C=D.craft,p=C.pezzi.find(x=>x.k===crP),r=p.percorsi[crF],qui=crF===crOra()&&crF===C.fascia_verdetti,T=D.deb?.attributi||{},att={For:T.forza,Int:T.intelligenza,Des:T.destrezza};
  let h=`<div class="crt">${crArt(crImg(p,crF))}<div><h2>${esc(p.nome)}</h2><p class="mut">Ora: ${esc(p.ora)}, livello oggetto ${esc(p.liv.join(' e '))}</p>${qui?`<p class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</p><p>${esc(p.verdetto[2])}</p>`:''}</div></div>`;
  if(!r)h+=`<p class="crk">${esc(p.niente)}</p>`;
- else{if(r.w)h+=`<p class="crw">${esc(r.w)}</p>`;
+ else{h+=crInd(p,r);if(r.w&&!r.ind?.veste)h+=`<p class="crw">${esc(r.w)}</p>`;
   const G=crF<2?['Greater',18,75,12]:['Perfect',22,90,15],k=p.k,rune=['anelli','amuleto','cintura'].includes(k)?'Niente rune su questo pezzo.':k==='scettro'?`Poi runa di Intelligenza o Forza (${G[0]} Resolve o Robust, +${G[3]}).`:`Poi runa: ${G[0]} Desert, Glacial o Storm (+${G[1]}% a una resistenza)${k==='focus'?'':` o ${G[0]} Body (+${G[2]} vita)`}.`;
   h+=`<ol class="crp">
   <li style="--c:#d9d4ca"><h3>Base bianca</h3><p class="orb">Livello oggetto ${esc(r.il)} o più</p>${r.basi.map(b=>`<div class="crb">${crArt(crKey(b.n))}<b>${esc(b.n)}</b><span class="mut">${esc([b.d,b.imp&&crImp(b.imp),b.liv?'dal livello '+b.liv:''].filter(Boolean).join(', '))}</span>${b.rq.length?`<span>${b.rq.map(([n,v])=>{const ok=att[n]==null||att[n]>=v;return `<span class="${ok?'yes':'nop'}">${esc(n)} ${esc(v)}${ok?' ok':`, te ne mancano ${esc(fmt(v-att[n],0))}`}</span>`}).join(' · ')}</span>`:''}</div>`).join('')}</li>
-  <li style="--c:var(--mag)"><h3>Magico</h3><p class="orb">Transmutation, poi Augmentation</p>${crUl(r.m)}<p class="stop"><b>Fermati se:</b> ${esc(r.ma)}</p></li>
+  <li style="--c:var(--mag)"><h3>Magico</h3><p class="orb">Transmutation, poi Augmentation</p><p class="small mut">Il massimo a questo livello:</p>${crUl(r.m)}<p class="stop"><b>Fermati se:</b> ${esc(r.ma)}</p></li>
   <li style="--c:var(--rar)"><h3>Raro</h3><p class="orb">${esc(r.r[0])}</p>${crUl([r.r[1]])}<p class="small"><b>In alternativa:</b> ${esc(r.alt[0])}, ${esc(r.alt[1])}</p><p class="stop">${esc(r.ra)}</p></li>
   <li style="--c:var(--fire3)"><h3>Completa</h3><p class="orb">Fino a 2 Exalted Orb</p>${crUl([r.x])}<p class="small">${esc(rune)}</p><p class="stop"><b>Fermati</b> appena il pezzo ha ciò che ti serve.</p></li></ol>`}
  el.innerHTML=h+`<div style="margin-top:14px">${srcLine(r?C.fonti:[],'PoB2')}${r?' <span class="chip c-verif">DA VERIFICARE</span> <span class="small mut">passi delle guide adattati al tuo livello</span>':''}</div>`}
 function renderCrLista(){const el=$('#crLista');if(!el)return;const C=D.craft,qui=crF===crOra()&&crF===C.fascia_verdetti;
  el.innerHTML=C.pezzi.map(p=>`<button type="button" class="cri" data-crp="${esc(p.k)}" aria-pressed="${p.k===crP}">${crArt(crImg(p,crF))}<span><b>${esc(p.nome)}</b><small>${esc(p.ora)}</small>${qui?`<span class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</span>`:''}</span></button>`).join('');
  $('#crFasce').innerHTML=C.fasce.map((f,i)=>`<button type="button" data-crf="${i}" aria-pressed="${i===crF}">${esc(f.nome)}</button>`).join('');
+ {const b=$('#crBreveBox'),a=b.querySelector('details')?.open;b.innerHTML=crBreve();if(a)b.querySelector('details').open=true}
  $('#crNota').textContent=(crF===crOra()?'Sei qui. ':'')+C.fasce[crF].nota}
 /* legenda del filtro oggetti (Giuseppe 25/12): data/filtro.json, colori letti dal filtro da tools/filtro/genera_legenda.py */
 const FCOL={Orange:'#ff9a2e',Purple:'#c86eff',Red:'#ff4b3e',Yellow:'#ffe14d',White:'#f4f4f4',Cyan:'#39e6e6',Brown:'#b8743a',Blue:'#5a8cff',Pink:'#ff6ad5',Green:'#4ade80',Grey:'#a8a8a8'},
@@ -1259,6 +1272,7 @@ function renderCraft(){const el=$('#craft'),C=D.craft;if(!C){el.innerHTML='<p cl
  ${ko.length?`<p class="crw">${esc(ko.map(sitoDi).join(' e '))}: fonte non più validata. I passi qui sotto vanno rivisti prima di seguirli.</p>`:''}
  ${C.subito.length?`<section class="box crq"><div class="sec-h"><h2>Subito, sui pezzi che hai già</h2><span class="small mut">Spunta e guarda il fuoco in alto</span></div>${C.subito.map(q=>`<label><input type="checkbox" data-crq="${esc(q.id)}"${crOn.has(q.id)?' checked':''}><span>${esc(q.t)}<small>${esc(q.d)}</small></span><b>${esc(q.res)} +${esc(q.da===q.a?q.da:q.da+'-'+q.a)}%</b></label>`).join('')}<div style="margin-top:10px">${srcLine([],'PoB2')} <span class="chip c-verif">DA VERIFICARE</span></div></section>`:''}
  <section class="box"><div class="sec-h"><h2>Rifare un pezzo</h2><span class="small mut" id="crNota"></span></div><div class="seg" id="crFasce" role="group" aria-label="Fascia di livello"></div></section>
+ <div id="crBreveBox"></div>
  <div class="crc"><div class="crl" id="crLista" role="group" aria-label="Pezzi"></div><section class="box" id="crDet" aria-live="polite"></section></div>
  ${crFiltro()}
  <section class="box"><div class="sec-h"><h2>Tre modi per arrivare a raro</h2></div><div class="cr3">
