@@ -1,7 +1,7 @@
 {
  "attributi": {
   "forza": 59.0,
-  "intelligenza": 67.0,
+  "intelligenza": 72.0,
   "destrezza": 23.0,
   "req_forza": 50,
   "req_int": 48.0,
@@ -93,7 +93,7 @@
     }
    ],
    "base_forza": 37.0,
-   "base_int": 45.0,
+   "base_int": 50.0,
    "totali": [
     {
      "n": "Forza",
@@ -103,8 +103,8 @@
     },
     {
      "n": "Intelligenza",
-     "att": 67.0,
-     "alt": "58-61",
+     "att": 72.0,
+     "alt": "63-66",
      "req": "57 per le gemme a liv. 9 (65 al liv. 10)"
     },
     {
@@ -114,11 +114,11 @@
      "req": "15 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
-   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 45 Int di base (classe + albero) più i nuovi pezzi."
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 50 Int di base (classe + albero) più i nuovi pezzi."
   }
  },
  "schema": "debolezze/v1",
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-25",
  "categorie": [
   {
    "id": "res",
@@ -160,39 +160,39 @@
    "id": "mana",
    "gruppo": "Risorse",
    "nome": "Mana",
-   "stato": "critica",
+   "stato": "occhio",
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "28,9 al secondo",
+     "v": "32,2 al secondo",
      "c": "ink"
     },
     {
      "k": "Spark lanciato di continuo",
-     "v": "29,4 al secondo",
+     "v": "27,0 al secondo",
      "c": "ink"
     },
     {
      "k": "Saldo",
-     "v": "−0,5 al secondo",
-     "c": "bad"
+     "v": "+5,2 al secondo",
+     "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "344",
+     "v": "358",
      "c": "ink"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Efficient Casting (1 punto)",
-     "d": "28,9 → 31,0 /s",
-     "n": "15% increased Mana Regeneration Rate, 20% increased Mana Cost Efficiency (nodo 16790)."
+     "t": "Passivo Mana Regeneration (3 punti)",
+     "d": "32,2 → 35,1 /s",
+     "n": "10% increased Mana Regeneration Rate (nodo 7971)."
     },
     {
-     "t": "Passivo Mana Regeneration (3 punti)",
-     "d": "28,9 → 31,6 /s",
-     "n": "10% increased Mana Regeneration Rate (nodo 7971)."
+     "t": "Passivo Mana Regeneration (2 punti)",
+     "d": "32,2 → 33,7 /s",
+     "n": "10% increased Mana Regeneration Rate (nodo 43576)."
     },
     {
      "t": "Attenzione quando alzi le gemme",
@@ -215,7 +215,7 @@
    "vedo": [
     {
      "k": "Intelligenza",
-     "v": "67",
+     "v": "72",
      "c": "ink"
     },
     {
@@ -253,12 +253,12 @@
     {
      "t": "«+5 a un attributo» (1 punto)",
      "d": "+5 Int o For",
-     "n": "11 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 72: le gemme a liv. 10 (liv. 36) ne chiedono 65."
+     "n": "10 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 77: le gemme a liv. 10 (liv. 36) ne chiedono 65."
     },
     {
      "t": "Breath of Ice (3 punti)",
      "d": "+10 Int",
-     "n": "Damage Penetrates 15% Cold Resistance, +10 to Intelligence."
+     "n": "15% increased Cold Damage, Damage Penetrates 15% Cold Resistance, +10 to Intelligence."
     }
    ],
    "opzioni": [
@@ -274,7 +274,7 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "571",
+     "v": "583",
      "c": "ink"
     },
     {
@@ -288,7 +288,7 @@
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 33",
+     "k": "Riferimento delle guide al liv. 34",
      "v": "manca",
      "c": "miss"
     }
@@ -343,17 +343,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "296,6",
+     "v": "313,0",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "430,9",
+     "v": "496,8",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "171,1",
+     "v": "170,2",
      "c": "ink"
     }
    ],

@@ -1,0 +1,26 @@
+{
+ "scarab_ms": {
+  "ehp": 2789.0,
+  "dps": 75.4
+ },
+ "ph_senza_army": {
+  "ehp": 2450.0,
+  "dps": 170.2
+ },
+ "attuale_ph": {
+  "ehp": 3065.0,
+  "dps": 170.2
+ },
+ "scarab_army": {
+  "ehp": 2260.0,
+  "dps": 123.9
+ },
+ "attuale_sc": {
+  "ehp": 1813.0,
+  "dps": 123.9
+ },
+ "ph_ms": {
+  "ehp": 3769.0,
+  "dps": 106.4
+ }
+}

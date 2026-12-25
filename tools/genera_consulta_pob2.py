@@ -35,7 +35,7 @@ for f in src:
             if o: usati |= set(o['sup']) | ({o['terzo']} if o.get('terzo') else set())
         V[k] = r
 json.dump(dict(schema='consulta_pob2/v1', aggiornato=data,
-    origine='PoB2 0.27 sul tuo build liv. 33 (export 23/12), Atto 3, nemico senza resistenze. Ogni abilità è provata da sola, con ogni supporto e poi con le coppie migliori. Per i tuoi incantesimi scarto le coppie che consumano più mana di quanto ne rigeneri. Conta solo il danno: gli effetti che PoB2 non vede non entrano.',
+    origine='PoB2 0.28 sul tuo build liv. 34 (export 25/12), Atto 3, nemico senza resistenze. Ogni abilità è provata da sola, con ogni supporto e poi con le coppie migliori. Per i tuoi incantesimi scarto le coppie che consumano più mana di quanto ne rigeneri. Conta solo il danno: gli effetti che PoB2 non vede non entrano.',
     costi=C, voci=V), open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(V), 'voci', os.path.getsize(out), 'byte; senza DPS:', [k for k, r in V.items() if not r.get('dps0')])
 print('supporti consigliati senza nota:', [(i, cat[i]['nome'], cat[i]['desc'][:200]) for i in sorted(usati - set(C))])

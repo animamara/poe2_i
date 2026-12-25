@@ -2,8 +2,8 @@
  "schema": "passivi/v1",
  "aggiornato": "2026-12-25",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 33,
- "presi": 46,
+ "livello": 34,
+ "presi": 48,
  "gruppi": [
   {
    "id": "quest",
@@ -305,25 +305,27 @@
     },
     {
      "id": 41573,
-     "nome": "Fire Penetration",
+     "nome": "Fire Penetration and Fire Damage",
      "tipo": "Piccolo",
      "stats": [
+      "8% increased Fire Damage",
       "Damage Penetrates 6% Fire Resistance"
      ],
      "icona": "img/passivi/firedamagenode.png"
     },
     {
      "id": 42127,
-     "nome": "Fire Penetration",
+     "nome": "Fire Penetration and Fire Damage",
      "tipo": "Piccolo",
      "stats": [
+      "8% increased Fire Damage",
       "Damage Penetrates 6% Fire Resistance"
      ],
      "icona": "img/passivi/firedamagenode.png"
     }
    ],
    "totale": [
-    "15% increased Fire Damage",
+    "31% increased Fire Damage",
     "Damage Penetrates 27% Fire Resistance",
     "+10 to Strength"
    ]
@@ -332,6 +334,16 @@
    "id": "speed",
    "nome": "Velocità e mana",
    "nodi": [
+    {
+     "id": 16790,
+     "nome": "Efficient Casting",
+     "tipo": "Notable",
+     "stats": [
+      "15% increased Mana Regeneration Rate",
+      "20% increased Mana Cost Efficiency"
+     ],
+     "icona": "img/passivi/mana.png"
+    },
     {
      "id": 61027,
      "nome": "Mana Blessing",
@@ -370,6 +382,24 @@
      "icona": "img/passivi/castspeed.png"
     },
     {
+     "id": 2732,
+     "nome": "Mana Cost Efficiency",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Mana Cost Efficiency"
+     ],
+     "icona": "img/passivi/mana.png"
+    },
+    {
+     "id": 65393,
+     "nome": "Mana Cost Efficiency",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Mana Cost Efficiency"
+     ],
+     "icona": "img/passivi/mana.png"
+    },
+    {
      "id": 3242,
      "nome": "Mana Regeneration",
      "tipo": "Piccolo",
@@ -404,31 +434,13 @@
       "10% increased Mana Regeneration Rate"
      ],
      "icona": "img/passivi/manaregeneration.png"
-    },
-    {
-     "id": 2732,
-     "nome": "Mana Cost Efficiency",
-     "tipo": "Piccolo",
-     "stats": [
-      "8% increased Mana Cost Efficiency"
-     ],
-     "icona": "img/passivi/manaregeneration.png"
-    },
-    {
-     "id": 65393,
-     "nome": "Mana Cost Efficiency",
-     "tipo": "Piccolo",
-     "stats": [
-      "8% increased Mana Cost Efficiency"
-     ],
-     "icona": "img/passivi/manaregeneration.png"
     }
    ],
    "totale": [
+    "100% increased Mana Regeneration Rate",
+    "36% increased Mana Cost Efficiency",
     "+20 to maximum Mana",
-    "85% increased Mana Regeneration Rate",
-    "11% increased Cast Speed",
-    "16% increased Mana Cost Efficiency"
+    "11% increased Cast Speed"
    ]
   },
   {
@@ -437,6 +449,15 @@
    "nodi": [
     {
      "id": 4456,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 11672,
      "nome": "Attribute",
      "tipo": "Piccolo",
      "stats": [
@@ -472,7 +493,7 @@
      "icona": "img/passivi/plusattribute.png"
     },
     {
-     "id": 57710,
+     "id": 56935,
      "nome": "Attribute",
      "tipo": "Piccolo",
      "stats": [
@@ -481,7 +502,7 @@
      "icona": "img/passivi/plusattribute.png"
     },
     {
-     "id": 11672,
+     "id": 57710,
      "nome": "Attribute",
      "tipo": "Piccolo",
      "stats": [
@@ -491,7 +512,7 @@
     }
    ],
    "totale": [
-    "+30 to any Attribute"
+    "+35 to any Attribute"
    ]
   },
   {
@@ -520,6 +541,62 @@
  ],
  "consigliati": [
   {
+   "opzione": "p-int",
+   "titolo": "«+5 a un attributo» su Intelligenza",
+   "descrizione": "1 punto: 10 nodi così accanto al tuo albero, scegli Intelligenza",
+   "nota": null,
+   "punti": 1,
+   "nodi": [
+    {
+     "id": 8616,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-manab",
+   "titolo": "Mana Regeneration",
+   "descrizione": "3 punto (nodo 7971): 10% increased Mana Regeneration Rate",
+   "nota": null,
+   "punti": 3,
+   "nodi": [
+    {
+     "id": 8616,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 43576,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 7971,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
    "opzione": "p-smd",
    "titolo": "Spell and Minion Damage",
    "descrizione": "1 punto: più danno a incantesimi e servitori",
@@ -527,7 +604,7 @@
    "punti": 1,
    "nodi": [
     {
-     "id": 41965,
+     "id": 1755,
      "nome": "Spell and Minion Damage",
      "tipo": "Piccolo",
      "stats": [
@@ -560,8 +637,8 @@
   },
   {
    "opzione": "p-es3",
-   "titolo": "Passivi Energy Shield (3 punti)",
-   "descrizione": "+5 a un attributo + 2× Energy Shield 15%",
+   "titolo": "Passivi Energy Shield (2 punti)",
+   "descrizione": "2× Energy Shield 15%",
    "nota": null,
    "punti": 3,
    "nodi": [
@@ -613,62 +690,6 @@
     },
     {
      "id": 43576,
-     "nome": "Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/manaregeneration.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-int",
-   "titolo": "«+5 a un attributo» su Intelligenza",
-   "descrizione": "1 punto: 11 nodi così accanto al tuo albero, scegli Intelligenza",
-   "nota": null,
-   "punti": 1,
-   "nodi": [
-    {
-     "id": 8616,
-     "nome": "Attribute",
-     "tipo": "Piccolo",
-     "stats": [
-      "+5 to any Attribute"
-     ],
-     "icona": "img/passivi/plusattribute.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-manab",
-   "titolo": "Mana Regeneration (3 punti)",
-   "descrizione": "3 punti: +5 a un attributo, poi 2× Mana Regeneration 10%",
-   "nota": null,
-   "punti": 3,
-   "nodi": [
-    {
-     "id": 8616,
-     "nome": "Attribute",
-     "tipo": "Piccolo",
-     "stats": [
-      "+5 to any Attribute"
-     ],
-     "icona": "img/passivi/plusattribute.png"
-    },
-    {
-     "id": 43576,
-     "nome": "Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/manaregeneration.png"
-    },
-    {
-     "id": 7971,
      "nome": "Mana Regeneration",
      "tipo": "Piccolo",
      "stats": [

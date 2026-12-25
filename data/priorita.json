@@ -34,8 +34,8 @@
   "ph_rapid": {
    "classe": 3,
    "n": 3,
-   "perche": "Per un Plague Harvester usato per il danno: attacca più spesso.",
-   "servitore": "spectre"
+   "servitore": "spectre",
+   "perche": "Per un Plague Harvester usato per il danno: al posto di Elemental Army, attacca più spesso ma perde le resistenze (vita effettiva −20%)."
   },
   "scarab_la": {
    "classe": 3,
@@ -54,13 +54,13 @@
    "perche": "Aiuta, ma è un danno di contorno."
   },
   "p-manab": {
-   "classe": 1,
+   "classe": 4,
    "n": 2,
-   "guadagno": "Mana 28,9 → 31,0 al secondo",
-   "perche": "Spark lanciato di continuo consuma 29,4 mana al secondo e ne rigeneri 28,9: con un solo punto (Efficient Casting) torni in positivo."
+   "guadagno": "Mana 32,2 → 35,1 al secondo",
+   "perche": "Con Efficient Casting il mana ora basta per Spark lanciato di continuo (27 al secondo): questo dà margine, ma costa 3 punti."
   },
   "p-int": {
-   "no": "hai già 67 Intelligenza (Havoc Visor e il nodo attributo): bastano per le gemme fino a liv. 10"
+   "no": "hai già 72 Intelligenza: bastano per le gemme fino a liv. 10"
   },
   "p-es2": {
    "classe": 2,
@@ -91,13 +91,6 @@
   "fw_ignite_ca": {
    "no": "il muro fa più danno ma l'area si dimezza, e i proiettili lo mancano più facilmente"
   },
-  "ph_army": {
-   "classe": 3,
-   "n": 3,
-   "servitore": "spectre",
-   "guadagno": "Vita effettiva +25% (PoB2)",
-   "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
-  },
   "scarab_army": {
    "classe": 3,
    "n": 4,
@@ -108,7 +101,7 @@
   "spark_cd": {
    "classe": 1,
    "n": 1,
-   "perche": "Projectile Acceleration, che hai messo nel terzo castone, in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 16% e abbassa il consumo da 29,4 a 25,9 mana al secondo (ne rigeneri 28,9). Non serve un orb: usi il castone che hai già.",
+   "perche": "Projectile Acceleration, nel terzo castone, in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 17% (313 → 365) e abbassa il consumo da 27,0 a 23,4 mana al secondo (ne rigeneri 32,2). Non serve un orb: usi il castone che hai già.",
    "altre": [
     [
      "Projectile Acceleration (oggi)",
@@ -123,11 +116,11 @@
   "fireball_cc": {
    "classe": 1,
    "n": 3,
-   "perche": "Unleash costa il 50% di mana in più: Fireball lanciata di continuo consuma 35,3 al secondo e ne rigeneri 28,9. Considered Casting al suo posto dà lo stesso danno (435 contro 431) con 22,5 al secondo, lanciando più piano.",
+   "perche": "Unleash costa il 50% di mana in più: Fireball lanciata di continuo consuma 31,5 al secondo, quasi tutto quello che rigeneri (32,2). Considered Casting al suo posto dà un po' più danno (505 contro 497) con 20,4 al secondo, lanciando più piano.",
    "altre": [
     [
      "Unleash (oggi)",
-     "+18% di danno, ma il consumo di mana sale da 23,8 a 35,3 al secondo"
+     "+17% di danno, ma il consumo di mana sale da 20,4 a 31,5 al secondo"
     ],
     [
      "Minion Pact I",
@@ -139,8 +132,8 @@
    "classe": 3,
    "n": 3,
    "servitore": "spectre",
-   "guadagno": "Vita effettiva +54%, DPS −37% (PoB2)",
-   "perche": "Per un Plague Harvester usato come tank."
+   "guadagno": "Vita effettiva +23%, DPS −37% (PoB2)",
+   "perche": "Per un Plague Harvester usato come tank: al posto di Elemental Army."
   },
   "scarab_ms": {
    "classe": 3,

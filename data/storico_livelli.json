@@ -220,6 +220,34 @@
     "libero": null
    },
    "nota": "penalità Atto 3 (-20%)"
+  },
+  {
+   "livello": 34,
+   "data": "2026-12-25",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 170.16,
+    "Infernal Hound": 167.9,
+    "Spark": 312.97,
+    "Fireball": 496.79,
+    "Flame Wall": 46.87,
+    "Unearth": 112.68,
+    "Adorned Scarab": 123.9
+   },
+   "vita": 583.0,
+   "es": 201.0,
+   "res": {
+    "fuoco": 36.0,
+    "freddo": 42.0,
+    "fulmine": 74.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 197,
+    "libero": null
+   },
+   "nota": "PoB2 0.28 (patch 1.0.1), penalità Atto 3"
   }
  ]
 }

@@ -1,5 +1,5 @@
 """Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
-Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv33.json tools/pob2_headless/debolezze_req_liv33.json
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv34.json tools/pob2_headless/debolezze_req_liv34.json
 Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
 di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
 scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.

@@ -1,6 +1,6 @@
 {
  "schema": "equipaggiamento/v1",
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-25",
  "priorita": [
   {
    "testo": "Resistenza al fuoco (oggi 36% con la penalità dell'Atto 3, limite 75%): è la più bassa",
@@ -112,7 +112,7 @@
   }
  ],
  "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno.",
- "nota_stato": "Valori PoB2 del 23/12 (liv. 33, penalità Atto 3 -20%): vita 571, ES 201, res fuoco 36 / freddo 42 / fulmine 74 / caos 0. Nessuno screenshot nuovo.",
+ "nota_stato": "Valori PoB2 0.28 del 25/12 (liv. 34, penalità Atto 3 -20%): vita 583, ES 201, res fuoco 36 / freddo 42 / fulmine 74 / caos 0. Nessuno screenshot nuovo.",
  "slot": [
   {
    "k": "Weapon 1",
