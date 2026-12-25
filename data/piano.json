@@ -1,13 +1,13 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-23",
- "livello_riferimento": 30,
+ "aggiornato": "2026-12-25",
+ "livello_riferimento": 33,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano. Dal 23/12 tra le guide contano solo le 4 in fonti.json guide_in_uso.",
- "nota_confermato": "Nessun consiglio è ancora CONFERMATO: le note ufficiali GGG sono state lette solo tramite riassunti (poe-vault, ConquestCapped) e la copia di poe2db letta è pre-1.0.",
+ "nota_confermato": "Dal 25/12 poe2db è aggiornato alla 1.0.1: i consigli CONFERMATO vengono da lì. Le note ufficiali GGG sono ancora lette tramite copie.",
  "prossimo_livello": {
-  "livello": 31,
+  "livello": 34,
   "scelte": [],
-  "nota": "Sei al liv. 30 (Atto 2), Infernalist con Infernal Hound e spettri Plague Harvester + Adorned Scarab. Dal liv. 31 le gemme possono salire a liv. 9: le opzioni calcolate da PoB2 sono in upgrade.json, fascia 31-35."
+  "nota": "Sei al liv. 33 (Atto 3), Infernalist con Infernal Hound e spettri Plague Harvester + Adorned Scarab. Le gemme possono salire a liv. 9: le opzioni calcolate da PoB2 sono in upgrade.json, fascia 31-35."
  },
  "fasi": [
   {
@@ -164,7 +164,7 @@
    "id": "atto2",
    "nome": "Atto 2",
    "livelli": "dato mancante",
-   "stato": "corrente",
+   "stato": "fatto",
    "obiettivo": "Prima ascendenza e res. al fulmine per il boss dell'Atto 2.",
    "passi": [
     {
@@ -243,28 +243,30 @@
    "id": "atto3",
    "nome": "Atto 3",
    "livelli": "dato mancante",
-   "stato": "futuro",
+   "stato": "corrente",
    "obiettivo": "Res. al fuoco verso il 75%, altri 30 Spirito e Vaal Guard con granate a Utzaal.",
    "passi": [
     {
      "id": "a3-jiquani",
-     "testo": "Jiquani's Machinarium: +10% res. al fuoco",
-     "affidabilita": "DA GUIDA",
+     "testo": "Jiquani's Machinarium: +10% res. al fuoco da Blackjaw",
+     "affidabilita": "CONFERMATO",
      "pre_1_0": false,
      "fonti": [
-      "mobalytics-aaron-levelling"
+      "mobalytics-aaron-levelling",
+      "poe2db-quest"
      ],
      "tipo": "difesa",
-     "nota": null
+     "nota": "Il fuoco è la tua resistenza elementale più bassa (36% in PoB2): falla presto."
     },
     {
      "id": "a3-azak",
      "testo": "Azak Bog: +30 Spirito",
-     "affidabilita": "DA GUIDA",
+     "affidabilita": "CONFERMATO",
      "pre_1_0": false,
      "fonti": [
       "mobalytics-aaron-levelling",
-      "rankedboost-minion-infernalist-1.0"
+      "rankedboost-minion-infernalist-1.0",
+      "poe2db-quest"
      ],
      "tipo": "spirito",
      "nota": null
@@ -308,30 +310,31 @@
     },
     {
      "id": "a3-venom",
-     "testo": "The Venom Crypts: +30% soglia di alterazione elementale",
-     "affidabilita": "DA GUIDA",
+     "testo": "The Venom Crypts: scegli il 25% di rigenerazione mana",
+     "affidabilita": "DA VERIFICARE",
      "pre_1_0": false,
      "fonti": [
+      "poe2db-quest",
       "mobalytics-aaron-levelling"
      ],
      "tipo": "difesa",
-     "nota": null
+     "nota": "Le tre ricompense sono confermate: 25% rigenerazione mana, 30% soglia di alterazione elementale o 25% soglia di stordimento. La scelta è un mio consiglio, perché il mana è la debolezza che hai confermato; Mobalytics elenca la soglia di alterazione."
     },
     {
      "id": "a3-priest",
      "testo": "Priest of the Sun (spettro): Temple of Kopec o The Ziggurat Refuge",
      "affidabilita": "DA VERIFICARE",
-     "pre_1_0": true,
+     "pre_1_0": false,
      "fonti": [
       "poe2db-priest-of-the-sun",
       "outputlag-witch-class-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Costo 84 Spirito pre-1.0; in 1.0 Bind Spectre costa fino al 35% in meno sui mostri deboli. Outputlag 1.0: gli spettri che lanciano incantesimi fanno circa -25% di danno a gemma 10 e -55% a gemma 20; Priest of the Sun lancia incantesimi, quindi è toccato. Provalo in gioco prima di spenderci Spirito."
+     "nota": "Costa 84 Spirito secondo poe2db e PoB2, come il Plague Harvester. Outputlag: gli spettri che lanciano incantesimi fanno circa -25% di danno a gemma 10 e -55% a gemma 20, e lui è uno di questi. Provalo in gioco prima di spenderci Spirito."
     },
     {
      "id": "a3-vaal",
-     "testo": "Vaal Guard che lancia granate (a Utzaal, fine atto): spettro di fuoco da 32 Spirito l'uno",
+     "testo": "Vaal Guard che lancia granate (a Utzaal, fine atto): spettro di fuoco",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
@@ -340,7 +343,7 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Le due guide passano a questi spettri verso il liv. 40-43 e ne usano 4 o 5. PoB2, con la gemma a liv. 7: 250 DPS contro i 141 del Plague Harvester, ma metà della vita. PoB2 indica 50 Spirito, non 32: controllalo in gioco. Tieni il Plague Harvester davanti e aggiungi le Vaal Guard dietro.",
+     "nota": "Le guide dicono 32 Spirito l'una, poe2db e PoB2 dicono 50: guarda il costo in gioco prima di contarne quattro o cinque. Le guide ci passano verso il liv. 40-43. PoB2, con la gemma a liv. 7: 250 DPS contro i 141 del Plague Harvester, ma metà della vita. Tieni il Plague Harvester davanti e aggiungi le Vaal Guard dietro.",
      "consulta": "Vaal Guard"
     },
     {
@@ -354,6 +357,18 @@
      "tipo": "gemma",
      "nota": "È un supporto di tier 3: montalo quando lo trovi. Le guide mettono il secondo Lesser Jeweller's Orb su Skeletal Arsonist, che tu ora non usi: per il tuo orb segui «Cosa migliorare».",
      "consulta": "Raging Spirits"
+    },
+    {
+     "id": "a3-incinerate",
+     "testo": "Prova Incinerate: ora puoi usarla",
+     "affidabilita": "DA VERIFICARE",
+     "pre_1_0": false,
+     "fonti": [
+      "poe2db-nodi-1.0.1",
+      "ggg-patch-1.0.1"
+     ],
+     "tipo": "gemma",
+     "nota": "La gemma parte dal liv. 9: chiede il liv. 31 e 57 Intelligenza, e tu ne hai 67. La 1.0.1 ha corretto la penalità di movimento, che era più alta del previsto. Si carica con il mana che spendi, quindi controlla se il mana regge. Nessuna delle 4 guide la usa e manca il DPS calcolato da PoB2."
     }
    ],
    "scelte": [
@@ -366,16 +381,15 @@
       {
        "id": "altered",
        "nome": "Altered Flesh",
-       "sotto": "15% del danno fisico subito diventa fuoco",
+       "sotto": "15% del danno fisico e 20% di freddo e fulmine subiti diventano fuoco",
        "pro": [
         "Difensivo, in linea con il tuo punto debole",
         "In 1.0 converte in fuoco, che puoi portare al 75%, e non più in caos",
         "RankedBoost lo prende proprio nell'Atto 3, Metaroad con la terza prova"
        ],
        "contro": [
-        "Funziona bene solo con la res. al fuoco alta: al liv. 30 sei al 44% (PoB2), da rialzare prima",
-        "Percentuale letta da una copia delle note di patch, non dalla pagina ufficiale",
-        "RankedBoost aggiunge che anche il 20% dei danni da freddo e fulmine diventa fuoco: senza res. al fuoco peggiora"
+        "Funziona bene solo con la res. al fuoco alta: al liv. 33 sei al 36% (PoB2), da rialzare prima",
+        "Anche il 20% dei danni da freddo e fulmine diventa fuoco: senza res. al fuoco peggiora"
        ],
        "affidabilita": "DA GUIDA",
        "pre_1_0": false,
@@ -383,7 +397,8 @@
         "ggg-patch-1.0.0",
         "poevault-patch-classi",
         "metaroad-minion-army-1.0",
-        "rankedboost-minion-infernalist-1.0"
+        "rankedboost-minion-infernalist-1.0",
+        "poe2db-infernalist"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -399,11 +414,12 @@
        "nome": "Demon Magus (Vassal of K'Tash)",
        "sotto": "nuovo in 1.0",
        "pro": [
+        "Migliorato dalla 1.0.1 (23/12): lancia mentre si muove, ti segue e non si blocca più sui nemici lontani",
         "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)",
         "È la prima scelta di Metaroad e di RankedBoost"
        ],
        "contro": [
-        "Il mana è già la tua debolezza e Metaroad avverte che in campagna è poco: provalo prima di contarci"
+        "I suoi incantesimi costano il 50% in meno, ma il mana lo paghi tu: è già la tua debolezza, e Metaroad avverte che in campagna è poco. Provalo prima di contarci"
        ],
        "affidabilita": "DA GUIDA",
        "pre_1_0": false,
@@ -412,7 +428,9 @@
         "ggg-patch-1.0.0c",
         "outputlag-witch-class-1.0",
         "metaroad-minion-army-1.0",
-        "rankedboost-minion-infernalist-1.0"
+        "rankedboost-minion-infernalist-1.0",
+        "ggg-patch-1.0.1",
+        "poe2db-nodi-1.0.1"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -426,7 +444,7 @@
       {
        "id": "beidat-will",
        "nome": "Beidat's Will",
-       "sotto": "più Spirito massimo in base alla vita",
+       "sotto": "+1 Spirito ogni 25 vita massima",
        "pro": [
         "Lo Spirito è quasi tutto occupato: aprirebbe spazio a un altro servitore"
        ],
@@ -439,7 +457,8 @@
        "fonti": [
         "outputlag-witch-class-1.0",
         "poevault-patch-classi",
-        "rankedboost-minion-infernalist-1.0"
+        "rankedboost-minion-infernalist-1.0",
+        "poe2db-infernalist"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -459,18 +478,77 @@
    "nome": "Atto 4",
    "livelli": "dato mancante",
    "stato": "futuro",
-   "obiettivo": "Più Vaal Guard man mano che trovi Spirito.",
+   "obiettivo": "Ricompense permanenti (resistenze, mana, attributi) e Vaal Guard man mano che trovi Spirito.",
    "passi": [
     {
+     "id": "a4-navali",
+     "testo": "Eye of Hinekora: parla con Navali, +5% mana massimo",
+     "affidabilita": "CONFERMATO",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "poe2db-quest"
+     ],
+     "tipo": "difesa",
+     "nota": "Aiuta la tua debolezza sul mana."
+    },
+    {
+     "id": "a4-prove",
+     "testo": "Halls of the Dead: tre prove, ognuna dà +5% a una resistenza oppure +5 a un attributo",
+     "affidabilita": "CONFERMATO",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "poe2db-quest"
+     ],
+     "tipo": "difesa",
+     "nota": "Ngamahu: fuoco o Forza. Tasalio: freddo o Intelligenza. Tawhoa: fulmine o Destrezza. Di base prendi le resistenze; scegli la Forza solo se ti serve per liberare un pezzo che indossi."
+    },
+    {
+     "id": "a4-goddess",
+     "testo": "Solitary Confinement: Goddess of Justice, 30% recupero mana dalle fiasche (oppure vita)",
+     "affidabilita": "CONFERMATO",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "poe2db-quest"
+     ],
+     "tipo": "difesa",
+     "nota": null
+    },
+    {
+     "id": "a4-whakapanu",
+     "testo": "Whakapanu Island: dal Great White One scegli tra 30% armatura, evasione ed Energy Shield o un bonus difensivo diverso",
+     "affidabilita": "CONFERMATO",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling",
+      "poe2db-quest"
+     ],
+     "tipo": "difesa",
+     "nota": "L'alternativa dà il 15% dell'armatura anche contro i danni elementali, più deviazione e ricarica dell'Energy Shield 12% più rapida."
+    },
+    {
+     "id": "a4-punti-armi",
+     "testo": "Journey's End e Halls of the Dead (Yama The White): punti passivi per il set di armi",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "mobalytics-aaron-levelling"
+     ],
+     "tipo": "passivi",
+     "nota": null
+    },
+    {
      "id": "a4-vaal",
-     "testo": "Una Vaal Guard in più ogni 32 Spirito liberi",
+     "testo": "Una Vaal Guard in più quando hai Spirito libero",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": null,
+     "nota": "32 Spirito l'una per RankedBoost, 50 per poe2db e PoB2: vale il costo che leggi in gioco.",
      "consulta": "Vaal Guard"
     },
     {
@@ -520,13 +598,25 @@
     {
      "id": "a5-blighted",
      "testo": "The Blighted Revulsion nella Blighted Crypt: +40 Spirito",
-     "affidabilita": "DA GUIDA",
+     "affidabilita": "CONFERMATO",
      "pre_1_0": false,
      "fonti": [
-      "rankedboost-minion-infernalist-1.0"
+      "rankedboost-minion-infernalist-1.0",
+      "poe2db-quest"
      ],
      "tipo": "spirito",
      "nota": "Sono gli ultimi punti permanenti: non saltarla."
+    },
+    {
+     "id": "a5-cisterns",
+     "testo": "The Cisterns: libera il passaggio, +5% vita massima",
+     "affidabilita": "CONFERMATO",
+     "pre_1_0": false,
+     "fonti": [
+      "poe2db-quest"
+     ],
+     "tipo": "difesa",
+     "nota": null
     },
     {
      "id": "a5-cleric",

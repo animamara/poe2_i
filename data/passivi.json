@@ -1,9 +1,9 @@
 {
  "schema": "passivi/v1",
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-25",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 30,
- "presi": 41,
+ "livello": 33,
+ "presi": 46,
  "gruppi": [
   {
    "id": "quest",
@@ -42,12 +42,22 @@
       "+10% to Cold Resistance"
      ],
      "icona": null
+    },
+    {
+     "id": 49308,
+     "nome": "Sisters of Garukhan",
+     "tipo": "missione",
+     "stats": [
+      "+10% to Lightning Resistance"
+     ],
+     "icona": null
     }
    ],
    "totale": [
     "+20 to maximum Life",
     "+30 to Spirit",
-    "+10% to Cold Resistance"
+    "+10% to Cold Resistance",
+    "+10% to Lightning Resistance"
    ]
   },
   {
@@ -236,6 +246,16 @@
    "nome": "Danno incantesimi",
    "nodi": [
     {
+     "id": 19125,
+     "nome": "Potent Incantation",
+     "tipo": "Notable",
+     "stats": [
+      "25% increased Spell Damage",
+      "25% increased Mana Cost Efficiency while on Low Mana"
+     ],
+     "icona": "img/passivi/damagespells.png"
+    },
+    {
      "id": 33254,
      "nome": "Spell Damage",
      "tipo": "Piccolo",
@@ -264,7 +284,8 @@
     }
    ],
    "totale": [
-    "30% increased Spell Damage"
+    "55% increased Spell Damage",
+    "25% increased Mana Cost Efficiency while on Low Mana"
    ]
   },
   {
@@ -276,6 +297,7 @@
      "nome": "Breath of Fire",
      "tipo": "Notable",
      "stats": [
+      "15% increased Fire Damage",
       "Damage Penetrates 15% Fire Resistance",
       "+10 to Strength"
      ],
@@ -301,6 +323,7 @@
     }
    ],
    "totale": [
+    "15% increased Fire Damage",
     "Damage Penetrates 27% Fire Resistance",
     "+10 to Strength"
    ]
@@ -381,12 +404,31 @@
       "10% increased Mana Regeneration Rate"
      ],
      "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 2732,
+     "nome": "Mana Cost Efficiency",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Mana Cost Efficiency"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
+     "id": 65393,
+     "nome": "Mana Cost Efficiency",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Mana Cost Efficiency"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
     }
    ],
    "totale": [
     "+20 to maximum Mana",
     "85% increased Mana Regeneration Rate",
-    "11% increased Cast Speed"
+    "11% increased Cast Speed",
+    "16% increased Mana Cost Efficiency"
    ]
   },
   {
@@ -437,10 +479,19 @@
       "+5 to any Attribute"
      ],
      "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 11672,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
     }
    ],
    "totale": [
-    "+25 to any Attribute"
+    "+30 to any Attribute"
    ]
   },
   {
@@ -468,26 +519,6 @@
   }
  ],
  "consigliati": [
-  {
-   "opzione": "p-potent",
-   "titolo": "Potent Incantation",
-   "descrizione": "1 punto (nodo 19125, accanto agli Spell Damage appena presi): +30% danno incantesimi, 5% lancio più lento",
-   "nota": null,
-   "punti": 1,
-   "nodi": [
-    {
-     "id": 19125,
-     "nome": "Potent Incantation",
-     "tipo": "Notable",
-     "stats": [
-      "30% increased Spell Damage",
-      "5% reduced Cast Speed"
-     ],
-     "icona": "img/passivi/damagespells.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
   {
    "opzione": "p-smd",
    "titolo": "Spell and Minion Damage",

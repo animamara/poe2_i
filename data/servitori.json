@@ -1,6 +1,6 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-25",
  "spirito": {
   "totale": 197,
   "totale_origine": "PoB2 0.27",
@@ -212,13 +212,14 @@
    "spirito_origine": null,
    "livello": "ascendenza",
    "dove": "Trial of the Sekhemas",
-   "note": "Nuovo in 1.0. Lancia i tuoi incantesimi; dalla 1.0.0c quelli di fuoco creano anche spiriti di Raging Spirits / Spirits of Solerai.",
+   "note": "Nuovo in 1.0. Lancia i tuoi incantesimi; dalla 1.0.0c quelli di fuoco creano anche spiriti di Raging Spirits / Spirits of Solerai. La 1.0.1 lo ha migliorato: lancia mentre si muove e ti segue. Il mana dei suoi incantesimi (a metà costo) lo paghi tu.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0c",
     "outputlag-witch-class-1.0",
     "metaroad-minion-army-1.0",
-    "rankedboost-minion-infernalist-1.0"
+    "rankedboost-minion-infernalist-1.0",
+    "ggg-patch-1.0.1"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
@@ -231,17 +232,17 @@
    "tipo": "spettro",
    "ruolo": "danno di fuoco + supporto",
    "spirito": 84,
-   "spirito_origine": "poe2db pre-1.0",
+   "spirito_origine": "poe2db e PoB2 (1.0)",
    "livello": "Atto 3",
    "dove": "Temple of Kopec, The Ziggurat Refuge",
-   "note": "Proiettile di fuoco, raggio (cd 20 s), minisole (cd 15 s). In 1.0 Bind Spectre costa fino al 35% in meno; Outputlag 1.0: spettri da incantesimo circa -25% danno a gemma 10, -55% a gemma 20 (Priest è uno di questi).",
+   "note": "Proiettile di fuoco, raggio (ricarica 20 s), minisole (ricarica 15 s). Outputlag 1.0: gli spettri da incantesimo fanno circa -25% di danno a gemma 10 e -55% a gemma 20, e lui è uno di questi.",
    "fonti": [
     "poe2db-priest-of-the-sun",
     "conquestcapped-patch-1.0",
     "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA VERIFICARE",
-   "pre_1_0": true,
+   "pre_1_0": false,
    "in_uso": false,
    "consigliato_fase": "atto3"
   },
@@ -270,7 +271,7 @@
    "tipo": "spettro",
    "ruolo": "danno di fuoco a distanza (granate)",
    "spirito": 32,
-   "spirito_origine": "guide 1.0 (Metaroad, RankedBoost); PoB2 dice 50: verifica in gioco",
+   "spirito_origine": "guide 1.0 (Metaroad, RankedBoost); poe2db e PoB2 dicono 50: verifica in gioco",
    "livello": "fine Atto 3, liv. 40-43",
    "dove": "Utzaal",
    "note": "È quella che lancia granate. DPS PoB2 con la gemma a liv. 7. Ha metà della vita del Plague Harvester: tienila dietro.",

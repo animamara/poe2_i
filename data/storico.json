@@ -335,6 +335,45 @@
     "exiletr-vendor-salvage",
     "conquestcapped-crafting-1.0"
    ]
+  },
+  {
+   "id": "2026-12-25-fonti",
+   "data": "2026-12-25",
+   "sezione": "fonti",
+   "cosa": "Registro: note 1.0.1 e hotfix 1-5, ricompense missione e schede nodi di poe2db (validate di default); 4 guide nuove in archivio. Infernalist e Priest of the Sun non sono più PRE_1.0. Nessuna fonte scaduta.",
+   "perche": "Controllo del venerdì: patch 1.0.1 del 23/12 e poe2db ora aggiornato.",
+   "fonti": [
+    "ggg-patch-1.0.1",
+    "ggg-patch-1.0.1-hotfix",
+    "poe2db-quest",
+    "poe2db-nodi-1.0.1",
+    "poe2db-infernalist",
+    "poe2db-priest-of-the-sun"
+   ]
+  },
+  {
+   "id": "2026-12-25-percorso",
+   "data": "2026-12-25",
+   "sezione": "percorso",
+   "cosa": "Atto 3 ora è quello corrente. Venom Crypts: consigliata la rigenerazione mana. Nuovi passi: Incinerate da provare, cinque ricompense dell'Atto 4, Cisterns nell'Atto 5. Vaal Guard: costo in Spirito da controllare (32 o 50). Demon Magus rivalutato dopo la 1.0.1.",
+   "perche": "Export liv. 33, tabella ricompense di Mobalytics di nuovo leggibile e verificata su poe2db.",
+   "fonti": [
+    "mobalytics-aaron-levelling",
+    "poe2db-quest",
+    "poe2db-nodi-1.0.1",
+    "ggg-patch-1.0.1"
+   ]
+  },
+  {
+   "id": "2026-12-25-passivi",
+   "data": "2026-12-25",
+   "sezione": "passivi",
+   "cosa": "Elenco dei passivi presi allineato al liv. 33. Potent Incantation: 25% danno incantesimi (era 30%), senza rallentare il lancio. Breath of Fire: +15% danno da fuoco.",
+   "perche": "L'elenco era fermo al liv. 30; valori cambiati dalla 1.0.1.",
+   "fonti": [
+    "ggg-patch-1.0.1",
+    "poe2db-nodi-1.0.1"
+   ]
   }
  ]
 }

@@ -166,6 +166,34 @@
    "motivo": "Validata da Giuseppe in chat: solo per la pagina Crafting",
    "data": "2026-12-24",
    "canale": "chat"
+  },
+  {
+   "id_fonte": "ggg-patch-1.0.1",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-25",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "ggg-patch-1.0.1-hotfix",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-25",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "poe2db-quest",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-25",
+   "canale": "regola"
+  },
+  {
+   "id_fonte": "poe2db-nodi-1.0.1",
+   "stato": "VALIDATA",
+   "motivo": "Fonte ufficiale: validata di default",
+   "data": "2026-12-25",
+   "canale": "regola"
   }
  ]
 }
