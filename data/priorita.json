@@ -170,6 +170,18 @@
    "n": 4,
    "servitore": "scarab",
    "perche": "Per uno Scarab usato per il danno: +34% in PoB2. Chiede Forza."
+  },
+  "ph_muster": {
+   "classe": 2,
+   "n": 1,
+   "servitore": "spectre",
+   "perche": "Hai già la gemma: il Plague Harvester fa più danno senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
+  },
+  "rs_ff": {
+   "classe": 3,
+   "n": 1,
+   "servitore": "rs",
+   "perche": "Hai già la gemma: sugli spiriti, che durano poco, il danno subito in più non conta. Feeding Frenzy non va sui tank."
   }
  }
 }

@@ -1,0 +1,14 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.14 · 25/12/2026",
+ "id": "2026-12-25-v5.14",
+ "novita": [
+  "Supporti tier 3 che hai: Muster sul Plague Harvester (al posto di Minion Splash I) e Feeding Frenzy I sui Raging Spirits (al posto di Prolonged Duration I), in Cosa migliorare e in Gemme",
+  "Nuovo export del 25/12: liv. 34, ricalcolato con PoB2 0.28 (patch 1.0.1). Fireball e Flame Wall salgono, Raging Spirits scende",
+  "Elemental Army nel terzo castone del Plague Harvester; Efficient Casting: ora il mana basta per Spark lanciato di continuo",
+  "Spettri: l'import di PoB2 registra ancora l'Adorned Scarab come un secondo Plague Harvester; l'app lo corregge da sola",
+  "Patch 1.0.1: due passivi che hai già sono cambiati (Potent Incantation e Breath of Fire). I DPS di PoB2 nell'app sono ancora quelli di prima della patch",
+  "Consigli per atto: Atto 3 corrente, ricompensa per il mana a The Venom Crypts, Incinerate da provare, ricompense permanenti degli Atti 4 e 5",
+  "Passivi presi aggiornati al liv. 33"
+ ]
+}

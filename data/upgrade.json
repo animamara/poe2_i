@@ -201,6 +201,58 @@
      }
     },
     {
+     "id": "ph_muster",
+     "tipo": "supporto",
+     "titolo": "Plague Harvester: Muster al posto di Minion Splash I",
+     "descrizione": "Muster (Int, tier 3, ce l'hai): +7% danno per ogni tipo di servitore non morto permanente. DPS 170 → 209, Elemental Army resta",
+     "fonti": [],
+     "nota": "PoB2 conta 3 tipi (Skeletal Warrior, Raging Spirits, spettri). DA VERIFICARE: il gioco conta i servitori che rinascono; se i Raging Spirits, che sono a tempo, non contano, i tipi sono 2 e il DPS circa 197. Se invece i due spettri contano separati, sale. Libera uno slot di Forza.",
+     "dopo": {
+      "dps:Summon Infernal Hound": 167.9,
+      "dps:Skeletal Warrior": 16.49,
+      "dps:Spark": 312.97,
+      "dps:Spectre: Adorned Scarab": 123.9,
+      "dps:Raging Spirits": 74.11,
+      "dps:Fireball": 496.79,
+      "dps:Flame Wall": 46.87,
+      "dps:Unearth": 112.68,
+      "dps:Spectre: Plague Harvester": 208.7,
+      "vita": 583.0,
+      "es": 201.0,
+      "res_fuoco": 36.0,
+      "res_freddo": 42.0,
+      "res_fulmine": 74.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     }
+    },
+    {
+     "id": "rs_ff",
+     "tipo": "supporto",
+     "titolo": "Raging Spirits: Feeding Frenzy I al posto di Prolonged Duration I",
+     "descrizione": "Feeding Frenzy I (Int, tier 3, ce l'hai): +30% danno, +20% danno subito. DPS per spirito 74 → 100",
+     "fonti": [],
+     "nota": "Il danno subito in più non pesa: gli spiriti durano poco. DA VERIFICARE: senza Prolonged Duration durano meno, quindi potresti averne meno insieme. Libera uno slot di Forza. Mai sui tank (Plague Harvester, Scarab).",
+     "dopo": {
+      "dps:Summon Infernal Hound": 167.9,
+      "dps:Skeletal Warrior": 16.49,
+      "dps:Spark": 312.97,
+      "dps:Spectre: Adorned Scarab": 123.9,
+      "dps:Raging Spirits": 99.69,
+      "dps:Fireball": 496.79,
+      "dps:Flame Wall": 46.87,
+      "dps:Unearth": 112.68,
+      "dps:Spectre: Plague Harvester": 170.16,
+      "vita": 583.0,
+      "es": 201.0,
+      "res_fuoco": 36.0,
+      "res_freddo": 42.0,
+      "res_fulmine": 74.0,
+      "res_caos": 0.0,
+      "spirito_libero": null
+     }
+    },
+    {
      "id": "spark_cd",
      "tipo": "supporto",
      "titolo": "Spark: Controlled Destruction al posto di Projectile Acceleration",

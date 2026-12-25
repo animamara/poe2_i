@@ -75,12 +75,16 @@
     "Minion Splash I",
     "Elemental Army"
    ],
-   "togli": [],
-   "supporti": [],
+   "togli": [
+    "Minion Splash I"
+   ],
+   "supporti": [
+    "Muster"
+   ],
    "dps_pob2_prima": 170.16,
-   "dps_pob2_dopo": 170.16,
+   "dps_pob2_dopo": 208.7,
    "chiave_gioco": "dps:Spectre: Plague Harvester",
-   "perche": "A posto. Elemental Army nel terzo castone: vita effettiva 2.450 → 3.065 e stesso danno. Rapid Attacks I al suo posto lo porterebbe a 194,7, ma senza resistenze. La gemma a liv. 9 (puoi già: liv. 31 e 57 Int) = 206,8.",
+   "perche": "Muster (tier 3, ce l'hai) al posto di Minion Splash I: 170 → 209 DPS PoB2, Elemental Army resta. DA VERIFICARE: se il gioco non conta i Raging Spirits tra i servitori che rinascono, circa 197. A posto. Elemental Army nel terzo castone: vita effettiva 2.450 → 3.065 e stesso danno. Rapid Attacks I al suo posto lo porterebbe a 194,7, ma senza resistenze. La gemma a liv. 9 (puoi già: liv. 31 e 57 Int) = 206,8.",
    "costo": "84 Spirito (confermato in gioco)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -231,12 +235,16 @@
     "Elemental Armament I",
     "Prolonged Duration I"
    ],
-   "togli": [],
-   "supporti": [],
+   "togli": [
+    "Prolonged Duration I"
+   ],
+   "supporti": [
+    "Feeding Frenzy I"
+   ],
    "dps_pob2_prima": 74.11,
-   "dps_pob2_dopo": 74.11,
+   "dps_pob2_dopo": 99.69,
    "chiave_gioco": "dps:Raging Spirits",
-   "perche": "A posto. Minion Pact non si applica.",
+   "perche": "Feeding Frenzy I (tier 3, ce l'hai) al posto di Prolonged Duration I: 74 → 100 DPS per spirito. Il 20% di danno subito in più non pesa su spiriti a tempo. DA VERIFICARE: durano meno, potresti averne meno insieme. Minion Pact non si applica.",
    "costo": "30 Spirito",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
