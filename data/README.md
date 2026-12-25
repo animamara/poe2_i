@@ -15,6 +15,7 @@ Per aggiornare piano, stato o fonti basta ripubblicare i file JSON: l'interfacci
 | `gemme_catalogo.json` | gemme_catalogo/v1 | 774 gemme incidibili: DPS da sole per livello, effetto (`eff`) sulle abilità montate | `tools/genera_gemme_catalogo.py` da `pob2_headless/gemme_catalogo.lua` |
 | `crafting.json` | crafting/v1 | pagina Crafting: per pezzo e fascia base, magico, raro, completamento, verdetto sul pezzo attuale (`fascia_verdetti`), interventi `subito` | `tools/genera_crafting.py` (dati PoB2 + guide con `uso: crafting`) |
 | `recupero.json` | recupero/v1 | riquadro «Orb dai pezzi che non usi» in Guida: pezzo, banco, resa, fonti | Claude |
+| `filtro.json` | filtro/v1 | legenda dei colori del filtro oggetti, in Crafting | `tools/filtro/genera_legenda.py` (dopo ogni `genera_filtro.py`) |
 | `storico.json` | storico/v1 | modifiche al piano e decisioni | Claude |
 
 ## Database dell'artifact (capacità `db`)

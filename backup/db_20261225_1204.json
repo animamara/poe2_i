@@ -1,0 +1,265 @@
+{
+ "schema": "backup_db/v1",
+ "data": "2026-12-25T12:04:50.254101+00:00",
+ "config": {
+  "basi": {
+   "caos": "no",
+   "freddo": "no",
+   "fulmine": "secondo",
+   "fuoco": "principale",
+   "risorsa": "vita",
+   "servitori": "si"
+  },
+  "deb": {
+   "mana": "si"
+  },
+  "deb_nota": "sono legato da pezzi di equipaggiamento che mi danno statistiche come forza e intelligenza, e per cambiarli ho necessità che ci sia forza e intelligenza adeguate, anche se le altre statistiche sono molto superiori. Questo mi limita\n",
+  "fts": {
+   "res_fulmine": "2026-12-21T23:11:50.531Z"
+  },
+  "gemme": {
+   "arson": {
+    "liv": 7,
+    "srv": 0
+   },
+   "fireball": {
+    "dps": 134.8,
+    "liv": 8,
+    "rif": {
+     "liv": {
+      "Fireball": 7,
+      "Flame Wall": 6,
+      "Raging Spirits": 5,
+      "Skeletal Arsonist": 6,
+      "Skeletal Warrior": 6,
+      "Spark": 7,
+      "Unearth": 5
+     },
+     "presi": []
+    }
+   },
+   "flamewall": {
+    "dps": 64.3,
+    "liv": 8,
+    "rif": {
+     "liv": {
+      "Fireball": 7,
+      "Flame Wall": 6,
+      "Raging Spirits": 5,
+      "Skeletal Arsonist": 6,
+      "Skeletal Warrior": 6,
+      "Spark": 7,
+      "Unearth": 5
+     },
+     "presi": []
+    }
+   },
+   "rs": {
+    "liv": 8
+   },
+   "spark": {
+    "dps": 67.2,
+    "liv": 8,
+    "rif": {
+     "liv": {
+      "Fireball": 6,
+      "Flame Wall": 6,
+      "Raging Spirits": 5,
+      "Skeletal Arsonist": 6,
+      "Skeletal Warrior": 6,
+      "Spark": 7,
+      "Unearth": 5
+     },
+     "presi": []
+    }
+   },
+   "unearth": {
+    "liv": 8
+   },
+   "warrior": {
+    "liv": 7,
+    "srv": 3
+   }
+  },
+  "gemw": [
+   {
+    "id": "MusterSupport"
+   },
+   {
+    "id": "FeedingFrenzySupport"
+   }
+  ],
+  "liv": 33,
+  "ordine": {
+   "main": [
+    "debol",
+    "upgrade",
+    "passivi",
+    "gemme",
+    "serv",
+    "spettri",
+    "atti",
+    "equip",
+    "config",
+    "salva",
+    "guida",
+    "storico"
+   ],
+   "side": [
+    "p-vita",
+    "p-dps",
+    "p-res",
+    "p-cap"
+   ]
+  },
+  "possedute": [],
+  "pref": [
+   "Metadata/Monsters/BloodBathers/VaalApparition/SunVaalApparition",
+   "Metadata/Monsters/IgguranRaider/BladeStalker"
+  ],
+  "punti": 0,
+  "res": {
+   "fulmine": 37
+  },
+  "spir": [
+   {
+    "k": "s:Metadata/Monsters/PlagueBringer/PlagueBringer",
+    "v": 84
+   }
+  ],
+  "ts": "2026-12-23T21:30:00.000Z",
+  "vita": 532
+ },
+ "livelli": [
+  {
+   "id": "24",
+   "data": "2026-12-20",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
+   "livello": 24,
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 37,
+    "fulmine": 37,
+    "fuoco": 70
+   },
+   "ts": "2026-12-20T12:50:25.929Z",
+   "vita": 472
+  },
+  {
+   "id": "25",
+   "data": "2026-12-20",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
+   "livello": 25,
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 37,
+    "fulmine": 37,
+    "fuoco": 70
+   },
+   "ts": "2026-12-20T15:11:37.481Z",
+   "vita": 472
+  },
+  {
+   "id": "26",
+   "data": "2026-12-21",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
+   "livello": 26,
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 37,
+    "fulmine": 48,
+    "fuoco": 70
+   },
+   "ts": "2026-12-21T02:03:10.629Z",
+   "vita": 480
+  },
+  {
+   "id": "29",
+   "data": "2026-12-21",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
+   "livello": 29,
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 52,
+    "fulmine": 37,
+    "fuoco": 70
+   },
+   "spirito": {
+    "libero": 16,
+    "tot": 197
+   },
+   "ts": "2026-12-21T23:11:50.531Z",
+   "vita": 532
+  },
+  {
+   "id": "30",
+   "data": "2026-12-23",
+   "dps": {
+    "Fireball": 134.8,
+    "Flame Wall": 64.3,
+    "Spark": 67.2
+   },
+   "es": 242,
+   "livello": 30,
+   "origine": "configurazione",
+   "res": {
+    "caos": 0,
+    "freddo": 52,
+    "fulmine": 37,
+    "fuoco": 44
+   },
+   "spirito": {
+    "libero": 2,
+    "tot": 197
+   },
+   "ts": "2026-12-23T11:05:32.622Z",
+   "vita": 532
+  }
+ ],
+ "decisioni": [
+  {
+   "id": "1798021041452-rankedboost-minion-infernalist-1.0",
+   "canale": "app",
+   "data": "2026-12-23T10:17:21.461Z",
+   "id_fonte": "rankedboost-minion-infernalist-1.0",
+   "motivo": "Deciso dall'app",
+   "stato": "VALIDATA",
+   "ts": 1798021041452
+  },
+  {
+   "id": "1798021241081-metaroad-minion-army-1.0",
+   "canale": "app",
+   "data": "2026-12-23T10:20:41.085Z",
+   "id_fonte": "metaroad-minion-army-1.0",
+   "motivo": "Deciso dall'app",
+   "stato": "VALIDATA",
+   "ts": 1798021241081
+  }
+ ],
+ "guide_nuove": [],
+ "scelte": []
+}

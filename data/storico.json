@@ -382,6 +382,14 @@
    "cosa": "Liv. 34 con PoB2 0.28 (patch 1.0.1): Elemental Army nel terzo castone del Plague Harvester, 2 passivi (Efficient Casting, attributo). PoB2: vita 583, ES 201, res 36/42/74/0, Spark 313,0, Fireball 496,8, Raging Spirits 74,1.",
    "perche": "Nuovo export di Giuseppe con PoB2 aggiornato: la patch 1.0.1 cambia i DPS (Fireball e Flame Wall salgono, Raging Spirits scende). Valori solo PoB2.",
    "fonti": []
+  },
+  {
+   "id": "2026-12-25-filtro",
+   "data": "2026-12-25",
+   "sezione": "crafting",
+   "cosa": "Nuova sezione in Crafting: filtro oggetti attivo e significato dei colori",
+   "perche": "Richiesta di Giuseppe in chat. Colori letti dal file del filtro.",
+   "fonti": []
   }
  ]
 }
