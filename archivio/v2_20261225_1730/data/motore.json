@@ -1,0 +1,961 @@
+{
+ "schema": "motore/v1",
+ "origine": "PoB2 senza interfaccia su build_liv37.xml, atto 3, nemico senza resistenze",
+ "base": {
+  "Summon Infernal Hound": 117.0413,
+  "Skeletal Warrior": 14.8248,
+  "Spark": 348.3896,
+  "Spectre: Adorned Scarab": 120.1068,
+  "Raging Spirits": 96.0518,
+  "Fireball": 504.342,
+  "Flame Wall": 56.5894,
+  "Unearth": 107.9393,
+  "Spectre: Plague Harvester": 203.5095
+ },
+ "livello_export": {
+  "Summon Infernal Hound": 10,
+  "Skeletal Warrior": 6,
+  "Spark": 9,
+  "Spectre: Adorned Scarab": 8,
+  "Raging Spirits": 8,
+  "Fireball": 8,
+  "Flame Wall": 9,
+  "Unearth": 8,
+  "Spectre: Plague Harvester": 9
+ },
+ "per_livello": {
+  "Summon Infernal Hound": {
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "15": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "16": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Skeletal Warrior": {
+   "6": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "7": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "8": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Spark": {
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 379.4676,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 408.5405,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 445.6335,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 485.734,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 525.8345,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "15": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 570.9477,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Spectre: Adorned Scarab": {
+   "8": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 147.9383,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 177.1636,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 212.2956,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 252.9276,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 289.0752,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 336.0982,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Raging Spirits": {
+   "8": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 119.3955,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 143.6411,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 171.0805,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 206.0092,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 240.6335,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 281.283,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Fireball": {
+   "8": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 572.196,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 653.155,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 744.7432,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 845.1397,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 954.3668,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 1082.181,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Flame Wall": {
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 375.3552,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 521.1403,
+    "Flame Wall": 68.224,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 398.8472,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 535.3888,
+    "Flame Wall": 81.2201,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 423.0193,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 550.7823,
+    "Flame Wall": 96.2717,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 450.0185,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 568.2036,
+    "Flame Wall": 114.2939,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 475.9846,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 585.6234,
+    "Flame Wall": 135.6793,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "15": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 504.5868,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 602.316,
+    "Flame Wall": 159.6375,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Unearth": {
+   "8": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 130.5043,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 155.3079,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 185.7156,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 216.99,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 252.5066,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 294.3253,
+    "Spectre: Plague Harvester": 203.5095
+   }
+  },
+  "Spectre: Plague Harvester": {
+   "9": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 203.5095
+   },
+   "10": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 242.3457
+   },
+   "11": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 286.844
+   },
+   "12": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 340.4295
+   },
+   "13": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 388.1338
+   },
+   "14": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 449.2801
+   },
+   "15": {
+    "Summon Infernal Hound": 117.0413,
+    "Skeletal Warrior": 14.8248,
+    "Spark": 348.3896,
+    "Spectre: Adorned Scarab": 120.1068,
+    "Raging Spirits": 96.0518,
+    "Fireball": 504.342,
+    "Flame Wall": 56.5894,
+    "Unearth": 107.9393,
+    "Spectre: Plague Harvester": 524.5013
+   }
+  }
+ },
+ "aumenti": {
+  "spell": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.04721065152346693,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.042460076693989324,
+   "Flame Wall": 0.034900529074349596,
+   "Unearth": 0.06122978377662247,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "fire": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.00980224438387367,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.04025918920097871,
+   "Flame Wall": 0.059021654232064735,
+   "Unearth": 0.0,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "lightning": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.03740840713959326,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.002200887493010617,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "cold": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.0,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "elemental": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.04721065152346693,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.042460076693989324,
+   "Flame Wall": 0.059021654232064735,
+   "Unearth": 0.0,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "physical": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.0,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.06122978377662247,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "damage": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.04721065152346693,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.042460076693989324,
+   "Flame Wall": 0.059021654232064735,
+   "Unearth": 0.06122978377662247,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "minion": {
+   "Summon Infernal Hound": 0.05319318907086634,
+   "Skeletal Warrior": 0.08072284280395015,
+   "Spark": 0.0,
+   "Spectre: Adorned Scarab": 0.05097130220770185,
+   "Raging Spirits": 0.05612284204981055,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0,
+   "Spectre: Plague Harvester": 0.050344578508620064
+  },
+  "cast": {
+   "Summon Infernal Hound": 0.0,
+   "Skeletal Warrior": 0.0,
+   "Spark": 0.07805772617781925,
+   "Spectre: Adorned Scarab": 0.0,
+   "Raging Spirits": 0.0,
+   "Fireball": 0.06985973803490486,
+   "Flame Wall": 0.02051267551873681,
+   "Unearth": 0.09009044898382701,
+   "Spectre: Plague Harvester": 0.0
+  },
+  "minion_speed": {
+   "Summon Infernal Hound": 0.09615409261517072,
+   "Skeletal Warrior": 0.09614969510549898,
+   "Spark": 0.0,
+   "Spectre: Adorned Scarab": 0.08403354347963643,
+   "Raging Spirits": 0.1045227679231413,
+   "Fireball": 0.0,
+   "Flame Wall": 0.0,
+   "Unearth": 0.0,
+   "Spectre: Plague Harvester": 0.09615374220859474
+  }
+ },
+ "pool": {
+  "Summon Infernal Hound": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.8799,
+   "cast": null,
+   "minion_speed": 0.04
+  },
+  "Skeletal Warrior": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.2388,
+   "cast": null,
+   "minion_speed": 0.04
+  },
+  "Spark": {
+   "spell": 1.1182,
+   "fire": 9.2017,
+   "lightning": 1.6732,
+   "cold": null,
+   "elemental": 1.1182,
+   "physical": null,
+   "damage": 1.1182,
+   "minion": null,
+   "cast": 0.2811,
+   "minion_speed": null
+  },
+  "Spectre: Adorned Scarab": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.9619,
+   "cast": null,
+   "minion_speed": 0.19
+  },
+  "Raging Spirits": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.7818,
+   "cast": null,
+   "minion_speed": -0.0433
+  },
+  "Fireball": {
+   "spell": 1.3552,
+   "fire": 1.4839,
+   "lightning": 44.4362,
+   "cold": null,
+   "elemental": 1.3552,
+   "physical": null,
+   "damage": 1.3552,
+   "minion": null,
+   "cast": 0.4314,
+   "minion_speed": null
+  },
+  "Flame Wall": {
+   "spell": 1.8653,
+   "fire": 0.6943,
+   "lightning": null,
+   "cold": null,
+   "elemental": 0.6943,
+   "physical": null,
+   "damage": 0.6943,
+   "minion": null,
+   "cast": 3.875,
+   "minion_speed": null
+  },
+  "Unearth": {
+   "spell": 0.6332,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": 0.6332,
+   "damage": 0.6332,
+   "minion": null,
+   "cast": 0.11,
+   "minion_speed": null
+  },
+  "Spectre: Plague Harvester": {
+   "spell": null,
+   "fire": null,
+   "lightning": null,
+   "cold": null,
+   "elemental": null,
+   "physical": null,
+   "damage": null,
+   "minion": 0.9863,
+   "cast": null,
+   "minion_speed": 0.04
+  }
+ }
+}

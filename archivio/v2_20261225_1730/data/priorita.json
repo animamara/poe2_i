@@ -1,0 +1,235 @@
+{
+ "schema": "priorita/v1",
+ "regola": "Prima il buco nelle resistenze e i problemi che hai confermato in «Debolezze», poi i servitori che ti fanno da scudo, poi il danno delle abilità che usi di più.",
+ "affidabilita": "DA VERIFICARE",
+ "in_cima": 6,
+ "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata. Le opzioni con castone {gemma, supporto, attr} in upgrade.json hanno un ordine a parte, unico per «Cosa migliorare» e «Gemme»; per i servitori vale solo il supporto del primo ruolo (terzo in data/ruoli.json). altre = supporti alternativi con il motivo per cui non sono i primi.",
+ "voci": {
+  "spectre": {
+   "classe": 2,
+   "n": 3,
+   "perche": "È la tua prima linea: a liv. 10 più vita e più danno, stesso Spirito. Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "scarab": {
+   "classe": 2,
+   "n": 1,
+   "perche": "Prima gemma grezza IX: è l'altro tank, a liv. 9 guadagna vita (+15%) e danno (+23%), stesso Spirito."
+  },
+  "fireball": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Seconda gemma grezza IX: è il tuo colpo più forte sui boss, a liv. 9 il guadagno più grande in valore assoluto."
+  },
+  "wall": {
+   "classe": 3,
+   "n": 5,
+   "perche": "Flame Wall è già a 9: il liv. 10 non si fa con le gemme grezze IX."
+  },
+  "spark": {
+   "classe": 3,
+   "n": 4,
+   "perche": "Spark è già a 9: il liv. 10 non si fa con le gemme grezze IX."
+  },
+  "ph_rapid": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "perche": "Per un Plague Harvester usato per il danno: al posto di Elemental Army, attacca più spesso ma perde le resistenze (vita effettiva −20%)."
+  },
+  "scarab_la": {
+   "classe": 3,
+   "n": 5,
+   "perche": "Per uno Scarab usato per il danno: +35% in PoB2. Chiede Destrezza: con il Topaz Ring hai gli slot.",
+   "servitore": "scarab"
+  },
+  "rs": {
+   "classe": 3,
+   "n": 3,
+   "perche": "Terza gemma grezza IX: con Feeding Frenzy ogni spirito rende di più."
+  },
+  "unearth": {
+   "classe": 4,
+   "n": 2,
+   "perche": "Quarta gemma grezza IX: danno di contorno."
+  },
+  "p-manab": {
+   "classe": 4,
+   "n": 2,
+   "guadagno": "Mana 39,4 → più rigenerazione (PoB2)",
+   "perche": "Il mana ora basta (rigeneri 39,4, Spark di continuo ne consuma 28,8): non serve adesso."
+  },
+  "p-int": {
+   "no": "hai già 72 Intelligenza: bastano per le gemme fino a liv. 10"
+  },
+  "warrior": {
+   "no": "il livello lo decide lo scettro, alzare la gemma non cambia nulla"
+  },
+  "mp_fireball": {
+   "no": "guadagni su Fireball ma perdi il 23% su Spark, che usi di più"
+  },
+  "fw_ignite_ca": {
+   "no": "il muro fa più danno ma l'area si dimezza, e i proiettili lo mancano più facilmente"
+  },
+  "scarab_army": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva +25% (PoB2)",
+   "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
+  },
+  "spark_cd": {
+   "classe": 1,
+   "n": 1,
+   "perche": "Projectile Acceleration, nel terzo castone, in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 17% (348 → 406) e consuma meno mana.",
+   "altre": [
+    [
+     "Projectile Acceleration (oggi)",
+     "proiettili più veloci, nessun danno in più in PoB2"
+    ],
+    [
+     "Unleash",
+     "più danno, ma il consumo di mana sale del 50%"
+    ]
+   ]
+  },
+  "fireball_cc": {
+   "classe": 3,
+   "n": 6,
+   "perche": "Unleash costa il 50% di mana in più. Considered Casting al suo posto dà poco più danno (504 → 510) e meno consumo: ora il mana basta, quindi non è urgente.",
+   "altre": [
+    [
+     "Unleash (oggi)",
+     "+17% di danno, ma il consumo di mana sale da 20,4 a 31,5 al secondo"
+    ],
+    [
+     "Minion Pact I",
+     "a ogni lancio toglie a un servitore tanta vita quanta ne hai tu: indebolisce la prima linea"
+    ]
+   ]
+  },
+  "ph_ms": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "guadagno": "Vita effettiva +23%, DPS −37% (PoB2)",
+   "perche": "Per un Plague Harvester usato come tank: al posto di Elemental Army."
+  },
+  "scarab_ms": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva +54%, DPS −39% (PoB2)",
+   "perche": "Per uno Scarab usato come tank."
+  },
+  "rs_fa": {
+   "classe": 4,
+   "n": 1,
+   "servitore": "rs",
+   "perche": "Alza il danno di ogni spirito. Chiede Forza: lo scambio Rage I → Elemental Army sul Warrior ne ha liberato uno slot.",
+   "altre": [
+    [
+     "Rapid Attacks I",
+     "+13%, chiede Destrezza invece di Forza"
+    ]
+   ]
+  },
+  "unearth_cc": {
+   "classe": 4,
+   "n": 2,
+   "servitore": "unearth",
+   "perche": "È un danno di contorno: dopo gli incantesimi e la prima linea."
+  },
+  "wall_cc": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Il muro da solo fa poco danno: conta per quello che aggiunge a Spark e Fireball, che qui non cambia."
+  },
+  "scarab_brut2": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "perche": "Per uno Scarab usato per il danno: +34% in PoB2. Chiede Forza."
+  },
+  "ph_muster": {
+   "classe": 2,
+   "n": 0,
+   "servitore": "spectre",
+   "perche": "Hai già la gemma: il Plague Harvester passa da 204 a 249 senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
+  },
+  "p-esA": {
+   "classe": 1,
+   "n": 1,
+   "mostra": "es",
+   "guadagno": "Energy Shield 201 → 297, rigenerazione mana +4,7 al secondo (PoB2)",
+   "perche": "Hai chiesto di rinforzare la difesa: entro 6 punti non ci sono nodi di vita né di resistenze, questo è il guadagno di difesa più grande senza perdere mana."
+  },
+  "p-esB": {
+   "classe": 1,
+   "n": 2,
+   "mostra": "es",
+   "guadagno": "Energy Shield 201 → 326, mana massimo −39 (PoB2)",
+   "perche": "Più scudo dell'opzione sopra, ma Melding toglie il 10% del mana massimo."
+  },
+  "p-smd2": {
+   "classe": 3,
+   "n": 1,
+   "mostra": "dps:Spectre: Plague Harvester",
+   "perche": "4 punti che alzano tutto il danno (servitori +25-28%, Spark +10%). Con i 2 punti che restano prendi 2 nodi Energy Shield (+34)."
+  },
+  "p-esC": {
+   "classe": 4,
+   "n": 1,
+   "mostra": "es",
+   "guadagno": "Energy Shield 201 → 241 più recupero di vita (PoB2 non lo calcola)",
+   "perche": "Il recupero di vita conta contro i colpi forti, ma PoB2 non sa misurarlo."
+  },
+  "hound_ms_brut2": {
+   "classe": 3,
+   "n": 5,
+   "servitore": "hound",
+   "guadagno": "DPS 117 → 265, vita effettiva 3.196 → 2.078 (PoB2)",
+   "perche": "Solo se il segugio non muore più spesso: Meat Shield I lo tiene vivo, Brutality II gli dà il doppio del danno."
+  },
+  "scarab10": {
+   "classe": 3,
+   "n": 7,
+   "perche": "Dopo il liv. 9: Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "spectre10": {
+   "classe": 2,
+   "n": 3,
+   "perche": "È la tua prima linea: a liv. 10 più vita e più danno, stesso Spirito. Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "fireball10": {
+   "classe": 3,
+   "n": 8,
+   "perche": "Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "rs10": {
+   "classe": 3,
+   "n": 9,
+   "perche": "Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "spark10": {
+   "classe": 3,
+   "n": 10,
+   "perche": "Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "wall10": {
+   "classe": 3,
+   "n": 11,
+   "perche": "Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "unearth10": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Serve una gemma grezza X (liv. 10), non IX."
+  },
+  "warrior9": {
+   "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
+  },
+  "warrior10": {
+   "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
+  }
+ }
+}
