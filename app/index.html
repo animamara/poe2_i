@@ -209,7 +209,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 .glist{display:flex;flex-direction:column;gap:8px}
 .cst{display:grid;grid-template-columns:26px 40px minmax(0,1fr) auto;gap:4px 12px;align-items:start;padding:12px 0;border-top:1px solid var(--line2)}.cst .n{font-size:18px;font-weight:700;color:#ffb27a}.cst .sup,.cg b{color:var(--fire3)}.cst .gain,.cg .gain{font-size:14px;font-weight:700;color:var(--okt)}
 .cst.primo{border:1px solid var(--fire);border-radius:10px;padding:12px;background:var(--box2)}.cg{margin:8px 0;padding:10px 12px;border-left:3px solid var(--fire);background:var(--box2);border-radius:0 8px 8px 0}
-@container main (max-width:560px){.cst{grid-template-columns:22px 40px minmax(0,1fr)}.cst .btn{grid-column:3;justify-self:start}}
+@container main (max-width:560px){.cst{grid-template-columns:22px 40px minmax(0,1fr)}.cst .btn{grid-column:3;justify-self:start}.cst .cstb{grid-column:3;flex-direction:row}}
 .rec{margin:16px 0;padding:14px;border:1px solid var(--line);border-left:3px solid #f2e07a;border-radius:10px;background:var(--box2);scroll-margin-top:12px}.rec h3{margin:0 0 4px;font-size:17px}.rec p{margin:0}
 .lnk{background:none;border:0;padding:8px 0;min-height:44px;color:#ffb27a;text-decoration:underline;font:inherit;text-align:left;cursor:pointer}
 .recr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,3fr);gap:2px 14px;padding:9px 0;border-top:1px solid var(--line2);font-size:15px}.rec .recr:first-of-type{margin-top:10px}.recr .small{display:block}.rec ul{margin:8px 0;padding-left:18px;font-size:14px}
@@ -418,6 +418,7 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
  .crq label{grid-template-columns:28px minmax(0,1fr)}.crq b{grid-column:2}
  .crx thead{display:none}.crx tr{display:block;padding:10px 0;border-top:1px solid var(--line2)}.crx td{display:block;border:0;padding:2px 0}.crx td:first-child{font-weight:700}.crx td[data-l]::before{content:attr(data-l) ": ";color:var(--mut)}#crDet{scroll-margin-top:140px}}
 .crpo{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.crpo span{font-size:.78rem;font-weight:700;padding:1px 7px;border-radius:9px;border:1px solid}.crpo .forza{color:#ff8a7a;border-color:#ff8a7a66;background:#ff8a7a1a}.crpo .intelligenza{color:#7ab4ff;border-color:#7ab4ff66;background:#7ab4ff1a}.crpo .destrezza{color:#7ee08a;border-color:#7ee08a66;background:#7ee08a1a}.crpo .spirito{color:#e6c86e;border-color:#e6c86e66;background:#e6c86e1a}.crpo .livelli{color:#d59cff;border-color:#d59cff66;background:#d59cff1a}.crpo .nulla{color:var(--mut,#999);border-color:#8884;font-weight:400}
+.cstb{display:flex;flex-direction:column;gap:6px;align-self:start}.btn.sec{background:transparent;border:1px solid #8886;color:var(--mut,#bbb)}
 </style>
 </head>
 <body>
@@ -598,6 +599,7 @@ function prioFatto(o,G){ // motivo per cui l'opzione non serve adesso, oppure nu
  if(g&&g.liv>=+m[2])return `già fatto: è a liv. ${g.liv}`;
  if(g&&g.srvDef[0]>0&&g.srv===0)return 'adesso non lo evochi';
  if((CFG.presi||[]).includes(o.id))return 'già preso';
+ if((CFG.scartati||[]).includes(o.id))return "l'hai scartato tu";
  if(o.castone){const s=G.find(x=>x.id===o.castone.gemma);if((CFG.castoni||[]).includes(o.id)||s?.sup.includes(o.castone.supporto))return 'già fatto';
   if(s&&s.srvDef?.[0]>0&&s.srv===0)return 'adesso non lo evochi';
   if((CFG.castoni||[]).some(id=>opt2(id)?.castone?.gemma===o.castone.gemma))return 'il 3° castone di questa gemma è già usato';
@@ -626,12 +628,13 @@ function ordinePassivi(){const f=(D.up?.fasce||[]).find(x=>x.opzioni.some(o=>o.t
 function ordineCastoni(){const f=(D.up?.fasce||[]).find(x=>x.opzioni.some(o=>o.castone));if(!f)return{castoni:[],no:[]};const L=prioLista(f);return{castoni:L.castoni,no:L.no.filter(x=>x.o.castone)}}
 const chipAttr=k=>{const [u,m]=capV(k);return u>=m?`<span class="chip c-bad">${ATTRN[k]} ${esc(u)}/${esc(m)}: piena, libera prima uno slot</span>`:`<span class="chip c-off">${ATTRN[k]}: ${esc(m-u)} slot liberi</span>`};
 const altreHtml=x=>(x.v.altre||[]).length?`<div class="small mut">Perché non altro: ${x.v.altre.map(([n,p])=>`<b>${esc(n)}</b> ${esc(p)}`).join('; ')}.</div>`:'';
-function castoniHtml(){const {castoni}=ordineCastoni(),fatti=(CFG.castoni||[]).map(opt2).filter(Boolean),G=gemList();if(!castoni.length&&!fatti.length)return'';
+function castoniHtml(){const {castoni}=ordineCastoni(),fatti=(CFG.castoni||[]).map(opt2).filter(Boolean),scart=(CFG.scartati||[]).map(opt2).filter(o=>o?.castone),G=gemList();if(!castoni.length&&!fatti.length&&!scart.length)return'';
  const nome=o=>{const g=G.find(g=>g.id===o.castone.gemma);return g?nomeG(g):o.titolo.replace(/^3° castone |:.*$/g,'')};
  return `<h3 id="castH" class="prh" style="margin-top:0;scroll-margin-top:16px">Dove usare il prossimo castone</h3>
- <p class="small mut" style="margin:0 0 8px">Ogni Lesser Jeweller's Orb apre il 3° castone di una gemma. Parti dalla prima riga. Quando l'hai fatto, segnalo e passa avanti la successiva. <span class="chip c-verif">DA VERIFICARE</span> ${srcLine([],CALC)}</p>
- ${castoni.map((x,i)=>`<div class="cst${i?'':' primo'}"><span class="n">${i+1}</span>${gemIcon(x.o.castone.gemma,40)}<div><b>${esc(nome(x.o))}</b> <span class="mut">→ metti</span> <b class="sup">${esc(x.o.castone.supporto)}</b> ${chipAttr(x.o.castone.attr)}<div class="gain">${esc(x.g)}</div><div class="small">${esc(x.v.perche||'')}</div>${altreHtml(x)}</div><button type="button" class="btn" data-cast="${esc(x.o.id)}">Fatto</button></div>`).join('')}
+ <p class="small mut" style="margin:0 0 8px">Ogni Lesser Jeweller's Orb apre il 3° castone di una gemma. Parti dalla prima riga. Quando l'hai fatto, segnalo: passa avanti la successiva. Se non ti convince, scartalo. <span class="chip c-verif">DA VERIFICARE</span> ${srcLine([],CALC)}</p>
+ ${castoni.map((x,i)=>`<div class="cst${i?'':' primo'}"><span class="n">${i+1}</span>${gemIcon(x.o.castone.gemma,40)}<div><b>${esc(nome(x.o))}</b> <span class="mut">→ metti</span> <b class="sup">${esc(x.o.castone.supporto)}</b> ${chipAttr(x.o.castone.attr)}<div class="gain">${esc(x.g)}</div><div class="small">${esc(x.v.perche||'')}</div>${altreHtml(x)}</div><div class="cstb"><button type="button" class="btn" data-cast="${esc(x.o.id)}">Fatto</button><button type="button" class="btn sec" data-scarta="${esc(x.o.id)}">Scarta</button></div></div>`).join('')}
  ${fatti.length?`<p class="small" style="margin:8px 0">Già fatti: ${fatti.map(o=>`<b>${esc(nome(o))}</b> con ${esc(o.castone.supporto)} <button type="button" class="ap-link" data-cast="${esc(o.id)}">annulla</button>`).join(' · ')}. I DPS si aggiornano con il prossimo export PoB2.</p>`:''}
+ ${scart.length?`<p class="small" style="margin:8px 0">Scartati da te: ${scart.map(o=>`<b>${esc(nome(o))}</b> con ${esc(o.castone.supporto)} <button type="button" class="ap-link" data-scarta="${esc(o.id)}">riprendi</button>`).join(' · ')}.</p>`:''}
  <p class="small mut" style="margin:8px 0 18px">Fuori dall'elenco: Infernal Hound, i suoi castoni si sbloccano salendo di livello; Skeletal Warrior, viene dallo scettro e non so se l'orb funziona.</p>`}
 /* lo stesso consiglio dentro la scheda della gemma */
 function castoneGemma(g){const L=ordineCastoni().castoni,i=L.findIndex(x=>x.o.castone.gemma===g.id);if(i<0){const f=(CFG.castoni||[]).map(opt2).find(o=>o?.castone?.gemma===g.id);return f?`<div class="cg">3° castone: <b>${esc(f.castone.supporto)}</b>, fatto</div>`:''}
@@ -1441,6 +1444,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#spMore')){spN+=20;renderSpLista();return}
  if(q('#spClr')){spQ='';spN=20;$('#spQ').value='';renderSpLista();$('#spQ').focus();return}
  if(x=q('[data-bk]')){const k=x.dataset.bk,v=x.dataset.bv;CFG.basi={...basi(),[k]:k==='risorsa'&&basi()[k]===v?null:v};saveCfg();renderGuide();document.querySelector(`[data-bk="${k}"][data-bv="${v}"]`)?.focus({preventScroll:true});return}
+ if(x=q('[data-scarta]')){const id=x.dataset.scarta,C=CFG.scartati||[];CFG.scartati=C.includes(id)?C.filter(y=>y!==id):[...C,id];saveCfg();renderUp();renderGemme();renderServ();$('#gemme #castH')?.focus?.({preventScroll:true});return}
  if(x=q('[data-cast]')){const id=x.dataset.cast,C=CFG.castoni||[];CFG.castoni=C.includes(id)?C.filter(y=>y!==id):[...C,id];saveCfg();renderUp();renderGemme();renderServ();$('#gemme [data-cast]')?.focus({preventScroll:true});return}
  if(q('[data-gocast]')){const sc=$('#gemme');if(sc.classList.contains('collapsed'))setColl(sc,false);$('#castH')?.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(x=q('[data-ruo]')){const [id,k]=x.dataset.ruo.split(':'),R=ruoliDi(id),n=R.includes(k)?R.filter(y=>y!==k):[...R,k].slice(-2);CFG.ruoli={...CFG.ruoli,[id]:n};saveCfg();renderServ();renderUp();renderGemme();document.querySelector(`[data-ruo="${id}:${k}"]`)?.focus({preventScroll:true});return}
@@ -1459,7 +1463,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bImpOk')){try{const c=JSON.parse($('#impTxt').value);if(c.schema!=='config/v1')throw 0;delete c.schema;delete c.esportato;CFG=c;saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Configurazione importata.</p>'}catch(e){$('#impMsg').textContent='Formato non riconosciuto: serve un testo esportato da qui.';$('#impMsg').style.color='var(--badt)'}return}
  if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, le basi della build, i ruoli dei servitori, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
  if(q('#bResetNo')){$('#ioBox').innerHTML='';return}
- if(q('#bResetOk')){CFG={basi:CFG.basi,ruoli:CFG.ruoli,rivaluta:CFG.rivaluta,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
+ if(q('#bResetOk')){CFG={scartati:CFG.scartati,basi:CFG.basi,ruoli:CFG.ruoli,rivaluta:CFG.rivaluta,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
  if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;fascia=-1;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}

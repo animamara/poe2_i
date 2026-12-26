@@ -78,24 +78,12 @@
    "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
   },
   "spark_cd": {
-   "classe": 1,
-   "n": 1,
-   "perche": "Projectile Acceleration in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 17% (266 → 311) e consuma meno mana.",
-   "altre": [
-    [
-     "Projectile Acceleration (oggi)",
-     "proiettili più veloci, nessun danno in più in PoB2"
-    ],
-    [
-     "Unleash",
-     "più danno, ma il consumo di mana sale del 50%"
-    ]
-   ]
+   "no": "preferisci tenere i critici su Spark, che lanci di continuo (Giuseppe, 26/12): Controlled Destruction li toglie"
   },
   "fireball_cc": {
-   "classe": 3,
-   "n": 6,
-   "perche": "Considered Casting al posto di Unleash: 487 → 496 e meno consumo di mana. Il mana ora basta: non è urgente.",
+   "classe": 1,
+   "n": 3,
+   "perche": "Hai scelto tu Considered Casting su Fireball, lenta (26/12): 487 → 496 e meno mana di Unleash.",
    "altre": [
     [
      "Unleash (oggi)",

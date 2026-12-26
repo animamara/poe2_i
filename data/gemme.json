@@ -130,22 +130,18 @@
   },
   {
    "gemma": "Spark",
-   "ruolo": "Abilità principale (attraverso Flame Wall)",
+   "ruolo": "Abilità principale (attraverso Flame Wall), lancio frequente con critici",
    "supporti_attuali": [
     "Rapid Casting I",
     "Pierce I",
     "Projectile Acceleration"
    ],
-   "togli": [
-    "Projectile Acceleration"
-   ],
-   "supporti": [
-    "Controlled Destruction"
-   ],
+   "togli": [],
+   "supporti": [],
    "dps_pob2_prima": 265.81,
-   "dps_pob2_dopo": 311.26,
+   "dps_pob2_dopo": 265.81,
    "chiave_gioco": "dps:Spark",
-   "perche": "Hai messo Pierce I al posto di Minion Pact (con Minion Pact era 347,7, ma toglieva vita ai servitori). Projectile Acceleration in PoB2 non aggiunge danno: Controlled Destruction al suo posto 265,8 → 311,3 e meno mana. Passare attraverso Flame Wall lo porta da 141,3 a 265,8.",
+   "perche": "Tieni i critici (scelta tua, 26/12): niente Controlled Destruction, che li toglie (in PoB2 darebbe 311,3). Con Minion Pact era 347,7, ma toglieva vita ai servitori. Passare attraverso Flame Wall lo porta da 141,3 a 265,8.",
    "costo": "mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -174,18 +170,22 @@
   },
   {
    "gemma": "Fireball",
-   "ruolo": "Boss e situazioni difficili",
+   "ruolo": "Boss e situazioni difficili, lancio lento",
    "supporti_attuali": [
     "Controlled Destruction",
     "Ignite II",
     "Unleash"
    ],
-   "togli": [],
-   "supporti": [],
+   "togli": [
+    "Unleash"
+   ],
+   "supporti": [
+    "Considered Casting"
+   ],
    "dps_pob2_prima": 486.76,
-   "dps_pob2_dopo": 486.76,
+   "dps_pob2_dopo": 496.01,
    "chiave_gioco": "dps:Fireball",
-   "perche": "Liv. 9 con Ignite II. Fire Attunement al posto di Ignite II darebbe 571,6. Unleash vale +16,5% ma costa il 50% di mana in più.",
+   "perche": "Liv. 9 con Ignite II. Fire Attunement al posto di Ignite II darebbe 571,6. Unleash vale +16,5% ma costa il 50% di mana in più: con Considered Casting, come hai scelto (26/12), 496,0 e meno mana.",
    "costo": "mana a lancio (+50% con Unleash)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,

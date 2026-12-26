@@ -46,7 +46,7 @@ mosse = [{'t': f"Passivo {c['nome']} ({len(c['path'])} punt{'o' if len(c['path']
 cats.append({'id': 'mana', 'gruppo': 'Risorse', 'nome': 'Mana', 'stato': 'critica' if reg < cost else 'occhio' if reg < cost * 1.2 else 'ok',
   'vedo': [{'k': 'Rigenerazione', 'v': f"{f(reg)} al secondo", 'c': 'ink'}, {'k': 'Spark lanciato di continuo', 'v': f"{f(cost)} al secondo", 'c': 'ink'},
            {'k': 'Saldo', 'v': f"{'+' if reg>=cost else '−'}{f(abs(reg-cost))} al secondo", 'c': 'bad' if reg < cost else 'ok'}, {'k': 'Mana massimo', 'v': f(b['Mana'], 0), 'c': 'ink'}],
-  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'il costo sale con il livello', 'n': 'Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma circa quanto rigeneri. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo.'}], 'opzioni': ['spark_cd', 'fireball_cc', 'p-manab']})
+  'mosse': mosse + [{'t': 'Attenzione quando alzi le gemme', 'd': 'il costo sale con il livello', 'n': 'Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma circa quanto rigeneri. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo.'}], 'opzioni': ['fireball_cc', 'p-manab']})
 # Attributi
 I, S = b['Int'], b['Str']; ir = req['int_req']
 cap = st.get('capacita_supporti')  # non nell'export: valori da Configurazione nell'app
