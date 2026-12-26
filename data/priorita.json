@@ -12,13 +12,13 @@
   },
   "scarab": {
    "classe": 2,
-   "n": 1,
-   "perche": "Prima gemma grezza IX: è l'altro tank, a liv. 9 guadagna vita (+15%) e danno (+23%), stesso Spirito."
+   "n": 2,
+   "perche": "Già a 9: il liv. 10 serve una gemma grezza X."
   },
   "fireball": {
    "classe": 3,
    "n": 2,
-   "perche": "Seconda gemma grezza IX: è il tuo colpo più forte sui boss, a liv. 9 il guadagno più grande in valore assoluto."
+   "perche": "Già a 9: il liv. 10 serve una gemma grezza X."
   },
   "wall": {
    "classe": 3,
@@ -44,19 +44,19 @@
   },
   "rs": {
    "classe": 3,
-   "n": 3,
-   "perche": "Terza gemma grezza IX: con Feeding Frenzy ogni spirito rende di più."
+   "n": 1,
+   "perche": "Prossima gemma grezza IX: con Feeding Frenzy ogni spirito rende di più (95 → 118)."
   },
   "unearth": {
    "classe": 4,
    "n": 2,
-   "perche": "Quarta gemma grezza IX: danno di contorno."
+   "perche": "Dopo i Raging Spirits; se lo sostituisci con Elemental Weakness non serve."
   },
   "p-manab": {
    "classe": 4,
    "n": 2,
    "guadagno": "Mana 39,4 → più rigenerazione (PoB2)",
-   "perche": "Il mana ora basta (rigeneri 39,4, Spark di continuo ne consuma 28,8): non serve adesso."
+   "perche": "Il mana basta: non serve adesso."
   },
   "p-int": {
    "no": "hai già 72 Intelligenza: bastano per le gemme fino a liv. 10"
@@ -74,13 +74,13 @@
    "classe": 3,
    "n": 4,
    "servitore": "scarab",
-   "guadagno": "Vita effettiva +25% (PoB2)",
+   "guadagno": "Vita effettiva 2.198 → 2.746, +25% (PoB2)",
    "perche": "Oggi la prima linea regge: se inizia a cadere, passa davanti agli incantesimi."
   },
   "spark_cd": {
    "classe": 1,
    "n": 1,
-   "perche": "Projectile Acceleration, nel terzo castone, in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 17% (348 → 406) e consuma meno mana.",
+   "perche": "Projectile Acceleration in PoB2 non aggiunge danno. Controlled Destruction al suo posto alza Spark del 17% (266 → 311) e consuma meno mana.",
    "altre": [
     [
      "Projectile Acceleration (oggi)",
@@ -95,7 +95,7 @@
   "fireball_cc": {
    "classe": 3,
    "n": 6,
-   "perche": "Unleash costa il 50% di mana in più. Considered Casting al suo posto dà poco più danno (504 → 510) e meno consumo: ora il mana basta, quindi non è urgente.",
+   "perche": "Considered Casting al posto di Unleash: 487 → 496 e meno consumo di mana. Il mana ora basta: non è urgente.",
    "altre": [
     [
      "Unleash (oggi)",
@@ -154,46 +154,25 @@
    "classe": 2,
    "n": 0,
    "servitore": "spectre",
-   "perche": "Hai già la gemma: il Plague Harvester passa da 204 a 249 senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
-  },
-  "p-esA": {
-   "classe": 1,
-   "n": 1,
-   "mostra": "es",
-   "guadagno": "Energy Shield 201 → 297, rigenerazione mana +4,7 al secondo (PoB2)",
-   "perche": "Hai chiesto di rinforzare la difesa: entro 6 punti non ci sono nodi di vita né di resistenze, questo è il guadagno di difesa più grande senza perdere mana."
-  },
-  "p-esB": {
-   "classe": 1,
-   "n": 2,
-   "mostra": "es",
-   "guadagno": "Energy Shield 201 → 326, mana massimo −39 (PoB2)",
-   "perche": "Più scudo dell'opzione sopra, ma Melding toglie il 10% del mana massimo."
+   "perche": "Hai già la gemma: il Plague Harvester passa da 202 a 248 senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
   },
   "p-smd2": {
    "classe": 3,
    "n": 1,
    "mostra": "dps:Spectre: Plague Harvester",
-   "perche": "4 punti che alzano tutto il danno (servitori +25-28%, Spark +10%). Con i 2 punti che restano prendi 2 nodi Energy Shield (+34)."
-  },
-  "p-esC": {
-   "classe": 4,
-   "n": 1,
-   "mostra": "es",
-   "guadagno": "Energy Shield 201 → 241 più recupero di vita (PoB2 non lo calcola)",
-   "perche": "Il recupero di vita conta contro i colpi forti, ma PoB2 non sa misurarlo."
+   "perche": "3 punti (l'Attribute l'hai già preso) che alzano tutto il danno: servitori +25%, Spark +10%."
   },
   "hound_ms_brut2": {
    "classe": 3,
    "n": 5,
    "servitore": "hound",
-   "guadagno": "DPS 117 → 265, vita effettiva 3.196 → 2.078 (PoB2)",
+   "guadagno": "DPS 115 → 263, vita effettiva 3.377 → 2.195 (PoB2)",
    "perche": "Solo se il segugio non muore più spesso: Meat Shield I lo tiene vivo, Brutality II gli dà il doppio del danno."
   },
   "scarab10": {
    "classe": 3,
    "n": 7,
-   "perche": "Dopo il liv. 9: Serve una gemma grezza X (liv. 10), non IX."
+   "perche": "Serve una gemma grezza X (liv. 10)."
   },
   "spectre10": {
    "classe": 2,
@@ -230,6 +209,46 @@
   },
   "warrior10": {
    "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
+  },
+  "p-ins": {
+   "classe": 1,
+   "n": 1,
+   "mostra": "es",
+   "guadagno": "Energy Shield 230 → 262, più rigenerazione mana (PoB2)",
+   "perche": "Difesa prima di tutto: completa il ramo Energy Shield che hai iniziato, con il prossimo punto."
+  },
+  "p-es2": {
+   "classe": 1,
+   "n": 2,
+   "mostra": "es",
+   "guadagno": "Energy Shield 230 → 264 (PoB2)",
+   "perche": "Altri 2 nodi di scudo vicini a quelli presi."
+  },
+  "p-recoup": {
+   "classe": 4,
+   "n": 1,
+   "mostra": "es",
+   "guadagno": "recupero di vita (PoB2 non lo calcola)",
+   "perche": "Il recupero di vita conta contro i colpi forti, ma PoB2 non sa misurarlo."
+  },
+  "elw": {
+   "classe": 3,
+   "n": 0,
+   "perche": "Lo vuoi provare tu: in PoB2 è il guadagno di danno più grande (Spark +48%, Fireball +48%). Vale sui nemici maledetti, quindi soprattutto sui boss."
+  },
+  "spark_mp": {
+   "no": "l'hai tolto tu: toglie vita ai servitori a ogni lancio"
+  },
+  "fireball_fa": {
+   "classe": 3,
+   "n": 7,
+   "perche": "Fire Attunement rendeva di più in PoB2 (487 → 572). Se hai messo Ignite II per un motivo in gioco, tienilo."
+  },
+  "fw_ignite2": {
+   "no": "Magnified Area allarga il muro: per i proiettili conta più del danno del muro"
+  },
+  "unearth_brut": {
+   "no": "Infernal Legion ti sta piacendo in gioco: PoB2 non lo misura del tutto"
   }
  }
 }

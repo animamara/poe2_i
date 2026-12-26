@@ -1,11 +1,12 @@
 {
  "schema": "versione/v1",
- "versione": "v5.17 · 25/12/2026",
- "id": "2026-12-25-v5.17",
+ "versione": "v5.18 · 26/12/2026",
+ "id": "2026-12-26-v5.18",
  "novita": [
-  "Nuovo export del 25/12 sera: liv. 37, Meat Shield I sull'Infernal Hound, Feeding Frenzy I sui Raging Spirits, Ignite II su Flame Wall",
-  "Gemme grezze IX: in Cosa migliorare e in Gemme l'ordine in cui usarle (Adorned Scarab, Fireball, Raging Spirits, Unearth)",
-  "6 punti passivi: opzioni di difesa (Insightfulness + Energy Shield, Melding, Taut Flesh) e di danno (Emboldening Lead)",
-  "Infernal Hound: confronto Meat Shield I / Brutality II con vita effettiva e DPS"
+  "Nuovo export del 26/12 (liv. 38) con le gemme ribilanciate: è la nuova base dei consigli",
+  "Elemental Weakness al posto di Unearth come prova, con il confronto PoB2",
+  "Equipaggiamento in «Cosa migliorare» e «Debolezze» nello stesso ordine della pagina Crafting: guanti per primi",
+  "Passivi: prima la difesa (Insightfulness, Energy Shield)",
+  "Crafting: per ogni pezzo che indossi, cosa porta oggi (Forza, Intelligenza, Destrezza, Spirito, livelli alle gemme)"
  ]
 }

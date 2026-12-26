@@ -417,6 +417,7 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
  .crt{grid-template-columns:84px minmax(0,1fr);gap:12px}.crt h2{font-size:23px}
  .crq label{grid-template-columns:28px minmax(0,1fr)}.crq b{grid-column:2}
  .crx thead{display:none}.crx tr{display:block;padding:10px 0;border-top:1px solid var(--line2)}.crx td{display:block;border:0;padding:2px 0}.crx td:first-child{font-weight:700}.crx td[data-l]::before{content:attr(data-l) ": ";color:var(--mut)}#crDet{scroll-margin-top:140px}}
+.crpo{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.crpo span{font-size:.78rem;font-weight:700;padding:1px 7px;border-radius:9px;border:1px solid}.crpo .forza{color:#ff8a7a;border-color:#ff8a7a66;background:#ff8a7a1a}.crpo .intelligenza{color:#7ab4ff;border-color:#7ab4ff66;background:#7ab4ff1a}.crpo .destrezza{color:#7ee08a;border-color:#7ee08a66;background:#7ee08a1a}.crpo .spirito{color:#e6c86e;border-color:#e6c86e66;background:#e6c86e1a}.crpo .livelli{color:#d59cff;border-color:#d59cff66;background:#d59cff1a}.crpo .nulla{color:var(--mut,#999);border-color:#8884;font-weight:400}
 </style>
 </head>
 <body>
@@ -1219,6 +1220,7 @@ function renderEquip(){const E=D.eq;if(!E)return;const a=D.up?.attuale||{},rm=re
 /* ---------- Crafting (24/12): data/crafting.json da tools/genera_crafting.py ---------- */
 let crF=null,crP=ls.get('crP','guanti'),crOn=new Set(ls.get('crOn',[]));
 const crKey=n=>n.toLowerCase().replace(/[^a-z]+/g,'_');
+const crPorta=(p,lungo)=>{const L=p.porta||[];if(!L.length)return lungo?`<div class="crpo"><span class="nulla">Oggi non porta attributi, Spirito né livelli: puoi cambiarlo senza perderli</span></div>`:'';return `<div class="crpo" aria-label="Cosa porta oggi">${lungo?'<b class="small">Porta oggi:</b> ':''}${L.map(x=>`<span class="${esc(x.k)}">${esc(x.t)}${lungo&&x.dove?` (${esc(x.dove)})`:''}</span>`).join('')}</div>${lungo?`<p class="small mut">${esc(D.craft.porta_nota||'')}</p>`:''}`};
 const crArt=k=>`<span class="cra">${D.craft.img[k]?`<img src="${esc(D.craft.img[k])}" alt="">`:''}</span>`;
 const crLiv=()=>CFG.liv??D.stato?.personaggio?.livello??1;
 const crOra=()=>{const F=D.craft.fasce,l=crLiv();let i=0;F.forEach((f,j)=>{if(l>=f.da)i=j});return i};
@@ -1241,7 +1243,7 @@ const crInd=(p,r)=>{const i=r.ind;if(!i)return '';return `<div class="cri2"><h3>
  <p class="small mut" style="margin-top:8px">Ha un solo affisso? Prova prima un Orb of Augmentation. È già raro? Valgono le stesse regole, e deve avere un posto libero (massimo 3 prefissi e 3 suffissi). T1 è il tier migliore, come lo mostra il gioco. Gli affissi vengono da RankedBoost, i valori minimi li ho scelti io sui dati di PoB2.</p></div>`};
 const crBreve=()=>`<details class="box" id="crBreve"><summary>Indispensabili di tutti i pezzi, fascia ${esc(D.craft.fasce[crF].nome)}</summary><table class="crx"><thead><tr><th>Pezzo</th><th>Base</th><th>Livello oggetto</th><th>Da magico deve avere</th></tr></thead><tbody>${D.craft.pezzi.map(p=>{const r=p.percorsi[crF];return `<tr><td><b>${esc(p.nome)}</b></td>${r?.ind?`<td data-l="Base">${esc(r.basi.map(b=>b.n).join(' o '))}</td><td data-l="Livello oggetto">${esc(r.ind.il)}+</td><td data-l="Deve avere">${crAff(r.ind,false)}</td>`:`<td colspan="3" class="mut">Non serve una base nuova in questa fascia.</td>`}</tr>`}).join('')}</tbody></table></details>`;
 function renderCrDet(){const el=$('#crDet');if(!el)return;const C=D.craft,p=C.pezzi.find(x=>x.k===crP),r=p.percorsi[crF],qui=crF===crOra()&&crF===C.fascia_verdetti,T=D.deb?.attributi||{},att={For:T.forza,Int:T.intelligenza,Des:T.destrezza};
- let h=`<div class="crt">${crArt(crImg(p,crF))}<div><h2>${esc(p.nome)}</h2><p class="mut">Ora: ${esc(p.ora)}, livello oggetto ${esc(p.liv.join(' e '))}</p>${qui?`<p class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</p><p>${esc(p.verdetto[2])}</p>`:''}</div></div>`;
+ let h=`<div class="crt">${crArt(crImg(p,crF))}<div><h2>${esc(p.nome)}</h2><p class="mut">Ora: ${esc(p.ora)}, livello oggetto ${esc(p.liv.join(' e '))}</p>${crPorta(p,true)}${qui?`<p class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</p><p>${esc(p.verdetto[2])}</p>`:''}</div></div>`;
  if(!r)h+=`<p class="crk">${esc(p.niente)}</p>`;
  else{h+=crInd(p,r);if(r.w&&!r.ind?.veste)h+=`<p class="crw">${esc(r.w)}</p>`;
   const G=crF<2?['Greater',18,75,12]:['Perfect',22,90,15],k=p.k,rune=['anelli','amuleto','cintura'].includes(k)?'Niente rune su questo pezzo.':k==='scettro'?`Poi runa di Intelligenza o Forza (${G[0]} Resolve o Robust, +${G[3]}).`:`Poi runa: ${G[0]} Desert, Glacial o Storm (+${G[1]}% a una resistenza)${k==='focus'?'':` o ${G[0]} Body (+${G[2]} vita)`}.`;
@@ -1252,7 +1254,7 @@ function renderCrDet(){const el=$('#crDet');if(!el)return;const C=D.craft,p=C.pe
   <li style="--c:var(--fire3)"><h3>Completa</h3><p class="orb">Fino a 2 Exalted Orb</p>${crUl([r.x])}<p class="small">${esc(rune)}</p><p class="stop"><b>Fermati</b> appena il pezzo ha ciò che ti serve.</p></li></ol>`}
  el.innerHTML=h+`<div style="margin-top:14px">${srcLine(r?C.fonti:[],'PoB2')}${r?' <span class="chip c-verif">DA VERIFICARE</span> <span class="small mut">passi delle guide adattati al tuo livello</span>':''}</div>`}
 function renderCrLista(){const el=$('#crLista');if(!el)return;const C=D.craft,qui=crF===crOra()&&crF===C.fascia_verdetti;
- el.innerHTML=C.pezzi.map(p=>`<button type="button" class="cri" data-crp="${esc(p.k)}" aria-pressed="${p.k===crP}">${crArt(crImg(p,crF))}<span><b>${esc(p.nome)}</b><small>${esc(p.ora)}</small>${qui?`<span class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</span>`:''}</span></button>`).join('');
+ el.innerHTML=C.pezzi.map(p=>`<button type="button" class="cri" data-crp="${esc(p.k)}" aria-pressed="${p.k===crP}">${crArt(crImg(p,crF))}<span><b>${esc(p.nome)}</b><small>${esc(p.ora)}</small>${crPorta(p,false)}${qui?`<span class="crv ${esc(p.verdetto[0])}">${esc(p.verdetto[1])}</span>`:''}</span></button>`).join('');
  $('#crFasce').innerHTML=C.fasce.map((f,i)=>`<button type="button" data-crf="${i}" aria-pressed="${i===crF}">${esc(f.nome)}</button>`).join('');
  {const b=$('#crBreveBox'),a=b.querySelector('details')?.open;b.innerHTML=crBreve();if(a)b.querySelector('details').open=true}
  $('#crNota').textContent=(crF===crOra()?'Sei qui. ':'')+C.fasce[crF].nota}

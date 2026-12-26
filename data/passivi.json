@@ -2,8 +2,8 @@
  "schema": "passivi/v1",
  "aggiornato": "2026-12-25",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 37,
- "presi": 49,
+ "livello": 38,
+ "presi": 55,
  "gruppi": [
   {
    "id": "quest",
@@ -120,6 +120,34 @@
      "icona": "img/passivi/energyshield.png"
     },
     {
+     "id": 48030,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 31644,
+     "nome": "Energy Shield Delay",
+     "tipo": "Piccolo",
+     "stats": [
+      "6% faster start of Energy Shield Recharge"
+     ],
+     "icona": "img/passivi/energyshieldnode.png"
+    },
+    {
+     "id": 41372,
+     "nome": "Energy Shield and Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased maximum Energy Shield",
+      "6% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
      "id": 14666,
      "nome": "Stun and Ailment Threshold from Energy Shield",
      "tipo": "Piccolo",
@@ -131,7 +159,7 @@
     }
    ],
    "totale": [
-    "73% increased maximum Energy Shield",
+    "98% increased maximum Energy Shield",
     "Add 20% of maximum Energy Shield to your Stun Threshold",
     "Add 20% of maximum Energy Shield to your Ailment Threshold",
     "+10 to Intelligence",
@@ -210,6 +238,16 @@
      "icona": "img/passivi/infernalistnode.png"
     },
     {
+     "id": 15358,
+     "nome": "Minion Life and Minion Revive Speed",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions have 8% increased maximum Life",
+      "Minions Revive 8% faster"
+     ],
+     "icona": "img/passivi/minionlife.png"
+    },
+    {
      "id": 4739,
      "nome": "Spell and Minion Damage",
      "tipo": "Piccolo",
@@ -241,8 +279,8 @@
     }
    ],
    "totale": [
-    "Minions have 47% increased maximum Life",
-    "Minions Revive 15% faster",
+    "Minions have 55% increased maximum Life",
+    "Minions Revive 23% faster",
     "Minions deal 74% increased Damage",
     "Minions have 4% increased Attack and Cast Speed",
     "44% increased Spell Damage"
@@ -469,6 +507,15 @@
      "icona": "img/passivi/plusattribute.png"
     },
     {
+     "id": 34058,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
      "id": 39037,
      "nome": "Attribute",
      "tipo": "Piccolo",
@@ -479,6 +526,15 @@
     },
     {
      "id": 39886,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 40783,
      "nome": "Attribute",
      "tipo": "Piccolo",
      "stats": [
@@ -515,7 +571,7 @@
     }
    ],
    "totale": [
-    "+35 to any Attribute"
+    "+45 to any Attribute"
    ]
   },
   {
@@ -546,7 +602,7 @@
   {
    "opzione": "p-int",
    "titolo": "«+5 a un attributo» su Intelligenza",
-   "descrizione": "1 punto: 10 nodi così accanto al tuo albero, scegli Intelligenza",
+   "descrizione": "1 punto: 9 nodi così accanto al tuo albero, scegli Intelligenza",
    "nota": null,
    "punti": 1,
    "nodi": [
@@ -564,8 +620,8 @@
   },
   {
    "opzione": "p-manab",
-   "titolo": "Mana Regeneration",
-   "descrizione": "3 punto (nodo 7971): 10% increased Mana Regeneration Rate",
+   "titolo": "Essence Infusion",
+   "descrizione": "3 punto (nodo 42077): 12% faster start of Energy Shield Recharge, +12 to Intelligence",
    "nota": null,
    "punti": 3,
    "nodi": [
@@ -600,31 +656,12 @@
    "affidabilita": "DA VERIFICARE"
   },
   {
-   "opzione": "p-esA",
-   "titolo": "Insightfulness + Energy Shield, difesa (6 punti)",
-   "descrizione": "Insightfulness, 3 nodi Energy Shield e rigenerazione mana, 2 nodi Energy Shield 15%",
-   "nota": "Entro 6 punti non ci sono nodi di vita né di resistenze: la difesa possibile è l'Energy Shield.",
-   "punti": 6,
+   "opzione": "p-ins",
+   "titolo": "Insightfulness (2 punti)",
+   "descrizione": "Il nodo Energy Shield e rigenerazione mana che manca e Insightfulness (Energy Shield 18%, rigenerazione mana 12%)",
+   "nota": "Completa il ramo che hai iniziato.",
+   "punti": 2,
    "nodi": [
-    {
-     "id": 48030,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 41372,
-     "nome": "Energy Shield and Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased maximum Energy Shield",
-      "6% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
     {
      "id": 6715,
      "nome": "Energy Shield and Mana Regeneration",
@@ -645,7 +682,17 @@
       "6% increased Intelligence"
      ],
      "icona": "img/passivi/energyshield.png"
-    },
+    }
+   ],
+   "affidabilita": "DA VERIFICARE"
+  },
+  {
+   "opzione": "p-es2",
+   "titolo": "Energy Shield 15% (2 punti)",
+   "descrizione": "2 nodi Energy Shield 15% vicino a quelli presi",
+   "nota": null,
+   "punti": 2,
+   "nodi": [
     {
      "id": 62436,
      "nome": "Energy Shield",
@@ -668,90 +715,12 @@
    "affidabilita": "DA VERIFICARE"
   },
   {
-   "opzione": "p-esB",
-   "titolo": "Melding + Insightfulness, più Energy Shield (6 punti)",
-   "descrizione": "Come sopra ma con Melding (+40% Energy Shield, -10% mana massimo) al posto di un nodo Energy Shield 15%",
-   "nota": "Mana massimo -39; la rigenerazione resta circa uguale.",
-   "punti": 6,
-   "nodi": [
-    {
-     "id": 48030,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 62436,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 3215,
-     "nome": "Melding",
-     "tipo": "Notable",
-     "stats": [
-      "40% increased maximum Energy Shield",
-      "10% reduced maximum Mana"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 41372,
-     "nome": "Energy Shield and Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased maximum Energy Shield",
-      "6% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 6715,
-     "nome": "Energy Shield and Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased maximum Energy Shield",
-      "6% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 116,
-     "nome": "Insightfulness",
-     "tipo": "Notable",
-     "stats": [
-      "18% increased maximum Energy Shield",
-      "12% increased Mana Regeneration Rate",
-      "6% increased Intelligence"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
    "opzione": "p-smd2",
-   "titolo": "Emboldening Lead, danno di servitori e incantesimi (4 punti)",
+   "titolo": "Emboldening Lead, danno di servitori e incantesimi (3 punti)",
    "descrizione": "2× Spell and Minion Damage (10%) e Emboldening Lead (servitori +30% danno se hai colpito di recente)",
-   "nota": "Con i 2 punti che restano: 2 nodi Energy Shield 15% (+34 ES). PoB2 considera che tu abbia colpito di recente.",
-   "punti": 4,
+   "nota": "Il primo nodo (Attribute) l'hai già preso: restano 3 punti. PoB2 considera che tu abbia colpito di recente.",
+   "punti": 3,
    "nodi": [
-    {
-     "id": 34058,
-     "nome": "Attribute",
-     "tipo": "Piccolo",
-     "stats": [
-      "+5 to any Attribute"
-     ],
-     "icona": "img/passivi/plusattribute.png"
-    },
     {
      "id": 36286,
      "nome": "Spell and Minion Damage",
@@ -785,41 +754,12 @@
    "affidabilita": "DA VERIFICARE"
   },
   {
-   "opzione": "p-esC",
-   "titolo": "Taut Flesh + Energy Shield (6 punti)",
-   "descrizione": "Taut Flesh (20% del danno fisico subito recuperato come vita), 2 nodi Life Recoup, 3 nodi Energy Shield",
-   "nota": "PoB2 non calcola il recupero di vita: il guadagno vero è più alto di quello mostrato.",
-   "punti": 6,
+   "opzione": "p-recoup",
+   "titolo": "Taut Flesh (3 punti)",
+   "descrizione": "Taut Flesh (20% del danno fisico subito recuperato come vita) e 2 nodi Life Recoup",
+   "nota": "PoB2 non calcola il recupero di vita: il guadagno vero non si vede nei numeri.",
+   "punti": 3,
    "nodi": [
-    {
-     "id": 48030,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 41372,
-     "nome": "Energy Shield and Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased maximum Energy Shield",
-      "6% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 6715,
-     "nome": "Energy Shield and Mana Regeneration",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased maximum Energy Shield",
-      "6% increased Mana Regeneration Rate"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
     {
      "id": 58090,
      "nome": "Life Recoup",

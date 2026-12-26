@@ -1,8 +1,8 @@
 {
  "attributi": {
-  "forza": 59.0,
+  "forza": 64.0,
   "intelligenza": 72.0,
-  "destrezza": 21.0,
+  "destrezza": 26.0,
   "req_forza": 50,
   "req_int": 57.0,
   "req_int_gemme9": 57,
@@ -92,13 +92,13 @@
      "bonus": "—"
     }
    ],
-   "base_forza": 37.0,
+   "base_forza": 42.0,
    "base_int": 50.0,
    "totali": [
     {
      "n": "Forza",
-     "att": 59.0,
-     "alt": "56-64",
+     "att": 64.0,
+     "alt": "61-69",
      "req": "50 richiesti"
     },
     {
@@ -109,16 +109,16 @@
     },
     {
      "n": "Destrezza",
-     "att": 21.0,
-     "alt": "21",
+     "att": 26.0,
+     "alt": "26",
      "req": "15 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
-   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 37 Forza e 50 Int di base (classe + albero) più i nuovi pezzi."
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 42 Forza e 50 Int di base (classe + albero) più i nuovi pezzi."
   }
  },
  "schema": "debolezze/v1",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-26",
  "categorie": [
   {
    "id": "res",
@@ -149,9 +149,19 @@
    ],
    "mosse": [
     {
-     "t": "Amuleto (Kraken Pendant)",
-     "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +12, e il fuoco è a 36%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
+     "t": "Guanti (Rift Claw)",
+     "d": "rifai per primo",
+     "n": "Oggetto di livello 6: è il pezzo più vecchio che porti. Rifallo con resistenza al fuoco: oggi il fuoco è a 36% e il freddo a 42%. I passi sono nella pagina Crafting."
+    },
+    {
+     "t": "Focus (Loath Charm)",
+     "d": "rifai",
+     "n": "Oggetto di livello 9: il 10% di danno incantesimi può diventare 16-17%. Rifallo con resistenza al fuoco: oggi il fuoco è a 36% e il freddo a 42%. I passi sono nella pagina Crafting."
+    },
+    {
+     "t": "Stivali (Victory Pace)",
+     "d": "rifai",
+     "n": "Dal livello oggetto 33 la velocità passa da 15% a 20%. Rifallo con resistenza al fuoco: oggi il fuoco è a 36% e il freddo a 42%. I passi sono nella pagina Crafting."
     }
    ],
    "opzioni": []
@@ -164,7 +174,7 @@
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "39,4 al secondo",
+     "v": "40,8 al secondo",
      "c": "ink"
     },
     {
@@ -174,25 +184,25 @@
     },
     {
      "k": "Saldo",
-     "v": "+10,6 al secondo",
+     "v": "+12,0 al secondo",
      "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "394",
+     "v": "398",
      "c": "ink"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Mana Regeneration (3 punti)",
-     "d": "39,4 → 42,6 /s",
-     "n": "10% increased Mana Regeneration Rate (nodo 7971)."
+     "t": "Passivo Essence Infusion (3 punti)",
+     "d": "40,8 → 46,5 /s",
+     "n": "12% faster start of Energy Shield Recharge, +12 to Intelligence (nodo 42077)."
     },
     {
-     "t": "Passivo Mana Regeneration (2 punti)",
-     "d": "39,4 → 41,0 /s",
-     "n": "10% increased Mana Regeneration Rate (nodo 43576)."
+     "t": "Passivo Insightfulness (2 punti)",
+     "d": "40,8 → 44,5 /s",
+     "n": "18% increased maximum Energy Shield, 12% increased Mana Regeneration Rate, 6% increased Intelligence (nodo 116)."
     },
     {
      "t": "Attenzione quando alzi le gemme",
@@ -224,13 +234,13 @@
     },
     {
      "k": "Forza (serve 50)",
-     "v": "59 · margine 9",
-     "c": "warn"
+     "v": "64 · margine 14",
+     "c": "ok"
     },
     {
      "k": "Pezzi da cui dipendi per gli attributi",
-     "v": "Anello 2 (For +10), Cintura (For +12)",
-     "c": "warn"
+     "v": "nessuno",
+     "c": "ok"
     },
     {
      "k": "Supporti Forza / Destrezza",
@@ -240,30 +250,20 @@
    ],
    "mosse": [
     {
-     "t": "Cintura Cataclysm Locket: ti tiene la Forza",
-     "d": "+12 For",
-     "n": "Senza questo pezzo scendi a 47, sotto i 50 richiesti: il sostituto deve darne almeno 3. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
-     "t": "Anello 2 Searing Sapphire Ring of the Wrestler: ti tiene la Forza",
-     "d": "+10 For",
-     "n": "Senza questo pezzo scendi a 49, sotto i 50 richiesti: il sostituto deve darne almeno 1. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
      "t": "«+5 a un attributo» (1 punto)",
      "d": "+5 Int o For",
-     "n": "10 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 77: le gemme a liv. 10 (liv. 36) ne chiedono 65."
+     "n": "9 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 77: le gemme a liv. 10 (liv. 36) ne chiedono 65."
     },
     {
-     "t": "Breath of Ice (3 punti)",
-     "d": "+10 Int",
-     "n": "15% increased Cold Damage, Damage Penetrates 15% Cold Resistance, +10 to Intelligence."
+     "t": "Essence Infusion (3 punti)",
+     "d": "+28 Int",
+     "n": "12% faster start of Energy Shield Recharge, +12 to Intelligence."
     }
    ],
    "opzioni": [
     "p-int"
    ],
-   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 9 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
+   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 14 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
   },
   {
    "id": "vita",
@@ -273,12 +273,12 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "619",
+     "v": "641",
      "c": "ink"
     },
     {
      "k": "Energy Shield",
-     "v": "201",
+     "v": "230",
      "c": "ink"
     },
     {
@@ -287,27 +287,27 @@
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 37",
+     "k": "Riferimento delle guide al liv. 38",
      "v": "manca",
      "c": "miss"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Energy Shield (3 punti, nodo 3215)",
-     "d": "ES 201 → 282",
+     "t": "Passivo Energy Shield (2 punti, nodo 3215)",
+     "d": "ES 230 → 293",
      "n": "40% increased maximum Energy Shield · 10% reduced maximum Mana."
     },
     {
-     "t": "Passivo Energy Shield (2 punti, nodo 62436)",
-     "d": "ES 201 → 235",
+     "t": "Passivo Energy Shield (1 punto, nodo 62436)",
+     "d": "ES 230 → 247",
      "n": "15% increased maximum Energy Shield."
     }
    ],
    "opzioni": [
-    "p-esA",
-    "p-esB",
-    "p-esC"
+    "p-ins",
+    "p-es2",
+    "p-recoup"
    ]
   },
   {
@@ -344,17 +344,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "348,4",
+     "v": "265,8",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "504,3",
+     "v": "486,8",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "203,5",
+     "v": "202,3",
      "c": "ink"
     }
    ],
@@ -366,9 +366,9 @@
     }
    ],
    "opzioni": [
+    "elw",
     "ph_muster",
-    "scarab9",
-    "fireball9",
+    "rs9",
     "p-smd2"
    ]
   }

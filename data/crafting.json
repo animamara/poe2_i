@@ -350,6 +350,12 @@
       "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
      }
     }
+   ],
+   "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +7"
+    }
    ]
   },
   {
@@ -555,7 +561,8 @@
       "no": "Energy Shield, mana, velocità di lancio o critico da soli."
      }
     }
-   ]
+   ],
+   "porta": []
   },
   {
    "k": "stivali",
@@ -804,7 +811,8 @@
       "no": "Qualsiasi altra cosa senza la velocità."
      }
     }
-   ]
+   ],
+   "porta": []
   },
   {
    "k": "corazza",
@@ -1065,6 +1073,12 @@
       "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
      }
     }
+   ],
+   "porta": [
+    {
+     "k": "spirito",
+     "t": "Spirito +33"
+    }
    ]
   },
   {
@@ -1290,6 +1304,12 @@
       "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
      }
     }
+   ],
+   "porta": [
+    {
+     "k": "forza",
+     "t": "Forza +12"
+    }
    ]
   },
   {
@@ -1503,6 +1523,16 @@
       "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
      }
     }
+   ],
+   "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +6"
+    },
+    {
+     "k": "spirito",
+     "t": "Spirito 134"
+    }
    ]
   },
   {
@@ -1671,6 +1701,18 @@
       ],
       "no": "Danni agli attacchi, precisione, evasione, rarità."
      }
+    }
+   ],
+   "porta": [
+    {
+     "k": "destrezza",
+     "t": "Destrezza +14",
+     "dove": "Cobalt Topaz Ring of the Fox"
+    },
+    {
+     "k": "forza",
+     "t": "Forza +10",
+     "dove": "Searing Sapphire Ring of the Wrestler"
     }
    ]
   },
@@ -1864,6 +1906,16 @@
       "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
      }
     }
+   ],
+   "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +9"
+    },
+    {
+     "k": "livelli",
+     "t": "+1 livello servitori"
+    }
    ]
   },
   {
@@ -2044,6 +2096,12 @@
       "no": "Mana, precisione, rarità, livelli di altre abilità."
      }
     }
+   ],
+   "porta": [
+    {
+     "k": "livelli",
+     "t": "+1 livello incantesimi"
+    }
    ]
   }
  ],
@@ -2093,5 +2151,6 @@
   "votive_raiment": "img/pezzi/votive_raiment.webp",
   "weaver_leggings": "img/pezzi/weaver_leggings.webp",
   "wolfskin_mantle": "img/pezzi/wolfskin_mantle.webp"
- }
+ },
+ "porta_nota": "Cosa porta oggi il pezzo che indossi (export PoB2): se lo cambi, il nuovo deve tenerlo o devi recuperarlo altrove."
 }

@@ -1,6 +1,6 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-26",
  "spirito": {
   "totale": 197,
   "totale_origine": "PoB2 0.28",
@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 203.51
+   "dps_pob2": 202.33
   },
   {
    "id": "adorned-scarab",
@@ -73,7 +73,7 @@
    "ruolo": "prima linea, tiene lontani i nemici",
    "spirito": 58,
    "spirito_origine": "in gioco (screenshot 22/12)",
-   "livello": "in uso (gemma liv. 8)",
+   "livello": "in uso (gemma liv. 9)",
    "dove": "Atto 2 (Keth, Serpent Clan Stronghold)",
    "note": "Con Rapid Attacks I ed Elemental Armament II. Con il Plague Harvester fa da tank (Giuseppe, 22/12).",
    "fonti": [
@@ -83,7 +83,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 120.11
+   "dps_pob2": 146.54
   },
   {
    "id": "skeletal-warrior",
@@ -102,7 +102,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 14.82
+   "dps_pob2": 14.3
   },
   {
    "id": "unearth",
@@ -113,7 +113,7 @@
    "spirito_origine": null,
    "livello": "in uso (liv. 8)",
    "dove": "gemma",
-   "note": "Con Minion Instability e Brutality I.",
+   "note": "Con Minion Instability e Infernal Legion I. Giuseppe valuta Elemental Weakness al suo posto.",
    "fonti": [
     "poevault-patch-classi",
     "outputlag-witch-class-1.0"
@@ -122,7 +122,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 107.94,
+   "dps_pob2": 80.37,
    "dps_gioco": null
   },
   {
@@ -163,7 +163,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 96.05
+   "dps_pob2": 94.98
   },
   {
    "id": "spirits-of-solerai",
@@ -201,7 +201,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 117.04
+   "dps_pob2": 115.15
   },
   {
    "id": "demon-magus",

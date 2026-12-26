@@ -1,5 +1,5 @@
 """Genera data/debolezze.json: le categorie di debolezza trovate dai dati (export PoB2 + equipaggiamento) e le mosse calcolate.
-Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv37.json tools/pob2_headless/debolezze_req_liv37.json
+Uso: python3 tools/genera_debolezze.py tools/pob2_headless/debolezze_liv38.json tools/pob2_headless/debolezze_req_liv38.json
 Il primo file viene da tools/pob2_headless/debolezze.lua (passivi raggiungibili in 1-3 punti e loro effetto), il secondo dai requisiti
 di attributo con le gemme alzate. Lo stato di ogni categoria (critica / da tenere d'occhio / a posto / dato mancante) segue soglie fisse
 scritte qui sotto: sono scelte mie, DA VERIFICARE con Giuseppe.
@@ -24,6 +24,13 @@ col = lambda v: 'bad' if RM - v > 20 else 'warn' if v < RM else 'ok'
 peggiore = max(gap, key=gap.get)
 solo_fuoco = [s for s in eq['slot'] if set(k for k in s['valori'] if k in ('fuoco', 'freddo', 'fulmine', 'caos')) == {'fuoco'}]
 mosse = []
+# ordine dei pezzi = pagina Crafting (data/crafting.json, confermato da Giuseppe il 26/12: guanti per primi)
+cr = json.load(open(R / 'crafting.json'))
+for p in cr['pezzi']:
+    if p['verdetto'][0] == 'rifai':
+        mosse.append({'t': f"{p['nome']} ({p['ora']})", 'd': p['verdetto'][1].lower(), 'n': f"{p['verdetto'][2]} Rifallo con resistenza al {peggiore}: oggi il fuoco è a {f(res['fuoco'],0)}% e il freddo a {f(res['freddo'],0)}%. I passi sono nella pagina Crafting."})
+TIENI = {p['nome'].lower() for p in cr['pezzi'] if p['verdetto'][0] == 'tieni'}
+solo_fuoco = [s for s in solo_fuoco if s['slot'].lower() not in TIENI]
 for s in solo_fuoco:
     mosse.append({'t': f"{s['slot']} ({s['nome']})", 'd': 'slot da cambiare', 'n': f"Oggi dà solo fuoco +{s['valori']['fuoco']}, e il fuoco è a {f(res['fuoco'],0)}%: un pezzo con {peggiore} chiude il buco più grande.{' Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi.' if s['k']=='Amulet' else ''}"})
 for s in eq['slot']:
@@ -70,14 +77,14 @@ mosse = [{'t': f"Passivo Energy Shield ({len(c['path'])} punt{'o' if len(c['path
 cats.append({'id': 'vita', 'gruppo': 'Difesa', 'nome': 'Vita ed Energy Shield', 'stato': 'occhio',
   'vedo': [{'k': 'Vita', 'v': f(A['vita'], 0), 'c': 'ink'}, {'k': 'Energy Shield', 'v': f(A['es'], 0), 'c': 'ink'}, {'k': 'Armatura / Evasione', 'v': f"{f(b['Armour'],0)} / {f(st['difese'].get('evasione') or 0,0)}", 'c': 'warn'},
            {'k': f"Riferimento delle guide al liv. {st['personaggio']['livello']}", 'v': 'manca', 'c': 'miss'}],
-  'mosse': mosse, 'opzioni': ['p-esA', 'p-esB', 'p-esC']})
+  'mosse': mosse, 'opzioni': ['p-ins', 'p-es2', 'p-recoup']})
 # Spirito (calcolato nell'app dalla Configurazione)
 cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': 'app', 'vedo': [{'k': 'Totale (PoB2)', 'v': f(b['Spirit'], 0), 'c': 'ink'}, {'k': 'Libero', 'v': 'sp', 'c': 'sp'}],
   'mosse': [{'t': 'Spirito libero in gioco', 'd': 'da inserire', 'n': 'PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione.'}], 'opzioni': []})
 # Danno
 cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
   'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
-  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_muster', 'scarab9', 'fireball9', 'p-smd2']})
+  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['elw', 'ph_muster', 'rs9', 'p-smd2']})
 # Piano «Attributi dagli oggetti» (mockup approvato da Giuseppe 21/12): attuale / alternativa per slot.
 # Alternative dai dati di PoB2 (Bases, ModItem): Amber Amulet implicito +10-15 For; suffissi For/Int +9-12 (liv. 11), +13-16 (liv. 22).
 SL = {x['k']: x for x in eq['slot']}

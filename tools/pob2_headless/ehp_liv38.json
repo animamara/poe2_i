@@ -1,0 +1,57 @@
+{
+ "attuale_ph": {
+  "ehp": 3724.0,
+  "dps": 202.3,
+  "vita": 2747.0
+ },
+ "ph_senza_army": {
+  "ehp": 2971.0,
+  "dps": 202.3,
+  "vita": 2747.0
+ },
+ "ph_ms": {
+  "ehp": 4571.0,
+  "dps": 126.0,
+  "vita": 2747.0
+ },
+ "ph_muster": {
+  "ehp": 3724.0,
+  "dps": 248.0,
+  "vita": 2747.0
+ },
+ "attuale_sc": {
+  "ehp": 2198.0,
+  "dps": 146.5,
+  "vita": 2060.0
+ },
+ "scarab_army": {
+  "ehp": 2746.0,
+  "dps": 146.5,
+  "vita": 2060.0
+ },
+ "scarab_ms": {
+  "ehp": 3382.0,
+  "dps": 88.5,
+  "vita": 2060.0
+ },
+ "scarab9": {
+  "ehp": 2515.0,
+  "dps": 175.7,
+  "vita": 2341.0
+ },
+ "attuale_ho": {
+  "ehp": 3377.0,
+  "dps": 115.1,
+  "vita": 1373.0
+ },
+ "hound_senza_ms": {
+  "ehp": 2195.0,
+  "dps": 193.4,
+  "vita": 1373.0
+ },
+ "hound_ms_brut2": {
+  "ehp": 2195.0,
+  "dps": 262.6,
+  "vita": 1373.0
+ }
+}

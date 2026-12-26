@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (25/12 17:06, PoB2 0.28)",
- "decodificato_il": "2026-12-25T16:15:17.427658Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (26/12 01:35, PoB2 0.28)",
+ "decodificato_il": "2026-12-26T00:41:04.871369Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "Infernalist",
-  "livello": 37,
+  "livello": 38,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -32,21 +32,21 @@
   ]
  },
  "dps_abilita_principale": {
-  "TotalDPS": 338.8495968,
-  "CombinedDPS": 349.09319841946,
+  "TotalDPS": 87.401939272923,
+  "CombinedDPS": 87.401939272923,
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 619.0,
-  "scudo_energia": 201.0,
-  "mana": 394.0,
+  "vita": 641.0,
+  "scudo_energia": 230.0,
+  "mana": 398.0,
   "armatura": 262.0,
   "evasione": 82.0,
   "res_fuoco": 36.0,
   "res_freddo": 42.0,
   "res_fulmine": 74.0,
   "res_caos": 0.0,
-  "ehp_totale": 1469.7341810272
+  "ehp_totale": 1570.07952036
  },
  "spirito": {
   "totale": 197.0,
@@ -54,8 +54,8 @@
   "nota": "Totale da PoB2. PoB2 dice 16 libero (conta lo spettro, non gli Skeletal Warrior): valore reale mancante, inseriscilo in Configurazione."
  },
  "attributi": {
-  "for": 59.0,
-  "des": 21.0,
+  "for": 64.0,
+  "des": 26.0,
   "int": 72.0
  },
  "gruppi_abilita": [
@@ -142,7 +142,7 @@
      "supporto": true
     },
     {
-     "nome": "Minion Pact I",
+     "nome": "Pierce I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -164,7 +164,7 @@
    "gemme": [
     {
      "nome": "Spectre: Adorned Scarab",
-     "livello": 8,
+     "livello": 9,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -220,7 +220,7 @@
    "gemme": [
     {
      "nome": "Fireball",
-     "livello": 8,
+     "livello": 9,
      "qualita": 10,
      "attiva": true,
      "supporto": false
@@ -233,7 +233,7 @@
      "supporto": true
     },
     {
-     "nome": "Fire Attunement",
+     "nome": "Ignite II",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -261,14 +261,14 @@
      "supporto": false
     },
     {
-     "nome": "Ignite II",
+     "nome": "Prolonged Duration I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
      "supporto": true
     },
     {
-     "nome": "Prolonged Duration I",
+     "nome": "Magnified Area I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -296,7 +296,7 @@
      "supporto": true
     },
     {
-     "nome": "Brutality I",
+     "nome": "Infernal Legion I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -643,7 +643,7 @@
   ]
  },
  "passivi": {
-  "numero_nodi": 50,
+  "numero_nodi": 56,
   "nodi": [
    "2254",
    "2732",
@@ -656,6 +656,7 @@
    "11672",
    "13769",
    "14666",
+   "15358",
    "15408",
    "16790",
    "17386",
@@ -671,19 +672,24 @@
    "29502",
    "29695",
    "30346",
+   "31644",
    "32699",
    "33254",
+   "34058",
    "34570",
    "36302",
    "39037",
    "39470",
    "39886",
+   "40783",
+   "41372",
    "41573",
    "42127",
    "43736",
    "44871",
    "46213",
    "47555",
+   "48030",
    "49308",
    "51184",
    "52660",
@@ -819,13 +825,13 @@
   "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
   "valori": {},
   "mancanti": [
-   "tutti i valori in gioco al liv. 37"
+   "tutti i valori in gioco al liv. 38"
   ]
  },
  "discrepanze_pob2": [
   {
    "campo": "dps:Summon Infernal Hound",
-   "pob2": 117.0,
+   "pob2": 115.2,
    "gioco": null,
    "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
   },
@@ -837,10 +843,10 @@
   }
  ],
  "difese_effettive": {
-  "vita": 619,
-  "scudo_energia": 201,
+  "vita": 641,
+  "scudo_energia": 230,
   "armatura": 262,
-  "riduzione_fisica_pct": 49,
+  "riduzione_fisica_pct": 48,
   "res_fuoco": 36,
   "res_freddo": 42,
   "res_fulmine": 74,
@@ -911,20 +917,20 @@
  ],
  "aggiornato": "2026-12-25",
  "ricalcolo_pob2": {
-  "data": "2026-12-25 export code_12122026.txt",
+  "data": "2026-12-26 export code_12122026.txt",
   "config": "PoB2 0.28 (patch 1.0.1), Atto 3 (-20% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
   "dps": {
-   "Summon Infernal Hound": 117.04,
-   "Skeletal Warrior": 14.82,
-   "Spark": 348.39,
-   "Spectre: Adorned Scarab": 120.11,
-   "Raging Spirits": 96.05,
-   "Fireball": 504.34,
-   "Flame Wall": 56.59,
-   "Unearth": 107.94,
-   "Spectre: Plague Harvester": 203.51
+   "Summon Infernal Hound": 115.15,
+   "Skeletal Warrior": 14.3,
+   "Spark": 265.81,
+   "Spectre: Adorned Scarab": 146.54,
+   "Raging Spirits": 94.98,
+   "Fireball": 486.76,
+   "Flame Wall": 48.06,
+   "Unearth": 80.37,
+   "Spectre: Plague Harvester": 202.33
   },
-  "nota": "Export liv. 37 (25/12 sera). 6 punti passivi non ancora allocati."
+  "nota": "Export liv. 38 (26/12): gemme ribilanciate da Giuseppe."
  },
  "dps_gioco": {
   "dps:Spark": null,
@@ -974,34 +980,8 @@
   "origine": "non nel file di export"
  },
  "confronto_precedente": {
-  "data_prima": "2026-12-25 (liv. 34)",
+  "data_prima": "2026-12-25 (liv. 37)",
   "prima": {
-   "livello": 34,
-   "difese": {
-    "vita": 583,
-    "scudo_energia": 201,
-    "armatura": 262,
-    "riduzione_fisica_pct": 52,
-    "res_fuoco": 36,
-    "res_freddo": 42,
-    "res_fulmine": 74,
-    "res_caos": 0,
-    "res_max": 75,
-    "origine": "PoB2 0.28 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
-   },
-   "dps_pob2": {
-    "Summon Infernal Hound": 167.9,
-    "Skeletal Warrior": 16.49,
-    "Spark": 312.97,
-    "Spectre: Adorned Scarab": 123.9,
-    "Raging Spirits": 74.11,
-    "Fireball": 496.79,
-    "Flame Wall": 46.87,
-    "Unearth": 112.68,
-    "Spectre: Plague Harvester": 170.16
-   }
-  },
-  "dopo": {
    "livello": 37,
    "difese": {
     "vita": 619,
@@ -1025,6 +1005,32 @@
     "Flame Wall": 56.59,
     "Unearth": 107.94,
     "Spectre: Plague Harvester": 203.51
+   }
+  },
+  "dopo": {
+   "livello": 38,
+   "difese": {
+    "vita": 641,
+    "scudo_energia": 230,
+    "armatura": 262,
+    "riduzione_fisica_pct": 48,
+    "res_fuoco": 36,
+    "res_freddo": 42,
+    "res_fulmine": 74,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "PoB2 0.28 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
+   },
+   "dps_pob2": {
+    "Summon Infernal Hound": 115.15,
+    "Skeletal Warrior": 14.3,
+    "Spark": 265.81,
+    "Spectre: Adorned Scarab": 146.54,
+    "Raging Spirits": 94.98,
+    "Fireball": 486.76,
+    "Flame Wall": 48.06,
+    "Unearth": 80.37,
+    "Spectre: Plague Harvester": 202.33
    }
   }
  },
@@ -1069,19 +1075,19 @@
    "Elemental Army"
   ],
   "spirito_pob2": 84,
-  "dps_pob2": 203.5,
+  "dps_pob2": 202.3,
   "origine": "export PoB2 25/12"
  },
  "spettri": [
   {
    "mostro": "Adorned Scarab",
-   "gemma_livello": 8,
+   "gemma_livello": 9,
    "supporti": [
     "Rapid Attacks I",
     "Elemental Armament II"
    ],
    "spirito_gioco": 58,
-   "dps_pob2": 120.1,
+   "dps_pob2": 146.5,
    "origine": "export PoB2 25/12 (l'import di PoB2 lo registra come un secondo Plague Harvester: corretto in Scarab)"
   }
  ]

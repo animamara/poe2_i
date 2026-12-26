@@ -277,6 +277,35 @@
     "libero": null
    },
    "nota": "PoB2 0.28, penalità Atto 3; Hound con Meat Shield I, 6 punti liberi"
+  },
+  {
+   "livello": 38,
+   "data": "2026-12-26",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 202.33,
+    "Infernal Hound": 115.15,
+    "Spark": 265.81,
+    "Fireball": 486.76,
+    "Flame Wall": 48.06,
+    "Unearth": 80.37,
+    "Adorned Scarab": 146.54,
+    "Raging Spirits": 94.98
+   },
+   "vita": 641.0,
+   "es": 230.0,
+   "res": {
+    "fuoco": 36.0,
+    "freddo": 42.0,
+    "fulmine": 74.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 197,
+    "libero": null
+   },
+   "nota": "gemme ribilanciate da Giuseppe; Scarab 9"
   }
  ]
 }
