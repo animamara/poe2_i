@@ -123,6 +123,12 @@ details.fase.hl{animation:hl 1.2s ease-out}
 @keyframes hl{from{background:rgba(255,122,47,.18)}to{background:transparent}}
 .res{display:flex;align-items:center;gap:10px;font-size:14px;padding:4px 0}
 .res span:first-child{width:62px;white-space:nowrap}
+.mnr{padding:8px 0;border-bottom:1px solid var(--line2);font-size:14px}.mnr:last-of-type{border-bottom:0}
+.mnr .t{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.mnr .t b{font-size:16px;text-align:right;white-space:nowrap}
+.mnr .bar2{position:relative;height:8px;border-radius:4px;background:#2a2825;margin:5px 0 4px}.mnr .bar2>i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.mnr .bar2>u{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--blue)}
+.mnk{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:8px 0 2px;font-size:14px}.mnk b{font-size:18px;color:var(--blue);white-space:nowrap}
+.manar{display:none}
 .res.crit{border:1.5px solid var(--bad);border-radius:8px;background:rgba(160,30,20,.22);padding:4px 8px;margin:3px -9px}
 .res .alr{font-style:normal;color:#ffb020;font-weight:700;margin-right:4px}
 .rb{flex:1;height:12px;background:#2a2825;border-radius:6px;overflow:hidden;position:relative}
@@ -362,7 +368,9 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
 @container main (max-width:560px){.gg{grid-template-columns:minmax(0,1fr)}.gg>div+div{border-left:0;border-top:1px solid var(--line)}
  .gb{grid-template-columns:36px minmax(0,1fr)}.gb>:last-child{grid-column:2}}
 @media(max-width:760px){.cols{display:flex;flex-direction:column;align-items:stretch;gap:14px}#panel{order:-1;position:static;max-height:none;overflow:visible}
- #panel>*:not(#p-vita){display:none!important}#p-vita>.grip{display:none}body:not([data-view=piano]) #panel{display:none}}
+ #panel>*:not(#p-vita){display:none!important}#p-vita>.grip{display:none}#p-vita .manar{display:block;margin-top:8px}
+ .manar summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;font-size:14px;list-style:none}.manar summary::-webkit-details-marker{display:none}.manar summary::after{content:'▾';color:var(--mut)}.manar[open] summary::after{content:'▴'}.manar summary>span{flex:1}
+ body:not([data-view=piano]) #panel{display:none}}
 .gw{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--box);margin-bottom:10px}
 .gw .lab{display:block;font-size:12px;color:var(--mut);font-weight:600;margin-bottom:4px}
 .gwf{display:grid;grid-template-columns:150px 130px minmax(0,1fr);gap:8px 14px;align-items:end}
@@ -470,6 +478,7 @@ html{scroll-padding-top:76px}
    <div class="box" id="p-con" aria-live="polite" hidden></div>
    <section class="box pbox" id="p-vita"></section>
    <section class="box pbox" id="p-dps"></section>
+   <section class="box pbox" id="p-mana"></section>
    <section class="box pbox" id="p-res"></section>
    <section class="box pbox" id="p-cap"></section>
   </aside>
@@ -535,12 +544,51 @@ function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,
  const sub=list!==DPS||(!est&&!hasG)||(est&&!(pct!=null&&Math.abs(pct)>=0.5))?'':est?`<span class="small mut" style="grid-column:1/-1">PoB2 ${esc(fmt(x))} → ${esc(fmt(y))}${pct!=null&&Math.abs(pct)>=0.5?` (${pct>0?'+':'−'}${esc(fmt(Math.abs(pct),0))}%)`:''} → stessa % sul valore in gioco</span>`:`<span class="small mut" style="grid-column:1/-1">solo PoB2${x==null?', non in gioco oggi':''}</span>`;
  const grey=list===DPS&&!est&&hasG?' style="color:var(--mut)"':'';
  return `<div class="row"><span>${esc(l)}${list===DPS?origChip(k):''}</span><span class="a">${X==null?'—':esc(fmt(X,dd))}</span><span class="b"${grey}>${est&&Math.abs(d)>=0.05?'≈ ':''}${esc(fmt(Y,dd))}</span><span class="d ${cls}">${d==null?'nuovo':Math.abs(d)<0.005?'=':(d>0?'+':'−')+esc(fmt(Math.abs(d),dd))}</span>${sub}${dec&&(X||Y)?`<span class="bar"><i style="width:${(Math.min(X||0,Y)||0)/max*100}%"></i>${Y>(X||0)?`<i style="width:${(Y-(X||0))/max*100}%"></i>`:''}</span>`:''}</div>`}).join('')}
+/* ===== Mana (Giuseppe 26/12): consumo lanciando di continuo contro rigenerazione, da data/mana.json (tools/genera_mana.py). Solo valori PoB2: se manca, si scrive ===== */
+const MGEM={'Spark':['spark','spark'],'Fireball':['fireball','fireball'],'Flame Wall':['flamewall','wall'],'Unearth':['unearth','unearth']};/* nome: [id gemma, prefisso delle opzioni di livello] */
+const MRINN={'Flame Wall':1,'Elemental Weakness':1};/* si posano e durano: non si lanciano di continuo */
+function manaDati(o){const M=D.mana,A=M?.attuale;if(!A)return null;
+ const base={},O=M.opzioni||{},ug=(x,y)=>x&&y&&x.costo===y.costo&&x.lanci_s===y.lanci_s,agg={};
+ /* livello in Configurazione diverso dall'export: vale il calcolo PoB2 di quel livello, se c'è */
+ const G=gemList();for(const [n,x] of Object.entries(A.incantesimi)){const [id,pre]=MGEM[n]||[],g=G.find(g=>g.id===id);
+  if(g&&g.liv!=null&&g.liv_export!=null&&g.liv!==g.liv_export){agg[n]=1;base[n]=O[pre+g.liv]?.incantesimi?.[n]||null}else base[n]=x}
+ const pm=(CFG.presi||[]).filter(id=>O[id]&&(O[id].regen_s!==A.regen_s||O[id].mana_max!==A.mana_max)),P=pm.length===1?O[pm[0]]:A;
+ const r={max:pm.length>1?null:P.mana_max,regen:pm.length>1?null:P.regen_s,inc:base};
+ if(!o)return {oggi:r};
+ const X=O[o.id];if(!X)return {oggi:r,senza:true};
+ const inc={};for(const n of new Set([...Object.keys(base),...Object.keys(X.incantesimi)])){const y=X.incantesimi[n],x=A.incantesimi[n];
+  if(!y)continue;inc[n]=ug(x,y)?base[n]:agg[n]&&o.id!==MGEM[n]?.[1]+String(o.id).match(/\d+$/)?.[0]?null:y}
+ const cambia=X.regen_s!==A.regen_s||X.mana_max!==A.mana_max;
+ return {oggi:r,dopo:{max:cambia?(pm.length&&!pm.includes(o.id)?null:X.mana_max):r.max,regen:cambia?(pm.length&&!pm.includes(o.id)?null:X.regen_s):r.regen,inc}}}
+const mSecco=(R,c)=>R.max/(c-R.regen);
+const mTempo=t=>t<90?`${fmt(Math.floor(t),0)} secondi`:`${fmt(Math.floor(t/60),0)} min ${fmt(Math.floor(t%60),0)} s`;
+const mOk=(R,x)=>x&&R.regen!=null?x.consumo_s<=R.regen:null;
+function manaHtml(o){const m=manaDati(o),h=`<h3 style="font-size:15px">Mana al secondo <span class="cap">· lanciando di continuo · PoB2</span></h3>`;
+ if(!m)return h+'<div class="small mut" style="margin-top:6px">Dato mancante: serve un nuovo export di PoB2.</div>';
+ const R=m.dopo||m.oggi,P=m.dopo?m.oggi:null,fr=(k,u)=>R[k]==null?'<span class="mut" style="font-size:14px;font-weight:500">serve nuovo export</span>':`${P&&P[k]!=null&&P[k]!==R[k]?`<span class="mut" style="font-weight:400;font-size:14px">${esc(fmt(P[k],1))} → </span>`:''}${esc(fmt(R[k],1))}${u}`;
+ const nomi=[...new Set([...Object.keys(m.oggi.inc),...Object.keys(R.inc)])],mx=Math.max(R.regen||0,...nomi.filter(n=>!MRINN[n]||n in MGEM).map(n=>R.inc[n]?.consumo_s||0))*1.04||1;
+ return h+`<div class="mnk"><span>Recuperi</span><b>${fr('regen',' /s')}</b></div><div class="mnk" style="margin-top:0"><span class="mut">Mana massimo</span><b style="font-size:14px;color:var(--ink)">${fr('max','')}</b></div>`+
+ (m.senza?`<div class="small" style="color:var(--warn);margin-top:6px">Con questa scelta il mana non è calcolato: vedi i valori di oggi.</div>`:'')+
+ nomi.map(n=>{const x=R.inc[n],p=P?.inc[n];
+  if(!(n in R.inc))return `<div class="mnr"><div class="t"><span class="mut">${esc(n)}</span><b class="mut" style="font-size:14px;font-weight:500">tolto</b></div></div>`;
+  if(!x)return `<div class="mnr"><div class="t"><span>${esc(n)}</span><b class="mut" style="font-size:14px;font-weight:500">serve nuovo export</b></div></div>`;
+  const ok=mOk(R,x),c=ok==null?'var(--mut)':ok?'var(--okt)':'var(--badt)',s=D.mana.scelte?.[n],v=!o&&s&&D.mana.opzioni?.[s.opzione]?.incantesimi?.[n],lv=gemList().find(g=>g.id===MGEM[n]?.[0]),vok=v&&(!lv||lv.liv===lv.liv_export)&&v;
+  return `<div class="mnr"><div class="t"><span>${esc(n)}${P&&!(n in P.inc)?' <span class="small mut">nuovo</span>':''}</span><b style="color:${c}">${p&&p.consumo_s!==x.consumo_s?`<span class="mut" style="font-weight:400;font-size:14px">${esc(fmt(p.consumo_s,1))} → </span>`:''}${esc(fmt(x.consumo_s,1))} /s ${ok==null?'':ok?'✓':'⚠'}</b></div>
+  <div class="bar2" aria-hidden="true"><i style="width:${Math.min(100,x.consumo_s/mx*100)}%;background:${ok==null?'var(--mut)':ok?'var(--ok)':'var(--bad)'}"></i>${R.regen!=null?`<u style="left:${R.regen/mx*100}%"></u>`:''}</div>
+  <div class="small mut">${esc(fmt(x.costo,0))} a lancio × ${esc(fmt(x.lanci_s,2))} lanci/s${ok==null?'':ok?` · ti restano ${esc(fmt(R.regen-x.consumo_s,1))} /s`:` · <b style="color:var(--badt)">a secco in ${esc(mTempo(mSecco(R,x.consumo_s)))}</b>`}${MRINN[n]&&x.durata?`<br>Dura ${esc(fmt(x.durata,1))} s: rilanciandolo solo quando scade, ${esc(fmt(x.costo/x.durata,1))} /s`:''}${vok?`<br>${esc(s.testo)}: <b style="color:${mOk(R,vok)?'var(--okt)':'var(--badt)'}">${esc(fmt(vok.consumo_s,1))} /s ${mOk(R,vok)?'✓':'⚠'}</b>`:''}</div></div>`}).join('')+
+ `<div class="small mut" style="margin-top:6px"><span style="color:var(--blue)">▏</span>segna quanto recuperi. A secco: partendo dal mana pieno, senza fiasca. Dall'export al liv. ${esc(D.mana.livello)}.</div>`}
+/* telefono: una riga sotto vita e Spirito, si apre con un tocco */
+let manaAp=false;
+function manaRiga(o){const m=manaDati(o);if(!m)return '<div class="manar small mut">Mana: dato mancante, serve un nuovo export</div>';const R=m.dopo||m.oggi,E=Object.entries(R.inc),n='Spark',x=R.inc[n],ok=mOk(R,x),ko=E.filter(([k,y])=>k!==n&&!MRINN[k]&&mOk(R,y)===false).map(([k])=>k);
+ return `<details class="manar"${manaAp?' open':''}><summary><span>Mana <b style="color:var(--blue)">${R.regen==null?'–':'+'+esc(fmt(R.regen,1))}</b> · Spark <b style="color:${ok==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${x?'−'+esc(fmt(x.consumo_s,1)):'–'} ${ok==null?'':ok?'✓':'⚠'}</b> <span class="mut">/s</span>${ko.length?` · <b style="color:var(--badt)">⚠ ${esc(ko.join(', '))}</b>`:''}</span></summary>${manaHtml(o)}</details>`}
+document.addEventListener('toggle',ev=>{if(ev.target.matches?.('#p-vita .manar'))manaAp=ev.target.open},true);
 const GRIP=(id,n)=>`<button type="button" class="grip" data-grip="${id}" aria-label="Sposta ${esc(n)}: trascina, oppure usa le frecce su e giù" title="Trascina per spostare (o frecce ↑ ↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><circle cx="5" cy="3" r="1.5"/><circle cx="11" cy="3" r="1.5"/><circle cx="5" cy="8" r="1.5"/><circle cx="11" cy="8" r="1.5"/><circle cx="5" cy="13" r="1.5"/><circle cx="11" cy="13" r="1.5"/></svg></button>`;
 /* ogni parte del riquadro è un box a sé (Giuseppe 22/12) */
 const PBOX={
- 'p-vita':['Vita, ES e Spirito',(a,b)=>`<h3 style="font-size:15px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}`],
+ 'p-vita':['Vita, ES e Spirito',(a,b,o)=>`<h3 style="font-size:15px">Vita, ES e Spirito</h3>${rows(DEF2,a,b,0)}${manaRiga(o)}`],
  'p-dps':['DPS',(a,b,o)=>`${o?'':`<div class="cap">Oggi</div><div style="display:flex;align-items:baseline;gap:10px;margin:6px 0 10px"><span class="big">${esc(fmt(D.up?.gioco?.['dps:Spark']??a['dps:Spark'],1))}</span><span class="mut">DPS Spark${origChip('dps:Spark')}</span></div><div class="small mut" style="margin-bottom:8px">Scegli un upgrade per vedere come cambia.</div>`}
  <h3 style="font-size:15px;margin-top:4px">DPS <span class="cap" title="IN GIOCO = scritto da te · PoB2 = calcolo sull'export · APP = stima del motore dell'app, DA VERIFICARE">ⓘ · ${o?(D.up?.gioco?.['dps:Spark']!=null?'in gioco stimato dalla % di PoB2':'PoB2'):(D.up?.gioco?.['dps:Spark']!=null?'in gioco, in grigio PoB2':'PoB2, nessuno screenshot recente')}</span></h3>${rows(DPS,a,b,2)}${!o&&D.up?.gioco?.nota?`<div class="small mut" style="margin-top:6px">${esc(D.up.gioco.nota)}</div>`:''}`],
+ 'p-mana':['Mana',(a,b,o)=>manaHtml(o)],
  'p-res':['Resistenze',(a,b)=>`<h3 style="font-size:15px">Resistenze <span class="cap">· limite ${esc(resMax())}% · ⚠ critica: più di 20 punti sotto (caos: sotto 0)</span></h3>${resBlock(a,b)}`],
  'p-cap':['Capacità supporti',()=>capBlock()]};
 const conHtml=o=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="cap">Con «${esc(o.titolo)}»</div><button type="button" class="rst" data-clr="1" aria-label="Torna ai valori di oggi" title="Torna ai valori di oggi"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v5h5"/></svg></button></div><div class="small mut" style="margin:2px 0 0">prima · dopo · differenza</div>${o.id==='__item'?`<div class="small" style="color:var(--warn);margin-top:8px">${esc(o.nota)}</div>`:''}`;
@@ -1543,7 +1591,7 @@ function setBg(on){document.documentElement.dataset.bg=on?'on':'off';$('#bgBtn')
 setBg(ls.get('bg',true));
 (async()=>{
  const get=async n=>{try{const r=await fetch('data/'+n+'.json');return r.ok?await r.json():null}catch(e){return null}};
- const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo,cg,cp,cr,rcu,fil]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli','consulta_guide','consulta_pob2','crafting','recupero','filtro'].map(get));D.filtro=fil;D.craft=cr;D.recup=rcu;D.cg=cg;D.cp=cp;D.cpSup=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.id,g]));D.cpNome=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.nome,g.id]));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
+ const [st,up,pi,eq,fo,sv,ge,pa,pg,sl,mo,bk,ve,spe,deb,scat,gcat,prio,ruo,cg,cp,cr,rcu,fil,man]=await Promise.all(['stato','upgrade','piano','equipaggiamento','fonti','servitori','gemme','passivi','pob2_gemme','storico_livelli','motore','backup_info','versione','spettri','debolezze','spirito_catalogo','gemme_catalogo','priorita','ruoli','consulta_guide','consulta_pob2','crafting','recupero','filtro','mana'].map(get));D.filtro=fil;D.mana=man;D.craft=cr;D.recup=rcu;D.cg=cg;D.cp=cp;D.cpSup=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.id,g]));D.cpNome=Object.fromEntries((gcat?.gemme||[]).filter(g=>g.sup).map(g=>[g.nome,g.id]));D.prio=prio;D.ruoli=ruo;D.gcat=gcat;D.deb=deb;D.scat=scat;D.ver=ve;D.spe=spe;D.serv=sv;D.gemme=ge;D.pas=pa;D.pg=pg;D.sl=sl;D.mot=mo;D.bk=bk;
  D.up0=up?JSON.parse(JSON.stringify(up)):null;
  D.stato=st;D.up=up;D.piano=pi;D.eq=eq;D.guideUso=fo?.guide_in_uso||[];D.fonti=Object.fromEntries((fo?.fonti||[]).map(f=>[f.id,f]));
  if(up&&fascia>=up.fasce.length)fascia=0;

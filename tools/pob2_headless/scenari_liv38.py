@@ -57,6 +57,9 @@ S={'attuale':X,
 for L in (9,10,11):
     for n,k in [('Fireball','fireball'),('Spark','spark'),('Unearth','unearth'),('Flame Wall','wall'),('Raging Spirits','rs'),('Skeletal Warrior','warrior'),(SC,'scarab'),(HO,'hound'),(PH,'spectre')]:
         S[f'{k}{L}']=lvl(X,n,L)
+# Elemental Weakness liv. 8 al posto di tutto il gruppo Unearth (opzione «elw»)
+_e=re.search(r'name = "Elemental Weakness",\s*(?:baseTypeName = "[^"]*",\s*)?gameId = "([^"]+)",\s*variantId = "([^"]+)",\s*grantedEffectId = "([^"]+)"',GEMS); _m=grp(X,'Unearth')
+S['elw8']=X.replace(_m.group(1),f'<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="{_e.group(1)}" level="8" nameSpec="Elemental Weakness" quality="0" skillId="{_e.group(3)}" variantId="{_e.group(2)}"/>',1)
 for k,v in S.items(): open(f'{OUT}/{k}.xml','w').write(v)
 NODI={'p-ins':'6715,116','p-es1':'62436','p-es2':'62436,34006','p-smd2':'34553','p-recoup':'58090,34367,48774'}
 for k,n in NODI.items(): open(f'{OUT}/{k}.xml','w').write(X); open(f'{OUT}/{k}.nodi','w').write(n)

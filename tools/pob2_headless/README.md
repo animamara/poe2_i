@@ -20,3 +20,8 @@ Dal build con i due spettri montati (es. `build_liv30.xml`). lua-utf8 si compila
 2. PoB2: `lista.txt` con `g:<gemma>` o `s:<id spettro>` per riga; da `src/`, in 4 quote: `ATTO=2 MISCHIA=<id spettri solo mischia, separati da virgola> QUOTA=1/4 luajit supporti_migliori.lua build.xml lista.txt > full1.out` (circa 11 minuti per 69 voci).
 3. `python3 -I tools/genera_consulta_pob2.py full*.out data/consulta_pob2.json <data>` (contiene anche le note sugli svantaggi dei supporti). Le voci vanno passate tutte insieme: il file viene riscritto.
 La lista usata sta nelle chiavi `voci` di `data/consulta_pob2.json`.
+
+## Riquadro Mana (26/12, v5.21)
+A ogni nuovo export, dopo `scenari_livNN.py`, `genera_livNN.py` e `genera_debolezze.py`:
+`LUA_CPATH="<cartella di lua-utf8.so>/?.so;;" ATTO=3 python3 tools/genera_mana.py <cartella scenari> <PathOfBuilding-PoE2/src> <luajit> tools/pob2_headless/debolezze_livNN.json <livello> <data export>` → `data/mana.json` (circa 1 minuto; `SOLO=id,id` rifà solo quelle opzioni).
+Aggiornare `SCELTE` nel file quando una scelta di Giuseppe entra nell'export. Un'opzione senza scenario resta null e l'app scrive che il mana non è calcolato.

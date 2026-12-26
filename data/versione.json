@@ -1,8 +1,9 @@
 {
  "schema": "versione/v1",
- "versione": "v5.20 · 26/12/2026",
- "id": "2026-12-26-v5.20",
+ "versione": "v5.21 · 26/12/2026",
+ "id": "2026-12-26-v5.21",
  "novita": [
+  "Riquadro Mana accanto ai DPS: per ogni incantesimo quanto mana consumi al secondo e quanto ne recuperi, con i secondi prima di restare a secco. Sul telefono è una riga sotto vita e Spirito",
   "Barra di ricerca unica in alto, sempre visibile in ogni vista: scrivi un nome e trovi i risultati di Consulta, Gemme e Spettri; un tocco apre la voce. I campi dentro le sezioni restano",
   "Dove usare il prossimo castone: accanto a «Fatto» c'è «Scarta», e i consigli scartati restano salvati con «riprendi»",
   "Spark: niente Controlled Destruction, tieni i critici (scelta tua). Fireball: Considered Casting al posto di Unleash",

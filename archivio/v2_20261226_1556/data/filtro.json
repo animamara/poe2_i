@@ -1,0 +1,208 @@
+{
+ "schema": "filtro/v1",
+ "nome": "Eliha_Infernalist",
+ "base": "NeverSink 1.0.3",
+ "aggiornato": "2026-12-24",
+ "eliha": [
+  {
+   "esempio": "Greater Desert Rune",
+   "titolo": "Ti serve per la build",
+   "testo": "Raccogli sempre: gemme di livello 9 o più, supporti di livello 3 o più, rune Desert e Glacial, essenze Insulation, Thawing e the Body, rari di tier alto che puoi indossare.",
+   "colore": "rgba(255,235,200,1.0)",
+   "bordo": "rgba(255,140,0,1.0)",
+   "sfondo": "rgba(150,45,0,1.0)",
+   "icona": {
+    "grande": true,
+    "colore": "Orange",
+    "forma": "Star"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Rattling Sceptre",
+   "titolo": "Raro da guardare",
+   "testo": "Raccogli e identifica: armature con Energy Shield senza evasione, scettri, focus, anelli, amuleti e cinture.",
+   "colore": "rgba(255,255,119,1.0)",
+   "bordo": "rgba(255,140,0,1.0)",
+   "sfondo": "rgba(90,30,0,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "Orange",
+    "forma": "Diamond"
+   },
+   "suono": false
+  },
+  {
+   "esempio": "Intricate Gloves",
+   "titolo": "Base per un pezzo da rifare",
+   "testo": "Raccogli: è una base di questa pagina per guanti, stivali o focus, con il livello oggetto giusto.",
+   "colore": "rgba(255,255,255,1.0)",
+   "bordo": "rgba(200,110,255,1.0)",
+   "sfondo": "rgba(85,20,130,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "Purple",
+    "forma": "Hexagon"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Plate Belt",
+   "titolo": "Base per gli altri pezzi",
+   "testo": "Raccogli se quel pezzo ti serve: è una base di questa pagina per corazza, elmo, cintura, scettro, anelli o amuleto.",
+   "colore": "rgba(200,200,200,1.0)",
+   "bordo": "rgba(200,110,255,1.0)",
+   "sfondo": "rgba(45,10,70,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "Purple",
+    "forma": "Hexagon"
+   },
+   "suono": false
+  },
+  {
+   "esempio": "Leather Vest",
+   "titolo": "Da smontare o disincantare",
+   "testo": "Con castoni o qualità va al Salvage Bench, se è raro va dal mercante (Disenchant). Hanno questo colore anche i frammenti di orb già pronti.",
+   "colore": "rgba(200,200,200,1.0)",
+   "bordo": "rgba(235,235,235,1.0)",
+   "sfondo": "rgba(75,75,75,1.0)",
+   "icona": null,
+   "suono": false
+  },
+  {
+   "esempio": "Suede Bracers",
+   "titolo": "Magico piccolo",
+   "testo": "Disincantalo se hai posto: dà un Transmutation Shard.",
+   "colore": "rgba(136,136,255,1.0)",
+   "bordo": "rgba(130,130,130,1.0)",
+   "sfondo": "rgba(45,45,45,0.9)",
+   "icona": null,
+   "suono": false
+  },
+  {
+   "esempio": "Crude Bow",
+   "titolo": "Lascialo a terra",
+   "testo": "Bianchi senza castoni né qualità e magici ingombranti.",
+   "colore": "rgba(200,200,200,1.0)",
+   "bordo": "rgba(0,0,0,0.0)",
+   "sfondo": "rgba(20,20,20,0.59)",
+   "icona": null,
+   "suono": false
+  }
+ ],
+ "neversink": [
+  {
+   "esempio": "Divine Orb",
+   "titolo": "I più preziosi",
+   "testo": "Divine, Annulment, Perfect Jeweller's e gli unici migliori.",
+   "colore": "rgba(255,0,0,1.0)",
+   "bordo": "rgba(255,0,0,1.0)",
+   "sfondo": "rgba(255,255,255,1.0)",
+   "icona": {
+    "grande": true,
+    "colore": "Red",
+    "forma": "Star"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Chaos Orb",
+   "titolo": "Valuta di valore",
+   "testo": "Chaos Orb. Con il testo bianco vale ancora di più, per esempio Orb of Chance.",
+   "colore": "rgba(0,0,0,1.0)",
+   "bordo": "rgba(0,0,0,1.0)",
+   "sfondo": "rgba(245,105,90,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "Yellow",
+    "forma": "Circle"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Exalted Orb",
+   "titolo": "Valuta da tenere",
+   "testo": "Exalted, Alchemy, Vaal, Lesser e Greater Jeweller's, Scrap, Etcher e Whetstone.",
+   "colore": "rgba(0,0,0,1.0)",
+   "bordo": "rgba(0,0,0,1.0)",
+   "sfondo": "rgba(245,139,87,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "Yellow",
+    "forma": "Circle"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Regal Orb",
+   "titolo": "Valuta utile",
+   "testo": "Regal, Artificer's Orb, altre rune ed essenze.",
+   "colore": "rgba(0,0,0,1.0)",
+   "bordo": "rgba(0,0,0,1.0)",
+   "sfondo": "rgba(240,180,100,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "White",
+    "forma": "Circle"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Orb of Transmutation",
+   "titolo": "Valuta comune",
+   "testo": "Transmutation e Augmentation: servono in ogni passaggio a magico.",
+   "colore": "rgba(220,175,132,1.0)",
+   "bordo": "rgba(220,175,132,1.0)",
+   "sfondo": "rgba(0,0,0,0.94)",
+   "icona": null,
+   "suono": false
+  },
+  {
+   "esempio": "Uncut Skill Gem",
+   "titolo": "Gemma grezza",
+   "testo": "Abilità e Spirito sotto il livello 9, supporti sotto il livello 3.",
+   "colore": "rgba(20,240,240,1.0)",
+   "bordo": "rgba(20,240,240,1.0)",
+   "sfondo": "rgba(0,0,0,0.94)",
+   "icona": {
+    "grande": false,
+    "colore": "Cyan",
+    "forma": "Triangle"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Enlightened Robe",
+   "titolo": "Unico",
+   "testo": "Raccogli: se non lo usi, disincantalo.",
+   "colore": "rgba(188,96,37,1.0)",
+   "bordo": "rgba(188,96,37,1.0)",
+   "sfondo": "rgba(53,13,13,1.0)",
+   "icona": {
+    "grande": false,
+    "colore": "Brown",
+    "forma": "Star"
+   },
+   "suono": true
+  },
+  {
+   "esempio": "Oggetto nuovo",
+   "titolo": "Sconosciuto al filtro",
+   "testo": "Raccogli e controlla: è un oggetto aggiunto dopo il filtro.",
+   "colore": "rgba(0,255,255,1.0)",
+   "bordo": "rgba(0,255,255,1.0)",
+   "sfondo": "rgba(255,0,255,1.0)",
+   "icona": {
+    "grande": true,
+    "colore": "Pink",
+    "forma": "Pentagon"
+   },
+   "suono": true
+  }
+ ],
+ "note": [
+  "Arancio e grigio valgono fino alle zone di livello 64, il viola fino al 75. Dopo restano i colori NeverSink.",
+  "Il filtro non legge gli affissi dei pezzi da identificare e non conta i 3 pezzi uguali per il Forgemaster's Bench."
+ ]
+}

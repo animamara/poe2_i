@@ -1,0 +1,2156 @@
+{
+ "schema": "crafting/v1",
+ "aggiornato": "2026-12-25",
+ "fonti": [
+  "rankedboost-crafting-1.0",
+  "outputlag-crafting-1.0"
+ ],
+ "fasce": [
+  {
+   "nome": "33-40",
+   "da": 33,
+   "nota": "Novità sugli oggetti dal livello 33: velocità 20%, vita fino a +79."
+  },
+  {
+   "nome": "41-54",
+   "da": 41,
+   "nota": "Dal livello oggetto 41: +2 ai servitori su elmo e amuleto. Dal 46: velocità 25%."
+  },
+  {
+   "nome": "55-64",
+   "da": 55,
+   "nota": "Dal livello oggetto 55: +3 ai servitori sullo scettro. Dal 60: resistenze fino a +35%."
+  },
+  {
+   "nome": "65+",
+   "da": 65,
+   "nota": "Dal livello oggetto 65: velocità 30%. Da qui hanno senso gli orb Greater."
+  }
+ ],
+ "fascia_verdetti": 0,
+ "subito": [
+  {
+   "id": "Ring 1",
+   "t": "Lesser Essence of Insulation sul Topaz Ring",
+   "d": "Diventa raro e tiene fulmine e Destrezza.",
+   "res": "fuoco",
+   "da": 11,
+   "a": 15
+  },
+  {
+   "id": "Ring 2",
+   "t": "Lesser Essence of Insulation sul Sapphire Ring",
+   "d": "Diventa raro e tiene freddo e Forza.",
+   "res": "fuoco",
+   "da": 11,
+   "a": 15
+  },
+  {
+   "id": "runa-Helmet",
+   "t": "Greater Desert Rune nell'elmo",
+   "d": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30.",
+   "res": "fuoco",
+   "da": 8,
+   "a": 8
+  },
+  {
+   "id": "runa-Body Armour",
+   "t": "Greater Desert Rune nella corazza",
+   "d": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30.",
+   "res": "fuoco",
+   "da": 4,
+   "a": 4
+  }
+ ],
+ "pezzi": [
+  {
+   "k": "guanti",
+   "nome": "Guanti",
+   "ora": "Rift Claw",
+   "liv": [
+    6
+   ],
+   "verdetto": [
+    "rifai",
+    "Rifai per primo",
+    "Oggetto di livello 6: è il pezzo più vecchio che porti."
+   ],
+   "img0": "intricate_gloves",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    {
+     "il": 33,
+     "basi": [
+      {
+       "n": "Intricate Gloves",
+       "liv": 33,
+       "d": "ES 27",
+       "rq": [
+        [
+         "Int",
+         42
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Goldcast Cuffs",
+       "liv": 33,
+       "d": "armatura 49, ES 15",
+       "rq": [
+        [
+         "For",
+         24
+        ],
+        [
+         "Int",
+         24
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Lesser Essence of Thawing o Insulation",
+      "freddo o fuoco +11-15% garantito"
+     ],
+     "ra": "Scegli la resistenza più bassa che il pezzo non ha già.",
+     "alt": [
+      "Lesser Essence of the Body",
+      "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
+     ],
+     "x": "resistenze fino a +16-20%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +60-79",
+      "oppure ES +36-41",
+      "oppure resistenze fino a +16-20%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "vita +40",
+        6
+       ],
+       [
+        "una resistenza che ti manca +11%",
+        7
+       ],
+       [
+        "Energy Shield +31",
+        4
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
+    },
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Ominous Gloves",
+       "liv": 45,
+       "d": "ES 34",
+       "rq": [
+        [
+         "Int",
+         56
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Braided Cuffs",
+       "liv": 45,
+       "d": "armatura 64, ES 19",
+       "rq": [
+        [
+         "For",
+         32
+        ],
+        [
+         "Int",
+         32
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Essence of the Body",
+      "vita +80-99 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +21-25%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +100-119",
+      "oppure ES +42-47",
+      "oppure resistenze fino a +21-25%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "vita +80",
+        4
+       ],
+       [
+        "una resistenza che ti manca +16%",
+        6
+       ],
+       [
+        "Energy Shield +36",
+        3
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Ornate Cuffs",
+       "liv": 59,
+       "d": "armatura 82, ES 23",
+       "rq": [
+        [
+         "For",
+         41
+        ],
+        [
+         "Int",
+         41
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Gold Gloves",
+       "liv": 59,
+       "d": "ES 42",
+       "rq": [
+        [
+         "Int",
+         73
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +140-159",
+      "oppure ES +48-60",
+      "oppure resistenze fino a +31-35%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "vita +120",
+        2
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "Energy Shield +42",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Bound Cuffs",
+       "liv": 65,
+       "d": "armatura 89, ES 25",
+       "rq": [
+        [
+         "For",
+         44
+        ],
+        [
+         "Int",
+         44
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Grim Gloves",
+       "liv": 65,
+       "d": "ES 45",
+       "rq": [
+        [
+         "Int",
+         80
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +140-159",
+      "oppure ES +48-60",
+      "oppure resistenze fino a +31-35%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "vita +120",
+        2
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "Energy Shield +42",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, furto di vita o mana, Destrezza."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +7"
+    }
+   ]
+  },
+  {
+   "k": "focus",
+   "nome": "Focus",
+   "ora": "Loath Charm",
+   "liv": [
+    9
+   ],
+   "verdetto": [
+    "rifai",
+    "Rifai",
+    "Oggetto di livello 9: il 10% di danno incantesimi può diventare 16-17%."
+   ],
+   "img0": "voodoo_focus",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    {
+     "il": 33,
+     "basi": [
+      {
+       "n": "Voodoo Focus",
+       "liv": 33,
+       "d": "ES 34",
+       "rq": [
+        [
+         "Int",
+         48
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "m": [
+      "danno incantesimi +16-17% (more)",
+      "oppure +1 livello incantesimi"
+     ],
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
+     "r": [
+      "Regal Orb",
+      "il secondo dei due, se manca"
+     ],
+     "ra": "Senza danno né livelli, non spendere gli Exalted.",
+     "alt": [
+      "Lesser Essence of Insulation",
+      "fuoco +11-15% garantito, al posto del Regal"
+     ],
+     "x": "resistenze fino a +16-20%, rigenerazione mana +30-39%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "danno incantesimi +13% (more)",
+        4
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
+    },
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Runed Focus",
+       "liv": 45,
+       "d": "ES 42",
+       "rq": [
+        [
+         "Int",
+         64
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "m": [
+      "danno incantesimi +18-19% (more)",
+      "oppure +1 livello incantesimi"
+     ],
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
+     "r": [
+      "Regal Orb",
+      "il secondo dei due, se manca"
+     ],
+     "ra": "Senza danno né livelli, non spendere gli Exalted.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, al posto del Regal"
+     ],
+     "x": "resistenze fino a +21-25%, rigenerazione mana +40-49%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "danno incantesimi +16% (more)",
+        3
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Cultist Focus",
+       "liv": 59,
+       "d": "ES 52",
+       "rq": [
+        [
+         "Int",
+         83
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "m": [
+      "danno incantesimi +20-21% (more)",
+      "oppure +1 livello incantesimi"
+     ],
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
+     "r": [
+      "Regal Orb",
+      "il secondo dei due, se manca"
+     ],
+     "ra": "Senza danno né livelli, non spendere gli Exalted.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, al posto del Regal"
+     ],
+     "x": "resistenze fino a +31-35%, rigenerazione mana +50-59%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "danno incantesimi +18% (more)",
+        2
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Druidic Focus",
+       "liv": 65,
+       "d": "ES 62",
+       "rq": [
+        [
+         "Int",
+         91
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "m": [
+      "danno incantesimi +20-21% (more)",
+      "oppure +1 livello incantesimi"
+     ],
+     "ma": "Nessuno dei due: nuova base. RankedBoost concede ancora un Regal Orb: provalo solo se ne hai in più.",
+     "r": [
+      "Regal Orb",
+      "il secondo dei due, se manca"
+     ],
+     "ra": "Senza danno né livelli, non spendere gli Exalted.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, al posto del Regal"
+     ],
+     "x": "resistenze fino a +31-35%, rigenerazione mana +50-59%",
+     "ind": {
+      "base": "Una più vecchia ha meno Energy Shield, e nessun orb lo cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "danno incantesimi +18% (more)",
+        2
+       ],
+       [
+        "+1 livello incantesimi",
+        1
+       ]
+      ],
+      "no": "Energy Shield, mana, velocità di lancio o critico da soli."
+     }
+    }
+   ],
+   "porta": []
+  },
+  {
+   "k": "stivali",
+   "nome": "Stivali",
+   "ora": "Victory Pace",
+   "liv": [
+    18
+   ],
+   "verdetto": [
+    "rifai",
+    "Rifai",
+    "Dal livello oggetto 33 la velocità passa da 15% a 20%."
+   ],
+   "img0": "feathered_sandals",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    {
+     "il": 33,
+     "basi": [
+      {
+       "n": "Feathered Sandals",
+       "liv": 33,
+       "d": "ES 41",
+       "rq": [
+        [
+         "Int",
+         45
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Pelt Leggings",
+       "liv": 33,
+       "d": "armatura 73, ES 22",
+       "rq": [
+        [
+         "For",
+         26
+        ],
+        [
+         "Int",
+         26
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Lesser Essence of Thawing o Insulation",
+      "freddo o fuoco +11-15% garantito"
+     ],
+     "ra": "Scegli la resistenza più bassa che il pezzo non ha già.",
+     "alt": [
+      "Lesser Essence of the Body",
+      "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
+     ],
+     "x": "resistenze fino a +16-20%",
+     "ma": "Senza velocità: nuova base, e tieni l'essenza.",
+     "m": [
+      "velocità di movimento 20%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "velocità di movimento 20%",
+        4
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
+    },
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Laced Sandals",
+       "liv": 45,
+       "d": "ES 51",
+       "rq": [
+        [
+         "Int",
+         60
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Weaver Leggings",
+       "liv": 45,
+       "d": "armatura 96, ES 28",
+       "rq": [
+        [
+         "For",
+         34
+        ],
+        [
+         "Int",
+         34
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Essence of the Body",
+      "vita +80-99 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +21-25%",
+     "ma": "Senza velocità: nuova base, e tieni l'essenza.",
+     "m": [
+      "velocità di movimento 25%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "velocità di movimento 25%",
+        3
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Shamanistic Leggings",
+       "liv": 59,
+       "d": "armatura 123, ES 34",
+       "rq": [
+        [
+         "For",
+         44
+        ],
+        [
+         "Int",
+         44
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Dunerunner Sandals",
+       "liv": 59,
+       "d": "ES 63",
+       "rq": [
+        [
+         "Int",
+         78
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza velocità: nuova base, e tieni l'essenza.",
+     "m": [
+      "velocità di movimento 25%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "velocità di movimento 25%",
+        3
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Faithful Leggings",
+       "liv": 65,
+       "d": "armatura 134, ES 37",
+       "rq": [
+        [
+         "For",
+         47
+        ],
+        [
+         "Int",
+         47
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Bound Sandals",
+       "liv": 65,
+       "d": "ES 68",
+       "rq": [
+        [
+         "Int",
+         86
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza velocità: nuova base, e tieni l'essenza.",
+     "m": [
+      "velocità di movimento 30%"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "velocità di movimento 30%",
+        2
+       ]
+      ],
+      "no": "Qualsiasi altra cosa senza la velocità."
+     }
+    }
+   ],
+   "porta": []
+  },
+  {
+   "k": "corazza",
+   "nome": "Corazza",
+   "ora": "Behemoth Shelter",
+   "liv": [
+    21
+   ],
+   "verdetto": [
+    "occhio",
+    "Solo con Spirito",
+    "Ti dà 33 Spirito: cambiala solo con una che ne abbia altrettanto."
+   ],
+   "img0": "votive_raiment",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    {
+     "il": 33,
+     "basi": [
+      {
+       "n": "Votive Raiment",
+       "liv": 33,
+       "d": "ES 83",
+       "rq": [
+        [
+         "Int",
+         54
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Ironclad Vestments",
+       "liv": 33,
+       "d": "armatura 149, ES 46",
+       "rq": [
+        [
+         "For",
+         31
+        ],
+        [
+         "Int",
+         31
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Lesser Essence of Thawing o Insulation",
+      "freddo o fuoco +11-15% garantito"
+     ],
+     "ra": "Scegli la resistenza più bassa che il pezzo non ha già.",
+     "alt": [
+      "Lesser Essence of the Body",
+      "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
+     ],
+     "x": "resistenze fino a +16-20%, ES +36-41",
+     "ma": "Senza Spirito: nuova base.",
+     "m": [
+      "Spirito +38-42",
+      "poi resistenze fino a +16-20%"
+     ],
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 33,
+      "aff": [
+       [
+        "Spirito +34",
+        7
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
+    },
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Cleric Vestments",
+       "liv": 45,
+       "d": "armatura 195, ES 57",
+       "rq": [
+        [
+         "For",
+         41
+        ],
+        [
+         "Int",
+         41
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Elementalist Robe",
+       "liv": 45,
+       "d": "ES 103",
+       "rq": [
+        [
+         "Int",
+         72
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +21-25%, ES +42-47",
+     "ma": "Senza Spirito: nuova base.",
+     "m": [
+      "Spirito +43-46",
+      "poi resistenze fino a +21-25%"
+     ],
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "Spirito +38",
+        6
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Plated Vestments",
+       "liv": 59,
+       "d": "armatura 249, ES 70",
+       "rq": [
+        [
+         "For",
+         52
+        ],
+        [
+         "Int",
+         52
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Adherent's Raiment",
+       "liv": 59,
+       "d": "ES 127",
+       "rq": [
+        [
+         "Int",
+         94
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +120-139 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%, ES +61-73",
+     "ma": "Senza Spirito: nuova base.",
+     "m": [
+      "Spirito +51-53",
+      "poi resistenze fino a +31-35%"
+     ],
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "Spirito +47",
+        4
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Wolfskin Mantle",
+       "liv": 65,
+       "d": "armatura 273, ES 76",
+       "rq": [
+        [
+         "For",
+         67
+        ],
+        [
+         "Int",
+         67
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Vile Robe",
+       "liv": 65,
+       "d": "ES 171",
+       "rq": [
+        [
+         "Int",
+         121
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +120-139 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%, ES +74-80",
+     "ma": "Senza Spirito: nuova base.",
+     "m": [
+      "Spirito +54-56",
+      "poi resistenze fino a +31-35%"
+     ],
+     "w": "La tua corazza dà 33 Spirito: una nuova senza Spirito te li toglie.",
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "Spirito +51",
+        3
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza Spirito.",
+      "veste": "Per indossarla serve almeno lo Spirito della tua (33)."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "spirito",
+     "t": "Spirito +33"
+    }
+   ]
+  },
+  {
+   "k": "cintura",
+   "nome": "Cintura",
+   "ora": "Cataclysm Locket",
+   "liv": [
+    25
+   ],
+   "verdetto": [
+    "occhio",
+    "Se avanzano orb",
+    "Non ha vita, ma ti dà freddo +15 e Forza +12."
+   ],
+   "img0": "plate_belt",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    {
+     "il": 33,
+     "basi": [
+      {
+       "n": "Plate Belt",
+       "liv": 24,
+       "d": "",
+       "rq": [],
+       "imp": "+(140-180) to Armour"
+      },
+      {
+       "n": "Ornate Belt",
+       "liv": 31,
+       "d": "",
+       "rq": [],
+       "imp": "(10-15)% reduced Charm Charges used"
+      }
+     ],
+     "r": [
+      "Lesser Essence of Thawing o Insulation",
+      "freddo o fuoco +11-15% garantito"
+     ],
+     "ra": "Scegli la resistenza più bassa che il pezzo non ha già.",
+     "alt": [
+      "Lesser Essence of the Body",
+      "vita +30-39: a questi livelli rende meno di un affisso normale (fino a +60-79)"
+     ],
+     "x": "resistenze fino a +16-20%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +60-79",
+      "oppure Forza +17-20",
+      "oppure resistenze fino a +16-20%"
+     ],
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 33,
+      "aff": [
+       [
+        "vita +40",
+        7
+       ],
+       [
+        "una resistenza che ti manca +11%",
+        7
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
+    },
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Double Belt",
+       "liv": 44,
+       "d": "",
+       "rq": [],
+       "imp": "(20-30)% increased Charm Charges gained"
+      },
+      {
+       "n": "Plate Belt",
+       "liv": 24,
+       "d": "",
+       "rq": [],
+       "imp": "+(140-180) to Armour"
+      }
+     ],
+     "r": [
+      "Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +21-25%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +100-119",
+      "oppure Forza +21-24",
+      "oppure resistenze fino a +21-25%"
+     ],
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 46,
+      "aff": [
+       [
+        "vita +80",
+        5
+       ],
+       [
+        "una resistenza che ti manca +16%",
+        6
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Double Belt",
+       "liv": 44,
+       "d": "",
+       "rq": [],
+       "imp": "(20-30)% increased Charm Charges gained"
+      },
+      {
+       "n": "Plate Belt",
+       "liv": 24,
+       "d": "",
+       "rq": [],
+       "imp": "+(140-180) to Armour"
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +120-139 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +140-159",
+      "oppure Forza +25-27",
+      "oppure resistenze fino a +31-35%"
+     ],
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 60,
+      "aff": [
+       [
+        "vita +120",
+        3
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Double Belt",
+       "liv": 44,
+       "d": "",
+       "rq": [],
+       "imp": "(20-30)% increased Charm Charges gained"
+      },
+      {
+       "n": "Plate Belt",
+       "liv": 24,
+       "d": "",
+       "rq": [],
+       "imp": "+(140-180) to Armour"
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +120-139 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +160-179",
+      "oppure Forza +25-27",
+      "oppure resistenze fino a +31-35%"
+     ],
+     "w": "La tua dà +12 Forza e ne usi quasi tutta per i supporti.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 65,
+      "aff": [
+       [
+        "vita +140",
+        2
+       ],
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ]
+      ],
+      "no": "Cariche o recupero delle fiasche, spine, Stun Threshold.",
+      "veste": "Per indossarla serve almeno +12 Forza, come la tua, o ritrovala altrove."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "forza",
+     "t": "Forza +12"
+    }
+   ]
+  },
+  {
+   "k": "scettro",
+   "nome": "Scettro",
+   "ora": "Damnation Grinder",
+   "liv": [
+    20
+   ],
+   "verdetto": [
+    "occhio",
+    "Solo con Spirito",
+    "134 Spirito: è quello che tiene in piedi i servitori."
+   ],
+   "img0": "rattling_sceptre",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    {
+     "il": 33,
+     "basi": [
+      {
+       "n": "Rattling Sceptre",
+       "liv": 0,
+       "d": "",
+       "rq": [],
+       "imp": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+      }
+     ],
+     "m": [
+      "+2 livelli servitori",
+      "oppure Spirito +39-44%",
+      "oppure danno alleati +55-64%"
+     ],
+     "ma": "Nessuno dei tre: nuova base.",
+     "r": [
+      "Regal Orb",
+      "Spirito, livelli servitori o danno alleati +55-64%"
+     ],
+     "ra": "Se non esce nessuno dei tre, non spendere gli Exalted.",
+     "alt": [
+      "Lesser Essence of Command",
+      "danno alleati +35-44% garantito, al posto del Regal"
+     ],
+     "x": "Spirito +39-44%, vita servitori +31-35%",
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 33,
+      "aff": [
+       [
+        "Spirito +39%",
+        5
+       ],
+       [
+        "+2 livelli servitori",
+        3
+       ],
+       [
+        "danno alleati +45%",
+        6
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
+    },
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Rattling Sceptre",
+       "liv": 0,
+       "d": "",
+       "rq": [],
+       "imp": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+      }
+     ],
+     "m": [
+      "+2 livelli servitori",
+      "oppure Spirito +45-50%",
+      "oppure danno alleati +65-74%"
+     ],
+     "ma": "Nessuno dei tre: nuova base.",
+     "r": [
+      "Regal Orb",
+      "Spirito, livelli servitori o danno alleati +65-74%"
+     ],
+     "ra": "Se non esce nessuno dei tre, non spendere gli Exalted.",
+     "alt": [
+      "Essence of Command",
+      "danno alleati +55-64% garantito, al posto del Regal"
+     ],
+     "x": "Spirito +45-50%, vita servitori +31-35%",
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 46,
+      "aff": [
+       [
+        "Spirito +39%",
+        5
+       ],
+       [
+        "+2 livelli servitori",
+        3
+       ],
+       [
+        "danno alleati +55%",
+        5
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Rattling Sceptre",
+       "liv": 0,
+       "d": "",
+       "rq": [],
+       "imp": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+      }
+     ],
+     "m": [
+      "+3 livelli servitori",
+      "oppure Spirito +51-55%",
+      "oppure danno alleati +75-89%"
+     ],
+     "ma": "Nessuno dei tre: nuova base.",
+     "r": [
+      "Regal Orb",
+      "Spirito, livelli servitori o danno alleati +75-89%"
+     ],
+     "ra": "Se non esce nessuno dei tre, non spendere gli Exalted.",
+     "alt": [
+      "Greater Essence of Command",
+      "danno alleati +75-89% garantito, al posto del Regal"
+     ],
+     "x": "Spirito +51-55%, vita servitori +36-40%",
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 60,
+      "aff": [
+       [
+        "Spirito +45%",
+        4
+       ],
+       [
+        "+3 livelli servitori",
+        2
+       ],
+       [
+        "danno alleati +65%",
+        4
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Rattling Sceptre",
+       "liv": 0,
+       "d": "",
+       "rq": [],
+       "imp": "Grants Skill: Level (1-20) Skeletal Warrior Minion"
+      }
+     ],
+     "m": [
+      "+3 livelli servitori",
+      "oppure Spirito +51-55%",
+      "oppure danno alleati +75-89%"
+     ],
+     "ma": "Nessuno dei tre: nuova base.",
+     "r": [
+      "Regal Orb",
+      "Spirito, livelli servitori o danno alleati +75-89%"
+     ],
+     "ra": "Se non esce nessuno dei tre, non spendere gli Exalted.",
+     "alt": [
+      "Greater Essence of Command",
+      "danno alleati +75-89% garantito, al posto del Regal"
+     ],
+     "x": "Spirito +51-55%, vita servitori +41-45%",
+     "w": "Il tuo dà 134 Spirito. Con meno, uno dei servitori si spegne: non cambiarlo solo per i livelli.",
+     "ind": {
+      "base": "È l'unica base che ti dà gli Skeletal Warrior.",
+      "il": 65,
+      "aff": [
+       [
+        "Spirito +45%",
+        4
+       ],
+       [
+        "+3 livelli servitori",
+        2
+       ],
+       [
+        "danno alleati +65%",
+        4
+       ]
+      ],
+      "no": "Mana, critico o velocità degli alleati, Intelligenza.",
+      "veste": "Per indossarlo servono 134 Spirito in totale, come il tuo."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +6"
+    },
+    {
+     "k": "spirito",
+     "t": "Spirito 134"
+    }
+   ]
+  },
+  {
+   "k": "anelli",
+   "nome": "Anelli",
+   "ora": "Topaz e Sapphire, magici",
+   "liv": [
+    27,
+    12
+   ],
+   "verdetto": [
+    "ora",
+    "Essenza subito",
+    "Sono magici: basta un'essenza ciascuno, vedi in alto."
+   ],
+   "img0": "topaz_ring",
+   "niente": "In questa fascia non serve una base nuova: usa le due essenze qui sopra. Poi un Exalted Orb su ciascuno per cercare vita o freddo, se te ne avanzano.",
+   "percorsi": [
+    null,
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Prismatic Ring",
+       "liv": 35,
+       "d": "",
+       "rq": [],
+       "imp": "+(7-10)% to all Elemental Resistances"
+      },
+      {
+       "n": "Ruby Ring",
+       "liv": 8,
+       "d": "",
+       "rq": [],
+       "imp": "+(20-30)% to Fire Resistance"
+      }
+     ],
+     "r": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito"
+     ],
+     "ra": "Se il fuoco è già uscito, usa Thawing (freddo) o Grounding (fulmine).",
+     "alt": [
+      "Essence of the Body",
+      "vita +80-99 garantita"
+     ],
+     "x": "resistenze fino a +21-25%, Forza +21-24",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +100-119",
+      "oppure resistenze fino a +21-25%"
+     ],
+     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 46,
+      "aff": [
+       [
+        "una resistenza che ti manca +16%",
+        6
+       ],
+       [
+        "vita +80",
+        3
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, evasione, rarità."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Prismatic Ring",
+       "liv": 35,
+       "d": "",
+       "rq": [],
+       "imp": "+(7-10)% to all Elemental Resistances"
+      },
+      {
+       "n": "Ruby Ring",
+       "liv": 8,
+       "d": "",
+       "rq": [],
+       "imp": "+(20-30)% to Fire Resistance"
+      }
+     ],
+     "r": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito"
+     ],
+     "ra": "Se il fuoco è già uscito, usa Thawing (freddo) o Grounding (fulmine).",
+     "alt": [
+      "Regal Orb",
+      "affisso a caso, se hai finito le essenze"
+     ],
+     "x": "resistenze fino a +31-35%, Forza +25-27",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +120-139",
+      "oppure resistenze fino a +31-35%"
+     ],
+     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 60,
+      "aff": [
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "vita +100",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, evasione, rarità."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Prismatic Ring",
+       "liv": 35,
+       "d": "",
+       "rq": [],
+       "imp": "+(7-10)% to all Elemental Resistances"
+      },
+      {
+       "n": "Ruby Ring",
+       "liv": 8,
+       "d": "",
+       "rq": [],
+       "imp": "+(20-30)% to Fire Resistance"
+      }
+     ],
+     "r": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito"
+     ],
+     "ra": "Se il fuoco è già uscito, usa Thawing (freddo) o Grounding (fulmine).",
+     "alt": [
+      "Regal Orb",
+      "affisso a caso, se hai finito le essenze"
+     ],
+     "x": "resistenze fino a +31-35%, Forza +25-27",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "vita +120-139",
+      "oppure resistenze fino a +31-35%"
+     ],
+     "w": "Anello 1: la Destrezza (+16) regge un supporto. Se lo cambi, ritrovala altrove.",
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 65,
+      "aff": [
+       [
+        "una resistenza che ti manca +26%",
+        4
+       ],
+       [
+        "vita +100",
+        2
+       ]
+      ],
+      "no": "Danni agli attacchi, precisione, evasione, rarità."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "destrezza",
+     "t": "Destrezza +14",
+     "dove": "Cobalt Topaz Ring of the Fox"
+    },
+    {
+     "k": "forza",
+     "t": "Forza +10",
+     "dove": "Searing Sapphire Ring of the Wrestler"
+    }
+   ]
+  },
+  {
+   "k": "elmo",
+   "nome": "Elmo",
+   "ora": "Havoc Visor",
+   "liv": [
+    29
+   ],
+   "verdetto": [
+    "tieni",
+    "Tieni fino al 41",
+    "Ha già +1 ai servitori. Il +2 esce solo su oggetti dal livello 41."
+   ],
+   "img0": "visored_helm",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    null,
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Mailed Crown",
+       "liv": 45,
+       "d": "armatura 128, ES 37",
+       "rq": [
+        [
+         "For",
+         36
+        ],
+        [
+         "Int",
+         36
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Vermeil Circlet",
+       "liv": 45,
+       "d": "ES 68",
+       "rq": [
+        [
+         "Int",
+         64
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +21-25%",
+     "ma": "Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.",
+     "m": [
+      "+2 livelli servitori"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 46,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        1
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Inquisitor Crown",
+       "liv": 59,
+       "d": "armatura 163, ES 46",
+       "rq": [
+        [
+         "For",
+         46
+        ],
+        [
+         "Int",
+         46
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Twilight Tiara",
+       "liv": 59,
+       "d": "ES 84",
+       "rq": [
+        [
+         "Int",
+         83
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +120-139 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.",
+     "m": [
+      "+2 livelli servitori"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 60,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        1
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Druidic Crown",
+       "liv": 65,
+       "d": "armatura 179, ES 50",
+       "rq": [
+        [
+         "For",
+         50
+        ],
+        [
+         "Int",
+         50
+        ]
+       ],
+       "imp": ""
+      },
+      {
+       "n": "Skycrown Tiara",
+       "liv": 65,
+       "d": "ES 90",
+       "rq": [
+        [
+         "Int",
+         91
+        ]
+       ],
+       "imp": ""
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +120-139 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%",
+     "ma": "Senza livelli servitori: nuova base, oppure usalo solo come pezzo da resistenze.",
+     "m": [
+      "+2 livelli servitori"
+     ],
+     "ind": {
+      "base": "Una di queste basi. Una più vecchia ha meno difese, e nessun orb le cambia.",
+      "il": 65,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        1
+       ]
+      ],
+      "no": "Vita, Energy Shield o resistenze senza i livelli servitori."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +9"
+    },
+    {
+     "k": "livelli",
+     "t": "+1 livello servitori"
+    }
+   ]
+  },
+  {
+   "k": "amuleto",
+   "nome": "Amuleto",
+   "ora": "Kraken Pendant",
+   "liv": [
+    18
+   ],
+   "verdetto": [
+    "tieni",
+    "Tieni fino al 41",
+    "Ha già +1 agli incantesimi. Il +2 esce solo su oggetti dal livello 41."
+   ],
+   "img0": "crimson_amulet",
+   "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
+   "percorsi": [
+    null,
+    {
+     "il": 46,
+     "basi": [
+      {
+       "n": "Solar Amulet",
+       "liv": 30,
+       "d": "",
+       "rq": [],
+       "imp": "+(10-15) to Spirit"
+      },
+      {
+       "n": "Bloodstone Amulet",
+       "liv": 18,
+       "d": "",
+       "rq": [],
+       "imp": "+(30-40) to maximum Life"
+      }
+     ],
+     "r": [
+      "Essence of the Body",
+      "vita +80-99 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Essence of Insulation",
+      "fuoco +21-25% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +21-25%, tutte +9-11%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "+2 livelli servitori",
+      "oppure Spirito +43-46",
+      "oppure +2 livelli incantesimi"
+     ],
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 41,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        2
+       ],
+       [
+        "+2 livelli incantesimi",
+        2
+       ],
+       [
+        "Spirito +34",
+        4
+       ]
+      ],
+      "no": "Mana, precisione, rarità, livelli di altre abilità."
+     }
+    },
+    {
+     "il": 60,
+     "basi": [
+      {
+       "n": "Solar Amulet",
+       "liv": 30,
+       "d": "",
+       "rq": [],
+       "imp": "+(10-15) to Spirit"
+      },
+      {
+       "n": "Bloodstone Amulet",
+       "liv": 18,
+       "d": "",
+       "rq": [],
+       "imp": "+(30-40) to maximum Life"
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%, tutte +12-14%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "+2 livelli servitori",
+      "oppure Spirito +47-50",
+      "oppure +2 livelli incantesimi"
+     ],
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 60,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        2
+       ],
+       [
+        "+2 livelli incantesimi",
+        2
+       ],
+       [
+        "Spirito +43",
+        2
+       ]
+      ],
+      "no": "Mana, precisione, rarità, livelli di altre abilità."
+     }
+    },
+    {
+     "il": 65,
+     "basi": [
+      {
+       "n": "Solar Amulet",
+       "liv": 30,
+       "d": "",
+       "rq": [],
+       "imp": "+(10-15) to Spirit"
+      },
+      {
+       "n": "Bloodstone Amulet",
+       "liv": 18,
+       "d": "",
+       "rq": [],
+       "imp": "+(30-40) to maximum Life"
+      }
+     ],
+     "r": [
+      "Greater Essence of the Body",
+      "vita +100-119 garantita"
+     ],
+     "ra": "Se la vita è già uscita, usa un'essenza di resistenza.",
+     "alt": [
+      "Greater Essence of Insulation",
+      "fuoco +31-35% garantito, se ti serve più della vita"
+     ],
+     "x": "resistenze fino a +31-35%, tutte +12-14%",
+     "ma": "Senza uno degli affissi indispensabili: nuova base.",
+     "m": [
+      "+2 livelli servitori",
+      "oppure Spirito +47-50",
+      "oppure +2 livelli incantesimi"
+     ],
+     "ind": {
+      "base": "Meglio una di queste basi, ma qui conta di più il livello oggetto.",
+      "il": 65,
+      "aff": [
+       [
+        "+2 livelli servitori",
+        2
+       ],
+       [
+        "+2 livelli incantesimi",
+        2
+       ],
+       [
+        "Spirito +43",
+        2
+       ]
+      ],
+      "no": "Mana, precisione, rarità, livelli di altre abilità."
+     }
+    }
+   ],
+   "porta": [
+    {
+     "k": "livelli",
+     "t": "+1 livello incantesimi"
+    }
+   ]
+  }
+ ],
+ "img": {
+  "adherent_s_raiment": "img/pezzi/adherent_s_raiment.webp",
+  "bloodstone_amulet": "img/pezzi/bloodstone_amulet.webp",
+  "bound_cuffs": "img/pezzi/bound_cuffs.webp",
+  "bound_sandals": "img/pezzi/bound_sandals.webp",
+  "braided_cuffs": "img/pezzi/braided_cuffs.webp",
+  "cleric_vestments": "img/pezzi/cleric_vestments.webp",
+  "crimson_amulet": "img/pezzi/crimson_amulet.webp",
+  "cultist_focus": "img/pezzi/cultist_focus.webp",
+  "double_belt": "img/pezzi/double_belt.webp",
+  "druidic_crown": "img/pezzi/druidic_crown.webp",
+  "druidic_focus": "img/pezzi/druidic_focus.webp",
+  "dunerunner_sandals": "img/pezzi/dunerunner_sandals.webp",
+  "elementalist_robe": "img/pezzi/elementalist_robe.webp",
+  "faithful_leggings": "img/pezzi/faithful_leggings.webp",
+  "feathered_sandals": "img/pezzi/feathered_sandals.webp",
+  "gold_gloves": "img/pezzi/gold_gloves.webp",
+  "goldcast_cuffs": "img/pezzi/goldcast_cuffs.webp",
+  "grim_gloves": "img/pezzi/grim_gloves.webp",
+  "inquisitor_crown": "img/pezzi/inquisitor_crown.webp",
+  "intricate_gloves": "img/pezzi/intricate_gloves.webp",
+  "ironclad_vestments": "img/pezzi/ironclad_vestments.webp",
+  "laced_sandals": "img/pezzi/laced_sandals.webp",
+  "mailed_crown": "img/pezzi/mailed_crown.webp",
+  "ominous_gloves": "img/pezzi/ominous_gloves.webp",
+  "ornate_belt": "img/pezzi/ornate_belt.webp",
+  "ornate_cuffs": "img/pezzi/ornate_cuffs.webp",
+  "pelt_leggings": "img/pezzi/pelt_leggings.webp",
+  "plate_belt": "img/pezzi/plate_belt.webp",
+  "plated_vestments": "img/pezzi/plated_vestments.webp",
+  "prismatic_ring": "img/pezzi/prismatic_ring.webp",
+  "rattling_sceptre": "img/pezzi/rattling_sceptre.webp",
+  "ruby_ring": "img/pezzi/ruby_ring.webp",
+  "runed_focus": "img/pezzi/runed_focus.webp",
+  "shamanistic_leggings": "img/pezzi/shamanistic_leggings.webp",
+  "skycrown_tiara": "img/pezzi/skycrown_tiara.webp",
+  "solar_amulet": "img/pezzi/solar_amulet.webp",
+  "topaz_ring": "img/pezzi/topaz_ring.webp",
+  "twilight_tiara": "img/pezzi/twilight_tiara.webp",
+  "vermeil_circlet": "img/pezzi/vermeil_circlet.webp",
+  "vile_robe": "img/pezzi/vile_robe.webp",
+  "visored_helm": "img/pezzi/visored_helm.webp",
+  "voodoo_focus": "img/pezzi/voodoo_focus.webp",
+  "votive_raiment": "img/pezzi/votive_raiment.webp",
+  "weaver_leggings": "img/pezzi/weaver_leggings.webp",
+  "wolfskin_mantle": "img/pezzi/wolfskin_mantle.webp"
+ },
+ "porta_nota": "Cosa porta oggi il pezzo che indossi (export PoB2): se lo cambi, il nuovo deve tenerlo o devi recuperarlo altrove."
+}

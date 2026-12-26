@@ -1,0 +1,1364 @@
+{
+ "schema": "mana/v1",
+ "livello": 38,
+ "export": "2026-12-26",
+ "origine": "PoB2 0.28 sul tuo export (liv. 38): costo × lanci al secondo; rigenerazione naturale, senza fiasca del mana",
+ "attuale": {
+  "mana_max": 398.0,
+  "regen_s": 40.8,
+  "incantesimi": {
+   "Spark": {
+    "costo": 16.0,
+    "lanci_s": 1.8,
+    "consumo_s": 28.8,
+    "durata": 2.013
+   },
+   "Fireball": {
+    "costo": 46.0,
+    "lanci_s": 0.925,
+    "consumo_s": 42.55,
+    "durata": null
+   },
+   "Flame Wall": {
+    "costo": 43.0,
+    "lanci_s": 1.11,
+    "consumo_s": 47.73,
+    "durata": 7.029
+   },
+   "Unearth": {
+    "costo": 19.0,
+    "lanci_s": 1.1684,
+    "consumo_s": 22.2,
+    "durata": 15.015
+   }
+  }
+ },
+ "scelte": {
+  "Fireball": {
+   "opzione": "fireball_cc",
+   "testo": "Con Considered Casting al posto di Unleash (scelta tua, 26/12)"
+  }
+ },
+ "opzioni": {
+  "p-int": {
+   "mana_max": 408.0,
+   "regen_s": 41.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "p-manab": {
+   "mana_max": 454.0,
+   "regen_s": 46.5,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "elw": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 65.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 103.0714,
+     "durata": 8.415
+    }
+   }
+  },
+  "p-ins": {
+   "mana_max": 406.0,
+   "regen_s": 44.5,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "p-es2": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "p-smd2": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "p-recoup": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "ph_muster": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "hound_ms_brut2": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "spark_mp": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "fireball_fa": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 38.0,
+     "lanci_s": 0.925,
+     "consumo_s": 35.15,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "fw_ignite2": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 40.0,
+     "lanci_s": 1.11,
+     "consumo_s": 44.4,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "unearth_brut": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 23.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 26.8737,
+     "durata": 15.015
+    }
+   }
+  },
+  "spark_cd": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 14.0,
+     "lanci_s": 1.8,
+     "consumo_s": 25.2,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "fireball_cc": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 35.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 27.4167,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "ph_ms": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "ph_rapid": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "scarab_army": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "scarab_brut2": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "scarab_ms": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "scarab_la": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "rs_fa": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "unearth_cc": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 21.0,
+     "lanci_s": 0.9895,
+     "consumo_s": 20.7789,
+     "durata": 15.015
+    }
+   }
+  },
+  "wall_cc": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 50.0,
+     "lanci_s": 0.94,
+     "consumo_s": 47.0,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "unearth9": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 21.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 24.5368,
+     "durata": 15.015
+    }
+   }
+  },
+  "rs9": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "warrior9": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "spectre10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "scarab10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "spark10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "wall10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 49.0,
+     "lanci_s": 1.11,
+     "consumo_s": 54.39,
+     "durata": 7.161
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "fireball10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 53.0,
+     "lanci_s": 0.925,
+     "consumo_s": 49.025,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "unearth10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 24.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 28.0421,
+     "durata": 15.015
+    }
+   }
+  },
+  "rs10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "warrior10": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "fw_ignite_ca": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 36.0,
+     "lanci_s": 1.11,
+     "consumo_s": 39.96,
+     "durata": 5.412
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "spectre11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "scarab11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "spark11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 21.0,
+     "lanci_s": 1.8,
+     "consumo_s": 37.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "wall11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 54.0,
+     "lanci_s": 1.11,
+     "consumo_s": 59.94,
+     "durata": 7.293
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "fireball11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 60.0,
+     "lanci_s": 0.925,
+     "consumo_s": 55.5,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "unearth11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 27.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 31.5474,
+     "durata": 15.015
+    }
+   }
+  },
+  "rs11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  },
+  "warrior11": {
+   "mana_max": 398.0,
+   "regen_s": 40.8,
+   "incantesimi": {
+    "Spark": {
+     "costo": 16.0,
+     "lanci_s": 1.8,
+     "consumo_s": 28.8,
+     "durata": 2.013
+    },
+    "Fireball": {
+     "costo": 46.0,
+     "lanci_s": 0.925,
+     "consumo_s": 42.55,
+     "durata": null
+    },
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Unearth": {
+     "costo": 19.0,
+     "lanci_s": 1.1684,
+     "consumo_s": 22.2,
+     "durata": 15.015
+    }
+   }
+  }
+ }
+}
