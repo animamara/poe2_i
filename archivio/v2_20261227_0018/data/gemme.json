@@ -1,0 +1,252 @@
+{
+ "schema": "gemme/v3",
+ "aggiornato": "2026-12-26",
+ "stima_gioco": false,
+ "origine": "Ricalcolo PoB2 0.28 (patch 1.0.1) sul tuo export del 26/12 sera (liv. 42), Atto 3, nemico senza resistenze, Spark attraverso Flame Wall.",
+ "capacita": {
+  "testo": "Capacità supporti: con il Topaz Ring hai 4 slot Destrezza (Giuseppe, 22/12); Forza e Intelligenza dall'ultimo dato inserito. Aggiornale in Configurazione. Intelligenza 76 (PoB2). Consiglio supporti di tier 1-2 e i tier 3 che hai (Muster, Feeding Frenzy I)."
+ },
+ "avviso": "Infernal Hound: PoB2 0.28 calcola solo il colpo del segugio. Non conta l'aura che incendia i nemici vicini né l'esplosione a comando. I consigli sui suoi supporti sono quindi DA VERIFICARE in gioco.",
+ "consigli": [
+  {
+   "gemma": "Infernal Hound",
+   "ruolo": "Prima linea + debuff (ascendenza Loyal Hellhound)",
+   "supporti_attuali": [
+    "Elemental Army",
+    "Magnified Area I",
+    "Meat Shield I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 131.72,
+   "dps_pob2_dopo": 131.72,
+   "chiave_gioco": "dps:Summon Infernal Hound",
+   "perche": "Liv. 11. Meat Shield I: vita effettiva 2.446 → 3.763, ma il colpo scende da 223,2 a 131,7. Se il segugio non muore più spesso, Brutality II al suo posto lo porta a 304,0. I castoni si sbloccano salendo di livello, non con gli orb.",
+   "costo": "Spirito: PoB2 0.28 non gli assegna un costo, verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "tabella": {
+    "testo": "Infernal Hound: supporti provati in PoB2 (DPS del colpo di un segugio)",
+    "righe": [
+     {
+      "caso": "Oggi: Elemental Army + Magnified Area I + Meat Shield I",
+      "dps": 131.7
+     },
+     {
+      "caso": "Senza Meat Shield I (come prima)",
+      "dps": 223.2
+     },
+     {
+      "caso": "Brutality II al posto di Meat Shield I",
+      "dps": 304.0
+     },
+     {
+      "caso": "Searing Flame I al posto di Meat Shield I",
+      "dps": 197.2
+     },
+     {
+      "caso": "Fire Exposure al posto di Meat Shield I",
+      "dps": 223.2
+     },
+     {
+      "caso": "Meat Shield II al posto di Magnified Area I",
+      "dps": 118.9
+     }
+    ]
+   }
+  },
+  {
+   "gemma": "Plague Harvester (spettro)",
+   "ruolo": "Aggro, prima linea (Bind Spectre)",
+   "supporti_attuali": [
+    "Brutality II",
+    "Minion Splash I",
+    "Elemental Army"
+   ],
+   "togli": [
+    "Minion Splash I"
+   ],
+   "supporti": [
+    "Muster"
+   ],
+   "dps_pob2_prima": 235.48,
+   "dps_pob2_dopo": 290.04,
+   "chiave_gioco": "dps:Spectre: Plague Harvester",
+   "perche": "Liv. 10 fatto. Muster (tier 3, ce l'hai) al posto di Minion Splash I: 235,5 → 290,0, vita effettiva invariata (4.185). DA VERIFICARE quanti tipi di servitori conta il gioco.",
+   "costo": "84 Spirito (confermato in gioco)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "tabella": {
+    "testo": "Spettro Plague Harvester: supporti provati in PoB2 al posto di Minion Splash I (bersaglio singolo)",
+    "righe": [
+     {
+      "caso": "Oggi: Brutality II + Minion Splash I + Elemental Army",
+      "dps": 235.5
+     },
+     {
+      "caso": "Muster al posto di Minion Splash",
+      "dps": 290.0
+     },
+     {
+      "caso": "Spettro liv. 11",
+      "dps": 279.8
+     },
+     {
+      "caso": "Spettro liv. 12",
+      "dps": 333.2
+     }
+    ]
+   },
+   "prossimo_passo": "Spectre liv. 11: 235,5 → 279,8 DPS PoB2."
+  },
+  {
+   "gemma": "Adorned Scarab (spettro)",
+   "ruolo": "Aggro con il Plague Harvester",
+   "supporti_attuali": [
+    "Rapid Attacks I",
+    "Elemental Armament II",
+    "Brutality II"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 190.29,
+   "dps_pob2_dopo": 190.29,
+   "chiave_gioco": "dps:Spectre: Adorned Scarab",
+   "perche": "Brutality II nel terzo castone: 140,2 → 190,3. Gemma liv. 10: 228,5, vita effettiva 2.140 → 2.470.",
+   "costo": "58 Spirito (in gioco)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spectre liv. 10 (gemma grezza X): 190,3 → 228,5 DPS PoB2."
+  },
+  {
+   "gemma": "Spark",
+   "ruolo": "Abilità principale (attraverso Flame Wall), lancio frequente con critici",
+   "supporti_attuali": [
+    "Rapid Casting I",
+    "Pierce I",
+    "Projectile Acceleration"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 396.82,
+   "dps_pob2_dopo": 396.82,
+   "chiave_gioco": "dps:Spark",
+   "perche": "Liv. 10. Tieni i critici (scelta tua, 26/12): niente Controlled Destruction. Passare attraverso Flame Wall lo porta da 225,5 a 396,8.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Spark liv. 11: 396,8 → 427,1 DPS PoB2."
+  },
+  {
+   "gemma": "Flame Wall",
+   "ruolo": "Muro: rinforza Spark e Fireball, evoca spiriti",
+   "supporti_attuali": [
+    "Prolonged Duration I",
+    "Magnified Area I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 55.97,
+   "dps_pob2_dopo": 71.97,
+   "chiave_gioco": "dps:Flame Wall",
+   "perche": "Flame Wall liv. 10 porta anche Spark 396,8 → 424,1 e Fireball 764,0 → 789,1.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Flame Wall liv. 10 (gemma grezza X): muro 56,0 → 72,0."
+  },
+  {
+   "gemma": "Fireball",
+   "ruolo": "Boss e situazioni difficili, lancio lento",
+   "supporti_attuali": [
+    "Controlled Destruction",
+    "Considered Casting",
+    "Unleash"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 763.95,
+   "dps_pob2_dopo": 763.95,
+   "chiave_gioco": "dps:Fireball",
+   "perche": "Considered Casting montato. Unleash vale +20,3% ma costa il 50% di mana in più: Fire Attunement al suo posto 778,6.",
+   "costo": "mana a lancio (+50% con Unleash)",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Fireball liv. 10 (gemma grezza X): 764,0 → 868,7 DPS PoB2."
+  },
+  {
+   "gemma": "Elemental Weakness",
+   "ruolo": "Maledizione: abbassa le resistenze elementali dei nemici",
+   "supporti_attuali": [
+    "Prolonged Duration I",
+    "Magnified Area I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": null,
+   "dps_pob2_dopo": null,
+   "chiave_gioco": "dps:Elemental Weakness",
+   "perche": "Al posto di Unearth (26/12). PoB2 la conta su tutti i nemici: senza la maledizione Spark scende a 266,3 e Fireball a 512,7. Alzarla di livello cambia poco.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Liv. 10: Spark 396,8 → 399,5, Fireball 764,0 → 769,1."
+  },
+  {
+   "gemma": "Raging Spirits",
+   "ruolo": "Danno (servitori a tempo)",
+   "supporti_attuali": [
+    "Elemental Armament I",
+    "Feeding Frenzy I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 193.06,
+   "dps_pob2_dopo": 193.06,
+   "chiave_gioco": "dps:Raging Spirits",
+   "perche": "Liv. 10 con Feeding Frenzy I. Un terzo castone con Fire Attunement lo porta a 263,9.",
+   "costo": "30 Spirito",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "prossimo_passo": "Raging Spirits liv. 11: 193,1 → 228,2 DPS per spirito.",
+   "nota": "PoB2 non calcola quanti spiriti evochi: il DPS è per singolo spirito."
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "ruolo": "Tank secondario (2 gratis dallo scettro)",
+   "supporti_attuali": [
+    "Meat Shield I",
+    "Elemental Army"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 12.23,
+   "dps_pob2_dopo": 12.23,
+   "chiave_gioco": "dps:Skeletal Warrior",
+   "perche": "Non investire: alzare la gemma non cambia il DPS in PoB2. La prima linea sono gli spettri.",
+   "costo": "Spirito: verifica in gioco",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": []
+  }
+ ],
+ "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco.",
+ "minion_pact": {
+  "testo": "Dove rende Minion Pact (PoB2, stesso build, spostando solo il supporto)",
+  "righe": [
+   {
+    "abilita": "Spark",
+    "senza": 396.82,
+    "con": 516.48
+   }
+  ]
+ }
+}

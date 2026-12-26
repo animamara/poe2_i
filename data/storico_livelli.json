@@ -306,6 +306,34 @@
     "libero": null
    },
    "nota": "gemme ribilanciate da Giuseppe; Scarab 9"
+  },
+  {
+   "livello": 42,
+   "data": "2026-12-26",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 235.48,
+    "Infernal Hound": 131.72,
+    "Spark": 396.82,
+    "Fireball": 763.95,
+    "Flame Wall": 55.97,
+    "Adorned Scarab": 190.29,
+    "Raging Spirits": 193.06
+   },
+   "vita": 668.0,
+   "es": 610.0,
+   "res": {
+    "fuoco": 51.0,
+    "freddo": 52.0,
+    "fulmine": 75.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 204,
+    "libero": null
+   },
+   "nota": "focus, corazza e stivali nuovi; Elemental Weakness al posto di Unearth"
   }
  ]
 }

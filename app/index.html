@@ -569,13 +569,13 @@ function manaHtml(o){const m=manaDati(o),h=`<h3 style="font-size:15px">Mana al s
  const nomi=[...new Set([...Object.keys(m.oggi.inc),...Object.keys(R.inc)])],mx=Math.max(R.regen||0,...nomi.filter(n=>!MRINN[n]||n in MGEM).map(n=>R.inc[n]?.consumo_s||0))*1.04||1;
  return h+`<div class="mnk"><span>Recuperi</span><b>${fr('regen',' /s')}</b></div><div class="mnk" style="margin-top:0"><span class="mut">Mana massimo</span><b style="font-size:14px;color:var(--ink)">${fr('max','')}</b></div>`+
  (m.senza?`<div class="small" style="color:var(--warn);margin-top:6px">Con questa scelta il mana non è calcolato: vedi i valori di oggi.</div>`:'')+
- nomi.map(n=>{const x=R.inc[n],p=P?.inc[n];
+ nomi.map(n=>{const rn=y=>y&&MRINN[n]&&y.durata?{...y,consumo_s:y.costo/y.durata,_r:y.consumo_s}:y,x=rn(R.inc[n]),p=rn(P?.inc[n]);/* muro e maledizione: si rilanciano quando scadono */
   if(!(n in R.inc))return `<div class="mnr"><div class="t"><span class="mut">${esc(n)}</span><b class="mut" style="font-size:14px;font-weight:500">tolto</b></div></div>`;
   if(!x)return `<div class="mnr"><div class="t"><span>${esc(n)}</span><b class="mut" style="font-size:14px;font-weight:500">serve nuovo export</b></div></div>`;
   const ok=mOk(R,x),c=ok==null?'var(--mut)':ok?'var(--okt)':'var(--badt)',s=D.mana.scelte?.[n],v=!o&&s&&D.mana.opzioni?.[s.opzione]?.incantesimi?.[n],lv=gemList().find(g=>g.id===MGEM[n]?.[0]),vok=v&&(!lv||lv.liv===lv.liv_export)&&v;
   return `<div class="mnr"><div class="t"><span>${esc(n)}${P&&!(n in P.inc)?' <span class="small mut">nuovo</span>':''}</span><b style="color:${c}">${p&&p.consumo_s!==x.consumo_s?`<span class="mut" style="font-weight:400;font-size:14px">${esc(fmt(p.consumo_s,1))} → </span>`:''}${esc(fmt(x.consumo_s,1))} /s ${ok==null?'':ok?'✓':'⚠'}</b></div>
   <div class="bar2" aria-hidden="true"><i style="width:${Math.min(100,x.consumo_s/mx*100)}%;background:${ok==null?'var(--mut)':ok?'var(--ok)':'var(--bad)'}"></i>${R.regen!=null?`<u style="left:${R.regen/mx*100}%"></u>`:''}</div>
-  <div class="small mut">${esc(fmt(x.costo,0))} a lancio × ${esc(fmt(x.lanci_s,2))} lanci/s${ok==null?'':ok?` · ti restano ${esc(fmt(R.regen-x.consumo_s,1))} /s`:` · <b style="color:var(--badt)">a secco in ${esc(mTempo(mSecco(R,x.consumo_s)))}</b>`}${MRINN[n]&&x.durata?`<br>Dura ${esc(fmt(x.durata,1))} s: rilanciandolo solo quando scade, ${esc(fmt(x.costo/x.durata,1))} /s`:''}${vok?`<br>${esc(s.testo)}: <b style="color:${mOk(R,vok)?'var(--okt)':'var(--badt)'}">${esc(fmt(vok.consumo_s,1))} /s ${mOk(R,vok)?'✓':'⚠'}</b>`:''}</div></div>`}).join('')+
+  <div class="small mut">${x._r!=null?`${esc(fmt(x.costo,0))} a lancio, dura ${esc(fmt(x.durata,1))} s: lo rilanci quando scade`:`${esc(fmt(x.costo,0))} a lancio × ${esc(fmt(x.lanci_s,2))} lanci/s`}${ok==null?'':ok?` · ti restano ${esc(fmt(R.regen-x.consumo_s,1))} /s`:` · <b style="color:var(--badt)">a secco in ${esc(mTempo(mSecco(R,x.consumo_s)))}</b>`}${x._r!=null?`<br>Lanciato di continuo costerebbe ${esc(fmt(x._r,1))} /s`:''}${vok?`<br>${esc(s.testo)}: <b style="color:${mOk(R,vok)?'var(--okt)':'var(--badt)'}">${esc(fmt(vok.consumo_s,1))} /s ${mOk(R,vok)?'✓':'⚠'}</b>`:''}</div></div>`}).join('')+
  `<div class="small mut" style="margin-top:6px"><span style="color:var(--blue)">▏</span>segna quanto recuperi. A secco: partendo dal mana pieno, senza fiasca. Dall'export al liv. ${esc(D.mana.livello)}.</div>`}
 /* telefono: una riga sotto vita e Spirito, si apre con un tocco */
 let manaAp=false;
@@ -841,7 +841,7 @@ const eServ=g=>g.id in SRVID;
 const nomeG=g=>g.nome.replace(/^Spectre: |^Summon /,'');
 const consDi=g=>(D.gemme?.consigli||[]).find(c=>c.chiave_gioco==='dps:'+g.nome);
 const futuri=c=>c.supporti.filter(x=>/3° castone/.test(x)),subito=c=>c.supporti.filter(x=>!/3° castone/.test(x));
-function verdetto(c,of,R){if(of)return'<span class="chip c-off">Spento</span>';if(!c)return'<span class="chip c-off">nessun consiglio</span>';const f=R?[R.terzo].filter(Boolean):futuri(c).map(x=>x.replace(/ *\(3° castone\)/,'')),cam=R?R.togli:c.togli.length||subito(c).length;
+function verdetto(c,of,R){if(of)return'<span class="chip c-off">Spento</span>';if(!c)return'<span class="chip c-off">nessun consiglio</span>';const att=c?.supporti_attuali||[],f=R?[R.terzo].filter(x=>x&&att.length<3&&!att.includes(x)):futuri(c).map(x=>x.replace(/ *\(3° castone\)/,'')),cam=R?R.togli:c.togli.length||subito(c).length;
  return (cam?`<span class="chip c-verif">Modifica</span>${R?` <span class="small">metti <b>${esc(R.metti)}</b> al posto di ${esc(R.togli)}</span>`:''}`:'<span class="chip c-ok">Tieni</span>')+(f.length?` <span class="small">col 3° castone aggiungi <b>${esc(f.join(', '))}</b></span>`:'')}
 /* «prossimo passo» solo se la gemma non è già a quel livello */
 const passo=(c,g)=>{const m=String(c?.prossimo_passo||'').match(/liv\. (\d+)/);return c?.prossimo_passo&&!(m&&g&&g.liv>=+m[1])?c.prossimo_passo:''};
@@ -1090,7 +1090,7 @@ function qApri(k,id){const q=$('#qQ').value.trim();qChiudi();if(view!=='piano'){
  const d=r&&[...document.querySelectorAll('#spLista tr[data-sid]')].find(x=>x.dataset.sid===id);if(d)d.querySelector('details').open=true;va(d||$('#spQ').parentElement,d?d.querySelector('summary'):$('#spQ'))}
 function setGw(id,k,v){CFG.gemw=(CFG.gemw||[]).map(w=>{if(w.id!==id)return w;const n={...w,[k]:v};if(v==null)delete n[k];return n});saveCfg();renderGw()}
 /* ===== Configurazione, passivi, equipaggiamento, guide, storico (v3, 20/12) ===== */
-const GID={'Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
+const GID={'Elemental Weakness':'elweak','Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
 const RK=[['fuoco','Fuoco'],['freddo','Freddo'],['fulmine','Fulmine'],['caos','Caos']];
 let CFG=ls.get('cfg',null)||{}; let DB=null; let view=ls.get('view','piano'); let attoSel=null; let gfil=null; let ptab='cons'; let slotSel=ls.get('slotSel','Ring 2'); let itemTxt=ls.get('itemTxt','');
 const num=v=>v===''||v==null||isNaN(Number(String(v).replace(',','.')))?null:Number(String(v).replace(',','.'));

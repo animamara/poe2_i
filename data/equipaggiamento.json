@@ -1,16 +1,16 @@
 {
  "schema": "equipaggiamento/v1",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-26",
  "priorita": [
   {
-   "testo": "Resistenza al fuoco (oggi 36% con la penalità dell'Atto 3, limite 75%): è la più bassa",
-   "perche": "Con l'Atto 3 la penalità passa a -20%: il fuoco è il buco più grande",
+   "testo": "Resistenza al fuoco (oggi 51% con la penalità dell'Atto 3, limite 75%): è la più bassa",
+   "perche": "Con l'Atto 3 la penalità è -20%: fuoco e freddo sono ancora sotto il limite",
    "fonti": [],
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false
   },
   {
-   "testo": "Resistenza al freddo (oggi 42%, limite 75%)",
+   "testo": "Resistenza al freddo (oggi 52%, limite 75%)",
    "perche": "Seconda resistenza più bassa",
    "fonti": [],
    "affidabilita": "DA VERIFICARE",
@@ -51,7 +51,7 @@
   },
   {
    "slot": "Focus / scudo",
-   "attuale": "Loath Charm, Woven Focus (17 ES, 10% più danno incantesimi, runa +10% res freddo)",
+   "attuale": "Beast Emblem, Plumed Focus (79 ES, +mana, rigenerazione mana, critico incantesimi, runa +10% res freddo; 1 suffisso libero)",
    "cerca": "Energy Shield e resistenze; uno scudo dà anche blocco",
    "fonti": [
     "metaroad-minion-army-1.0",
@@ -72,7 +72,7 @@
   },
   {
    "slot": "Corazza",
-   "attuale": "Behemoth Shelter, Feathered Robe (48 ES, +Spirito, rune +14% fuoco e +10% fulmine)",
+   "attuale": "Blood Shelter, Altar Robe (114 ES, Spirito +40, res fuoco e fulmine, rigenerazione vita, rune +14% difese e +10% freddo; 1 prefisso libero)",
    "cerca": "Spirito, Energy Shield, vita, resistenze; runa di resistenza se ha uno slot",
    "fonti": [
     "rankedboost-minion-infernalist-1.0",
@@ -92,7 +92,7 @@
   },
   {
    "slot": "Stivali",
-   "attuale": "Victory Pace, Mail Sabatons (+15% velocità, vita, res fuoco, runa +10% res fulmine)",
+   "attuale": "Rapture League, Pelt Leggings (+20% velocità, armatura ed ES, res fuoco e fulmine, rigenerazione vita, runa +10% fuoco; 1 prefisso libero)",
    "cerca": "Velocità di movimento, vita, resistenze",
    "fonti": [
     "metaroad-minion-army-1.0"
@@ -112,7 +112,7 @@
   }
  ],
  "nota": "I valori di un oggetto si possono ricalcolare con PoB2 solo con l'oggetto preciso: mandami una schermata o un export quando ne trovi uno.",
- "nota_stato": "Valori PoB2 0.28 del 26/12 (liv. 38, penalità Atto 3 -20%): vita 641, ES 230, res fuoco 36 / freddo 42 / fulmine 74 / caos 0. Ordine dei pezzi come nella pagina Crafting: guanti per primi (confermato da Giuseppe, 26/12). Nessuno screenshot nuovo.",
+ "nota_stato": "Valori PoB2 0.28 del 26/12 sera (liv. 42, penalità Atto 3 -20%): vita 668, ES 610, res fuoco 51 / freddo 52 / fulmine 75 / caos 0. Ordine dei pezzi come nella pagina Crafting: guanti per primi (confermato da Giuseppe, 26/12). Nessuno screenshot nuovo.",
  "slot": [
   {
    "k": "Weapon 1",
@@ -126,11 +126,12 @@
   {
    "k": "Weapon 2",
    "slot": "Focus",
-   "nome": "Loath Charm",
-   "base": "Woven Focus",
+   "nome": "Beast Emblem",
+   "base": "Plumed Focus",
    "valori": {
-    "es_base": 17,
-    "freddo": 10
+    "es_base": 79,
+    "freddo": 10,
+    "es": 25
    }
   },
   {
@@ -147,13 +148,14 @@
   {
    "k": "Body Armour",
    "slot": "Corazza",
-   "nome": "Behemoth Shelter",
-   "base": "Feathered Robe",
+   "nome": "Blood Shelter",
+   "base": "Altar Robe",
    "valori": {
-    "es_base": 48,
+    "es_base": 114,
+    "freddo": 10,
+    "spirito": 40,
     "fuoco": 14,
-    "fulmine": 17,
-    "spirito": 33
+    "fulmine": 14
    }
   },
   {
@@ -171,12 +173,12 @@
   {
    "k": "Boots",
    "slot": "Stivali",
-   "nome": "Victory Pace",
-   "base": "Mail Sabatons",
+   "nome": "Rapture League",
+   "base": "Pelt Leggings",
    "valori": {
-    "fulmine": 10,
-    "vita": 21,
-    "fuoco": 12
+    "es_base": 26,
+    "fuoco": 17,
+    "fulmine": 14
    }
   },
   {

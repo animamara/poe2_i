@@ -1,0 +1,15 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.22 · 27/12/2026",
+ "id": "2026-12-27-v5.22",
+ "novita": [
+  "Nuovo export del 26/12 sera (liv. 42): focus Beast Emblem, corazza Blood Shelter e stivali Rapture League. Energy Shield 230 → 610, resistenze fuoco 51, freddo 52, fulmine 75",
+  "Elemental Weakness al posto di Unearth: Spark e Fireball calcolati con la maledizione (senza: Spark 266, Fireball 513)",
+  "Fascia 41-45 come fascia attuale: le gemme salgono a 11 con le gemme grezze X e XI; poi fascia 46-50",
+  "Passivi: prima la difesa (Energy Shield 15%, poi Melding: Energy Shield 610 → 759 con 2 punti)",
+  "Crafting: focus, stivali e corazza nuovi da tenere; elmo e amuleto ora da rifare (dal livello oggetto 41 esce il +2)",
+  "Riquadro Mana rifatto sull'export: Fireball ha già Considered Casting, rigeneri 53,2 al secondo",
+  "Riquadro Mana: Flame Wall ed Elemental Weakness contano il mana rilanciandoli quando scadono, non di continuo",
+  "Riquadro Mana accanto ai DPS e barra di ricerca unica in alto (versioni precedenti)"
+ ]
+}

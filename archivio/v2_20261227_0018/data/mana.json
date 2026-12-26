@@ -1,0 +1,1299 @@
+{
+ "schema": "mana/v1",
+ "livello": 42,
+ "export": "2026-12-26",
+ "origine": "PoB2 0.28 sul tuo export (liv. 42): costo × lanci al secondo; rigenerazione naturale, senza fiasca del mana",
+ "attuale": {
+  "mana_max": 446.0,
+  "regen_s": 53.2,
+  "incantesimi": {
+   "Flame Wall": {
+    "costo": 43.0,
+    "lanci_s": 1.11,
+    "consumo_s": 47.73,
+    "durata": 7.029
+   },
+   "Elemental Weakness": {
+    "costo": 110.0,
+    "lanci_s": 1.5857,
+    "consumo_s": 174.4286,
+    "durata": 10.923
+   },
+   "Fireball": {
+    "costo": 44.0,
+    "lanci_s": 0.7833,
+    "consumo_s": 34.4667,
+    "durata": null
+   },
+   "Spark": {
+    "costo": 18.0,
+    "lanci_s": 1.8,
+    "consumo_s": 32.4,
+    "durata": 2.013
+   }
+  }
+ },
+ "scelte": {},
+ "opzioni": {
+  "p-int": {
+   "mana_max": 458.0,
+   "regen_s": 54.6,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "p-manab": {
+   "mana_max": 464.0,
+   "regen_s": 55.3,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "p-es1": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "p-es2": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "p-melding": {
+   "mana_max": 401.0,
+   "regen_s": 47.8,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "p-smd2": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "p-recoup": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "ph_muster": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "hound_ms_brut2": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "scarab_la": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "scarab_muster": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "scarab_army": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "spark_mp": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "spark_cd": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 15.0,
+     "lanci_s": 1.8,
+     "consumo_s": 27.0,
+     "durata": 2.013
+    }
+   }
+  },
+  "fireball_fa": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 29.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 22.7167,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "fw_ignite2": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 40.0,
+     "lanci_s": 1.11,
+     "consumo_s": 44.4,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "ph_ms": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "ph_rapid": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "rs_fa": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "wall_cc": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 50.0,
+     "lanci_s": 0.94,
+     "consumo_s": 47.0,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "fw_ignite_ca": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 36.0,
+     "lanci_s": 1.11,
+     "consumo_s": 39.96,
+     "durata": 5.412
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "scarab10": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "wall10": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 49.0,
+     "lanci_s": 1.11,
+     "consumo_s": 54.39,
+     "durata": 7.161
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "fireball10": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 51.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 39.95,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "ew10": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 118.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 187.1143,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "warrior10": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "spectre11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "scarab11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "spark11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 21.0,
+     "lanci_s": 1.8,
+     "consumo_s": 37.8,
+     "durata": 2.013
+    }
+   }
+  },
+  "wall11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 54.0,
+     "lanci_s": 1.11,
+     "consumo_s": 59.94,
+     "durata": 7.293
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "fireball11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 57.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 44.65,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "ew11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 126.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 199.8,
+     "durata": 11.187
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "rs11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "warrior11": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "spectre12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "scarab12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "spark12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 24.0,
+     "lanci_s": 1.8,
+     "consumo_s": 43.2,
+     "durata": 2.013
+    }
+   }
+  },
+  "wall12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 62.0,
+     "lanci_s": 1.11,
+     "consumo_s": 68.82,
+     "durata": 7.425
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "fireball12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 63.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 49.35,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "ew12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 135.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 214.0714,
+     "durata": 11.187
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "rs12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  },
+  "warrior12": {
+   "mana_max": 446.0,
+   "regen_s": 53.2,
+   "incantesimi": {
+    "Flame Wall": {
+     "costo": 43.0,
+     "lanci_s": 1.11,
+     "consumo_s": 47.73,
+     "durata": 7.029
+    },
+    "Elemental Weakness": {
+     "costo": 110.0,
+     "lanci_s": 1.5857,
+     "consumo_s": 174.4286,
+     "durata": 10.923
+    },
+    "Fireball": {
+     "costo": 44.0,
+     "lanci_s": 0.7833,
+     "consumo_s": 34.4667,
+     "durata": null
+    },
+    "Spark": {
+     "costo": 18.0,
+     "lanci_s": 1.8,
+     "consumo_s": 32.4,
+     "durata": 2.013
+    }
+   }
+  }
+ }
+}

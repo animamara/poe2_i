@@ -416,6 +416,14 @@
    "cosa": "Liv. 38, gemme ribilanciate da Giuseppe: Spark Pierce I al posto di Minion Pact, Fireball 9 con Ignite II al posto di Fire Attunement, Flame Wall Magnified Area I al posto di Ignite II, Unearth Infernal Legion I al posto di Brutality I, Scarab a 9; 6 passivi (Energy Shield, rigenerazione mana, attributi, vita servitori). PoB2: vita 641, ES 230, res 36/42/74/0, Spark 265,8, Fireball 486,8, Raging Spirits 95,0.",
    "perche": "Nuovo export di Giuseppe (26/12): base per i consigli. Valori solo PoB2.",
    "fonti": []
+  },
+  {
+   "id": "2026-12-26-liv42",
+   "data": "2026-12-26",
+   "sezione": "stato",
+   "cosa": "Liv. 42: focus Beast Emblem, corazza Blood Shelter, stivali Rapture League (Energy Shield 262 → 610 con i tre pezzi), Elemental Weakness al posto di Unearth, Brutality II sullo Scarab, Considered Casting su Fireball; Spark, Raging Spirits e Plague Harvester a 10, Hound a 11.",
+   "perche": "Nuovo export di Giuseppe (26/12 sera). Valori solo PoB2.",
+   "fonti": []
   }
  ]
 }

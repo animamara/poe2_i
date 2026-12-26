@@ -1,6 +1,6 @@
 {
  "schema": "crafting/v1",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-26",
  "fonti": [
   "rankedboost-crafting-1.0",
   "outputlag-crafting-1.0"
@@ -27,7 +27,7 @@
    "nota": "Dal livello oggetto 65: velocità 30%. Da qui hanno senso gli orb Greater."
   }
  ],
- "fascia_verdetti": 0,
+ "fascia_verdetti": 1,
  "subito": [
   {
    "id": "Ring 1",
@@ -54,12 +54,12 @@
    "a": 8
   },
   {
-   "id": "runa-Body Armour",
-   "t": "Greater Desert Rune nella corazza",
-   "d": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30.",
+   "id": "runa-Boots",
+   "t": "Greater Desert Rune negli stivali",
+   "d": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30.",
    "res": "fuoco",
-   "da": 4,
-   "a": 4
+   "da": 8,
+   "a": 8
   }
  ],
  "pezzi": [
@@ -361,14 +361,14 @@
   {
    "k": "focus",
    "nome": "Focus",
-   "ora": "Loath Charm",
+   "ora": "Beast Emblem",
    "liv": [
-    9
+    44
    ],
    "verdetto": [
-    "rifai",
-    "Rifai",
-    "Oggetto di livello 9: il 10% di danno incantesimi può diventare 16-17%."
+    "occhio",
+    "Exalted se avanzano",
+    "Nuovo (oggetto di livello 44): ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."
    ],
    "img0": "voodoo_focus",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -567,14 +567,14 @@
   {
    "k": "stivali",
    "nome": "Stivali",
-   "ora": "Victory Pace",
+   "ora": "Rapture League",
    "liv": [
-    18
+    43
    ],
    "verdetto": [
-    "rifai",
-    "Rifai",
-    "Dal livello oggetto 33 la velocità passa da 15% a 20%."
+    "tieni",
+    "Tieni",
+    "Nuovi (oggetto di livello 43): velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."
    ],
    "img0": "feathered_sandals",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -817,14 +817,14 @@
   {
    "k": "corazza",
    "nome": "Corazza",
-   "ora": "Behemoth Shelter",
+   "ora": "Blood Shelter",
    "liv": [
-    21
+    39
    ],
    "verdetto": [
-    "occhio",
-    "Solo con Spirito",
-    "Ti dà 33 Spirito: cambiala solo con una che ne abbia altrettanto."
+    "tieni",
+    "Tieni",
+    "Nuova: Spirito +40 (la vecchia 33), fuoco e fulmine. Ha un prefisso libero."
    ],
    "img0": "votive_raiment",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1077,7 +1077,7 @@
    "porta": [
     {
      "k": "spirito",
-     "t": "Spirito +33"
+     "t": "Spirito +40"
     }
    ]
   },
@@ -1540,7 +1540,7 @@
    "nome": "Anelli",
    "ora": "Topaz e Sapphire, magici",
    "liv": [
-    27,
+    26,
     12
    ],
    "verdetto": [
@@ -1724,9 +1724,9 @@
     29
    ],
    "verdetto": [
-    "tieni",
-    "Tieni fino al 41",
-    "Ha già +1 ai servitori. Il +2 esce solo su oggetti dal livello 41."
+    "rifai",
+    "Rifai",
+    "Sei al 42: su oggetti dal livello 41 esce +2 ai servitori. Il tuo è di livello 29 (+1)."
    ],
    "img0": "visored_helm",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1926,9 +1926,9 @@
     18
    ],
    "verdetto": [
-    "tieni",
-    "Tieni fino al 41",
-    "Ha già +1 agli incantesimi. Il +2 esce solo su oggetti dal livello 41."
+    "rifai",
+    "Rifai",
+    "Sei al 42: su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1)."
    ],
    "img0": "crimson_amulet",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",

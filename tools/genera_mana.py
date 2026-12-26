@@ -9,7 +9,7 @@ R = Path(__file__).resolve().parent.parent
 SC, SRC, LJ, DEB, LIV, DATA = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), str(Path(sys.argv[3]).resolve()), json.load(open(sys.argv[4])), int(sys.argv[5]), sys.argv[6]
 LUA = str(R / 'tools/pob2_headless/mana_riquadro.lua')
 up = json.load(open(R / 'data/upgrade.json'))
-ALIAS = {'elw': 'elw8'}  # id dell'opzione -> nome dello scenario, quando sono diversi
+ALIAS = {}  # id dell'opzione -> nome dello scenario, quando sono diversi
 manab = [c for c in DEB['candidati'] if any(o['id'] == 'p-manab' and f"nodo {c['id']})" in o['descrizione'] for f in up['fasce'] for o in f['opzioni'])]
 env = dict(os.environ, LUA_PATH='../runtime/lua/?.lua;../runtime/lua/?/init.lua;;')
 def run(k):
@@ -26,7 +26,7 @@ def run(k):
     m = json.loads(r[0])
     return k, {'mana_max': m['mana_max'], 'regen_s': m['regen_s'], 'incantesimi': {x.pop('nome'): x for x in m['incantesimi']}}
 # scelte di Giuseppe non ancora nell'export: il riquadro le mostra sotto l'incantesimo, con il consumo dell'opzione
-SCELTE = {'Fireball': {'opzione': 'fireball_cc', 'testo': 'Con Considered Casting al posto di Unleash (scelta tua, 26/12)'}}
+SCELTE = {}  # 26/12 sera: Considered Casting su Fireball ora è nell'export
 ids = ['attuale'] + [o['id'] for f in up['fasce'] for o in f['opzioni']]
 solo = [x for x in os.getenv('SOLO', '').split(',') if x]  # SOLO=id,id ricalcola solo quelle opzioni
 if solo: ids = ['attuale'] + solo

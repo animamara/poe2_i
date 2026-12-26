@@ -148,16 +148,17 @@ stato=json.load(open(R+'/data/stato.json')); EQ=stato['equipaggiamento']; RES=st
 SLOT={'guanti':('Guanti',['Gloves']),'focus':('Focus',['Weapon 2']),'stivali':('Stivali',['Boots']),'corazza':('Corazza',['Body Armour']),'cintura':('Cintura',['Belt']),'scettro':('Scettro',['Weapon 1']),'anelli':('Anelli',['Ring 1','Ring 2']),'elmo':('Elmo',['Helmet']),'amuleto':('Amuleto',['Amulet'])}
 def liv(k): return next((int(r.split(':')[1]) for r in EQ[k] if r.startswith('Item Level')),None)
 # [classe, etichetta, motivo] per la fascia attuale: 0 = 33-40
-VERDETTI={'fascia':0,
- 'guanti':['rifai','Rifai per primo',"Oggetto di livello {l}: è il pezzo più vecchio che porti."],
- 'focus':['rifai','Rifai',"Oggetto di livello {l}: il 10% di danno incantesimi può diventare 16-17%."],
- 'stivali':['rifai','Rifai',"Dal livello oggetto 33 la velocità passa da 15% a 20%."],
- 'corazza':['occhio','Solo con Spirito',"Ti dà 33 Spirito: cambiala solo con una che ne abbia altrettanto."],
- 'cintura':['occhio','Se avanzano orb',"Non ha vita, ma ti dà freddo +15 e Forza +12."],
- 'scettro':['occhio','Solo con Spirito',"134 Spirito: è quello che tiene in piedi i servitori."],
- 'anelli':['ora','Essenza subito',"Sono magici: basta un'essenza ciascuno, vedi in alto."],
- 'elmo':['tieni','Tieni fino al 41',"Ha già +1 ai servitori. Il +2 esce solo su oggetti dal livello 41."],
- 'amuleto':['tieni','Tieni fino al 41',"Ha già +1 agli incantesimi. Il +2 esce solo su oggetti dal livello 41."]}
+# [classe, etichetta, motivo] per la fascia attuale: 1 = 41-54 (export liv. 42, 26/12)
+VERDETTI={
+ "fascia": 1, "guanti": ["rifai", "Rifai per primo", "Oggetto di livello {l}: è il pezzo più vecchio che porti."],
+ "focus": ["occhio", "Exalted se avanzano", "Nuovo (oggetto di livello {l}): ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."],
+ "stivali": ["tieni", "Tieni", "Nuovi (oggetto di livello {l}): velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."],
+ "corazza": ["tieni", "Tieni", "Nuova: Spirito +40 (la vecchia 33), fuoco e fulmine. Ha un prefisso libero."],
+ "cintura": ["occhio", "Se avanzano orb", "Non ha vita, ma ti dà freddo +15 e Forza +12."],
+ "scettro": ["occhio", "Solo con Spirito", "134 Spirito: è quello che tiene in piedi i servitori."],
+ "anelli": ["ora", "Essenza subito", "Sono magici: basta un'essenza ciascuno, vedi in alto."],
+ "elmo": ["rifai", "Rifai", "Sei al 42: su oggetti dal livello 41 esce +2 ai servitori. Il tuo è di livello {l} (+1)."],
+ "amuleto": ["rifai", "Rifai", "Sei al 42: su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello {l} (+1)."]}
 NIENTE={'anelli':'In questa fascia non serve una base nuova: usa le due essenze qui sopra. Poi un Exalted Orb su ciascuno per cercare vita o freddo, se te ne avanzano.'}
 BASE_ORA={'elmo':'Visored Helm','amuleto':'Crimson Amulet','anelli':'Topaz Ring'}
 def chiave(n): return re.sub(r'[^a-z]+','_',n.lower())
@@ -167,7 +168,7 @@ subito=[]
 for k,n,tiene in (('Ring 1','Topaz Ring','fulmine e Destrezza'),('Ring 2','Sapphire Ring','freddo e Forza')):
     if EQ[k][0].endswith('MAGIC') and not any('to Fire Resistance' in r for r in EQ[k]):
         subito.append({'id':k,'t':f'Lesser Essence of Insulation sul {n}','d':f'Diventa raro e tiene {tiene}.','res':'fuoco','da':int(f1[0]),'a':int(f1[1])})
-for k,dove in (('Helmet',"nell'elmo"),('Body Armour','nella corazza')):
+for k,dove in (('Helmet',"nell'elmo"),('Body Armour','nella corazza'),('Boots','negli stivali')):
     for r in EQ[k]:
         if r in('Rune: Lesser Desert Rune','Rune: Desert Rune'):
             ora,poi=runa(r[6:]),runa('Greater Desert Rune')
