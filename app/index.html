@@ -51,7 +51,7 @@ header h1{font-size:30px}header h1 span{color:var(--mut);font-weight:500}
 .sp{flex:1}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
 main{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:20px;container:main/inline-size;min-width:0}
-aside{grid-column:2;grid-row:1;position:sticky;top:16px}
+aside{grid-column:2;grid-row:1;position:sticky;top:72px}
 .sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 .sec-h h2 .coll{display:inline-flex;font-size:inherit;font-weight:inherit;align-items:center;gap:10px;min-height:44px;padding:0;margin:-6px 0;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;font:inherit}
 .sec-h .coll .chev{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);color:var(--mut);font-size:14px;transition:transform .15s}
@@ -320,7 +320,7 @@ textarea{min-height:160px;font-family:ui-monospace,Consolas,monospace;font-size:
 #spettri details.sd summary{cursor:pointer;font-weight:700}#spettri details.sd ul{margin:6px 0 0;padding-left:18px;font-weight:400;font-size:13px;color:var(--mut)}
 /* v5 (22/12): riquadri indipendenti, ordine trascinabile, servitori con supporti, spettri preferiti */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-#panel{display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#4a443c transparent}
+#panel{display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 88px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#4a443c transparent}
 #panel>.box{flex:none;position:relative}#panel>[hidden]{display:none}
 #panel>.pbox>h3{padding-right:40px}
 .grip{flex:none;display:inline-flex;align-items:center;justify-content:center;width:36px;height:44px;margin:-6px 0;padding:0;border:0;border-radius:8px;background:none;color:#8a847a;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
@@ -378,10 +378,23 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
 @container main (max-width:680px){.cng{grid-template-columns:minmax(0,1fr)}.cng>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:14px}.cnf{grid-template-columns:minmax(0,1fr)}.cnfh{display:none}.cnf>div:nth-child(2)::before{content:"Guide";display:block;font-size:12px;color:var(--mut);font-weight:600}.cnf>div:nth-child(3)::before{content:"PoB2 (tier 1-2)";display:block;font-size:12px;color:var(--mut);font-weight:600}.cnl{grid-template-columns:repeat(4,minmax(0,1fr))}.cnn{min-height:44px}#consulta .supg button{min-height:36px}}
 @container main (max-width:560px){.gwf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gwf>:last-child{grid-column:1/-1}.gwr{grid-template-columns:44px minmax(0,1fr)}.gwr>:last-child{grid-column:2;text-align:left}}
 
+/* ---------- Barra di ricerca unica (26/12) ---------- */
+html{scroll-padding-top:76px}
+#qbar{position:sticky;top:0;z-index:30;padding:8px 0;margin:-8px 0}
+#qbar .spq{margin:0}#qbar input{border-color:#8a5a32;box-shadow:0 4px 16px rgba(0,0,0,.5)}#qbar input:focus-visible{outline:2px solid var(--fire3);outline-offset:1px}
+#qRis{position:absolute;left:0;right:0;top:calc(100% - 2px);max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow-y:auto;overscroll-behavior:contain;background:#1a1816;border:1px solid #8a5a32;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.7);padding:14px 16px}
+#qRis[hidden]{display:none}
+.qg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.qg h3{font-size:16px;color:var(--fire3);margin:0}.qg .qs{margin:0 0 6px}
+.qr{display:block;width:100%;min-height:48px;padding:7px 8px;border:0;border-top:1px solid var(--line2);background:none;text-align:left}
+.qr:hover,.qr:focus-visible{background:#2a1a10}.qr b{display:block;overflow-wrap:anywhere}.qr .small{display:block}
+.qr.all{color:var(--fire3);font-size:14px;font-weight:600}
+@media(max-width:760px){.qg{grid-template-columns:minmax(0,1fr);gap:18px}#qRis{padding:12px}}
+
 /* ---------- Crafting (24/12) ---------- */
 #craft{display:flex;flex-direction:column;gap:20px;--mag:#8fa8ff;--rar:#f2e07a}
 #craft p{margin:0}#craft .yes{color:var(--okt)}#craft .nop{color:var(--badt)}
-.crs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px 14px;position:sticky;top:8px;z-index:5;background:rgba(24,22,20,.94)}
+.crs{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px 14px;position:sticky;top:68px;z-index:5;background:rgba(24,22,20,.94)}
 .crs div{display:flex;flex-direction:column}.crs b{font:700 26px/1.1 'Space Grotesk',sans-serif}.crs span{font-size:13px;color:var(--mut)}
 .crq label{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 12px;align-items:center;min-height:52px;padding:8px 0;border-top:1px solid var(--line2);cursor:pointer}
 .crq input{width:22px;height:22px;accent-color:var(--fire)}.crq small{display:block;color:var(--mut);font-size:14px}.crq b{color:var(--okt);white-space:nowrap}
@@ -428,6 +441,10 @@ body.drag .pbox>*:not(h3):not(.grip){display:none!important}body.drag .pbox>h3{m
   <span class="sp"></span>
   <button class="btn" id="bgBtn" aria-pressed="true">Sfondo: sì</button>
  </header>
+ <div id="qbar" role="search">
+  <div class="spq"><input type="search" id="qQ" placeholder="Cerca gemme, supporti, servitori, spettri…" aria-label="Cerca in Consulta, Gemme e Spettri" aria-controls="qRis" aria-expanded="false" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="qClr" aria-label="Cancella la ricerca" hidden>✕</button></div>
+  <div id="qRis" role="region" aria-label="Risultati della ricerca" hidden></div><div id="qMsg" class="vh" role="status"></div>
+ </div>
  <div id="newver" class="newver" hidden role="status"></div>
  <div class="views" role="tablist" aria-label="Vista"><button type="button" class="vtab" role="tab" data-v="piano">Piano</button><button type="button" class="vtab" role="tab" data-v="crafting">Crafting</button><button type="button" class="vtab" role="tab" data-v="conf">Configurazione</button><button type="button" class="vtab" role="tab" data-v="storico">Storico per livello</button><button type="button" class="vtab all" id="collAll">Comprimi tutto</button></div>
  <nav class="box tl" id="tl" aria-label="Guida per atto" style="padding:14px 8px"></nav>
@@ -630,7 +647,7 @@ const chipAttr=k=>{const [u,m]=capV(k);return u>=m?`<span class="chip c-bad">${A
 const altreHtml=x=>(x.v.altre||[]).length?`<div class="small mut">Perché non altro: ${x.v.altre.map(([n,p])=>`<b>${esc(n)}</b> ${esc(p)}`).join('; ')}.</div>`:'';
 function castoniHtml(){const {castoni}=ordineCastoni(),fatti=(CFG.castoni||[]).map(opt2).filter(Boolean),scart=(CFG.scartati||[]).map(opt2).filter(o=>o?.castone),G=gemList();if(!castoni.length&&!fatti.length&&!scart.length)return'';
  const nome=o=>{const g=G.find(g=>g.id===o.castone.gemma);return g?nomeG(g):o.titolo.replace(/^3° castone |:.*$/g,'')};
- return `<h3 id="castH" class="prh" style="margin-top:0;scroll-margin-top:16px">Dove usare il prossimo castone</h3>
+ return `<h3 id="castH" class="prh" style="margin-top:0;scroll-margin-top:0">Dove usare il prossimo castone</h3>
  <p class="small mut" style="margin:0 0 8px">Ogni Lesser Jeweller's Orb apre il 3° castone di una gemma. Parti dalla prima riga. Quando l'hai fatto, segnalo: passa avanti la successiva. Se non ti convince, scartalo. <span class="chip c-verif">DA VERIFICARE</span> ${srcLine([],CALC)}</p>
  ${castoni.map((x,i)=>`<div class="cst${i?'':' primo'}"><span class="n">${i+1}</span>${gemIcon(x.o.castone.gemma,40)}<div><b>${esc(nome(x.o))}</b> <span class="mut">→ metti</span> <b class="sup">${esc(x.o.castone.supporto)}</b> ${chipAttr(x.o.castone.attr)}<div class="gain">${esc(x.g)}</div><div class="small">${esc(x.v.perche||'')}</div>${altreHtml(x)}</div><div class="cstb"><button type="button" class="btn" data-cast="${esc(x.o.id)}">Fatto</button><button type="button" class="btn sec" data-scarta="${esc(x.o.id)}">Scarta</button></div></div>`).join('')}
  ${fatti.length?`<p class="small" style="margin:8px 0">Già fatti: ${fatti.map(o=>`<b>${esc(nome(o))}</b> con ${esc(o.castone.supporto)} <button type="button" class="ap-link" data-cast="${esc(o.id)}">annulla</button>`).join(' · ')}. I DPS si aggiornano con il prossimo export PoB2.</p>`:''}
@@ -835,7 +852,7 @@ function prefHtml(){const E=D.spe;if(!E?.livelli)return'';const P=prefLista(),M=
   <div><span class="lab">DPS / Spirito</span><span class="val1${e(r)!=null&&e(r)===B.e?' best':''}">${esc(fmt(e(r),1))}</span></div>
   ${r.l?`<div class="lvs" aria-label="DPS di ${esc(r.nome)} per livello della gemma">${E.livelli.map((l,i)=>`<div class="${l===lv?'on':''}">liv. ${esc(l)}<b>${esc(fmt(r.l.d[i],0))}</b></div>`).join('')}</div>`:'<div class="small mut" style="grid-column:1/-1">PoB2 non calcola il DPS di questo spettro.</div>'}
   <div class="small mut" style="grid-column:1/-1">Con ${esc(E.set_supporti[r.sup])}${r.dps_altro?` · con ${esc(E.set_supporti[1-r.sup])}: ${esc(fmt(r.dps_altro,0))} a liv. ${esc(E.livelli[0])}`:''}</div></div>`};
- return `<h3 id="prefH" style="font-size:16px;margin:20px 0 4px;scroll-margin-top:16px">Spettri: montati e preferiti <span class="cap">· ${esc(P.length)} da tenere d'occhio</span></h3>
+ return `<h3 id="prefH" style="font-size:16px;margin:20px 0 4px;scroll-margin-top:0">Spettri: montati e preferiti <span class="cap">· ${esc(P.length)} da tenere d'occhio</span></h3>
  <p class="small mut" style="margin:0 0 8px">${P.length?'I preferiti non contano nello Spirito usato. In verde il valore migliore.':'Nessun preferito. Tocca ☆ accanto a uno spettro nella sezione Spettri e lo trovi qui, a confronto con quelli montati.'} DPS e vita da PoB2 sul tuo build. <span class="chip c-verif">DA VERIFICARE</span></p>
  <div class="spf"><span class="lab">Livello gemma</span>${E.livelli.map(l=>`<button type="button" data-plv="${l}" aria-pressed="${l===lv}">${l}${l===ora?' · ora':''}</button>`).join('')}${req?`<span class="small mut">richiede personaggio liv. ${esc(req)}</span>`:''}</div>
  ${T.map(card).join('')}`}
@@ -891,9 +908,10 @@ function gwCard(w){const g=gwById(w.id);if(!g)return'';const L=gwLv(),m0=gwMin(g
 function renderGw(){const el=$('#gwLista');if(!el)return;const f=document.activeElement?.dataset?.gwf?document.activeElement:null,fk=f&&[f.id,f.selectionStart,f.selectionEnd],W=CFG.gemw||[];
  el.innerHTML=W.length?W.map(gwCard).join(''):'<p class="small mut" style="margin:0 0 8px">Nessuna gemma in osservazione: cercala qui sotto e tocca ☆.</p>';
  if(fk){const q=document.getElementById(fk[0]);if(q){q.focus({preventScroll:true});q.setSelectionRange(fk[1],fk[2])}}renderGwRis()}
-function renderGwRis(){const el=$('#gwRis');if(!el)return;const W=spNorm(gwQ).split(/\s+/).filter(Boolean),has=new Set((CFG.gemw||[]).map(x=>x.id));if(!W.length){el.innerHTML='';return}
- const n0=spNorm(gwQ.trim()),pr=g=>spNorm(g.nome).startsWith(n0)?2:spNorm(g.nome).includes(n0)?1:0,val=g=>g.sup?Math.max(0,...gwEff(g).map(x=>x[3])):(gwDps(g,gwMin(g))||0),alta=g=>!g.sup&&gwMin(g)>Math.max(spLiv(),gwLv()[0]+1)?1:0;
- const T=gwCat().filter(g=>W.every(w=>gwTesto(g).includes(w))).sort((a,b)=>pr(b)-pr(a)||a.sup-b.sup||alta(a)-alta(b)||val(b)-val(a));
+function gwCerca(q){const W=spNorm(q).split(/\s+/).filter(Boolean),n0=spNorm(q.trim()),pr=g=>spNorm(g.nome).startsWith(n0)?2:spNorm(g.nome).includes(n0)?1:0,val=g=>g.sup?Math.max(0,...gwEff(g).map(x=>x[3])):(gwDps(g,gwMin(g))||0),alta=g=>!g.sup&&gwMin(g)>Math.max(spLiv(),gwLv()[0]+1)?1:0;
+ return gwCat().filter(g=>W.every(w=>gwTesto(g).includes(w))).sort((a,b)=>pr(b)-pr(a)||a.sup-b.sup||alta(a)-alta(b)||val(b)-val(a));}
+function renderGwRis(){const el=$('#gwRis');if(!el)return;const has=new Set((CFG.gemw||[]).map(x=>x.id));if(!gwQ.trim()){el.innerHTML='';return}
+ const T=gwCerca(gwQ);
  el.innerHTML=T.length?`<p class="small mut" style="margin:0 0 4px">${T.length} ${T.length===1?'trovata':'trovate'}${T.length>12?', ecco le prime 12':''}</p>`+T.slice(0,12).map(g=>`<div class="gwr"><button type="button" class="star" data-gw="${esc(g.id)}" aria-pressed="${has.has(g.id)}" aria-label="${has.has(g.id)?'Togli':"Tieni d'occhio"} ${esc(g.nome)}">${has.has(g.id)?'★':'☆'}</button><div><b>${esc(g.nome)}</b> ${gwLimiti(g)}${montataG(g)?' <span class="chip c-ctx">già montata</span>':''}<div class="small mut">${esc(gwTag(g).join(' · '))}</div></div><div class="small r">${g.dps?`<b style="color:var(--fire2)">${esc(fmt(gwDps(g,gwMin(g)),0))}</b> DPS a liv. ${esc(gwMin(g))}`:gwEffHtml(g,1)}</div></div>`).join(''):`<p class="small mut">Nessuna gemma per «${esc(gwQ.trim())}». I nomi sono in inglese, come in PoB2; puoi cercare anche «fuoco», «maledizione» o «supporto int».</p>`}
 const gwHtml=()=>!D.gcat?'':`<h3 id="gwH" style="font-size:16px;margin:18px 0 4px">Da tenere d'occhio per la build</h3>
  <p class="small mut" style="margin:0 0 10px">Provate da PoB2 sul tuo build liv. ${D.stato?.personaggio?.livello??33}: abilità da sole, senza supporti; supporti aggiunti a quelli che hai. <span class="chip c-verif">DA VERIFICARE</span></p>
@@ -978,7 +996,7 @@ function cnFascia(){const F=D.cg?.fasce||[],liv=cnLiv(),ora=F.find(f=>f.da<=liv&
  <p class="small mut" style="margin:0 0 4px">Livelli ${esc(f.nome)}, ${esc(f.tappa)}. ${esc(D.cg.nota)}</p>${B}
  ${lascia.length?`<details class="fase"><summary>Da lasciare in questa fascia <span class="chip c-bad">${lascia.length}</span></summary>${lascia.map(([v,r])=>`<div class="cnr no"><div>${cnBtn(v.k||'v:'+v.nome,v.nome)} ${srcLine([r.g]).replace('Da: ','')}</div><div class="small mut">${esc(r.nota||'')}</div></div>`).join('')}</details>`:''}
  <details class="fase"><summary><span class="ap-link">Limiti di questi dati</span></summary><ul class="small cnk">${D.cg.limiti.map(x=>`<li>${esc(x)}</li>`).join('')}<li>${esc(D.cp?.origine||'')}</li></ul></details>`}
-function cnCerca(){const W=spNorm(cnQ).split(/\s+/).filter(Boolean),n0=spNorm(cnQ.trim()),I=[...cnIndice().values()];
+function cnCerca(q=cnQ){const W=spNorm(q).split(/\s+/).filter(Boolean),n0=spNorm(q.trim()),I=[...cnIndice().values()];
  const pr=o=>{const n=spNorm(o.nome);return (n===n0?8:n.startsWith(n0)?4:n.includes(n0)?2:0)+(o.v?1.5:0)+(o.p?.5:0)-(o.tipo==='supporto'?.2:0)};
  return I.filter(o=>W.every(w=>o.t.includes(w))).map(o=>[o,pr(o)]).sort((a,b)=>b[1]-a[1]||(b[0].sp?.dps||0)-(a[0].sp?.dps||0)||a[0].nome.localeCompare(b[0].nome)).map(x=>x[0])}
 function renderCnRis(){const el=$('#cnRis');if(!el)return;$('#cnClr').hidden=!cnQ&&!cnSel;const m=$('#cnMsg');
@@ -996,6 +1014,32 @@ function renderConsulta(){const el=$('#consulta');if(!D.cg){el.hidden=true;retur
 function cnApri(key){cnSel=key;const sc=$('#consulta');if(sc.classList.contains('collapsed'))setColl(sc,false);renderCnRis();sc.scrollIntoView({behavior:'smooth',block:'start'});$('#cnCard h3')?.focus({preventScroll:true})}
 const cnLink=g=>{const r=g.nome.startsWith('Spectre: ')?spByNome(g.nome.slice(9)):null,k=r?'s:'+r.id:'g:'+g.nome;return D.cg&&cnIndice().has(k)?`<button type="button" class="ap-link small" data-cn="${esc(k)}" aria-label="Guide e PoB2 su ${esc(nomeG(g))}">Consulta guide e PoB2</button>`:''};
 /*FINE CONSULTA*/
+/* ===== Barra di ricerca unica (Giuseppe 26/12): sempre in alto, risultati divisi in Consulta, Gemme e Spettri; i campi nelle sezioni restano ===== */
+/* sul telefono 3 per gruppo, così i tre gruppi si vedono quasi subito */
+const qMax=()=>matchMedia('(max-width:760px)').matches?3:5;
+function spCerca(q){const W=spNorm(q).split(/\s+/).filter(Boolean),n0=spNorm(q.trim()),pr=r=>{const n=spNorm(r.nome);return n===n0?3:n.startsWith(n0)?2:n.includes(n0)?1:0};
+ return (D.spe?.spettri||[]).filter(r=>W.every(w=>spTesto(r).includes(w))).sort((a,b)=>pr(b)-pr(a)||!!montato(b)-!!montato(a)||(spAt(b,'d',spLiv())||0)-(spAt(a,'d',spLiv())||0))}
+function qChiudi(){$('#qRis').hidden=true;$('#qQ').setAttribute('aria-expanded','false')}
+function renderQ(){const el=$('#qRis'),q=$('#qQ').value;$('#qClr').hidden=!q;if(!q.trim()){el.innerHTML='';$('#qMsg').textContent='';qChiudi();return}
+ const QMAX=qMax(),liv=cnLiv(),G=[
+  ['cn','Consulta','cosa dicono le guide e PoB2',D.cg?cnCerca(q):[],o=>[o.key,o.nome,esc(o.sp?'spettro · '+doveSp(o.sp):o.tipo)+(o.tipo==='supporto'?` · tier ${esc(o.cat.tier)}`:''),o.tipo==='supporto'?'':cnVerd(o,liv)]],
+  ['gw','Gemme','provate sul tuo build',D.gcat?gwCerca(q):[],g=>[g.id,g.nome,g.dps?`${esc(fmt(gwDps(g,gwMin(g)),0))} DPS a liv. ${esc(gwMin(g))}`:g.sup?`supporto · tier ${esc(g.tier)}`:esc(gwTag(g).slice(0,3).join(' · ')),montataG(g)?'<span class="chip c-ctx">già montata</span>':(CFG.gemw||[]).some(w=>w.id===g.id)?'<span class="chip c-off">★ d\'occhio</span>':'']],
+  ['sp','Spettri','zona, Spirito e DPS',spCerca(q),r=>[r.id,r.nome,`${esc(spDove(r.dove[0]||''))} · ${esc(spirR(r))} Spirito${r.dps?` · ${esc(fmt(spAt(r,'d',spLiv()),0))} DPS`:''}`,montato(r)?'<span class="chip c-ctx">in uso ora</span>':isPref(r)?'<span class="chip c-off">★ preferito</span>':'']]];
+ const tot=G.reduce((n,g)=>n+g[3].length,0);
+ el.innerHTML=tot?`<div class="qg">${G.map(([k,t,d,T,f])=>`<section aria-label="${t}"><h3>${t} <span class="small mut">${T.length}</span></h3><p class="small mut qs">${d}</p>${T.slice(0,QMAX).map(o=>{const[id,n,i,c]=f(o);return `<button type="button" class="qr" data-q="${k}" data-id="${esc(id)}"><b>${esc(n)}</b><span class="small mut">${i}</span>${c}</button>`}).join('')||'<p class="small mut">Niente qui.</p>'}${T.length>QMAX?`<button type="button" class="qr all" data-q="${k}">Vedi tutti i ${T.length} in ${t}</button>`:''}</section>`).join('')}</div>`
+  :`<p class="small" style="margin:0">Nessun risultato per «${esc(q.trim())}». I nomi sono in inglese, come nel gioco; puoi cercare anche «fuoco», «supporto» o una zona.</p>`;
+ $('#qMsg').textContent=tot?`${tot} risultati: ${G.map(g=>`${g[3].length} in ${g[1]}`).join(', ')}`:'Nessun risultato';
+ el.hidden=false;$('#qQ').setAttribute('aria-expanded','true')}
+/* apre la voce nella sua sezione; senza id apre la sezione con la stessa ricerca */
+function qApri(k,id){const q=$('#qQ').value.trim();qChiudi();if(view!=='piano'){view='piano';renderView()}
+ const sec=$({cn:'#consulta',gw:'#gemme',sp:'#spettri'}[k]);if(sec.classList.contains('collapsed'))setColl(sec,false);
+ const campo=(i,v)=>{$(i).value=v;$(i.replace('Q','Clr')).hidden=!v},va=(el,f)=>{(el||sec).scrollIntoView({block:'start'});f?.focus({preventScroll:true})};
+ if(k==='cn'){cnQ=q;campo('#cnQ',q);if(id){cnApri(id);va(sec,$('#cnCard h3'))}else{cnSel=null;renderCnRis();va(sec,$('#cnQ'))}return}
+ if(k==='gw'){const g=id&&gwById(id);gwQ=g?g.nome:q;campo('#gwQ',gwQ);renderGwRis();
+  const st=g&&([...document.querySelectorAll('#gwLista [data-gw]')].find(b=>b.dataset.gw===id)||[...document.querySelectorAll('#gwRis [data-gw]')].find(b=>b.dataset.gw===id));
+  va(st?st.closest('.gw,.gwr'):$('#gwQ').parentElement,st||$('#gwQ'));return}
+ const r=id&&D.spe.spettri.find(x=>x.id===id);spQ=r?r.nome:q;spN=r?D.spe.spettri.length:20;campo('#spQ',spQ);renderSpLista();
+ const d=r&&[...document.querySelectorAll('#spLista tr[data-sid]')].find(x=>x.dataset.sid===id);if(d)d.querySelector('details').open=true;va(d||$('#spQ').parentElement,d?d.querySelector('summary'):$('#spQ'))}
 function setGw(id,k,v){CFG.gemw=(CFG.gemw||[]).map(w=>{if(w.id!==id)return w;const n={...w,[k]:v};if(v==null)delete n[k];return n});saveCfg();renderGw()}
 /* ===== Configurazione, passivi, equipaggiamento, guide, storico (v3, 20/12) ===== */
 const GID={'Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
@@ -1355,7 +1399,7 @@ function renderSpLista(){const{A,atS,at}=spContesto(),W=spParole();
  const det=r=>`<details class="sd"><summary>${esc(r.nome)}${r.anomalo?' <span class="chip c-verif">valore anomalo</span>':''}</summary><ul>${r.abilita.map(([n,v])=>`<li>${esc(n)}: ${v==null?'non calcolata':esc(fmt(v,0))+' DPS a liv. '+esc(D.spe.livelli[0])}</li>`).join('')}<li>Con ${esc(D.spe.set_supporti[r.sup])}</li><li>Res: fuoco ${esc(r.res.fuoco)} · freddo ${esc(r.res.freddo)} · fulmine ${esc(r.res.fulmine)} · caos ${esc(r.res.caos)}</li><li>Dove: ${esc(r.dove.join(', '))}</li></ul></details>`;
  /* se il nome non spiega il risultato, mostra la zona o l'abilità trovata */
  const perche=r=>{const w=W.filter(x=>!spNorm(r.nome).includes(x));if(!w.length)return'';const m=[...r.dove.map(spDove),...r.abilita.map(a=>a[0])].filter(t=>w.some(x=>x.length>2&&spNorm(t).includes(x)));return m.length?`<br><span class="small mut">Trovato in: ${esc(m.slice(0,3).join(', '))}${m.length>3?'…':''}</span>`:''};
- const row=r=>`<tr${inAtto(r)?' class="ctxr"':''}><th scope="row" data-l="Spettro"><div class="spnm">${montato(r)?'':`<button type="button" class="star" data-pref="${esc(r.id)}" aria-pressed="${isPref(r)}" aria-label="${isPref(r)?'Togli dai':'Aggiungi ai'} preferiti: ${esc(r.nome)}" title="${isPref(r)?'Togli dai preferiti':'Tieni d\'occhio: lo sposta nei Servitori'}">${isPref(r)?'★':'☆'}</button>`}<div>${det(r)}${inAtto(r)?` <span class="chip c-ctx">nell'Atto ${esc(atS)}</span><br>`:''}${montato(r)?'<span class="chip c-ctx">in uso ora</span><br>':isPref(r)?'<span class="chip c-ctx">nei preferiti</span><br>':''}<span class="small mut">${esc(tipo(r))}</span>${perche(r)}</div></div></th><td data-l="Dove">${dove(r)}</td><td data-l="Spirito" class="r"><b>${esc(spirR(r))}</b> <span class="small ${spirR(r)<=sA?'dpos':'dneg'}">${spirR(r)===sA?'=':(spirR(r)<sA?'−':'+')+esc(Math.abs(spirR(r)-sA))}</span></td><td data-l="DPS" class="r">${r.dps?`<b style="color:var(--fire2)">${esc(fmt(dL(r),0))}</b> ${pct(dL(r),dL(A))}`:'<span class="mut">non calcolato</span>'}<br><span class="small mut">${esc(r.abilita_top||'')}</span></td><td data-l="Vita" class="r">${esc(fmt(vL(r),0))} ${pct(vL(r),vL(A))}</td></tr>`;
+ const row=r=>`<tr data-sid="${esc(r.id)}"${inAtto(r)?' class="ctxr"':''}><th scope="row" data-l="Spettro"><div class="spnm">${montato(r)?'':`<button type="button" class="star" data-pref="${esc(r.id)}" aria-pressed="${isPref(r)}" aria-label="${isPref(r)?'Togli dai':'Aggiungi ai'} preferiti: ${esc(r.nome)}" title="${isPref(r)?'Togli dai preferiti':'Tieni d\'occhio: lo sposta nei Servitori'}">${isPref(r)?'★':'☆'}</button>`}<div>${det(r)}${inAtto(r)?` <span class="chip c-ctx">nell'Atto ${esc(atS)}</span><br>`:''}${montato(r)?'<span class="chip c-ctx">in uso ora</span><br>':isPref(r)?'<span class="chip c-ctx">nei preferiti</span><br>':''}<span class="small mut">${esc(tipo(r))}</span>${perche(r)}</div></div></th><td data-l="Dove">${dove(r)}</td><td data-l="Spirito" class="r"><b>${esc(spirR(r))}</b> <span class="small ${spirR(r)<=sA?'dpos':'dneg'}">${spirR(r)===sA?'=':(spirR(r)<sA?'−':'+')+esc(Math.abs(spirR(r)-sA))}</span></td><td data-l="DPS" class="r">${r.dps?`<b style="color:var(--fire2)">${esc(fmt(dL(r),0))}</b> ${pct(dL(r),dL(A))}`:'<span class="mut">non calcolato</span>'}<br><span class="small mut">${esc(r.abilita_top||'')}</span></td><td data-l="Vita" class="r">${esc(fmt(vL(r),0))} ${pct(vL(r),vL(A))}</td></tr>`;
  const vis=[...L,...F].slice(0,spN),tot=L.length+F.length,sep=`<tr class="spsep"><td colspan="5">Fuori dai filtri scelti (${F.length})</td></tr>`;
  $('#spNum').textContent=W.length?(tot?`${tot} ${tot===1?'trovato':'trovati'} su ${D.spe.spettri.length}`+(F.length?(L.length?`, di cui ${F.length} fuori dai filtri`:', fuori dai filtri'):''):''):'';
  $('#spClr').hidden=!spQ;
@@ -1415,6 +1459,9 @@ function updSums(){document.querySelectorAll('main>section.box').forEach(sec=>{c
  if(sp.innerHTML!==html)sp.innerHTML=html})}
 new MutationObserver(()=>{addToggles();updSums()}).observe(document.querySelector('main'),{childList:true,subtree:true});
 document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
+ if(x=q('[data-q]')){qApri(x.dataset.q,x.dataset.id);return}
+ if(q('#qClr')){$('#qQ').value='';renderQ();$('#qQ').focus();return}
+ if(!q('#qbar'))qChiudi();
  if(x=q('[data-sim]')){const V=simVoci(),v=V.find(y=>y.key===x.dataset.sim);if(v){SIM[v.key]=Math.max(0,Math.min(v.min?20:1,v.n+(+x.dataset.d)));ls.set('simSrv',SIM);renderServ();const b=document.querySelector(`[data-sim="${CSS.escape(v.key)}"][data-d="${x.dataset.d}"]`);if(b)b.focus()}return}
  if(q('.grip'))return;
  if(x=q('[data-spd]')){const i=x.parentElement.querySelector('input'),k=i.dataset.spk;setSpir(k,Math.max(0,(num(i.value)??num(i.placeholder)??0)+Number(x.dataset.spd)),num(i.dataset.liv));const n=[...document.querySelectorAll('#serv input[data-spk]')].find(y=>y.dataset.spk===k);n?.parentElement.querySelector(`[data-spd="${x.dataset.spd}"]`)?.focus({preventScroll:true});return}
@@ -1477,8 +1524,14 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
   if(sel&&t.closest('#upgrade')&&matchMedia('(max-width:760px)').matches)$('#inl').scrollIntoView({behavior:'smooth',block:'start'})}
  else if(t.dataset.clr){sel=null;ls.set('sel',null);document.querySelectorAll('.pr[data-o],.it[data-o]').forEach(b=>b.setAttribute('aria-pressed','false'));renderPanel();renderPas();renderEquip()}
  else if(t.id==='bgBtn'){setBg(document.documentElement.dataset.bg!=='on')}});
+$('#qQ').addEventListener('focus',()=>{if($('#qQ').value.trim()&&$('#qRis').hidden)renderQ()});
+$('#qbar').addEventListener('focusout',ev=>{if(ev.relatedTarget&&!$('#qbar').contains(ev.relatedTarget))qChiudi()});
+$('#qbar').addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!$('#qRis').hidden){ev.preventDefault();$('#qQ').focus();qChiudi();return}
+ if(ev.key==='Enter'&&ev.target.id==='qQ'){ev.preventDefault();if($('#qRis').hidden)renderQ();$('#qRis .qr')?.focus();return}
+ if(ev.key!=='ArrowDown'&&ev.key!=='ArrowUp')return;const L=[...document.querySelectorAll('#qRis .qr')];if(!L.length||$('#qRis').hidden)return;ev.preventDefault();
+ const i=L.indexOf(document.activeElement)+(ev.key==='ArrowDown'?1:-1);(i<0?$('#qQ'):L[Math.min(i,L.length-1)]).focus()});
 document.addEventListener('keydown',ev=>{if(['spQ','gwQ','cnQ'].includes(ev.target.id)&&ev.key==='Enter')ev.target.blur()});
-document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='spQ'){spQ=t.value;spN=20;renderSpLista();return}if(t.id==='cnQ'){cnQ=t.value;cnSel=null;renderCnRis();return}if(t.id==='gwQ'){gwQ=t.value;$('#gwClr').hidden=!gwQ;renderGwRis();return}if(t.dataset.gwf){setGw(t.dataset.id,t.dataset.gwf,num(t.value));return}if(t.dataset.spk){setSpir(t.dataset.spk,num(t.value),num(t.dataset.liv));return}if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
+document.addEventListener('input',ev=>{const t=ev.target;if(t.id==='qQ'){renderQ();return}if(t.id==='spQ'){spQ=t.value;spN=20;renderSpLista();return}if(t.id==='cnQ'){cnQ=t.value;cnSel=null;renderCnRis();return}if(t.id==='gwQ'){gwQ=t.value;$('#gwClr').hidden=!gwQ;renderGwRis();return}if(t.dataset.gwf){setGw(t.dataset.id,t.dataset.gwf,num(t.value));return}if(t.dataset.spk){setSpir(t.dataset.spk,num(t.value),num(t.dataset.liv));return}if(t.id==='debNota'){CFG.deb_nota=t.value;saveCfg();return}if(t.closest('#config')&&t.id&&/^(c_|r_|gl_|gd_|sn_|sf_|cp_)/.test(t.id))readField(t.id);
  if(t.id==='itxt'){itemTxt=t.value;ls.set('itemTxt',itemTxt);const io=itemOpt();$('#itLetto').innerHTML=io?tagsOf(io.nv):'<span class="z">incolla un oggetto</span>';const b=$('#equip [data-o="__item"]');if(b)b.disabled=!io;if(sel==='__item')renderPanel()}});
 document.addEventListener('change',ev=>{const t=ev.target;if(t.dataset.crq){t.checked?crOn.add(t.dataset.crq):crOn.delete(t.dataset.crq);ls.set('crOn',[...crOn]);renderCrStat();return}if(t.id==='islot'){slotSel=t.value;ls.set('slotSel',slotSel);renderEquip();if(sel==='__item')renderPanel()}
  if(t.id==='impFile'&&t.files?.[0]){t.files[0].text().then(x=>{$('#impTxt').value=x})}});

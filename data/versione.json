@@ -1,8 +1,9 @@
 {
  "schema": "versione/v1",
- "versione": "v5.19 · 26/12/2026",
- "id": "2026-12-26-v5.19",
+ "versione": "v5.20 · 26/12/2026",
+ "id": "2026-12-26-v5.20",
  "novita": [
+  "Barra di ricerca unica in alto, sempre visibile in ogni vista: scrivi un nome e trovi i risultati di Consulta, Gemme e Spettri; un tocco apre la voce. I campi dentro le sezioni restano",
   "Dove usare il prossimo castone: accanto a «Fatto» c'è «Scarta», e i consigli scartati restano salvati con «riprendi»",
   "Spark: niente Controlled Destruction, tieni i critici (scelta tua). Fireball: Considered Casting al posto di Unleash",
   "Nuovo export del 26/12 (liv. 38) con le gemme ribilanciate: è la nuova base dei consigli",
