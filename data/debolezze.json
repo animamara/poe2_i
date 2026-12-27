@@ -149,19 +149,19 @@
    ],
    "mosse": [
     {
-     "t": "Elmo (Havoc Visor)",
-     "d": "rifai per primo",
-     "n": "Su oggetti dal livello 41 esce +2 ai servitori; il tuo è di livello 29 (+1). La Corona of the Red Sun non conviene: +77 vita ma perdi il +1 ai servitori, 9 Intelligenza e il fulmine. Rifallo con resistenza al fuoco: oggi il fuoco è a 67% e il freddo a 72%. I passi sono nella pagina Crafting."
+     "t": "Lesser Essence of Insulation sul Topaz Ring",
+     "d": "fuoco +11-15%",
+     "n": "Diventa raro e tiene fulmine e Destrezza. Oggi il fuoco è a 67%, limite 75%."
     },
     {
-     "t": "Amuleto (Kraken Pendant)",
-     "d": "rifai",
-     "n": "Su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1). Rifallo con resistenza al fuoco: oggi il fuoco è a 67% e il freddo a 72%. I passi sono nella pagina Crafting."
+     "t": "Lesser Essence of Insulation sul Sapphire Ring",
+     "d": "fuoco +11-15%",
+     "n": "Diventa raro e tiene freddo e Forza. Oggi il fuoco è a 67%, limite 75%."
     },
     {
-     "t": "Amuleto (Kraken Pendant)",
-     "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +12, e il fuoco è a 67%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
+     "t": "Greater Desert Rune nell'elmo",
+     "d": "fuoco +8%",
+     "n": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30. Oggi il fuoco è a 67%, limite 75%."
     }
    ],
    "opzioni": []
@@ -174,7 +174,7 @@
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "52,9 al secondo",
+     "v": "53,4 al secondo",
      "c": "ink"
     },
     {
@@ -184,30 +184,30 @@
     },
     {
      "k": "Saldo",
-     "v": "+20,5 al secondo",
+     "v": "+21,0 al secondo",
      "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "444",
+     "v": "448",
      "c": "ink"
     }
    ],
    "mosse": [
     {
      "t": "Passivo Intelligence (1 punto)",
-     "d": "52,9 → 54,8 /s",
+     "d": "53,4 → 55,3 /s",
      "n": "+8 to Intelligence (nodo 8349)."
     },
     {
      "t": "Passivo Intelligence (1 punto)",
-     "d": "52,9 → 54,8 /s",
+     "d": "53,4 → 55,3 /s",
      "n": "+8 to Intelligence (nodo 56564)."
     },
     {
      "t": "Attenzione quando alzi le gemme",
      "d": "il costo sale con il livello",
-     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 52,9. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
+     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 53,4. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
     }
    ],
    "opzioni": [
@@ -277,21 +277,21 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "711",
+     "v": "723",
      "c": "ink"
     },
     {
      "k": "Energy Shield",
-     "v": "689",
+     "v": "698",
      "c": "ink"
     },
     {
      "k": "Armatura / Evasione",
-     "v": "326 / 65",
+     "v": "329 / 65",
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 44",
+     "k": "Riferimento delle guide al liv. 45",
      "v": "manca",
      "c": "miss"
     }
@@ -299,12 +299,12 @@
    "mosse": [
     {
      "t": "Passivo Energy Shield (2 punti, nodo 3215)",
-     "d": "ES 689 → 857",
+     "d": "ES 698 → 868",
      "n": "40% increased maximum Energy Shield · 10% reduced maximum Mana."
     },
     {
      "t": "Passivo Energy Shield (1 punto, nodo 62436)",
-     "d": "ES 689 → 735",
+     "d": "ES 698 → 745",
      "n": "15% increased maximum Energy Shield."
     }
    ],
@@ -349,17 +349,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "435,6",
+     "v": "435,2",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "814,2",
+     "v": "813,2",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "259,1",
+     "v": "306,2",
      "c": "ink"
     }
    ],

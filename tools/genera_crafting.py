@@ -157,8 +157,8 @@ VERDETTI={
  "cintura": ["occhio", "Se avanzano orb", "Non ha vita, ma ti dà freddo +15 e Forza +12."],
  "scettro": ["occhio", "Solo con Spirito", "134 Spirito: è quello che tiene in piedi i servitori."],
  "anelli": ["ora", "Essenza subito", "Sono magici: basta un'essenza ciascuno, vedi in alto."],
- "elmo": ["rifai", "Rifai per primo", "Su oggetti dal livello 41 esce +2 ai servitori; il tuo è di livello {l} (+1). La Corona of the Red Sun non conviene: +77 vita ma perdi il +1 ai servitori, 9 Intelligenza e il fulmine."],
- "amuleto": ["rifai", "Rifai", "Su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello {l} (+1)."]}
+ "elmo": ["tieni", "Tieni", "+2 ai servitori fatto con il marcatore (27/12, ora fratturato). Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."],
+ "amuleto": ["rifai", "Marcatore, come l'elmo", "Oggetto di livello {l}: rientra nel limite del tuo marcatore (34). Sull'elmo ha portato il +1 a +2 (visto da te in gioco): qui può portare a +2 gli incantesimi. Ha anche 2 prefissi e un suffisso liberi."]}
 NIENTE={'anelli':'In questa fascia non serve una base nuova: usa le due essenze qui sopra. Poi un Exalted Orb su ciascuno per cercare vita o freddo, se te ne avanzano.'}
 BASE_ORA={'elmo':'Visored Helm','amuleto':'Crimson Amulet','anelli':'Topaz Ring'}
 def chiave(n): return re.sub(r'[^a-z]+','_',n.lower())

@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (27/12 17:42, PoB2 0.28)",
- "decodificato_il": "2026-12-27T16:43:28.758295Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (27/12 21:58, PoB2 0.28)",
+ "decodificato_il": "2026-12-27T21:00:53.410896Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "Infernalist",
-  "livello": 44,
+  "livello": 45,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -37,16 +37,16 @@
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 711.0,
-  "scudo_energia": 689.0,
-  "mana": 444.0,
-  "armatura": 326.0,
+  "vita": 723.0,
+  "scudo_energia": 698.0,
+  "mana": 448.0,
+  "armatura": 329.0,
   "evasione": 65.0,
   "res_fuoco": 67.0,
   "res_freddo": 72.0,
   "res_fulmine": 75.0,
   "res_caos": 0.0,
-  "ehp_totale": 2964.4209617004
+  "ehp_totale": 2992.751187461
  },
  "spirito": {
   "totale": 234.0,
@@ -105,6 +105,27 @@
      "qualita": 0,
      "attiva": true,
      "supporto": false
+    },
+    {
+     "nome": "Elemental Weakness",
+     "livello": 9,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Living Bomb",
+     "livello": 9,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Ember Fusillade",
+     "livello": 9,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
     }
    ]
   },
@@ -142,6 +163,69 @@
    "attivo": true,
    "gemme": [
     {
+     "nome": "Spectre: Plague Harvester",
+     "livello": 10,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Brutality II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Minion Splash I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Army",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Flame Wall",
+     "livello": 10,
+     "qualita": 5,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Prolonged Duration I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Magnified Area I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
      "nome": "Spectre: Adorned Scarab",
      "livello": 9,
      "qualita": 0,
@@ -164,34 +248,6 @@
     },
     {
      "nome": "Brutality II",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Elemental Weakness",
-     "livello": 9,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Prolonged Duration I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Magnified Area I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -296,34 +352,6 @@
    "attivo": true,
    "gemme": [
     {
-     "nome": "Flame Wall",
-     "livello": 10,
-     "qualita": 5,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Prolonged Duration I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Magnified Area I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
      "nome": "Spark",
      "livello": 10,
      "qualita": 5,
@@ -359,28 +387,21 @@
    "attivo": true,
    "gemme": [
     {
-     "nome": "Spectre: Plague Harvester",
-     "livello": 10,
+     "nome": "Incinerate",
+     "livello": 9,
      "qualita": 0,
      "attiva": true,
      "supporto": false
     },
     {
-     "nome": "Brutality II",
+     "nome": "Considered Casting",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
      "supporto": true
     },
     {
-     "nome": "Minion Splash I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Elemental Army",
+     "nome": "Searing Flame II",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -436,7 +457,7 @@
    "Rarity: RARE",
    "Beast Emblem",
    "Plumed Focus",
-   "Energy Shield: 79",
+   "Energy Shield: 81",
    "Unique ID: 405fd0ee19fdd319905b100260a836e8c7a28bc728a63cb25fb7b43d116ce406",
    "Crafted: true",
    "Prefix: {range:0.2}LocalIncreasedEnergyShieldPercent2",
@@ -446,7 +467,7 @@
    "Suffix: {range:0.5}SpellCriticalStrikeChance1",
    "Suffix: None",
    "Item Level: 44",
-   "Quality: 0",
+   "Quality: 2",
    "Sockets: S",
    "Rune: Lesser Glacial Rune",
    "LevelReq: 36",
@@ -471,9 +492,9 @@
    "Prefix: {range:1,0.75}LocalBaseArmourAndEvasionRating1",
    "Prefix: None",
    "Prefix: None",
-   "Suffix: {range:0.5}GlobalMinionSpellSkillGemLevel1",
    "Suffix: {range:0.75}LightningResist3",
    "Suffix: {range:0}Intelligence2",
+   "Suffix: {fractured}{range:0.5}GlobalMinionSpellSkillGemLevel2",
    "Item Level: 29",
    "Quality: 6",
    "Sockets: S",
@@ -483,9 +504,9 @@
    "{enchant}{rune}Bonded: +20 to maximum Life",
    "{enchant}{rune}Bonded: +20 to maximum Mana",
    "{enchant}{rune}+10% to Fire Resistance",
+   "{tags:minion,gem}{suffix}{fractured}+2 to Level of all Minion Skills",
    "{tags:defences,armour,evasion}{prefix}{range:1}+(9-16) to Armour",
    "{tags:defences,armour,evasion}{prefix}{range:0.75}+(6-10) to Evasion Rating",
-   "{tags:minion,gem}{suffix}+1 to Level of all Minion Skills",
    "{tags:attribute}{suffix}{range:0}+(9-12) to Intelligence",
    "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{range:0.75}+(16-20)% to Lightning Resistance"
   ],
@@ -523,7 +544,7 @@
    "Rarity: RARE",
    "Vengeance Caress",
    "Intricate Gloves",
-   "Energy Shield: 46",
+   "Energy Shield: 47",
    "Unique ID: 00d0392005f155ff5c8c104f651a12a6fc2a7c80cd3b0c74d66b2ae293ba86f7",
    "Crafted: true",
    "Prefix: {range:0.583}LocalIncreasedEnergyShieldPercent3",
@@ -533,7 +554,7 @@
    "Suffix: {fractured}{range:1}FireResist3",
    "Suffix: None",
    "Item Level: 35",
-   "Quality: 6",
+   "Quality: 9",
    "Sockets: S",
    "Rune: Lesser Storm Rune",
    "LevelReq: 33",
@@ -552,8 +573,8 @@
    "Rarity: RARE",
    "Rapture League",
    "Pelt Leggings",
-   "Armour: 86",
-   "Energy Shield: 26",
+   "Armour: 89",
+   "Energy Shield: 27",
    "Unique ID: d27430735b519260da99a7b14082ec8ae4ddc3ecc47ab679b2fc698fce8eecfd",
    "Crafted: true",
    "Prefix: {range:0.5}MovementVelocity3",
@@ -563,7 +584,7 @@
    "Suffix: {range:0.842}LifeRegeneration4",
    "Suffix: {range:0.25}FireResist1",
    "Item Level: 43",
-   "Quality: 0",
+   "Quality: 3",
    "Sockets: S",
    "Rune: Desert Rune",
    "LevelReq: 33",
@@ -681,32 +702,31 @@
   ],
   "Flask 1": [
    "Rarity: MAGIC",
-   "Dizzying Colossal Life Flask of the Copious",
-   "Unique ID: fe64a2bbb0c142b01d43d99e469d535d95cafdff092ec301e03c4ee0a0cc8da9",
+   "Prudent Gargantuan Life Flask of the Constant",
+   "Unique ID: 6fe28c62d1d1d5bd6d36cb0898bae830610b8f2247e3c3503ab830a1e69f19a3",
    "Crafted: true",
-   "Prefix: {range:0.571}FlaskExtraLifeCostsMana2",
-   "Suffix: {range:0.429}FlaskExtraCharges2__",
-   "Item Level: 32",
-   "Quality: 0",
-   "LevelReq: 30",
+   "Prefix: {range:0.667}FlaskIncreasedRecoveryOnLowLife1",
+   "Suffix: {range:0}FlaskChargesAddedIncreasePercent1",
+   "Item Level: 41",
+   "Quality: 17",
+   "LevelReq: 40",
    "Implicits: 0",
-   "{tags:flask,resource,life,mana}{prefix}{range:0.571429}(69-76)% increased Life Recovered",
-   "{tags:flask,resource,life,mana}{prefix}Removes 15% of Life Recovered from Mana when used",
-   "{tags:flask}{suffix}{range:0.428571}(31-38)% increased maximum Charges"
+   "{tags:flask}{prefix}{range:0.666667}(51-60)% more Recovery if used while on Low Life",
+   "{tags:flask}{suffix}{range:0}(23-30)% increased Charges gained"
   ],
   "Flask 2": [
    "Rarity: MAGIC",
-   "Fermented Gargantuan Mana Flask",
-   "Unique ID: 478d5135f26d7b14ec05c034becfbac50d98b84959f01d2b89663ed1d073b1f5",
+   "Opaque Gargantuan Mana Flask of the Plentiful",
+   "Unique ID: 7d97b1d7f2b229239ef48e3d324421a265429672996a97f0b927db3ee3a86bb8",
    "Crafted: true",
-   "Prefix: {range:0.714}FlaskExtraManaCostsLife2",
-   "Suffix: None",
+   "Prefix: {range:0.25}FlaskIncreasedRecoveryAmount1",
+   "Suffix: {range:0.571}FlaskExtraCharges3_",
    "Item Level: 41",
-   "Quality: 0",
+   "Quality: 14",
    "LevelReq: 40",
    "Implicits: 0",
-   "{tags:flask,resource,life,mana}{prefix}{range:0.714286}(69-76)% increased Mana Recovered",
-   "{tags:flask,resource,life,mana}{prefix}Removes 15% of Mana Recovered from Life when used"
+   "{tags:flask}{prefix}{range:0.25}(41-45)% increased Amount Recovered",
+   "{tags:flask}{suffix}{range:0.571429}(39-46)% increased maximum Charges"
   ]
  },
  "passivi": {
@@ -903,13 +923,13 @@
   "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
   "valori": {},
   "mancanti": [
-   "tutti i valori in gioco al liv. 44"
+   "tutti i valori in gioco al liv. 45"
   ]
  },
  "discrepanze_pob2": [
   {
    "campo": "dps:Summon Infernal Hound",
-   "pob2": 129.6,
+   "pob2": 155.2,
    "gioco": null,
    "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
   },
@@ -921,9 +941,9 @@
   }
  ],
  "difese_effettive": {
-  "vita": 711,
-  "scudo_energia": 689,
-  "armatura": 326,
+  "vita": 723,
+  "scudo_energia": 698,
+  "armatura": 329,
   "riduzione_fisica_pct": 47,
   "res_fuoco": 67,
   "res_freddo": 72,
@@ -995,24 +1015,26 @@
  ],
  "aggiornato": "2026-12-25",
  "ricalcolo_pob2": {
-  "data": "2026-12-26 export code_12122026.txt",
+  "data": "2026-12-27 export code_12122026.txt (21:58)",
   "config": "PoB2 0.28 (patch 1.0.1), Atto 3 (-20% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
   "dps": {
-   "Summon Infernal Hound": 129.6,
-   "Skeletal Warrior": 13.26,
-   "Spectre: Adorned Scarab": 208.91,
-   "Raging Spirits": 212.07,
-   "Fireball": 814.18,
-   "Skeletal Arsonist": 65.48,
-   "Flame Wall": 69.57,
-   "Spark": 435.63,
-   "Spectre: Plague Harvester": 259.15
+   "Summon Infernal Hound": 155.16,
+   "Skeletal Warrior": 17.18,
+   "Spectre: Plague Harvester": 306.24,
+   "Flame Wall": 66.64,
+   "Spectre: Adorned Scarab": 248.91,
+   "Raging Spirits": 247.58,
+   "Fireball": 813.19,
+   "Skeletal Arsonist": 76.43,
+   "Spark": 435.17,
+   "Incinerate": 172.9
   },
-  "nota": "Export liv. 44 (27/12): Demon Magus, guanti nuovi, Skeletal Arsonist rimontato."
+  "nota": "Export liv. 45 (27/12 sera): Havoc Visor +2 servitori, Incinerate, Demon Magus con 3 incantesimi."
  },
  "dps_gioco": {
   "dps:Spark": null,
   "dps:Fireball": null,
+  "dps:Incinerate": null,
   "dps:Flame Wall": null,
   "dps:Raging Spirits": null,
   "dps:Skeletal Warrior": null,
@@ -1058,13 +1080,13 @@
   "origine": "non nel file di export"
  },
  "confronto_precedente": {
-  "data_prima": "2026-12-26 (liv. 42)",
+  "data_prima": "2026-12-27 pomeriggio (liv. 44)",
   "prima": {
-   "livello": 44,
+   "livello": 45,
    "difese": {
-    "vita": 711,
-    "scudo_energia": 689,
-    "armatura": 326,
+    "vita": 723,
+    "scudo_energia": 698,
+    "armatura": 329,
     "riduzione_fisica_pct": 47,
     "res_fuoco": 67,
     "res_freddo": 72,
@@ -1074,23 +1096,24 @@
     "origine": "PoB2 0.28 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
    },
    "dps_pob2": {
-    "Summon Infernal Hound": 129.6,
-    "Skeletal Warrior": 13.26,
-    "Spectre: Adorned Scarab": 208.91,
-    "Raging Spirits": 212.07,
-    "Fireball": 814.18,
-    "Skeletal Arsonist": 65.48,
-    "Flame Wall": 69.57,
-    "Spark": 435.63,
-    "Spectre: Plague Harvester": 259.15
+    "Summon Infernal Hound": 155.16,
+    "Skeletal Warrior": 17.18,
+    "Spectre: Plague Harvester": 306.24,
+    "Flame Wall": 66.64,
+    "Spectre: Adorned Scarab": 248.91,
+    "Raging Spirits": 247.58,
+    "Fireball": 813.19,
+    "Skeletal Arsonist": 76.43,
+    "Spark": 435.17,
+    "Incinerate": 172.9
    }
   },
   "dopo": {
-   "livello": 44,
+   "livello": 45,
    "difese": {
-    "vita": 711,
-    "scudo_energia": 689,
-    "armatura": 326,
+    "vita": 723,
+    "scudo_energia": 698,
+    "armatura": 329,
     "riduzione_fisica_pct": 47,
     "res_fuoco": 67,
     "res_freddo": 72,
@@ -1100,15 +1123,16 @@
     "origine": "PoB2 0.28 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
    },
    "dps_pob2": {
-    "Summon Infernal Hound": 129.6,
-    "Skeletal Warrior": 13.26,
-    "Spectre: Adorned Scarab": 208.91,
-    "Raging Spirits": 212.07,
-    "Fireball": 814.18,
-    "Skeletal Arsonist": 65.48,
-    "Flame Wall": 69.57,
-    "Spark": 435.63,
-    "Spectre: Plague Harvester": 259.15
+    "Summon Infernal Hound": 155.16,
+    "Skeletal Warrior": 17.18,
+    "Spectre: Plague Harvester": 306.24,
+    "Flame Wall": 66.64,
+    "Spectre: Adorned Scarab": 248.91,
+    "Raging Spirits": 247.58,
+    "Fireball": 813.19,
+    "Skeletal Arsonist": 76.43,
+    "Spark": 435.17,
+    "Incinerate": 172.9
    }
   }
  },
@@ -1138,10 +1162,15 @@
     "id": 39470,
     "nome": "Minion Life",
     "effetto": "Servitori +12% vita massima"
+   },
+   {
+    "id": 13174,
+    "nome": "Vassal of K'Tash",
+    "effetto": "Demon Magus: lancia gli incantesimi incastonati"
    }
   ],
-  "origine": "export PoB2 21/12",
-  "prossima": "seconda ascendenza: DA VERIFICARE con le guide validate"
+  "origine": "export PoB2 27/12",
+  "prossima": "terza ascendenza: DA VERIFICARE con le guide validate"
  },
  "spettro": {
   "mostro": "Plague Harvester",
@@ -1153,7 +1182,7 @@
    "Elemental Army"
   ],
   "spirito_pob2": 84,
-  "dps_pob2": 259.1,
+  "dps_pob2": 306.2,
   "origine": "export PoB2 25/12"
  },
  "spettri": [
@@ -1166,7 +1195,7 @@
     "Brutality II"
    ],
    "spirito_gioco": 58,
-   "dps_pob2": 208.9,
+   "dps_pob2": 248.9,
    "origine": "export PoB2 25/12 (l'import di PoB2 lo registra come un secondo Plague Harvester: corretto in Scarab)"
   }
  ]

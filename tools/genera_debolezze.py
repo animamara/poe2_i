@@ -26,11 +26,16 @@ solo_fuoco = [s for s in eq['slot'] if set(k for k in s['valori'] if k in ('fuoc
 mosse = []
 # ordine dei pezzi = pagina Crafting (data/crafting.json, confermato da Giuseppe il 26/12: guanti per primi)
 cr = json.load(open(R / 'crafting.json'))
+# prima gli interventi subito sui pezzi che hai (rune, essenze), dal guadagno più alto sulla resistenza peggiore
+for x in sorted([x for x in cr.get('subito', []) if x['res'] == peggiore], key=lambda x: -x['a'])[:3]:
+    mosse.append({'t': x['t'], 'd': f"{x['res']} +{x['da']}%" if x['da'] == x['a'] else f"{x['res']} +{x['da']}-{x['a']}%", 'n': f"{x['d']} Oggi il {peggiore} è a {f(res[peggiore],0)}%, limite {RM}%."})
 for p in cr['pezzi']:
-    if p['verdetto'][0] == 'rifai':
+    if p['verdetto'][0] == 'rifai' and not p['verdetto'][1].startswith('Marcatore'):
         mosse.append({'t': f"{p['nome']} ({p['ora']})", 'd': p['verdetto'][1].lower(), 'n': f"{p['verdetto'][2]} Rifallo con resistenza al {peggiore}: oggi il fuoco è a {f(res['fuoco'],0)}% e il freddo a {f(res['freddo'],0)}%. I passi sono nella pagina Crafting."})
 TIENI = {p['nome'].lower() for p in cr['pezzi'] if p['verdetto'][0] == 'tieni'}
 solo_fuoco = [s for s in solo_fuoco if s['slot'].lower() not in TIENI]
+GIA = {m['t'].split(' (')[0].lower() for m in mosse}
+solo_fuoco = [s for s in solo_fuoco if s['slot'].lower() not in GIA and not any(p['nome'].lower()==s['slot'].lower() and p['verdetto'][1].startswith('Marcatore') for p in cr['pezzi'])]
 for s in solo_fuoco:
     mosse.append({'t': f"{s['slot']} ({s['nome']})", 'd': 'slot da cambiare', 'n': f"Oggi dà solo fuoco +{s['valori']['fuoco']}, e il fuoco è a {f(res['fuoco'],0)}%: un pezzo con {peggiore} chiude il buco più grande.{' Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi.' if s['k']=='Amulet' else ''}"})
 for s in eq['slot']:

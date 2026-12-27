@@ -1119,7 +1119,7 @@ function qApri(k,id){const q=$('#qQ').value.trim();qChiudi();if(view!=='piano'){
  const d=r&&[...document.querySelectorAll('#spLista tr[data-sid]')].find(x=>x.dataset.sid===id);if(d)d.querySelector('details').open=true;va(d||$('#spQ').parentElement,d?d.querySelector('summary'):$('#spQ'))}
 function setGw(id,k,v){CFG.gemw=(CFG.gemw||[]).map(w=>{if(w.id!==id)return w;const n={...w,[k]:v};if(v==null)delete n[k];return n});saveCfg();renderGw()}
 /* ===== Configurazione, passivi, equipaggiamento, guide, storico (v3, 20/12) ===== */
-const GID={'Demon Magus':'magus','Elemental Weakness':'elweak','Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
+const GID={'Demon Magus':'magus','Incinerate':'incinerate','Elemental Weakness':'elweak','Spark':'spark','Fireball':'fireball','Flame Wall':'flamewall','Unearth':'unearth','Skeletal Arsonist':'arson','Skeletal Warrior':'warrior','Raging Spirits':'rs','Skeletal Cleric':'cleric','Summon Infernal Hound':'hound','Spectre: Plague Harvester':'spectre','Spectre: Adorned Scarab':'scarab'};
 const RK=[['fuoco','Fuoco'],['freddo','Freddo'],['fulmine','Fulmine'],['caos','Caos']];
 let CFG=ls.get('cfg',null)||{}; let DB=null; let view=ls.get('view','piano'); let attoSel=null; let gfil=null; let ptab='cons'; let slotSel=ls.get('slotSel','Ring 2'); let itemTxt=ls.get('itemTxt','');
 const num=v=>v===''||v==null||isNaN(Number(String(v).replace(',','.')))?null:Number(String(v).replace(',','.'));
@@ -1128,7 +1128,7 @@ const gemIcon=(gid,sz=48)=>{const i=D.pg?.gemme?.[gid]?.icona;return i?`<img src
 const DEFSRV={arson:[2,0],warrior:[3,2]};/* totale servitori, di cui gratis (scettro): Giuseppe 20/12 */
 function gemList(){return (D.stato?.gruppi_abilita||[]).map(g=>{const m=g.gemme.find(x=>!x.supporto);if(!m||!GID[m.nome])return null;const id=GID[m.nome];const c=CFG.gemme?.[id]||{};
  const pg=D.pg?.gemme?.[id]||{},dS=DEFSRV[id]||[pg.servitori||0,0];
- return {id,nome:m.nome,liv_export:m.livello,liv:c.liv??m.livello,srv:c.srv??dS[0],free:c.free??dS[1],srvDef:dS,dps:c.dps??null,sup:g.gemme.filter(x=>x.supporto).map(x=>x.nome),pob:D.up0?.attuale?.['dps:'+m.nome]??null}}).filter(Boolean)}
+ return {id,nome:m.nome,liv_export:m.livello,liv:c.liv??m.livello,srv:c.srv??dS[0],free:c.free??dS[1],srvDef:dS,dps:c.dps??null,sup:g.gemme.filter(x=>x!==m&&(x.supporto||m.nome==='Demon Magus')).map(x=>x.nome)/* il Magus porta incantesimi, non supporti */,pob:D.up0?.attuale?.['dps:'+m.nome]??null}}).filter(Boolean)}
 /* costo in Spirito: quello scritto da Giuseppe vince su PoB2. Lista {k,v,liv}: per le gemme vale solo al livello a cui l'ha scritto, perché il costo cambia con il livello */
 const spByNome=n=>(D.spe?.spettri||[]).find(x=>x.nome===n)||null;
 const spKey=g=>{const r=g.nome.startsWith('Spectre: ')?spByNome(g.nome.slice(9)):null;return r?'s:'+r.id:'g:'+g.id};

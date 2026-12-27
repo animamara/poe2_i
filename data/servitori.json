@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 259.15
+   "dps_pob2": 306.24
   },
   {
    "id": "adorned-scarab",
@@ -83,7 +83,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 208.91
+   "dps_pob2": 248.91
   },
   {
    "id": "skeletal-warrior",
@@ -102,7 +102,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 13.26
+   "dps_pob2": 17.18
   },
   {
    "id": "unearth",
@@ -143,7 +143,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 65.48
+   "dps_pob2": 76.43
   },
   {
    "id": "raging-spirits",
@@ -163,7 +163,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 212.07
+   "dps_pob2": 247.58
   },
   {
    "id": "spirits-of-solerai",
@@ -201,7 +201,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 129.6
+   "dps_pob2": 155.16
   },
   {
    "id": "demon-magus",

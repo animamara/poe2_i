@@ -51,7 +51,7 @@
   },
   {
    "slot": "Elmo",
-   "attuale": "Havoc Visor, Visored Helm (armatura 74, evasione 58, +1 livello servitori, +9 Int, +19% fulmine, runa +10% fuoco)",
+   "attuale": "Havoc Visor, Visored Helm (armatura 74, evasione 58, +2 livello servitori fratturato, +9 Int, +19% fulmine, runa +10% fuoco; 2 prefissi liberi)",
    "cerca": "+ livello dei servitori, vita, resistenze",
    "fonti": [
     "mobalytics-aaron-levelling",
@@ -119,7 +119,7 @@
    "nome": "Beast Emblem",
    "base": "Plumed Focus",
    "valori": {
-    "es_base": 79,
+    "es_base": 81,
     "freddo": 10,
     "es": 25
    }
@@ -154,7 +154,7 @@
    "nome": "Vengeance Caress",
    "base": "Intricate Gloves",
    "valori": {
-    "es_base": 46,
+    "es_base": 47,
     "fulmine": 10,
     "fuoco": 20,
     "vita": 19,
@@ -167,7 +167,7 @@
    "nome": "Rapture League",
    "base": "Pelt Leggings",
    "valori": {
-    "es_base": 26,
+    "es_base": 27,
     "fuoco": 21,
     "fulmine": 14
    }

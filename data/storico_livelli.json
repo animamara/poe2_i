@@ -363,6 +363,36 @@
     "libero": null
    },
    "nota": "Demon Magus, guanti nuovi, Arsonist rimontati"
+  },
+  {
+   "livello": 45,
+   "data": "2026-12-27",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 306.24,
+    "Infernal Hound": 155.16,
+    "Spark": 435.17,
+    "Fireball": 813.19,
+    "Incinerate": 172.9,
+    "Flame Wall": 66.64,
+    "Adorned Scarab": 248.91,
+    "Raging Spirits": 247.58,
+    "Skeletal Arsonist": 76.43
+   },
+   "vita": 723.0,
+   "es": 698.0,
+   "res": {
+    "fuoco": 67.0,
+    "freddo": 72.0,
+    "fulmine": 75.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 234,
+    "libero": null
+   },
+   "nota": "Elmo +2 servitori, Incinerate, Demon Magus con 3 incantesimi"
   }
  ]
 }

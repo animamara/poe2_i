@@ -1,0 +1,13 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.25 · 27/12/2026",
+ "id": "2026-12-27-v5.25",
+ "novita": [
+  "Nuovo export del 27/12 sera (liv. 45): Havoc Visor a +2 servitori, Incinerate con Considered Casting e Searing Flame II, Demon Magus con Elemental Weakness, Living Bomb ed Ember Fusillade",
+  "Il +2 ai servitori in PoB2: Plague Harvester 257 → 306, Scarab 207 → 249, Raging Spirits 210 → 248, Infernal Hound 127 → 155",
+  "Incinerate in Gemme: DPS PoB2 (173, solo danno nel tempo) e confronto dei supporti. Wildfire e Burgeon I PoB2 non li calcola",
+  "Demon Magus: la sua card mostra gli incantesimi che gli hai messo; i costi a lancio nel riquadro Mana sono a liv. 9",
+  "Crafting: elmo fatto; ora l'amuleto, con il marcatore come l'elmo (+1 → +2 incantesimi)",
+  "Debolezze: per il fuoco prima le essenze sugli anelli e la runa nell'elmo"
+ ]
+}

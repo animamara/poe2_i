@@ -1,6 +1,6 @@
 {
  "schema": "crafting/v1",
- "aggiornato": "2026-12-27",
+ "aggiornato": "2026-12-25",
  "fonti": [
   "rankedboost-crafting-1.0",
   "outputlag-crafting-1.0"
@@ -1719,9 +1719,9 @@
     29
    ],
    "verdetto": [
-    "rifai",
-    "Rifai per primo",
-    "Su oggetti dal livello 41 esce +2 ai servitori; il tuo è di livello 29 (+1). La Corona of the Red Sun non conviene: +77 vita ma perdi il +1 ai servitori, 9 Intelligenza e il fulmine."
+    "tieni",
+    "Tieni",
+    "+2 ai servitori fatto con il marcatore (27/12, ora fratturato). Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."
    ],
    "img0": "visored_helm",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1909,7 +1909,7 @@
     },
     {
      "k": "livelli",
-     "t": "+1 livello servitori"
+     "t": "+2 livello servitori"
     }
    ]
   },
@@ -1922,8 +1922,8 @@
    ],
    "verdetto": [
     "rifai",
-    "Rifai",
-    "Su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1)."
+    "Marcatore, come l'elmo",
+    "Oggetto di livello 18: rientra nel limite del tuo marcatore (34). Sull'elmo ha portato il +1 a +2 (visto da te in gioco): qui può portare a +2 gli incantesimi. Ha anche 2 prefissi e un suffisso liberi."
    ],
    "img0": "crimson_amulet",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
