@@ -1445,5 +1445,109 @@
     }
    }
   }
+ },
+ "magus": {
+  "incantesimi": {
+   "Elemental Weakness": {
+    "livello": 9,
+    "costi": {
+     "7": {
+      "con": 30.0,
+      "senza": 38.0
+     },
+     "8": {
+      "con": 32.5,
+      "senza": 41.0
+     },
+     "9": {
+      "con": 35.5,
+      "senza": 44.5
+     },
+     "10": {
+      "con": 38.0,
+      "senza": 48.0
+     },
+     "11": {
+      "con": 40.5,
+      "senza": 51.5
+     },
+     "12": {
+      "con": 43.5,
+      "senza": 55.0
+     },
+     "13": {
+      "con": 46.5,
+      "senza": 59.0
+     }
+    }
+   },
+   "Living Bomb": {
+    "livello": null,
+    "costi": {
+     "7": {
+      "con": 8.5,
+      "senza": 10.0
+     },
+     "8": {
+      "con": 9.5,
+      "senza": 11.5
+     },
+     "9": {
+      "con": 10.5,
+      "senza": 13.0
+     },
+     "10": {
+      "con": 12.0,
+      "senza": 14.5
+     },
+     "11": {
+      "con": 13.0,
+      "senza": 16.0
+     },
+     "12": {
+      "con": 15.0,
+      "senza": 18.0
+     },
+     "13": {
+      "con": 17.0,
+      "senza": 20.5
+     }
+    }
+   },
+   "Ember Fusillade": {
+    "livello": null,
+    "costi": {
+     "7": {
+      "con": 3.5,
+      "senza": 4.0
+     },
+     "8": {
+      "con": 4.0,
+      "senza": 5.0
+     },
+     "9": {
+      "con": 4.5,
+      "senza": 5.5
+     },
+     "10": {
+      "con": 5.0,
+      "senza": 6.0
+     },
+     "11": {
+      "con": 6.0,
+      "senza": 7.0
+     },
+     "12": {
+      "con": 6.5,
+      "senza": 8.0
+     },
+     "13": {
+      "con": 7.5,
+      "senza": 9.0
+     }
+    }
+   }
+  },
+  "visto": "Visto da te in gioco (27/12): con i soli servitori il mana quasi non scende; quando lanci anche tu cala, ma non resti a secco."
  }
 }

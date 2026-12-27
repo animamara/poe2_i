@@ -129,6 +129,9 @@ details.fase.hl{animation:hl 1.2s ease-out}
 .mnr .bar2>u{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--blue)}
 .mnk{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:8px 0 2px;font-size:14px}.mnk b{font-size:18px;color:var(--blue);white-space:nowrap}
 .manar{display:none}
+.mgr{display:grid;grid-template-columns:minmax(0,1fr) auto 84px;gap:8px;align-items:center;padding:3px 0}.mgr b{text-align:right}.mgr select{min-height:36px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;padding:0 6px}
+.mgm summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--fire3);font-weight:600}.manar[open] .mgm summary::after{content:none}.mgi{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.mgi input{flex:1 1 150px;min-height:44px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 10px;font:inherit}
+@media(max-width:760px){.mgr select{min-height:44px;font-size:16px}.mgi input{font-size:16px}}
 .res.crit{border:1.5px solid var(--bad);border-radius:8px;background:rgba(160,30,20,.22);padding:4px 8px;margin:3px -9px}
 .res .alr{font-style:normal;color:#ffb020;font-weight:700;margin-right:4px}
 .rb{flex:1;height:12px;background:#2a2825;border-radius:6px;overflow:hidden;position:relative}
@@ -547,7 +550,13 @@ function rows(list,a,b,dec){const hasG=Object.entries(D.up?.gioco||{}).some(([k,
 /* ===== Mana (Giuseppe 26/12): consumo lanciando di continuo contro rigenerazione, da data/mana.json (tools/genera_mana.py). Solo valori PoB2: se manca, si scrive ===== */
 const MGEM={'Spark':['spark','spark'],'Fireball':['fireball','fireball'],'Flame Wall':['flamewall','wall'],'Unearth':['unearth','unearth']};/* nome: [id gemma, prefisso delle opzioni di livello] */
 const MRINN={'Flame Wall':1,'Elemental Weakness':1};/* si posano e durano: non si lanciano di continuo */
-function manaDati(o){const M=D.mana,A=M?.attuale;if(!A)return null;
+/* Demon Magus (Giuseppe 27/12): lancia con il mana del personaggio, a metà costo. PoB2 non sa quanto spesso lancia: il consumo si misura in gioco (CFG.mag.v), altrimenti si scrive che manca */
+const magus=()=>D.mana?.magus&&(D.stato?.gruppi_abilita||[]).some(g=>g.gemme.some(x=>x.nome==='Demon Magus'))?D.mana.magus:null;
+/* resta il dubbio se il recupero basta: Magus non misurato, o misurato solo come «al massimo» */
+const magForse=(R,c)=>!!magus()&&magV()==null&&!(CFG.mag?.max!=null&&c+CFG.mag.max<=R.regen+0.01);
+const magV=()=>magus()&&CFG.mag?.v!=null?CFG.mag.v:null;
+function manaDati(o){const M=D.mana,A0=M?.attuale;if(!A0)return null;
+ const suoi=magus()?.incantesimi||{},toglie=I=>Object.fromEntries(Object.entries(I).filter(([n])=>!suoi[n])),A={...A0,incantesimi:toglie(A0.incantesimi)};
  const base={},O=M.opzioni||{},ug=(x,y)=>x&&y&&x.costo===y.costo&&x.lanci_s===y.lanci_s,agg={};
  /* livello in Configurazione diverso dall'export: vale il calcolo PoB2 di quel livello, se c'è */
  const G=gemList();for(const [n,x] of Object.entries(A.incantesimi)){const [id,pre]=MGEM[n]||[],g=G.find(g=>g.id===id);
@@ -555,7 +564,7 @@ function manaDati(o){const M=D.mana,A=M?.attuale;if(!A)return null;
  const pm=(CFG.presi||[]).filter(id=>O[id]&&(O[id].regen_s!==A.regen_s||O[id].mana_max!==A.mana_max)),P=pm.length===1?O[pm[0]]:A;
  const r={max:pm.length>1?null:P.mana_max,regen:pm.length>1?null:P.regen_s,inc:base};
  if(!o)return {oggi:r};
- const X=O[o.id];if(!X)return {oggi:r,senza:true};
+ const X=O[o.id]&&{...O[o.id],incantesimi:toglie(O[o.id].incantesimi)};if(!X)return {oggi:r,senza:true};
  const inc={};for(const n of new Set([...Object.keys(base),...Object.keys(X.incantesimi)])){const y=X.incantesimi[n],x=A.incantesimi[n];
   if(!y)continue;inc[n]=ug(x,y)?base[n]:agg[n]&&o.id!==MGEM[n]?.[1]+String(o.id).match(/\d+$/)?.[0]?null:y}
  const cambia=X.regen_s!==A.regen_s||X.mana_max!==A.mana_max;
@@ -563,24 +572,44 @@ function manaDati(o){const M=D.mana,A=M?.attuale;if(!A)return null;
 const mSecco=(R,c)=>R.max/(c-R.regen);
 const mTempo=t=>t<90?`${fmt(Math.floor(t),0)} secondi`:`${fmt(Math.floor(t/60),0)} min ${fmt(Math.floor(t%60),0)} s`;
 const mOk=(R,x)=>x&&R.regen!=null?x.consumo_s<=R.regen:null;
-function manaHtml(o){const m=manaDati(o),h=`<h3 style="font-size:15px">Mana al secondo <span class="cap">· lanciando di continuo · PoB2</span></h3>`;
+function manaHtml(o){const m=manaDati(o),h=`<h3 style="font-size:15px">Mana al secondo <span class="cap">· lanciando di continuo · PoB2</span></h3>`,mg=magus(),mv=magV();
  if(!m)return h+'<div class="small mut" style="margin-top:6px">Dato mancante: serve un nuovo export di PoB2.</div>';
  const R=m.dopo||m.oggi,P=m.dopo?m.oggi:null,fr=(k,u)=>R[k]==null?'<span class="mut" style="font-size:14px;font-weight:500">serve nuovo export</span>':`${P&&P[k]!=null&&P[k]!==R[k]?`<span class="mut" style="font-weight:400;font-size:14px">${esc(fmt(P[k],1))} → </span>`:''}${esc(fmt(R[k],1))}${u}`;
- const nomi=[...new Set([...Object.keys(m.oggi.inc),...Object.keys(R.inc)])],mx=Math.max(R.regen||0,...nomi.filter(n=>!MRINN[n]||n in MGEM).map(n=>R.inc[n]?.consumo_s||0))*1.04||1;
+ const nomi=[...new Set([...Object.keys(m.oggi.inc),...Object.keys(R.inc)])],mx=Math.max(R.regen||0,...nomi.filter(n=>!MRINN[n]||n in MGEM).map(n=>(MRINN[n]&&mg?0:R.inc[n]?.consumo_s||0)+(mv||0)))*1.04||1;
  return h+`<div class="mnk"><span>Recuperi</span><b>${fr('regen',' /s')}</b></div><div class="mnk" style="margin-top:0"><span class="mut">Mana massimo</span><b style="font-size:14px;color:var(--ink)">${fr('max','')}</b></div>`+
  (m.senza?`<div class="small" style="color:var(--warn);margin-top:6px">Con questa scelta il mana non è calcolato: vedi i valori di oggi.</div>`:'')+
+ (mg?magHtml(m,R,mx):'')+
  nomi.map(n=>{const rn=y=>y&&MRINN[n]&&y.durata?{...y,consumo_s:y.costo/y.durata,_r:y.consumo_s}:y,x=rn(R.inc[n]),p=rn(P?.inc[n]);/* muro e maledizione: si rilanciano quando scadono */
   if(!(n in R.inc))return `<div class="mnr"><div class="t"><span class="mut">${esc(n)}</span><b class="mut" style="font-size:14px;font-weight:500">tolto</b></div></div>`;
   if(!x)return `<div class="mnr"><div class="t"><span>${esc(n)}</span><b class="mut" style="font-size:14px;font-weight:500">serve nuovo export</b></div></div>`;
-  const ok=mOk(R,x),c=ok==null?'var(--mut)':ok?'var(--okt)':'var(--badt)',s=D.mana.scelte?.[n],v=!o&&s&&D.mana.opzioni?.[s.opzione]?.incantesimi?.[n],lv=gemList().find(g=>g.id===MGEM[n]?.[0]),vok=v&&(!lv||lv.liv===lv.liv_export)&&v;
-  return `<div class="mnr"><div class="t"><span>${esc(n)}${P&&!(n in P.inc)?' <span class="small mut">nuovo</span>':''}</span><b style="color:${c}">${p&&p.consumo_s!==x.consumo_s?`<span class="mut" style="font-weight:400;font-size:14px">${esc(fmt(p.consumo_s,1))} → </span>`:''}${esc(fmt(x.consumo_s,1))} /s ${ok==null?'':ok?'✓':'⚠'}</b></div>
-  <div class="bar2" aria-hidden="true"><i style="width:${Math.min(100,x.consumo_s/mx*100)}%;background:${ok==null?'var(--mut)':ok?'var(--ok)':'var(--bad)'}"></i>${R.regen!=null?`<u style="left:${R.regen/mx*100}%"></u>`:''}</div>
-  <div class="small mut">${x._r!=null?`${esc(fmt(x.costo,0))} a lancio, dura ${esc(fmt(x.durata,1))} s: lo rilanci quando scade`:`${esc(fmt(x.costo,0))} a lancio × ${esc(fmt(x.lanci_s,2))} lanci/s`}${ok==null?'':ok?` · ti restano ${esc(fmt(R.regen-x.consumo_s,1))} /s`:` · <b style="color:var(--badt)">a secco in ${esc(mTempo(mSecco(R,x.consumo_s)))}</b>`}${x._r!=null?`<br>Lanciato di continuo costerebbe ${esc(fmt(x._r,1))} /s`:''}${vok?`<br>${esc(s.testo)}: <b style="color:${mOk(R,vok)?'var(--okt)':'var(--badt)'}">${esc(fmt(vok.consumo_s,1))} /s ${mOk(R,vok)?'✓':'⚠'}</b>`:''}</div></div>`}).join('')+
+  const solo=mOk(R,x),tot=x.consumo_s+(mv||0),ok=mv!=null&&R.regen!=null?tot<=R.regen:solo,forse=ok&&magForse(R,x.consumo_s),c=ok==null?'var(--mut)':forse?'var(--warn)':ok?'var(--okt)':'var(--badt)',s=D.mana.scelte?.[n],v=!o&&s&&D.mana.opzioni?.[s.opzione]?.incantesimi?.[n],lv=gemList().find(g=>g.id===MGEM[n]?.[0]),vok=v&&(!lv||lv.liv===lv.liv_export)&&v;
+  return `<div class="mnr"><div class="t"><span>${esc(n)}${P&&!(n in P.inc)?' <span class="small mut">nuovo</span>':''}</span><b style="color:${c}">${p&&p.consumo_s!==x.consumo_s?`<span class="mut" style="font-weight:400;font-size:14px">${esc(fmt(p.consumo_s+(mv||0),1))} → </span>`:''}${esc(fmt(tot,1))} /s ${ok==null?'':forse?'+ Magus':ok?'✓':'⚠'}</b></div>
+  <div class="bar2" aria-hidden="true"><i style="width:${Math.min(100,tot/mx*100)}%;background:${ok==null?'var(--mut)':forse?'#b8963a':ok?'var(--ok)':'var(--bad)'}"></i>${mv?`<i style="width:${Math.min(100,mv/mx*100)}%;background:#9a7bd0"></i>`:''}${R.regen!=null?`<u style="left:${R.regen/mx*100}%"></u>`:''}</div>
+  <div class="small mut">${x._r!=null?`${esc(fmt(x.costo,0))} a lancio, dura ${esc(fmt(x.durata,1))} s: lo rilanci quando scade`:`${esc(fmt(x.costo,0))} a lancio × ${esc(fmt(x.lanci_s,2))} lanci/s`}${mv!=null?` = ${esc(fmt(x.consumo_s,1))} tuoi + ${esc(fmt(mv,1))} del Magus`:''}${ok==null?'':ok?` · ${forse?`per il Magus restano ${esc(fmt(R.regen-tot,1))} /s`:`ti restano ${esc(fmt(R.regen-tot,1))} /s`}`:` · <b style="color:var(--badt)">a secco in ${esc(mTempo(mSecco(R,tot)))}</b>`}${x._r!=null?`<br>Lanciato di continuo costerebbe ${esc(fmt(x._r,1))} /s`:''}${vok?`<br>${esc(s.testo)}: <b style="color:${mOk(R,vok)?'var(--okt)':'var(--badt)'}">${esc(fmt(vok.consumo_s,1))} /s ${mOk(R,vok)?'✓':'⚠'}</b>`:''}</div></div>`}).join('')+
  `<div class="small mut" style="margin-top:6px"><span style="color:var(--blue)">▏</span>segna quanto recuperi. A secco: partendo dal mana pieno, senza fiasca. Dall'export al liv. ${esc(D.mana.livello)}.</div>`}
+const magLiv=(n,x)=>CFG.mag?.liv?.[n]??x.livello;
+function magHtml(m,R,mx){const g=magus(),v=magV(),C=CFG.mag||{},sp=m.oggi.inc.Spark,mis=sp&&m.oggi.regen!=null&&m.oggi.max!=null;
+ const righe=Object.entries(g.incantesimi).map(([n,x])=>{const L=magLiv(n,x),c=x.costi[L],liv=Object.keys(x.costi);
+  return `<div class="mgr"><span>${esc(n)}</span><select data-magliv="${esc(n)}" aria-label="Livello di ${esc(n)} nel Demon Magus"><option value="">liv. ?</option>${liv.map(l=>`<option value="${l}"${String(L)===l?' selected':''}>liv. ${l}</option>`).join('')}</select><b>${c?`${esc(fmt(c.con,1))}–${esc(fmt(c.senza,1))}`:'<span class="mut" style="font-weight:500">scegli il livello</span>'}</b></div>`}).join('');
+ return `<div class="mnr mag"><div class="t"><span>Demon Magus <span class="small mut">lancia lui, paghi tu</span></span><b style="color:${v!=null?'#c9b3f0':'var(--warn)'}">${v!=null?(C.min?'almeno ':'')+esc(fmt(v,1))+' /s':C.max!=null?`fino a ${esc(fmt(C.max,1))} /s`:'da misurare'}</b></div>
+  ${v!=null?`<div class="bar2" aria-hidden="true"><i style="width:${Math.min(100,v/mx*100)}%;background:#9a7bd0"></i>${R.regen!=null?`<u style="left:${R.regen/mx*100}%"></u>`:''}</div><div class="small mut">Dalla tua misura del ${esc(new Date(C.data).toLocaleDateString('it-IT'))}${C.min?'. Mana finito prima dei 10 secondi: il consumo vero è più alto':''}. Se cambi i suoi incantesimi, rifalla.</div>`:C.max!=null?`<div class="small mut">Nella tua misura il mana non è sceso: con Spark di continuo il recupero basta.</div>`:`<div class="small mut">PoB2 non dice quanto spesso lancia, quindi il totale non è noto. ${esc(g.visto)}</div>`}
+  <div class="mgr small mut" style="margin-top:8px"><span>Mana a ogni suo lancio</span></div>${righe}
+  <div class="small mut">Metà costo. Il primo numero conta i tuoi bonus (efficienza del mana, livelli), il secondo no: non è documentato se valgano per lui.</div>
+  ${mis?`<details class="mgm"${magAp?' open':''}><summary>${C.data?'Rifai la misura':'Misura il consumo in 10 secondi'}</summary><div class="small">In combattimento, con il Magus che lancia: parti dal mana pieno, lancia solo Spark di continuo per 10 secondi, poi scrivi quanto mana ti resta (niente fiasca).</div><div class="mgi"><input type="number" inputmode="numeric" min="0" max="${esc(m.oggi.max)}" data-magr placeholder="mana rimasto su ${esc(fmt(m.oggi.max,0))}" aria-label="Mana rimasto dopo 10 secondi"><button type="button" class="btn" data-magok>Calcola</button>${C.data?'<button type="button" class="btn" data-magno>Togli</button>':''}</div><div class="small" data-magmsg role="status" style="color:var(--warn)"></div></details>`:''}</div>`}
+/* consumo del Magus = mana perso al secondo + recupero − Spark */
+let magAp=false;
+document.addEventListener('toggle',ev=>{if(ev.target.matches?.('.mgm'))magAp=ev.target.open},true);
+document.addEventListener('change',ev=>{const n=ev.target.dataset?.magliv;if(!n)return;const l={...(CFG.mag?.liv||{})};if(ev.target.value)l[n]=+ev.target.value;else delete l[n];CFG.mag={...(CFG.mag||{}),liv:l};saveCfg();renderPanel()});
+document.addEventListener('click',ev=>{const b=ev.target.closest?.('[data-magok],[data-magno]');if(!b)return;const C={liv:CFG.mag?.liv||{}};
+ if(b.matches('[data-magok]')){const box=b.closest('.mgm'),t=box.querySelector('[data-magr]').value.trim(),r=Number(t),{max,regen,inc}=manaDati().oggi;
+  if(t===''||!(r>=0&&r<=max)){box.querySelector('[data-magmsg]').textContent=`Scrivi un numero tra 0 e ${fmt(max,0)}.`;return}
+  C.data=new Date().toISOString();C.rest=r;const v=(max-r)/10+regen-inc.Spark.consumo_s;
+  if(r>=max)C.max=Math.max(0,regen-inc.Spark.consumo_s);else{C.v=Math.max(0,v);if(r===0)C.min=true}}
+ CFG.mag=C;magAp=false;saveCfg();renderPanel()});
 /* telefono: una riga sotto vita e Spirito, si apre con un tocco */
 let manaAp=false;
-function manaRiga(o){const m=manaDati(o);if(!m)return '<div class="manar small mut">Mana: dato mancante, serve un nuovo export</div>';const R=m.dopo||m.oggi,E=Object.entries(R.inc),n='Spark',x=R.inc[n],ok=mOk(R,x),ko=E.filter(([k,y])=>k!==n&&!MRINN[k]&&mOk(R,y)===false).map(([k])=>k);
- return `<details class="manar"${manaAp?' open':''}><summary><span>Mana <b style="color:var(--blue)">${R.regen==null?'–':'+'+esc(fmt(R.regen,1))}</b> · Spark <b style="color:${ok==null?'var(--mut)':ok?'var(--okt)':'var(--badt)'}">${x?'−'+esc(fmt(x.consumo_s,1)):'–'} ${ok==null?'':ok?'✓':'⚠'}</b> <span class="mut">/s</span>${ko.length?` · <b style="color:var(--badt)">⚠ ${esc(ko.join(', '))}</b>`:''}</span></summary>${manaHtml(o)}</details>`}
+function manaRiga(o){const m=manaDati(o);if(!m)return '<div class="manar small mut">Mana: dato mancante, serve un nuovo export</div>';const R=m.dopo||m.oggi,E=Object.entries(R.inc),n='Spark',mv=magV(),som=y=>y&&{...y,consumo_s:y.consumo_s+(mv||0)},x=som(R.inc[n]),ok=mOk(R,x),forse=ok&&magForse(R,x.consumo_s),ko=E.filter(([k,y])=>k!==n&&!MRINN[k]&&mOk(R,som(y))===false).map(([k])=>k);
+ return `<details class="manar"${manaAp?' open':''}><summary><span>Mana <b style="color:var(--blue)">${R.regen==null?'–':'+'+esc(fmt(R.regen,1))}</b> · Spark${mv!=null?' + Magus':''} <b style="color:${ok==null?'var(--mut)':forse?'var(--warn)':ok?'var(--okt)':'var(--badt)'}">${x?'−'+esc(fmt(x.consumo_s,1)):'–'} ${ok==null?'':forse?'+ Magus ?':ok?'✓':'⚠'}</b> <span class="mut">/s</span>${ko.length?` · <b style="color:var(--badt)">⚠ ${esc(ko.join(', '))}</b>`:''}</span></summary>${manaHtml(o)}</details>`}
 document.addEventListener('toggle',ev=>{if(ev.target.matches?.('#p-vita .manar'))manaAp=ev.target.open},true);
 const GRIP=(id,n)=>`<button type="button" class="grip" data-grip="${id}" aria-label="Sposta ${esc(n)}: trascina, oppure usa le frecce su e giù" title="Trascina per spostare (o frecce ↑ ↓)"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><circle cx="5" cy="3" r="1.5"/><circle cx="11" cy="3" r="1.5"/><circle cx="5" cy="8" r="1.5"/><circle cx="11" cy="8" r="1.5"/><circle cx="5" cy="13" r="1.5"/><circle cx="11" cy="13" r="1.5"/></svg></button>`;
 /* ogni parte del riquadro è un box a sé (Giuseppe 22/12) */
@@ -1558,7 +1587,7 @@ document.addEventListener('click',ev=>{const q=x=>ev.target.closest(x);let x;
  if(q('#bImpOk')){try{const c=JSON.parse($('#impTxt').value);if(c.schema!=='config/v1')throw 0;delete c.schema;delete c.esportato;CFG=c;saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Configurazione importata.</p>'}catch(e){$('#impMsg').textContent='Formato non riconosciuto: serve un testo esportato da qui.';$('#impMsg').style.color='var(--badt)'}return}
  if(q('#bReset')){$('#ioBox').innerHTML=`<div class="note" style="background:#4a1d1a;color:#ffd6d2">Riporto tutti i campi ai valori dell'ultimo export PoB2? Restano lo storico, le basi della build, i ruoli dei servitori, spettri e gemme preferiti e l'ordine delle sezioni. <button type="button" class="btn" id="bResetOk" style="min-height:36px">Sì, reset</button><button type="button" class="btn" id="bResetNo" style="min-height:36px">Annulla</button></div>`;return}
  if(q('#bResetNo')){$('#ioBox').innerHTML='';return}
- if(q('#bResetOk')){CFG={scartati:CFG.scartati,basi:CFG.basi,ruoli:CFG.ruoli,rivaluta:CFG.rivaluta,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
+ if(q('#bResetOk')){CFG={mag:CFG.mag,scartati:CFG.scartati,basi:CFG.basi,ruoli:CFG.ruoli,rivaluta:CFG.rivaluta,ordine:CFG.ordine,pref:CFG.pref,gemw:CFG.gemw};for(const k in CFG)if(CFG[k]===undefined)delete CFG[k];saveCfg();renderCfg();refreshAll();renderAtti();$('#ioBox').innerHTML='<p class="small" style="color:var(--okt)">Fatto: valori dell\'ultimo export PoB2.</p>';return}
  const a=ev.target.closest('a[data-fase]');
  const cb=ev.target.closest('button.coll');if(cb){const sec=document.getElementById(cb.dataset.coll);setColl(sec,!sec.classList.contains('collapsed'));return}
  if(a){ev.preventDefault();attoSel=(D.piano?.fasi||[]).findIndex(f=>f.id===a.dataset.fase)+1;gfil=null;sel=null;fascia=-1;renderTl();renderUp();renderAtti();renderServ();renderSpettri();renderPanel();return}

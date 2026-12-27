@@ -1,0 +1,284 @@
+{
+ "schema": "ruoli/v1",
+ "aggiornato": "2026-12-23",
+ "affidabilita": "DA VERIFICARE",
+ "nota": "Vita effettiva e DPS da PoB2 0.27 sul build liv. 30, gemme servitore a liv. 7. PoB2 non ha un valore di «aggro» e nessuno di questi servitori ha una provocazione vera: qui aggro vuol dire che i nemici lo possono colpire, che combatte in mischia, che arriva in fretta e che resiste. voto: 2 adatto, 1 a metà, 0 non adatto.",
+ "ruoli": [
+  {
+   "id": "aggro",
+   "nome": "Aggro",
+   "cosa": "Tiene i nemici lontani mentre lanci",
+   "coperto": "Lascialo così: è quello che ti fa giocare senza essere toccato.",
+   "manca": "È il primo ruolo da coprire: senza, i nemici arrivano a te.",
+   "candidati": []
+  },
+  {
+   "id": "tank",
+   "nome": "Tank",
+   "cosa": "Resiste ai colpi più pesanti",
+   "coperto": "Basta così per adesso.",
+   "manca": "Non serve un tank dedicato finché l'aggro regge. I più resistenti costano 99 Spirito e sono lenti. Se un boss ti butta giù la prima linea, prova Tank sul Plague Harvester.",
+   "candidati": [
+    "Metadata/Monsters/TwoheadedTitan/TwoHeadedTitan_"
+   ]
+  },
+  {
+   "id": "dps",
+   "nome": "DPS",
+   "cosa": "Fa solo danno",
+   "coperto": "Coperto. Se un giorno i nemici non ti arrivano più addosso, il guadagno più grande è uno spettro da puro danno al posto dello Scarab.",
+   "manca": "I tuoi incantesimi fanno già il grosso del danno: è l'ultimo ruolo su cui spendere Spirito.",
+   "candidati": [
+    "Metadata/Monsters/CaveDweller/CaveDweller"
+   ]
+  },
+  {
+   "id": "debuff",
+   "nome": "Debuff",
+   "cosa": "Indebolisce i nemici e potenzia i tuoi incantesimi",
+   "coperto": "Coperto dai servitori.",
+   "manca": "Non spendere Spirito qui: i tuoi incantesimi lo fanno meglio. In PoB2 la maledizione Elemental Weakness (liv. 7) alza Spark e Fireball del 47%, Frost Bomb del 30%. Un nemico sotto shock prende il 20% di danno in più da tutto.",
+   "candidati": [
+    "Metadata/Monsters/BoneCultists/BoneCultist_Necromancer/BoneCultistNecromancer"
+   ]
+  },
+  {
+   "id": "distanza",
+   "nome": "Distanza",
+   "cosa": "Colpisce da lontano con fuoco o fulmine",
+   "coperto": "Coperto.",
+   "manca": "È la prossima aggiunta da fare, in Atto 3: Azak Bog dà +30 Spirito e in quell'atto trovi due spettri di fuoco da circa 250 DPS che restano dietro la prima linea. Per le guide Vaal Guard costa 32 Spirito: con i tuoi 2 liberi ci starebbe giusto. PoB2 dice 50, quindi controlla in gioco.",
+   "candidati": [
+    "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving",
+    "Metadata/Monsters/VaalConstructs/Skitterbot/VaalConstructSkitterbot"
+   ]
+  }
+ ],
+ "mix": "Tieni Plague Harvester e Adorned Scarab come aggro: è la parte migliore del tuo mix. Usa il segugio come aggro e debuff, lascia il danno agli incantesimi e metti il prossimo Spirito su un servitore a distanza di fuoco.",
+ "servitori": {
+  "spectre": {
+   "base": [
+    "aggro"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 2,
+     "perche": "Sta in mischia, ha 1.955 di vita ed è tra gli spettri più veloci: arriva sui nemici prima di te. Minion Splash gli fa colpire più nemici insieme.",
+     "terzo": "Elemental Army",
+     "attr": "int",
+     "effetto": "vita effettiva +25%, stesso DPS"
+    },
+    "tank": {
+     "voto": 2,
+     "perche": "È il più resistente che hai. Meat Shield lo rende molto più duro, ma gli toglie danno.",
+     "terzo": "Meat Shield I",
+     "attr": "str",
+     "effetto": "vita effettiva +54%, DPS −38%"
+    },
+    "dps": {
+     "voto": 1,
+     "perche": "Fa 141 DPS per 84 Spirito: uno spettro da puro danno come Tombshrieker ne fa 356 per 62.",
+     "terzo": "Rapid Attacks I",
+     "attr": "dex",
+     "effetto": "DPS +14%"
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "Fa danno fisico e non indebolisce i nemici per i tuoi incantesimi."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Combatte solo in mischia."
+    }
+   }
+  },
+  "scarab": {
+   "base": [
+    "aggro"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 2,
+     "perche": "Sta in mischia, è veloce e costa poco: 58 Spirito per 1.466 di vita. In coppia con il Plague Harvester copre due lati.",
+     "terzo": "Elemental Army",
+     "attr": "int",
+     "effetto": "vita effettiva +25%, stesso DPS"
+    },
+    "tank": {
+     "voto": 1,
+     "perche": "Regge, ma ha un quarto di vita in meno del Plague Harvester: se ti serve un solo tank, scegli lui.",
+     "terzo": "Meat Shield I",
+     "attr": "str",
+     "effetto": "vita effettiva +54%, DPS −39%"
+    },
+    "dps": {
+     "voto": 1,
+     "perche": "Fa 103 DPS per 58 Spirito, quanto il Plague Harvester a parità di Spirito.",
+     "terzo": "Lightning Attunement",
+     "attr": "dex",
+     "effetto": "DPS +36%"
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "PoB2 non gli assegna effetti che aiutano i tuoi incantesimi."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Combatte solo in mischia."
+    }
+   }
+  },
+  "hound": {
+   "base": [
+    "aggro",
+    "debuff"
+   ],
+   "nota": "Comando di esplosione: costa 8 mana. Secondo poe2k.com incendia i nemici entro 2,5 metri, con una forza legata alla vita massima del segugio. Usalo quando sta per morire o su un gruppo fitto, non quando è l'unico davanti a te: finché non torna in vita perdi la prima linea. Da provare in gioco.",
+   "ruoli": {
+    "aggro": {
+     "voto": 1,
+     "perche": "Sta davanti, ma ha solo 998 di vita e muore spesso. Elemental Army occupa lo stesso slot Intelligenza di Wildfire; perdi solo il fuoco che si propaga ai nemici vicini.",
+     "togli": "Wildfire",
+     "metti": "Elemental Army",
+     "effetto": "vita effettiva +29%, stesso DPS"
+    },
+    "tank": {
+     "voto": 0,
+     "perche": "Troppa poca vita per i colpi pesanti. Meat Shield I lo aiuta (+54% di vita effettiva) ma gli toglie il 40% del danno e chiede Forza."
+    },
+    "dps": {
+     "voto": 1,
+     "perche": "Il colpo fa 143 DPS e non chiede Spirito in PoB2. Tieni Wildfire e Magnified Area: allargano il fuoco sui gruppi."
+    },
+    "debuff": {
+     "voto": 1,
+     "perche": "Incendia i nemici vicini, ma l'incendio da solo non alza Spark e Fireball in PoB2. Diventa un vero debuff con Fire Exposure, che abbassa la resistenza al fuoco: è di tier 4 e chiede Forza, quindi è per più avanti."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Combatte solo in mischia."
+    }
+   }
+  },
+  "warrior": {
+   "base": [
+    "tank"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 1,
+     "perche": "Sono in tre e occupano i nemici, ma muoiono spesso.",
+     "togli": "Rage I",
+     "metti": "Elemental Army",
+     "effetto": "vita effettiva +27%, stesso DPS in PoB2"
+    },
+    "tank": {
+     "voto": 1,
+     "perche": "Seconda linea dietro ai due spettri. Il terzo Warrior è il primo da togliere quando ti serve Spirito.",
+     "togli": "Rage I",
+     "metti": "Elemental Army",
+     "effetto": "vita effettiva +27%, stesso DPS in PoB2"
+    },
+    "dps": {
+     "voto": 0,
+     "perche": "Fa 19 DPS: non è il suo lavoro."
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "Non indebolisce i nemici per i tuoi incantesimi."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Combatte solo in mischia."
+    }
+   }
+  },
+  "rs": {
+   "base": [
+    "dps"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 0,
+     "perche": "La gemma dice che i nemici non attaccano direttamente questi spiriti: non ti proteggono."
+    },
+    "tank": {
+     "voto": 0,
+     "perche": "I nemici non li attaccano direttamente: non prendono colpi al posto tuo."
+    },
+    "dps": {
+     "voto": 2,
+     "perche": "È il loro lavoro: 89 DPS per ogni spirito, per 30 Spirito in tutto.",
+     "terzo": "Fire Attunement",
+     "attr": "str",
+     "effetto": "DPS +32%"
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "PoB2 non dà loro effetti che aiutano i tuoi incantesimi."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Volano addosso ai nemici, non colpiscono da lontano."
+    }
+   }
+  },
+  "unearth": {
+   "base": [
+    "dps"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 1,
+     "perche": "Distraggono i nemici per poco: durano poco e servono soprattutto a esplodere con Minion Instability."
+    },
+    "tank": {
+     "voto": 0,
+     "perche": "Durano troppo poco."
+    },
+    "dps": {
+     "voto": 2,
+     "perche": "Danno e poi esplodono, senza occupare Spirito. Tieni Minion Instability e Brutality I.",
+     "terzo": "Considered Casting",
+     "attr": "int",
+     "effetto": "DPS +23%"
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "Danno fisico: non aiuta i tuoi incantesimi."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Combattono in mischia."
+    }
+   }
+  },
+  "arson": {
+   "base": [
+    "distanza"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 0,
+     "perche": "Stanno dietro e lanciano bombe."
+    },
+    "tank": {
+     "voto": 0,
+     "perche": "Stanno dietro e sono fragili."
+    },
+    "dps": {
+     "voto": 1,
+     "perche": "Dipende da quante bombe colpiscono lo stesso nemico."
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "Incendiano, ma l'incendio da solo non alza Spark e Fireball in PoB2."
+    },
+    "distanza": {
+     "voto": 2,
+     "perche": "Fuoco da lontano, come la tua build. Per lo stesso Spirito gli spettri di fuoco dell'Atto 3 fanno molto di più."
+    }
+   }
+  }
+ }
+}

@@ -25,3 +25,4 @@ La lista usata sta nelle chiavi `voci` di `data/consulta_pob2.json`.
 A ogni nuovo export, dopo `scenari_livNN.py`, `genera_livNN.py` e `genera_debolezze.py`:
 `LUA_CPATH="<cartella di lua-utf8.so>/?.so;;" ATTO=3 python3 tools/genera_mana.py <cartella scenari> <PathOfBuilding-PoE2/src> <luajit> tools/pob2_headless/debolezze_livNN.json <livello> <data export>` → `data/mana.json` (circa 1 minuto; `SOLO=id,id` rifà solo quelle opzioni).
 Aggiornare `SCELTE` nel file quando una scelta di Giuseppe entra nell'export. Un'opzione senza scenario resta null e l'app scrive che il mana non è calcolato.
+Demon Magus (v5.24): subito dopo, con le stesse variabili, `python3 tools/genera_mana_magus.py tools/pob2_headless/build_livNN.xml <PathOfBuilding-PoE2/src> <luajit>` scrive il blocco `magus` (costi a lancio, circa 15 secondi). Aggiornare `INC` con gli incantesimi che ha dentro.

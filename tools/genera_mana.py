@@ -34,7 +34,8 @@ with ThreadPoolExecutor(4) as ex: res = dict(ex.map(run, ids))
 if not res['attuale']: sys.exit('build attuale non calcolato')
 att = res.pop('attuale')
 if solo: res = {**json.load(open(R / 'data/mana.json'))['opzioni'], **res}
+vecchio = json.load(open(R / 'data/mana.json')) if (R / 'data/mana.json').exists() else {}
 json.dump({'schema': 'mana/v1', 'livello': LIV, 'export': DATA,
            'origine': f'PoB2 0.28 sul tuo export (liv. {LIV}): costo × lanci al secondo; rigenerazione naturale, senza fiasca del mana',
-           'attuale': att, 'scelte': SCELTE, 'opzioni': res}, open(R / 'data/mana.json', 'w'), ensure_ascii=False, indent=1)
+           'attuale': att, 'scelte': SCELTE, 'magus': vecchio.get('magus'), 'opzioni': res}, open(R / 'data/mana.json', 'w'), ensure_ascii=False, indent=1)
 print({k: (v and (v['mana_max'], v['regen_s'], {n: x['consumo_s'] for n, x in v['incantesimi'].items()})) for k, v in res.items()})

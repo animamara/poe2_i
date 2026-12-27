@@ -1,0 +1,1543 @@
+{
+ "schema": "consulta_guide/v1",
+ "aggiornato": "2026-12-23",
+ "nota": "Le guide danno tappe o atti, non ogni livello. Dove c'è solo l'atto, i livelli della fascia sono una mia approssimazione.",
+ "limiti": [
+  "Metaroad: le tabelle dei supporti non si caricano; uso il testo della guida.",
+  "Mobalytics: le schede per atto non si leggono; i supporti valgono per l'inizio del gioco.",
+  "Outputlag: dice quando si sblocca una gemma, non i supporti."
+ ],
+ "fasce": [
+  {
+   "id": "f1",
+   "nome": "1-9",
+   "da": 1,
+   "a": 9,
+   "tappa": "Atto 1"
+  },
+  {
+   "id": "f2",
+   "nome": "10-14",
+   "da": 10,
+   "a": 14,
+   "tappa": "fine Atto 1"
+  },
+  {
+   "id": "f3",
+   "nome": "15-29",
+   "da": 15,
+   "a": 29,
+   "tappa": "Atto 2"
+  },
+  {
+   "id": "f4",
+   "nome": "30-39",
+   "da": 30,
+   "a": 39,
+   "tappa": "Atto 3"
+  },
+  {
+   "id": "f5",
+   "nome": "40-51",
+   "da": 40,
+   "a": 51,
+   "tappa": "Atto 4"
+  },
+  {
+   "id": "f6",
+   "nome": "52-64",
+   "da": 52,
+   "a": 64,
+   "tappa": "Atti 5-6"
+  },
+  {
+   "id": "f7",
+   "nome": "65+",
+   "da": 65,
+   "a": 100,
+   "tappa": "mappe"
+  }
+ ],
+ "note_spettri": [
+  {
+   "se": "caster",
+   "testo": "Outputlag: gli spettri che lanciano incantesimi fanno circa il 25% di danno in meno a gemma 10 e il 55% in meno a gemma 20 rispetto a prima della 1.0. Quelli che attaccano reggono meglio.",
+   "g": "outputlag-witch-class-1.0"
+  },
+  {
+   "nome": "Vaal Guard",
+   "tranne": "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving",
+   "testo": "Metaroad: delle Vaal Guard lega solo quella che lancia Explosive Grenade, non le altre due.",
+   "g": "metaroad-minion-army-1.0",
+   "v": "lascia"
+  }
+ ],
+ "voci": [
+  {
+   "nome": "Flame Wall",
+   "gruppo": "incantesimi",
+   "k": "g:Flame Wall",
+   "ruolo": {
+    "testo": "Crea i Raging Spirits e rinforza i proiettili che la attraversano",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 1,
+     "a": 9,
+     "tappa": "Atto 1, inizio",
+     "sup": [
+      "Arcane Surge",
+      "Rapid Casting I"
+     ],
+     "nota": "Al posto di Volcano. Tieni la gemma al liv. 5 o meno.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 10,
+     "a": 100,
+     "tappa": "dal liv. 10",
+     "sup": [],
+     "nota": "Ogni lancio evoca due Raging Spirits. Tieni la gemma al liv. 5 o meno.",
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 29,
+     "tappa": "livello non indicato (gemma liv. 1)",
+     "sup": [
+      "Ignite I"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 13,
+     "tappa": "Atto 1",
+     "sup": [
+      "Rapid Casting I",
+      "Wall Fortress",
+      "Mobility"
+     ],
+     "nota": "letto il 12/12: oggi la pagina non mostra più questi supporti",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 10,
+     "a": 42,
+     "tappa": "dall'Atto 1",
+     "sup": [],
+     "nota": "Solo per salire di livello. Gemma a livello basso per risparmiare mana.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Volcano",
+   "gruppo": "incantesimi",
+   "k": "g:Volcano",
+   "ruolo": {
+    "testo": "Crea i Raging Spirits",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 1,
+     "a": 39,
+     "tappa": "Atto 1, inizio",
+     "sup": [
+      "Overabundance I"
+     ],
+     "nota": "La guida dice che nella 1.0 è difettoso e consiglia Flame Wall al suo posto.",
+     "v": "lascia"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4, liv. 40",
+     "sup": [
+      "Mobility"
+     ],
+     "nota": "Vale lo stesso avviso: finché è difettoso, Flame Wall.",
+     "v": "lascia"
+    }
+   ],
+   "avviso": "Le note della 1.0.0c elencano Volcano tra le correzioni: l'avviso di Metaroad potrebbe essere superato. Da provare in gioco."
+  },
+  {
+   "nome": "Unearth",
+   "gruppo": "incantesimi",
+   "k": "g:Unearth",
+   "ruolo": {
+    "testo": "Trasforma i cadaveri in altri servitori",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0",
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 1,
+     "a": 14,
+     "tappa": "Atto 1",
+     "sup": [],
+     "nota": "Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 100,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [
+      "Brutality II"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 29,
+     "tappa": "livello non indicato (gemma liv. 5)",
+     "sup": [
+      "Prolonged Duration I"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 1,
+     "a": 42,
+     "tappa": "dal liv. 1",
+     "sup": [],
+     "nota": "Sui cadaveri. Mai sul cadavere di un mostro che vuoi legare come spettro.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Feeding Frenzy II",
+      "Rage III",
+      "Rapid Attacks II"
+     ],
+     "nota": "È l'unico tasto da premere nelle mappe.",
+     "v": "usa"
+    }
+   ],
+   "alias": "bone construct"
+  },
+  {
+   "nome": "Frost Bomb",
+   "gruppo": "incantesimi",
+   "k": "g:Frost Bomb",
+   "ruolo": {
+    "testo": "Exposure: abbassa le resistenze dei boss",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 1,
+     "a": 14,
+     "tappa": "Atto 1",
+     "sup": [],
+     "nota": "Per applicare Exposure.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 100,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [
+      "Potent Exposure"
+     ],
+     "nota": "Su nemici rari e boss, prima di Pain Offering.",
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 29,
+     "tappa": "livello non indicato (gemma liv. 5)",
+     "sup": [],
+     "nota": "Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 6,
+     "a": 39,
+     "tappa": "dal liv. 6",
+     "sup": [],
+     "nota": "Sui boss.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4",
+     "sup": [],
+     "nota": "Sostituita da Vulnerability sui boss.",
+     "v": "lascia"
+    }
+   ]
+  },
+  {
+   "nome": "Pain Offering",
+   "gruppo": "incantesimi",
+   "k": "g:Pain Offering",
+   "ruolo": {
+    "testo": "Potenzia tutti i servitori",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 29,
+     "tappa": "Atto 1",
+     "sup": [
+      "Efficiency I",
+      "Prolonged Duration I",
+      "Magnified Area I"
+     ],
+     "nota": "letto il 12/12: oggi la pagina non mostra più questi supporti",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 15,
+     "a": 42,
+     "tappa": "Atto 2",
+     "sup": [],
+     "nota": "Sui boss. Ha bisogno di uno scheletro vicino.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 30,
+     "a": 39,
+     "tappa": "Atto 3, liv. 30",
+     "sup": [
+      "Meat Shield II",
+      "Elemental Army"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4, liv. 40",
+     "sup": [
+      "Meat Shield II",
+      "Elemental Army",
+      "Danse Macabre"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Danse Macabre",
+      "Meat Shield II",
+      "Prolonged Duration II",
+      "Elemental Army"
+     ],
+     "nota": "Ha bisogno di uno scheletro vicino.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 14,
+     "a": 100,
+     "tappa": "gemma liv. 5",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Elemental Weakness",
+   "gruppo": "incantesimi",
+   "k": "g:Elemental Weakness",
+   "ruolo": {
+    "testo": "Maledizione: abbassa le resistenze elementali",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 22,
+     "a": 39,
+     "tappa": "Atto 1",
+     "sup": [
+      "Rapid Casting I",
+      "Heightened Curse",
+      "Efficiency I"
+     ],
+     "nota": "letto il 12/12: oggi la pagina non mostra più questi supporti. Per PoB2 la gemma parte dal liv. 7 (personaggio 22).",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Vulnerability",
+   "gruppo": "incantesimi",
+   "k": "g:Vulnerability",
+   "ruolo": {
+    "testo": "Maledizione: più danno fisico ricevuto",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4",
+     "sup": [
+      "Cursed Ground",
+      "Ritualistic Curse"
+     ],
+     "nota": "Sui boss al posto di Frost Bomb. Lanciala presto, dove il nemico sta per arrivare.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 22,
+     "a": 100,
+     "tappa": "gemma liv. 7",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ],
+   "avviso": "Aiuta i servitori fisici, non i tuoi incantesimi di fuoco e fulmine."
+  },
+  {
+   "nome": "Contagion",
+   "gruppo": "incantesimi",
+   "k": "g:Contagion",
+   "ruolo": {
+    "testo": "Danno caos sui gruppi, solo all'inizio",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 1,
+     "a": 9,
+     "tappa": "Atto 1, inizio",
+     "sup": [],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 10,
+     "a": 100,
+     "tappa": "Atto 1, liv. 10",
+     "sup": [],
+     "nota": "La toglie dalla barra.",
+     "v": "lascia"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 14,
+     "tappa": "livello non indicato (gemma liv. 5)",
+     "sup": [],
+     "nota": "Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 1,
+     "a": 9,
+     "tappa": "dal liv. 1",
+     "sup": [],
+     "nota": "Sui gruppi.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 10,
+     "a": 100,
+     "tappa": "Atto 1",
+     "sup": [],
+     "nota": "La toglie quando arriva Flame Wall.",
+     "v": "lascia"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 1,
+     "a": 100,
+     "tappa": "gemma liv. 1",
+     "sup": [],
+     "nota": "Solo per la strada caos con Essence Drain, non per i servitori.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Essence Drain",
+   "gruppo": "incantesimi",
+   "k": "g:Essence Drain",
+   "ruolo": {
+    "testo": "Danno caos nel tempo",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 6,
+     "a": 100,
+     "tappa": "liv. 6 (gemma liv. 3)",
+     "sup": [],
+     "nota": "Solo per la strada caos, non per quella dei servitori.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Chaos Bolt",
+   "gruppo": "incantesimi",
+   "k": null,
+   "ruolo": {
+    "testo": "Colpo iniziale",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 5,
+     "tappa": "prime zone dell'Atto 1",
+     "sup": [],
+     "nota": "Utile nelle prime zone.",
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 6,
+     "a": 100,
+     "tappa": "dopo le prime zone",
+     "sup": [],
+     "nota": "La guida dice che non serve più.",
+     "v": "lascia"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 1,
+     "a": 5,
+     "tappa": "liv. 1-5",
+     "sup": [],
+     "nota": "Arriva con la Withered Wand, fino a Essence Drain.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Detonate Dead",
+   "gruppo": "incantesimi",
+   "k": "g:Detonate Dead",
+   "ruolo": {
+    "testo": "Fuoco sui cadaveri: crea i Raging Spirits",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [
+      "Romira's Requital",
+      "Efficiency II"
+     ],
+     "nota": "Lanciato dal Demon Magus al posto di Bonestorm. Gemma non oltre il liv. 12: usa il tuo mana. Finché non hai Romira's Requital, Loyalty.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 22,
+     "a": 100,
+     "tappa": "gemma liv. 7",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Bonestorm",
+   "gruppo": "incantesimi",
+   "k": "g:Bonestorm",
+   "ruolo": {
+    "testo": "Danno a distanza",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 35,
+     "a": 100,
+     "tappa": "Atto 3, liv. 35",
+     "sup": [],
+     "nota": "Lanciata dal Demon Magus.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 15,
+     "a": 64,
+     "tappa": "fino alle mappe",
+     "sup": [],
+     "nota": "Lanciata dal Demon Magus, poi lascia il posto a Detonate Dead.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 14,
+     "a": 100,
+     "tappa": "gemma liv. 5",
+     "sup": [],
+     "nota": "Nella strada caos, dall'Atto 1.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Thunderstorm",
+   "gruppo": "incantesimi",
+   "k": "g:Thunderstorm",
+   "ruolo": {
+    "testo": "Fulmine ad area",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 100,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [],
+     "nota": "Lanciata dal Demon Magus.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Entangle",
+   "gruppo": "incantesimi",
+   "k": "g:Entangle",
+   "ruolo": {
+    "testo": "Rallenta i nemici",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 100,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [],
+     "nota": "Lanciata dal Demon Magus. Fermala al liv. 9 della gemma.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Convalescence",
+   "gruppo": "incantesimi",
+   "k": "g:Convalescence",
+   "ruolo": {
+    "testo": "Recupero di emergenza dell'Energy Shield",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Cooldown Recovery II",
+      "Rapid Casting II",
+      "Prolonged Duration II"
+     ],
+     "nota": "Per la guida non compare più nella pagina Witch del menu di taglio delle gemme.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Incinerate",
+   "gruppo": "incantesimi",
+   "k": "g:Incinerate",
+   "ruolo": {
+    "testo": "Fuoco canalizzato",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 31,
+     "a": 100,
+     "tappa": "nessun livello indicato",
+     "sup": [],
+     "nota": "La cita solo per dire che Pyromantic Pact non ha effetto su Incinerate.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Arsonist",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Arsonist",
+   "ruolo": {
+    "testo": "Danno di fuoco a distanza",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 6,
+     "a": 14,
+     "tappa": "Atto 1, prima gemma liv. 3",
+     "sup": [
+      "Multishot I",
+      "Last Gasp"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 29,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [
+      "Multishot II",
+      "Elemental Armament II"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 30,
+     "a": 39,
+     "tappa": "Atto 3, liv. 30",
+     "sup": [
+      "Feeding Frenzy I"
+     ],
+     "nota": "Si aggiunge agli altri supporti.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4, liv. 40",
+     "sup": [],
+     "nota": "Li sostituisce la Vaal Guard. Restano la scelta di riserva, con meno danno, se gli effetti degli spettri rallentano il gioco.",
+     "v": "cita"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 29,
+     "tappa": "livello non indicato (gemma liv. 5)",
+     "sup": [
+      "Multishot I",
+      "Elemental Armament I"
+     ],
+     "nota": "È il centro della build.",
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 13,
+     "tappa": "Atto 1",
+     "sup": [
+      "Multishot I",
+      "Elemental Armament I",
+      "Rapid Attacks I"
+     ],
+     "nota": "letto il 12/12: oggi la pagina non mostra più questi supporti",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 6,
+     "a": 42,
+     "tappa": "dal liv. 6",
+     "sup": [],
+     "nota": "Al posto degli Sniper. Togline uno se ti mancano 30 Spirito.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "liv. 43",
+     "sup": [],
+     "nota": "Li toglie: lo Spirito va alle Vaal Guard.",
+     "v": "lascia"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 6,
+     "a": 100,
+     "tappa": "gemma liv. 3",
+     "sup": [],
+     "nota": "Li prende appena si sbloccano.",
+     "v": "usa"
+    }
+   ],
+   "alias": "arsonists piromante"
+  },
+  {
+   "nome": "Skeletal Warrior",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Warrior",
+   "ruolo": {
+    "testo": "Scheletri per Pain Offering",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 1,
+     "a": 29,
+     "tappa": "Atto 1",
+     "sup": [],
+     "nota": "Un secondo Warrior dallo Spirito della Rattling Sceptre, da togliere per fare posto a due Arsonist. Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 30,
+     "a": 100,
+     "tappa": "Atto 3, liv. 30",
+     "sup": [
+      "Sacrificial Lamb I",
+      "Essence Harvest"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 29,
+     "tappa": "livello non indicato (gemma liv. 5)",
+     "sup": [
+      "Last Gasp"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Sacrificial Lamb I",
+      "Meat Shield II",
+      "Elemental Army"
+     ],
+     "nota": "Non aggiungerne altri: bastano i due gratis della Rattling Sceptre.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Sniper",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Sniper",
+   "ruolo": {
+    "testo": "Danno a distanza, solo all'inizio",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 1,
+     "a": 9,
+     "tappa": "inizio Atto 1",
+     "sup": [
+      "Brutality I",
+      "Rapid Attacks I"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 10,
+     "a": 100,
+     "tappa": "durante l'Atto 1",
+     "sup": [],
+     "nota": "Passa agli Arsonist: Gas Arrow è cambiato nella 1.0.",
+     "v": "lascia"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 1,
+     "a": 5,
+     "tappa": "liv. 1",
+     "sup": [
+      "Multishot I",
+      "Fire Attunement"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 6,
+     "a": 100,
+     "tappa": "liv. 6",
+     "sup": [],
+     "nota": "Li sostituisce con gli Arsonist.",
+     "v": "lascia"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 1,
+     "a": 5,
+     "tappa": "liv. 1",
+     "sup": [],
+     "nota": "Fino agli Arsonist.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Cleric",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Cleric",
+   "ruolo": {
+    "testo": "Cura e rianima i servitori",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0",
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 52,
+     "a": 100,
+     "tappa": "Atti 5-6",
+     "sup": [],
+     "nota": "Uno o due. Rinforza anche Muster. Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 52,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Rapid Casting II",
+      "Meat Shield II"
+     ],
+     "nota": "Solo se ti avanza Spirito.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 52,
+     "a": 100,
+     "tappa": "gemma liv. 13",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Storm Mage",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Storm Mage",
+   "ruolo": {
+    "testo": "Shock sui nemici, rinforza Muster",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Muster",
+      "Shock",
+      "Lightning Attunement"
+     ],
+     "nota": "Ne basta uno.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 41,
+     "a": 100,
+     "tappa": "gemma liv. 11",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Reaver",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Reaver",
+   "ruolo": {
+    "testo": "Danno in mischia",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [
+      "Minion Splash II"
+     ],
+     "nota": "Più avanti Rapid Attacks II al suo posto, se la cintura dà Melee Splash ai servitori.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 31,
+     "a": 100,
+     "tappa": "gemma liv. 9",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Brute",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Brute",
+   "ruolo": {
+    "testo": "Mischia pesante",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [],
+     "nota": "Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 52,
+     "a": 100,
+     "tappa": "gemma liv. 13",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Skeletal Frost Mage",
+   "gruppo": "servitori",
+   "k": "g:Skeletal Frost Mage",
+   "ruolo": {
+    "testo": "Freddo a distanza",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 14,
+     "a": 100,
+     "tappa": "gemma liv. 5",
+     "sup": [],
+     "nota": "Indica solo quando si sblocca.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Raise Zombie",
+   "gruppo": "servitori",
+   "k": "g:Raise Zombie",
+   "ruolo": {
+    "testo": "Corpi in prima linea",
+    "origine": "dedotto",
+    "da": null
+   },
+   "righe": [
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 14,
+     "a": 100,
+     "tappa": "gemma liv. 5",
+     "sup": [],
+     "nota": "Fa parte del percorso a servitori.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Infernal Hound",
+   "gruppo": "servitori",
+   "k": "g:Summon Infernal Hound",
+   "ruolo": {
+    "testo": "Servitore in più",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 30,
+     "a": 100,
+     "tappa": "Atto 3, liv. 30",
+     "sup": [],
+     "nota": "Entra nella barra. Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "variante con oggetti più deboli",
+     "sup": [
+      "Feeding Frenzy II",
+      "Rage III"
+     ],
+     "nota": "Serve Loyal Hellhound al posto di Beidat's Hand.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 1,
+     "a": 100,
+     "tappa": "ascendenza",
+     "sup": [],
+     "nota": "Loyal Pack aggiunge altri due segugi.",
+     "v": "cita"
+    }
+   ],
+   "alias": "summon infernal hound segugio"
+  },
+  {
+   "nome": "Demon Magus",
+   "gruppo": "servitori",
+   "k": null,
+   "ruolo": {
+    "testo": "Lancia incantesimi al posto tuo",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0",
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 34,
+     "tappa": "Atto 2, prima prova",
+     "sup": [],
+     "nota": "Incantesimi: Thunderstorm ed Entangle.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 35,
+     "a": 100,
+     "tappa": "Atto 3, liv. 35",
+     "sup": [],
+     "nota": "Aggiunge Bonestorm.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 15,
+     "a": 64,
+     "tappa": "Atto 2, prima prova",
+     "sup": [],
+     "nota": "Lancia Bonestorm.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [
+      "Romira's Requital",
+      "Efficiency II"
+     ],
+     "nota": "Lancia Detonate Dead, con la gemma non oltre il liv. 12.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 15,
+     "a": 100,
+     "tappa": "ascendenza",
+     "sup": [],
+     "nota": "Lancia solo gli incantesimi incastonati; dalla 1.0.0c quelli di fuoco creano anche Raging Spirits.",
+     "v": "cita"
+    }
+   ],
+   "alias": "vassal of k'tash"
+  },
+  {
+   "nome": "Raging Spirits",
+   "gruppo": "spiriti",
+   "k": "g:Raging Spirits",
+   "ruolo": {
+    "testo": "Danno di fuoco: nascono dai tuoi incantesimi di fuoco",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 10,
+     "a": 14,
+     "tappa": "Atto 1, liv. 10",
+     "sup": [
+      "Rapid Attacks I",
+      "Last Gasp"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 29,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [
+      "Minion Splash I"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 30,
+     "a": 100,
+     "tappa": "Atto 3, liv. 30",
+     "sup": [
+      "Feeding Frenzy I"
+     ],
+     "nota": "Punta ad averne circa 10 nei combattimenti con i boss.",
+     "v": "usa"
+    },
+    {
+     "g": "mobalytics-aaron-levelling",
+     "da": 10,
+     "a": 29,
+     "tappa": "livello non indicato (gemma liv. 4)",
+     "sup": [
+      "Fire Attunement",
+      "Elemental Armament I"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 10,
+     "a": 42,
+     "tappa": "Atto 1, liv. 10",
+     "sup": [
+      "Last Gasp",
+      "Rapid Attacks I"
+     ],
+     "nota": "Fire Attunement in alternativa a Rapid Attacks I.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Feeding Frenzy II",
+      "Muster",
+      "Rapid Attacks II",
+      "Fire Attunement"
+     ],
+     "nota": "30 Spirito. Terzo nell'ordine, dopo Vaal Guard e Ravenous Swarm.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 10,
+     "a": 100,
+     "tappa": "gemma liv. 4",
+     "sup": [],
+     "nota": "Appena hai Spirito.",
+     "v": "usa"
+    }
+   ]
+  },
+  {
+   "nome": "Ravenous Swarm",
+   "gruppo": "spiriti",
+   "k": "g:Ravenous Swarm",
+   "ruolo": {
+    "testo": "Sciame: toglie armatura ai nemici e sfrutta Impale",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 15,
+     "a": 29,
+     "tappa": "Atto 2, liv. 15",
+     "sup": [],
+     "nota": "Con una gemma Spirito in più. Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 30,
+     "a": 100,
+     "tappa": "Atto 3, liv. 30",
+     "sup": [
+      "Feeding Frenzy I"
+     ],
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 15,
+     "a": 42,
+     "tappa": "Atto 2",
+     "sup": [],
+     "nota": "30 Spirito.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "build completa, dal liv. 43",
+     "sup": [
+      "Feeding Frenzy II",
+      "Rage III",
+      "Brutality II",
+      "Uruk's Smelting",
+      "Heavy Swing"
+     ],
+     "nota": "30 Spirito, subito dopo gli spettri. Finché non hai Uruk's Smelting, Armour Demolisher II.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 10,
+     "a": 100,
+     "tappa": "gemma liv. 4",
+     "sup": [],
+     "nota": "Lo indica nella strada caos, dall'Atto 1.",
+     "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Vaal Guard",
+   "gruppo": "spiriti",
+   "k": "s:Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving",
+   "ruolo": {
+    "testo": "Danno a distanza con granate di fuoco",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4, liv. 40",
+     "sup": [
+      "Feeding Frenzy I",
+      "Brutality II",
+      "Multishot II",
+      "Chaos Attunement"
+     ],
+     "nota": "Lega quella che lancia Explosive Grenade, a Utzaal, non le altre due.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 30,
+     "a": 42,
+     "tappa": "Atti 3-4",
+     "sup": [],
+     "nota": "A Utzaal quella con le granate, poi una in più ogni 32 Spirito liberi.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 100,
+     "tappa": "liv. 43",
+     "sup": [
+      "Multishot II",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Muster",
+      "Heft"
+     ],
+     "nota": "Quattro o cinque, con 188 o 220 Spirito. Restano fino alle mappe.",
+     "v": "usa"
+    },
+    {
+     "g": "outputlag-witch-class-1.0",
+     "da": 22,
+     "a": 100,
+     "tappa": "Atti 2-3",
+     "sup": [],
+     "nota": "Bind Spectre sulle Vaal Guard.",
+     "v": "usa"
+    }
+   ],
+   "alias": "bind spectre spettro granate"
+  },
+  {
+   "nome": "Plague Harvester",
+   "gruppo": "spiriti",
+   "k": "s:Metadata/Monsters/PlagueBringer/PlagueBringer",
+   "ruolo": {
+    "testo": "Danno principale; in mischia sta tra te e i nemici",
+    "origine": "guida",
+    "da": [
+     "rankedboost-minion-infernalist-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [
+      "Muster",
+      "Feeding Frenzy II",
+      "Brutality II",
+      "Rage III",
+      "Impale"
+     ],
+     "nota": "Almeno tre, meglio quattro (84 Spirito l'uno). Varianti: Minion Splash II al posto di Brutality II, Heavy Swing al posto di Impale.",
+     "v": "usa"
+    },
+    {
+     "g": "rankedboost-minion-infernalist-1.0",
+     "da": 43,
+     "a": 64,
+     "tappa": "prima delle mappe",
+     "sup": [],
+     "nota": "La guida resta sulle Vaal Guard finché gli oggetti non reggono tre Plague Harvester.",
+     "v": "cita"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 92,
+     "a": 100,
+     "tappa": "dal liv. 92",
+     "sup": [],
+     "nota": "Sostituisce le Vaal Guard. Nessun supporto indicato.",
+     "v": "usa"
+    }
+   ],
+   "alias": "bind spectre spettro"
+  }
+ ],
+ "supporti_senza_dati": [
+  "Romira's Requital",
+  "Uruk's Smelting",
+  "Wall Fortress"
+ ]
+}
