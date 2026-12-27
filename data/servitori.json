@@ -2,11 +2,11 @@
  "schema": "servitori/v1",
  "aggiornato": "2026-12-26",
  "spirito": {
-  "totale": 204,
+  "totale": 234,
   "totale_origine": "PoB2 0.28",
   "usato": null,
   "libero": null,
-  "nota": "PoB2: 204 totale, 23 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
+  "nota": "PoB2: 234 totale, 11 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
  },
  "fonti_spirito": [
   {
@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 235.48
+   "dps_pob2": 259.15
   },
   {
    "id": "adorned-scarab",
@@ -83,7 +83,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 190.29
+   "dps_pob2": 208.91
   },
   {
    "id": "skeletal-warrior",
@@ -102,7 +102,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 12.23
+   "dps_pob2": 13.26
   },
   {
    "id": "unearth",
@@ -132,18 +132,18 @@
    "ruolo": "danno",
    "spirito": 47,
    "spirito_origine": "schermata di gioco 14/12 (94 per 2), totale invariato al 18/12",
-   "livello": "tolto dal build (23/12): al suo posto lo Scarab",
+   "livello": "in uso (liv. 9)",
    "dove": "gemma",
-   "note": "Con Multishot I ed Elemental Armament I quando era montato.",
+   "note": "Rimontati (export 27/12) con Multishot I ed Elemental Armament I.",
    "fonti": [
     "mobalytics-aaron-levelling",
     "outputlag-witch-class-1.0"
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
-   "in_uso": false,
+   "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": null
+   "dps_pob2": 65.48
   },
   {
    "id": "raging-spirits",
@@ -163,7 +163,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 193.06
+   "dps_pob2": 212.07
   },
   {
    "id": "spirits-of-solerai",
@@ -191,7 +191,7 @@
    "spirito_origine": "PoB2 0.28 non gli assegna un costo: verifica in gioco",
    "livello": "in uso (liv. 11)",
    "dove": "Trial of the Sekhemas",
-   "note": "Con Elemental Army, Magnified Area I e Meat Shield I. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "note": "Con Elemental Army, Magnified Area I e Meat Shield II. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0",
@@ -201,7 +201,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 131.72
+   "dps_pob2": 129.6
   },
   {
    "id": "demon-magus",

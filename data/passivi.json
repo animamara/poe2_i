@@ -2,8 +2,8 @@
  "schema": "passivi/v1",
  "aggiornato": "2026-12-25",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 42,
- "presi": 60,
+ "livello": 44,
+ "presi": 66,
  "gruppi": [
   {
    "id": "quest",
@@ -28,6 +28,15 @@
     {
      "id": 46213,
      "nome": "Gembloom Skull",
+     "tipo": "missione",
+     "stats": [
+      "+30 to Spirit"
+     ],
+     "icona": null
+    },
+    {
+     "id": 14354,
+     "nome": "Gemrot Skull",
      "tipo": "missione",
      "stats": [
       "+30 to Spirit"
@@ -71,7 +80,7 @@
    ],
    "totale": [
     "+20 to maximum Life",
-    "+30 to Spirit",
+    "+60 to Spirit",
     "+10% to Cold Resistance",
     "+10% to Lightning Resistance",
     "+10% to Fire Resistance"
@@ -91,6 +100,16 @@
       "Add 12% of maximum Energy Shield to your Ailment Threshold"
      ],
      "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 42077,
+     "nome": "Essence Infusion",
+     "tipo": "Notable",
+     "stats": [
+      "12% faster start of Energy Shield Recharge",
+      "+12 to Intelligence"
+     ],
+     "icona": "img/passivi/energyshieldnode.png"
     },
     {
      "id": 116,
@@ -168,6 +187,15 @@
      "icona": "img/passivi/energyshieldnode.png"
     },
     {
+     "id": 49235,
+     "nome": "Energy Shield Delay",
+     "tipo": "Piccolo",
+     "stats": [
+      "6% faster start of Energy Shield Recharge"
+     ],
+     "icona": "img/passivi/energyshieldnode.png"
+    },
+    {
      "id": 6715,
      "nome": "Energy Shield and Mana Regeneration",
      "tipo": "Piccolo",
@@ -202,8 +230,8 @@
     "126% increased maximum Energy Shield",
     "Add 20% of maximum Energy Shield to your Stun Threshold",
     "Add 20% of maximum Energy Shield to your Ailment Threshold",
-    "24% increased Mana Regeneration Rate",
-    "6% increased Intelligence"
+    "30% faster start of Energy Shield Recharge",
+    "+22 to Intelligence"
    ]
   },
   {
@@ -249,6 +277,15 @@
       "Minions deal 10% increased Damage"
      ],
      "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 23880,
+     "nome": "Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "Minions deal 15% increased Damage"
+     ],
+     "icona": "img/passivi/infernalistnode.png"
     },
     {
      "id": 4748,
@@ -325,14 +362,24 @@
       "Minions deal 8% increased Damage"
      ],
      "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 60230,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
     }
    ],
    "totale": [
     "Minions have 55% increased maximum Life",
     "Minions Revive 33% faster",
-    "Minions deal 74% increased Damage",
+    "Minions deal 97% increased Damage",
     "Minions have 4% increased Attack and Cast Speed",
-    "44% increased Spell Damage"
+    "52% increased Spell Damage"
    ]
   },
   {
@@ -637,6 +684,15 @@
      "icona": "img/passivi/infernalfamiliar.png"
     },
     {
+     "id": 13174,
+     "nome": "Vassal of K'Tash",
+     "tipo": "Notable",
+     "stats": [
+      "Grants Skill: Demon Magus"
+     ],
+     "icona": "img/passivi/violentends.png"
+    },
+    {
      "id": 32699,
      "nome": "Infernalist",
      "tipo": "Piccolo",
@@ -737,7 +793,7 @@
    "opzione": "p-melding",
    "titolo": "Melding (2 punti)",
    "descrizione": "Energy Shield 15% e Melding (+40% Energy Shield, -10% mana massimo)",
-   "nota": "Mana massimo 446 → 401, rigenerazione 53,2 → 47,8 al secondo (PoB2): resta sopra il consumo di Spark (32,4).",
+   "nota": "Mana massimo −10%, rigenerazione 52,9 → 47,7 al secondo (PoB2): resta sopra il consumo di Spark.",
    "punti": 2,
    "nodi": [
     {

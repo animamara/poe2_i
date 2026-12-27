@@ -1,15 +1,13 @@
 {
  "schema": "versione/v1",
- "versione": "v5.22 · 27/12/2026",
- "id": "2026-12-27-v5.22",
+ "versione": "v5.23 · 27/12/2026",
+ "id": "2026-12-27-v5.23",
  "novita": [
-  "Nuovo export del 26/12 sera (liv. 42): focus Beast Emblem, corazza Blood Shelter e stivali Rapture League. Energy Shield 230 → 610, resistenze fuoco 51, freddo 52, fulmine 75",
-  "Elemental Weakness al posto di Unearth: Spark e Fireball calcolati con la maledizione (senza: Spark 266, Fireball 513)",
-  "Fascia 41-45 come fascia attuale: le gemme salgono a 11 con le gemme grezze X e XI; poi fascia 46-50",
-  "Passivi: prima la difesa (Energy Shield 15%, poi Melding: Energy Shield 610 → 759 con 2 punti)",
-  "Crafting: focus, stivali e corazza nuovi da tenere; elmo e amuleto ora da rifare (dal livello oggetto 41 esce il +2)",
-  "Riquadro Mana rifatto sull'export: Fireball ha già Considered Casting, rigeneri 53,2 al secondo",
-  "Riquadro Mana: Flame Wall ed Elemental Weakness contano il mana rilanciandoli quando scadono, non di continuo",
-  "Riquadro Mana accanto ai DPS e barra di ricerca unica in alto (versioni precedenti)"
+  "Nuovo export del 27/12 (liv. 44): Demon Magus, guanti Vengeance Caress, Meat Shield II sul segugio, Skeletal Arsonist rimontati. Resistenze 67/72/75, vita 711, Energy Shield 689",
+  "Demon Magus in Gemme: come funziona e quali incantesimi fargli lanciare, in ordine per la tua build (fuoco, poi fulmine). PoB2 non calcola il suo danno",
+  "Corona of the Red Sun provata in PoB2: +77 vita e fuoco al 75%, ma i servitori perdono il +1. Consiglio: tieni l'Havoc Visor",
+  "Crafting: guanti fatti; ora l'elmo è il primo da rifare (dal livello oggetto 41 esce il +2 ai servitori)",
+  "Plague Harvester: Muster al posto di Minion Splash I resta la mossa migliore (259 → 339)",
+  "Passivi: prima la difesa (Energy Shield 689 → 735 con 1 punto, Melding 857 con 2)"
  ]
 }

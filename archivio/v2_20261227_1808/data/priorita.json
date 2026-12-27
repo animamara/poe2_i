@@ -1,0 +1,272 @@
+{
+ "schema": "priorita/v1",
+ "regola": "Prima il buco nelle resistenze e i problemi che hai confermato in «Debolezze», poi i servitori che ti fanno da scudo, poi il danno delle abilità che usi di più.",
+ "affidabilita": "DA VERIFICARE",
+ "in_cima": 6,
+ "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata. Le opzioni con castone {gemma, supporto, attr} in upgrade.json hanno un ordine a parte, unico per «Cosa migliorare» e «Gemme»; per i servitori vale solo il supporto del primo ruolo (terzo in data/ruoli.json). altre = supporti alternativi con il motivo per cui non sono i primi.",
+ "voci": {
+  "spectre": {
+   "classe": 2,
+   "n": 3,
+   "perche": "La tua prima linea: a liv. 11 259 → 308, stesso Spirito. Serve una gemma grezza XI."
+  },
+  "scarab": {
+   "classe": 2,
+   "n": 2,
+   "perche": "Secondo tank: a liv. 10 209 → 251 e più vita. Serve una gemma grezza X."
+  },
+  "fireball": {
+   "classe": 3,
+   "n": 3,
+   "perche": "Fireball liv. 10: 814 → 922. Serve una gemma grezza X."
+  },
+  "wall": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Flame Wall liv. 11 alza anche Spark (436 → 459) e Fireball (814 → 836). Serve una gemma grezza XI."
+  },
+  "spark": {
+   "classe": 3,
+   "n": 5,
+   "perche": "Spark liv. 11: 436 → 467. Serve una gemma grezza XI."
+  },
+  "ph_rapid": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "perche": "Per un Plague Harvester usato per il danno: 259 → 297, ma perde le resistenze di Elemental Army (vita effettiva −20%)."
+  },
+  "scarab_la": {
+   "classe": 3,
+   "n": 5,
+   "servitore": "scarab",
+   "perche": "Lightning Attunement al posto di Brutality II: 209 → 242 in PoB2. Chiede uno slot di Destrezza invece di Forza."
+  },
+  "rs": {
+   "classe": 3,
+   "n": 6,
+   "perche": "Raging Spirits liv. 11: 212 → 250 per spirito. Serve una gemma grezza XI."
+  },
+  "p-manab": {
+   "classe": 4,
+   "n": 2,
+   "guadagno": "più rigenerazione mana (PoB2)",
+   "perche": "Il mana basta: rigeneri 52,9 al secondo, Spark ne consuma 32,4."
+  },
+  "p-int": {
+   "no": "hai 82 Intelligenza: bastano anche per le gemme a liv. 12 (82)"
+  },
+  "warrior": {
+   "no": "il livello lo decide lo scettro, alzare la gemma non cambia nulla"
+  },
+  "fw_ignite_ca": {
+   "no": "il muro fa più danno ma l'area si dimezza, e i proiettili lo mancano più facilmente"
+  },
+  "scarab_army": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva 2.112 → 2.635, +25% (PoB2)",
+   "perche": "Al posto di Brutality II: solo se lo Scarab inizia a cadere."
+  },
+  "spark_cd": {
+   "no": "preferisci tenere i critici su Spark, che lanci di continuo (Giuseppe, 26/12): Controlled Destruction li toglie"
+  },
+  "ph_ms": {
+   "classe": 3,
+   "n": 3,
+   "servitore": "spectre",
+   "guadagno": "Vita effettiva 4.128 → 5.069 (+23%), DPS 259 → 159 (PoB2)",
+   "perche": "Per un Plague Harvester usato come tank: al posto di Elemental Army."
+  },
+  "scarab_ms": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "scarab",
+   "guadagno": "Vita effettiva +54%, DPS −56% (PoB2)",
+   "perche": "Per uno Scarab usato come tank."
+  },
+  "rs_fa": {
+   "classe": 4,
+   "n": 1,
+   "servitore": "rs",
+   "perche": "Terzo castone sui Raging Spirits: 212 → 288 per spirito. Chiede Forza.",
+   "altre": [
+    [
+     "Rapid Attacks I",
+     "chiede Destrezza invece di Forza"
+    ]
+   ]
+  },
+  "wall_cc": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Il muro da solo fa poco danno: conta per quello che aggiunge a Spark e Fireball, che qui non cambia."
+  },
+  "ph_muster": {
+   "classe": 2,
+   "n": 0,
+   "servitore": "spectre",
+   "perche": "Hai già la gemma: il Plague Harvester passa da 259 a 339 senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
+  },
+  "p-smd2": {
+   "classe": 3,
+   "n": 1,
+   "mostra": "dps:Spectre: Plague Harvester",
+   "perche": "3 punti che alzano tutto il danno: servitori +23% (Plague Harvester 259 → 318), Spark +9%."
+  },
+  "hound_ms_brut2": {
+   "classe": 3,
+   "n": 5,
+   "servitore": "hound",
+   "guadagno": "DPS 130 → 334, vita effettiva 4.065 → 2.439 (PoB2)",
+   "perche": "Solo se il segugio non muore più spesso: Meat Shield II lo tiene vivo, Brutality II gli dà più del doppio del danno."
+  },
+  "scarab10": {
+   "classe": 2,
+   "n": 2,
+   "perche": "Secondo tank: 209 → 251 e più vita. Serve una gemma grezza X."
+  },
+  "fireball10": {
+   "classe": 3,
+   "n": 3,
+   "perche": "814 → 922. Serve una gemma grezza X."
+  },
+  "warrior10": {
+   "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
+  },
+  "p-es2": {
+   "classe": 1,
+   "n": 2,
+   "mostra": "es",
+   "guadagno": "Energy Shield 689 → 781 (PoB2)",
+   "perche": "I 2 nodi di scudo vicini a quelli presi."
+  },
+  "p-recoup": {
+   "classe": 4,
+   "n": 1,
+   "mostra": "es",
+   "guadagno": "recupero di vita (PoB2 non lo calcola)",
+   "perche": "Il recupero di vita conta contro i colpi forti, ma PoB2 non sa misurarlo."
+  },
+  "spark_mp": {
+   "no": "l'hai tolto tu: toglie vita ai servitori a ogni lancio"
+  },
+  "fireball_fa": {
+   "classe": 3,
+   "n": 7,
+   "perche": "Fire Attunement al posto di Unleash: 814 → 826 e il costo in mana torna normale. Unleash ti costa il 50% di mana in più per l'1,5%."
+  },
+  "fw_ignite2": {
+   "no": "Magnified Area allarga il muro: per i proiettili conta più del danno del muro"
+  },
+  "ew": {
+   "classe": 4,
+   "n": 2,
+   "perche": "Alzare Elemental Weakness cambia pochissimo (liv. 10: Spark +0,5%)."
+  },
+  "scarab_muster": {
+   "no": "Muster ce l'hai una volta sola: sul Plague Harvester rende di più (259 → 339)"
+  },
+  "p-es1": {
+   "classe": 1,
+   "n": 1,
+   "mostra": "es",
+   "guadagno": "Energy Shield 689 → 735 (PoB2)",
+   "perche": "Difesa prima di tutto: il nodo di scudo accanto a quelli presi, con il prossimo punto."
+  },
+  "p-melding": {
+   "classe": 1,
+   "n": 3,
+   "mostra": "es",
+   "guadagno": "Energy Shield 689 → 857, mana −10% (PoB2)",
+   "perche": "Il guadagno di scudo più grande per 2 punti: +168. Costa il 10% del mana: rigenerazione 52,9 → 47,7, sempre sopra i 32,4 di Spark."
+  },
+  "spectre11": {
+   "classe": 2,
+   "n": 3,
+   "perche": "La tua prima linea: 259 → 308, stesso Spirito. Serve una gemma grezza XI."
+  },
+  "spark11": {
+   "classe": 3,
+   "n": 5,
+   "perche": "436 → 467. Serve una gemma grezza XI."
+  },
+  "rs11": {
+   "classe": 3,
+   "n": 6,
+   "perche": "212 → 250 per spirito. Serve una gemma grezza XI."
+  },
+  "warrior11": {
+   "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
+  },
+  "scarab11": {
+   "classe": 2,
+   "n": 4,
+   "perche": "209 → 301 e più vita. Serve una gemma grezza XI."
+  },
+  "scarab12": {
+   "classe": 2,
+   "n": 4,
+   "perche": "209 → 359. Dal liv. 46."
+  },
+  "spectre12": {
+   "classe": 2,
+   "n": 4,
+   "perche": "259 → 367. Dal liv. 46."
+  },
+  "wall11": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Rinforza i proiettili: Spark 436 → 459, Fireball 814 → 836. Serve una gemma grezza XI."
+  },
+  "wall12": {
+   "classe": 3,
+   "n": 4,
+   "perche": "Spark 436 → 483, Fireball 814 → 859. Dal liv. 46."
+  },
+  "fireball11": {
+   "classe": 3,
+   "n": 4,
+   "perche": "814 → 1.047. Serve una gemma grezza XI."
+  },
+  "fireball12": {
+   "classe": 3,
+   "n": 4,
+   "perche": "814 → 1.182. Dal liv. 46."
+  },
+  "spark12": {
+   "classe": 3,
+   "n": 6,
+   "perche": "436 → 506. Dal liv. 46."
+  },
+  "rs12": {
+   "classe": 3,
+   "n": 7,
+   "perche": "212 → 299 per spirito. Dal liv. 46."
+  },
+  "warrior12": {
+   "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
+  },
+  "arson": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Skeletal Arsonist liv. 10: 65 → 77 per bomba. Dopo spettri e incantesimi."
+  },
+  "hound_ms1": {
+   "classe": 4,
+   "n": 4,
+   "servitore": "hound",
+   "guadagno": "DPS 130 → 144, vita effettiva 4.065 → 3.753 (PoB2)",
+   "perche": "Meat Shield II protegge di più: tienilo."
+  },
+  "corona": {
+   "no": "+77 vita e fuoco al 75%, ma perdi il +1 ai servitori (Plague Harvester 259 → 217), 9 Intelligenza e il fulmine scende a 56%"
+  },
+  "arson_tolto": {
+   "classe": 4,
+   "n": 5,
+   "perche": "Toglierli libera Spirito per uno spettro o il Demon Magus: valuta in gioco quanto ti servono."
+  }
+ }
+}

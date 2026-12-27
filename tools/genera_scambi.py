@@ -10,11 +10,11 @@ ROOT = Path(__file__).resolve().parent.parent
 f = ROOT / 'data' / 'upgrade.json'
 up = json.loads(f.read_text(encoding='utf-8'))
 
-ATTO = {'f41': 3}  # liv. 42 al 26/12 con la penalità dell'Atto 3 nel PoB2 di Giuseppe; f41/f46: atto non indicato dalle guide validate
+ATTO = {'f41': 3}  # liv. 44 al 27/12 con la penalità dell'Atto 3 nel PoB2 di Giuseppe; f41/f46: atto non indicato dalle guide validate
 TOGLI = {
     'f41': [
         {'gemma': 'spectre', 'titolo': 'Plague Harvester: Minion Splash I → Muster', 'testo': "Muster è tier 3 e ce l'hai: più danno, Elemental Army resta. DA VERIFICARE quanti tipi di servitori conta il gioco.", 'opzione': 'ph_muster', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
-        {'gemma': 'hound', 'titolo': 'Segugio: Meat Shield I → Brutality II (solo se non muore)', 'testo': "Meat Shield I gli dà +54% di vita effettiva ma dimezza quasi il colpo. Se il segugio regge, Brutality II rende molto di più.", 'opzione': 'hound_ms_brut2', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'hound', 'titolo': 'Segugio: Meat Shield II → Brutality II (solo se non muore)', 'testo': "Meat Shield II gli dà +67% di vita effettiva ma dimezza quasi il colpo. Se il segugio regge, Brutality II rende molto di più.", 'opzione': 'hound_ms_brut2', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
         {'gemma': 'flamewall', 'titolo': 'Prolonged Duration I → Concentrated Area', 'testo': 'Su Flame Wall: libera 1 supporto di Forza, ne usa 1 di Intelligenza.', 'opzione': 'fw_ignite_ca', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
     ],
 }

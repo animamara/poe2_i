@@ -1,6 +1,6 @@
 {
  "schema": "crafting/v1",
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-27",
  "fonti": [
   "rankedboost-crafting-1.0",
   "outputlag-crafting-1.0"
@@ -56,24 +56,24 @@
   {
    "id": "runa-Boots",
    "t": "Greater Desert Rune negli stivali",
-   "d": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30.",
+   "d": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30.",
    "res": "fuoco",
-   "da": 8,
-   "a": 8
+   "da": 4,
+   "a": 4
   }
  ],
  "pezzi": [
   {
    "k": "guanti",
    "nome": "Guanti",
-   "ora": "Rift Claw",
+   "ora": "Vengeance Caress",
    "liv": [
-    6
+    35
    ],
    "verdetto": [
-    "rifai",
-    "Rifai per primo",
-    "Oggetto di livello 6: è il pezzo più vecchio che porti."
+    "tieni",
+    "Tieni",
+    "Nuovi (oggetto di livello 35): fuoco e freddo +20, Energy Shield e vita. Resta un suffisso libero."
    ],
    "img0": "intricate_gloves",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -351,12 +351,7 @@
      }
     }
    ],
-   "porta": [
-    {
-     "k": "intelligenza",
-     "t": "Intelligenza +7"
-    }
-   ]
+   "porta": []
   },
   {
    "k": "focus",
@@ -368,7 +363,7 @@
    "verdetto": [
     "occhio",
     "Exalted se avanzano",
-    "Nuovo (oggetto di livello 44): ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."
+    "Oggetto di livello 44: ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."
    ],
    "img0": "voodoo_focus",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -574,7 +569,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "Nuovi (oggetto di livello 43): velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."
+    "Oggetto di livello 43: velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."
    ],
    "img0": "feathered_sandals",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -824,7 +819,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "Nuova: Spirito +40 (la vecchia 33), fuoco e fulmine. Ha un prefisso libero."
+    "Spirito +40, fuoco e fulmine. Ha un prefisso libero."
    ],
    "img0": "votive_raiment",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1725,8 +1720,8 @@
    ],
    "verdetto": [
     "rifai",
-    "Rifai",
-    "Sei al 42: su oggetti dal livello 41 esce +2 ai servitori. Il tuo è di livello 29 (+1)."
+    "Rifai per primo",
+    "Su oggetti dal livello 41 esce +2 ai servitori; il tuo è di livello 29 (+1). La Corona of the Red Sun non conviene: +77 vita ma perdi il +1 ai servitori, 9 Intelligenza e il fulmine."
    ],
    "img0": "visored_helm",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1928,7 +1923,7 @@
    "verdetto": [
     "rifai",
     "Rifai",
-    "Sei al 42: su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1)."
+    "Su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1)."
    ],
    "img0": "crimson_amulet",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",

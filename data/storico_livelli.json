@@ -334,6 +334,35 @@
     "libero": null
    },
    "nota": "focus, corazza e stivali nuovi; Elemental Weakness al posto di Unearth"
+  },
+  {
+   "livello": 44,
+   "data": "2026-12-27",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 259.15,
+    "Infernal Hound": 129.6,
+    "Spark": 435.63,
+    "Fireball": 814.18,
+    "Flame Wall": 69.57,
+    "Adorned Scarab": 208.91,
+    "Raging Spirits": 212.07,
+    "Skeletal Arsonist": 65.48
+   },
+   "vita": 711.0,
+   "es": 689.0,
+   "res": {
+    "fuoco": 67.0,
+    "freddo": 72.0,
+    "fulmine": 75.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 234,
+    "libero": null
+   },
+   "nota": "Demon Magus, guanti nuovi, Arsonist rimontati"
   }
  ]
 }

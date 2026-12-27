@@ -1,12 +1,12 @@
 {
  "attributi": {
   "forza": 64.0,
-  "intelligenza": 76.0,
+  "intelligenza": 82.0,
   "destrezza": 26.0,
-  "req_forza": 45,
+  "req_forza": 50,
   "req_int": 65.0,
   "req_int_gemme9": 74,
-  "req_destrezza": 15.0,
+  "req_destrezza": 20.0,
   "piano": {
    "righe": [
     {
@@ -14,7 +14,7 @@
      "tipo": "libera",
      "altro": "freddo +15, armatura +166, carica fiaschette",
      "alt": null,
-     "nota": "Libera: vita e fuoco (51%, la tua resistenza più bassa).",
+     "nota": "Libera: vita e fuoco (67%, la tua resistenza più bassa).",
      "slot": "Cintura",
      "nome": "Cataclysm Locket",
      "bonus": "+12 Forza"
@@ -36,8 +36,8 @@
      "alt": null,
      "nota": "Libera: diventano da resistenze.",
      "slot": "Guanti",
-     "nome": "Rift Claw",
-     "bonus": "+7 Int"
+     "nome": "Vengeance Caress",
+     "bonus": "—"
     },
     {
      "k": "Weapon 1",
@@ -58,7 +58,7 @@
       "bonus": "+10-15 Forza",
       "altro": "implicito; deve avere anche +1 incantesimi"
      },
-     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 51%).",
+     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 67%).",
      "slot": "Amuleto",
      "nome": "Kraken Pendant",
      "bonus": "—"
@@ -93,28 +93,28 @@
     }
    ],
    "base_forza": 42.0,
-   "base_int": 54.0,
+   "base_int": 67.0,
    "totali": [
     {
      "n": "Forza",
      "att": 64.0,
      "alt": "61-69",
-     "req": "45 richiesti"
+     "req": "50 richiesti"
     },
     {
      "n": "Intelligenza",
-     "att": 76.0,
-     "alt": "67-70",
+     "att": 82.0,
+     "alt": "80-83",
      "req": "74 per le gemme a liv. 11 (82 al liv. 12)"
     },
     {
      "n": "Destrezza",
      "att": 26.0,
      "alt": "26",
-     "req": "15 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
+     "req": "20 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
-   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 42 Forza e 54 Int di base (classe + albero) più i nuovi pezzi."
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 42 Forza e 67 Int di base (classe + albero) più i nuovi pezzi."
   }
  },
  "schema": "debolezze/v1",
@@ -124,12 +124,12 @@
    "id": "res",
    "gruppo": "Difesa",
    "nome": "Resistenze",
-   "stato": "critica",
+   "stato": "occhio",
    "vedo": [
     {
      "k": "Freddo",
-     "v": "52% su 75%",
-     "c": "bad"
+     "v": "72% su 75%",
+     "c": "warn"
     },
     {
      "k": "Fulmine",
@@ -138,8 +138,8 @@
     },
     {
      "k": "Fuoco",
-     "v": "51% su 75%",
-     "c": "bad"
+     "v": "67% su 75%",
+     "c": "warn"
     },
     {
      "k": "Caos",
@@ -149,24 +149,19 @@
    ],
    "mosse": [
     {
-     "t": "Guanti (Rift Claw)",
-     "d": "rifai per primo",
-     "n": "Oggetto di livello 6: è il pezzo più vecchio che porti. Rifallo con resistenza al fuoco: oggi il fuoco è a 51% e il freddo a 52%. I passi sono nella pagina Crafting."
-    },
-    {
      "t": "Elmo (Havoc Visor)",
-     "d": "rifai",
-     "n": "Sei al 42: su oggetti dal livello 41 esce +2 ai servitori. Il tuo è di livello 29 (+1). Rifallo con resistenza al fuoco: oggi il fuoco è a 51% e il freddo a 52%. I passi sono nella pagina Crafting."
+     "d": "rifai per primo",
+     "n": "Su oggetti dal livello 41 esce +2 ai servitori; il tuo è di livello 29 (+1). La Corona of the Red Sun non conviene: +77 vita ma perdi il +1 ai servitori, 9 Intelligenza e il fulmine. Rifallo con resistenza al fuoco: oggi il fuoco è a 67% e il freddo a 72%. I passi sono nella pagina Crafting."
     },
     {
      "t": "Amuleto (Kraken Pendant)",
      "d": "rifai",
-     "n": "Sei al 42: su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1). Rifallo con resistenza al fuoco: oggi il fuoco è a 51% e il freddo a 52%. I passi sono nella pagina Crafting."
+     "n": "Su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello 18 (+1). Rifallo con resistenza al fuoco: oggi il fuoco è a 67% e il freddo a 72%. I passi sono nella pagina Crafting."
     },
     {
      "t": "Amuleto (Kraken Pendant)",
      "d": "slot da cambiare",
-     "n": "Oggi dà solo fuoco +12, e il fuoco è a 51%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
+     "n": "Oggi dà solo fuoco +12, e il fuoco è a 67%: un pezzo con fuoco chiude il buco più grande. Il nuovo amuleto deve tenere anche +1 al livello degli incantesimi."
     }
    ],
    "opzioni": []
@@ -179,7 +174,7 @@
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "53,2 al secondo",
+     "v": "52,9 al secondo",
      "c": "ink"
     },
     {
@@ -189,30 +184,30 @@
     },
     {
      "k": "Saldo",
-     "v": "+20,8 al secondo",
+     "v": "+20,5 al secondo",
      "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "446",
+     "v": "444",
      "c": "ink"
     }
    ],
    "mosse": [
     {
      "t": "Passivo Intelligence (1 punto)",
-     "d": "53,2 → 55,3 /s",
+     "d": "52,9 → 54,8 /s",
      "n": "+8 to Intelligence (nodo 8349)."
     },
     {
-     "t": "Passivo Intelligence (2 punti)",
-     "d": "53,2 → 57,2 /s",
+     "t": "Passivo Intelligence (1 punto)",
+     "d": "52,9 → 54,8 /s",
      "n": "+8 to Intelligence (nodo 56564)."
     },
     {
      "t": "Attenzione quando alzi le gemme",
      "d": "il costo sale con il livello",
-     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 53,2. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
+     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 52,9. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
     }
    ],
    "opzioni": [
@@ -224,26 +219,26 @@
    "id": "attr",
    "gruppo": "Attributi",
    "nome": "Intelligenza e Forza",
-   "stato": "occhio",
+   "stato": "ok",
    "vedo": [
     {
      "k": "Intelligenza",
-     "v": "76",
+     "v": "82",
      "c": "ink"
     },
     {
      "k": "Serve per gemme liv. 11 / 12",
      "v": "74 / 82",
-     "c": "warn"
+     "c": "ok"
     },
     {
-     "k": "Forza (serve 45)",
-     "v": "64 · margine 19",
+     "k": "Forza (serve 50)",
+     "v": "64 · margine 14",
      "c": "ok"
     },
     {
      "k": "Pezzi da cui dipendi per gli attributi",
-     "v": "Scettro (Int +6), Elmo (Int +9), Guanti (Int +7)",
+     "v": "Elmo (Int +9)",
      "c": "warn"
     },
     {
@@ -254,35 +249,25 @@
    ],
    "mosse": [
     {
-     "t": "Guanti Rift Claw: ti tiene l'Intelligenza",
-     "d": "+7 Int",
-     "n": "Senza questo pezzo scendi a 69, sotto i 74 richiesti dalle gemme a liv. 11: il sostituto deve darne almeno 5. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
      "t": "Elmo Havoc Visor: ti tiene l'Intelligenza",
      "d": "+9 Int",
-     "n": "Senza questo pezzo scendi a 67, sotto i 74 richiesti dalle gemme a liv. 11: il sostituto deve darne almeno 7. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
-     "t": "Scettro Damnation Grinder: ti tiene l'Intelligenza",
-     "d": "+6 Int",
-     "n": "Senza questo pezzo scendi a 70, sotto i 74 richiesti dalle gemme a liv. 11: il sostituto deve darne almeno 4. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
+     "n": "Senza questo pezzo scendi a 73, sotto i 74 richiesti dalle gemme a liv. 11: il sostituto deve darne almeno 1. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
     },
     {
      "t": "«+5 a un attributo» (1 punto)",
      "d": "+5 Int o For",
-     "n": "9 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 81: le gemme a liv. 12 (liv. 46) ne chiedono 82."
+     "n": "9 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 87: le gemme a liv. 12 (liv. 46) ne chiedono 82."
     },
     {
      "t": "Intelligence (1 punti)",
-     "d": "+9 Int",
+     "d": "+8 Int",
      "n": "+8 to Intelligence."
     }
    ],
    "opzioni": [
     "p-int"
    ],
-   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 19 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
+   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 14 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
   },
   {
    "id": "vita",
@@ -292,12 +277,12 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "668",
+     "v": "711",
      "c": "ink"
     },
     {
      "k": "Energy Shield",
-     "v": "610",
+     "v": "689",
      "c": "ink"
     },
     {
@@ -306,7 +291,7 @@
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 42",
+     "k": "Riferimento delle guide al liv. 44",
      "v": "manca",
      "c": "miss"
     }
@@ -314,12 +299,12 @@
    "mosse": [
     {
      "t": "Passivo Energy Shield (2 punti, nodo 3215)",
-     "d": "ES 610 → 759",
+     "d": "ES 689 → 857",
      "n": "40% increased maximum Energy Shield · 10% reduced maximum Mana."
     },
     {
      "t": "Passivo Energy Shield (1 punto, nodo 62436)",
-     "d": "ES 610 → 651",
+     "d": "ES 689 → 735",
      "n": "15% increased maximum Energy Shield."
     }
    ],
@@ -338,7 +323,7 @@
    "vedo": [
     {
      "k": "Totale (PoB2)",
-     "v": "204",
+     "v": "234",
      "c": "ink"
     },
     {
@@ -364,17 +349,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "396,8",
+     "v": "435,6",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "764,0",
+     "v": "814,2",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "235,5",
+     "v": "259,1",
      "c": "ink"
     }
    ],

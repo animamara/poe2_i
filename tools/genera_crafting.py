@@ -150,15 +150,15 @@ def liv(k): return next((int(r.split(':')[1]) for r in EQ[k] if r.startswith('It
 # [classe, etichetta, motivo] per la fascia attuale: 0 = 33-40
 # [classe, etichetta, motivo] per la fascia attuale: 1 = 41-54 (export liv. 42, 26/12)
 VERDETTI={
- "fascia": 1, "guanti": ["rifai", "Rifai per primo", "Oggetto di livello {l}: è il pezzo più vecchio che porti."],
- "focus": ["occhio", "Exalted se avanzano", "Nuovo (oggetto di livello {l}): ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."],
- "stivali": ["tieni", "Tieni", "Nuovi (oggetto di livello {l}): velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."],
- "corazza": ["tieni", "Tieni", "Nuova: Spirito +40 (la vecchia 33), fuoco e fulmine. Ha un prefisso libero."],
+ "fascia": 1, "guanti": ["tieni", "Tieni", "Nuovi (oggetto di livello {l}): fuoco e freddo +20, Energy Shield e vita. Resta un suffisso libero."],
+ "focus": ["occhio", "Exalted se avanzano", "Oggetto di livello {l}: ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."],
+ "stivali": ["tieni", "Tieni", "Oggetto di livello {l}: velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."],
+ "corazza": ["tieni", "Tieni", "Spirito +40, fuoco e fulmine. Ha un prefisso libero."],
  "cintura": ["occhio", "Se avanzano orb", "Non ha vita, ma ti dà freddo +15 e Forza +12."],
  "scettro": ["occhio", "Solo con Spirito", "134 Spirito: è quello che tiene in piedi i servitori."],
  "anelli": ["ora", "Essenza subito", "Sono magici: basta un'essenza ciascuno, vedi in alto."],
- "elmo": ["rifai", "Rifai", "Sei al 42: su oggetti dal livello 41 esce +2 ai servitori. Il tuo è di livello {l} (+1)."],
- "amuleto": ["rifai", "Rifai", "Sei al 42: su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello {l} (+1)."]}
+ "elmo": ["rifai", "Rifai per primo", "Su oggetti dal livello 41 esce +2 ai servitori; il tuo è di livello {l} (+1). La Corona of the Red Sun non conviene: +77 vita ma perdi il +1 ai servitori, 9 Intelligenza e il fulmine."],
+ "amuleto": ["rifai", "Rifai", "Su oggetti dal livello 41 esce +2 agli incantesimi. Il tuo è di livello {l} (+1)."]}
 NIENTE={'anelli':'In questa fascia non serve una base nuova: usa le due essenze qui sopra. Poi un Exalted Orb su ciascuno per cercare vita o freddo, se te ne avanzano.'}
 BASE_ORA={'elmo':'Visored Helm','amuleto':'Crimson Amulet','anelli':'Topaz Ring'}
 def chiave(n): return re.sub(r'[^a-z]+','_',n.lower())
