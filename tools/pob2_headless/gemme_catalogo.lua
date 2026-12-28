@@ -11,7 +11,7 @@ local l1, l2 = (os.getenv("LIVELLI") or "7-14"):match("(%d+)-(%d+)")
 local q, qn = (os.getenv("QUOTA") or "1/1"):match("(%d+)/(%d+)")
 l1, l2, q, qn = tonumber(l1), tonumber(l2), tonumber(q), tonumber(qn)
 local tab = build.skillsTab
-local BERS_SUP = { "Spark", "Fireball", "Flame Wall", "Raging Spirits", "Spectre: Plague Harvester", "Spectre: Adorned Scarab" }
+local BERS_SUP = { "Spark", "Fireball", "Flame Wall", "Raging Spirits", "Spectre: Plague Harvester", "Spectre: Adorned Miscreation", "Spectre: Vaal Guard" }
 local BERS_ATT = { "Spark", "Fireball", "Spectre: Plague Harvester" }
 local gruppo = {}
 for i, g in ipairs(tab.socketGroupList) do local n = g.gemList[1] and g.gemList[1].nameSpec if n then gruppo[n] = i end end

@@ -393,6 +393,36 @@
     "libero": null
    },
    "nota": "Elmo +2 servitori, Incinerate, Demon Magus con 3 incantesimi"
+  },
+  {
+   "livello": 47,
+   "data": "2026-12-28",
+   "origine": "export PoB2 0.28",
+   "dps": {},
+   "dps_pob2": {
+    "Plague Harvester": 302.36,
+    "Adorned Miscreation": 262.66,
+    "Vaal Guard": 446.89,
+    "Infernal Hound": 177.71,
+    "Spark": 463.61,
+    "Fireball": 865.89,
+    "Incinerate": 183.0,
+    "Flame Wall": 66.29,
+    "Raging Spirits": 320.56
+   },
+   "vita": 747.0,
+   "es": 698.0,
+   "res": {
+    "fuoco": 67.0,
+    "freddo": 72.0,
+    "fulmine": 75.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 234,
+    "libero": 0
+   },
+   "nota": "Adorned Miscreation e Vaal Guard al posto di Scarab e Arsonist; Spirito libero 0 in gioco"
   }
  ]
 }

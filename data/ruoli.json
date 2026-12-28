@@ -279,6 +279,75 @@
      "perche": "Fuoco da lontano, come la tua build. Per lo stesso Spirito gli spettri di fuoco dell'Atto 3 fanno molto di più."
     }
    }
+  },
+  "misc": {
+   "base": [
+    "aggro"
+   ],
+   "ruoli": {
+    "aggro": {
+     "voto": 2,
+     "perche": "In prima linea con il Plague Harvester e i Warrior (scelta tua, 28/12): 2.497 di vita, 263 DPS per 71 Spirito (PoB2).",
+     "terzo": "Elemental Army",
+     "attr": "int",
+     "effetto": "più resistenze, stesso DPS"
+    },
+    "tank": {
+     "voto": 1,
+     "perche": "Regge meno del Plague Harvester (vita effettiva 2.664 contro 4.663).",
+     "terzo": "Meat Shield I",
+     "attr": "str",
+     "effetto": "più vita effettiva, molto meno danno"
+    },
+    "dps": {
+     "voto": 1,
+     "perche": "263 DPS in mischia: meno del Vaal Guard, più dello Scarab (244).",
+     "terzo": "Lightning Attunement",
+     "attr": "dex",
+     "effetto": "più danno"
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "PoB2 non gli assegna effetti che aiutano i tuoi incantesimi."
+    },
+    "distanza": {
+     "voto": 0,
+     "perche": "Combatte solo in mischia."
+    }
+   }
+  },
+  "vaalguard": {
+   "base": [
+    "distanza"
+   ],
+   "ruoli": {
+    "distanza": {
+     "voto": 2,
+     "perche": "Nelle retrovie lancia granate (scelta tua, 28/12): 447 DPS con la granata esplosiva, il servitore che fa più danno (PoB2).",
+     "terzo": "Elemental Army",
+     "attr": "int",
+     "effetto": "più resistenze: ha la vita più bassa (1.561)"
+    },
+    "dps": {
+     "voto": 2,
+     "perche": "447 DPS per 50 Spirito (PoB2).",
+     "terzo": "Fire Attunement",
+     "attr": "str",
+     "effetto": "più danno di fuoco"
+    },
+    "aggro": {
+     "voto": 0,
+     "perche": "Lento e fragile: non tiene i nemici lontani."
+    },
+    "tank": {
+     "voto": 0,
+     "perche": "Vita effettiva 1.403: la più bassa dei tuoi servitori."
+    },
+    "debuff": {
+     "voto": 0,
+     "perche": "PoB2 non gli assegna effetti che aiutano i tuoi incantesimi."
+    }
+   }
   }
  }
 }

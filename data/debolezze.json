@@ -4,7 +4,7 @@
   "intelligenza": 82.0,
   "destrezza": 26.0,
   "req_forza": 50,
-  "req_int": 65.0,
+  "req_int": 74.0,
   "req_int_gemme9": 74,
   "req_destrezza": 20.0,
   "piano": {
@@ -174,7 +174,7 @@
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "53,4 al secondo",
+     "v": "54,4 al secondo",
      "c": "ink"
     },
     {
@@ -184,30 +184,30 @@
     },
     {
      "k": "Saldo",
-     "v": "+21,0 al secondo",
+     "v": "+22,0 al secondo",
      "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "448",
+     "v": "456",
      "c": "ink"
     }
    ],
    "mosse": [
     {
      "t": "Passivo Intelligence (1 punto)",
-     "d": "53,4 → 55,3 /s",
+     "d": "54,4 → 56,3 /s",
      "n": "+8 to Intelligence (nodo 8349)."
     },
     {
      "t": "Passivo Intelligence (1 punto)",
-     "d": "53,4 → 55,3 /s",
+     "d": "54,4 → 56,3 /s",
      "n": "+8 to Intelligence (nodo 56564)."
     },
     {
      "t": "Attenzione quando alzi le gemme",
      "d": "il costo sale con il livello",
-     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 53,4. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
+     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 54,4. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
     }
    ],
    "opzioni": [
@@ -277,7 +277,7 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "723",
+     "v": "747",
      "c": "ink"
     },
     {
@@ -291,7 +291,7 @@
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 45",
+     "k": "Riferimento delle guide al liv. 47",
      "v": "manca",
      "c": "miss"
     }
@@ -349,17 +349,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "435,2",
+     "v": "463,6",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "813,2",
+     "v": "865,9",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "306,2",
+     "v": "302,4",
      "c": "ink"
     }
    ],

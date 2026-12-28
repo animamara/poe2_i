@@ -8,7 +8,7 @@ import json, re, sys, statistics
 dati, t1, t2, out, data = sys.argv[1:6]
 LIVELLI = list(range(7, 15))
 SET = ['Brutality II + Minion Splash I + Elemental Army', 'Rapid Attacks I + Elemental Armament II + Brutality II']
-USO = {'Plague Harvester': 0, 'Adorned Scarab': 1}
+USO = {'Plague Harvester': 0, 'Adorned Miscreation': 1}
 ATTUALE = 'Metadata/Monsters/PlagueBringer/PlagueBringer'
 S = {s['id']: s for s in json.load(open(dati))['spettri']}
 f1 = lambda x: None if x == 'null' else round(float(x), 1)
@@ -51,7 +51,7 @@ med = statistics.median([r['dps'] for r in righe if r['dps']])
 for r in righe: r['anomalo'] = bool(r['dps'] and r['dps'] > 10 * med)
 righe.sort(key=lambda r: -(r['dps'] or 0))
 json.dump(dict(schema='spettri/v2', aggiornato=data, fonte='pob2-spectres-data', livelli=LIVELLI, set_supporti=SET,
-    base=dict(build='liv. 45 (export 27/12 sera, PoB2 0.28)', gemma='Spectre (Bind Spectre) liv. 7-14',
+    base=dict(build='liv. 47 (export 28/12, PoB2 0.28)', gemma='Spectre (Bind Spectre) liv. 7-14',
               supporti='per ogni spettro il migliore tra i due abbinamenti che usi: ' + ' oppure '.join(SET),
               nemico='senza resistenze, Atto 3', nota='DPS di un singolo spettro calcolato da PoB2 0.27 con il tuo build. Le abilità che PoB2 non sa calcolare non contano.'),
     mediana_dps=round(med, 1), attuale=att, spettri=righe), open(out, 'w'), ensure_ascii=False, separators=(',', ':'))

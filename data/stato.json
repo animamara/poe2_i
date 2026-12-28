@@ -1,11 +1,11 @@
 {
  "schema": "stato/v1",
- "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (27/12 21:58, PoB2 0.28)",
- "decodificato_il": "2026-12-27T21:00:53.410896Z",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (28/12 20:27, PoB2 0.28)",
+ "decodificato_il": "2026-12-28T20:32:56.297760Z",
  "personaggio": {
   "classe": "Witch",
   "ascendenza": "Infernalist",
-  "livello": 45,
+  "livello": 47,
   "versione_albero": "1_0",
   "nome": "Eliha",
   "lega": "Conquerors of Wraeclast"
@@ -33,25 +33,26 @@
  },
  "dps_abilita_principale": {
   "TotalDPS": 0.0,
-  "CombinedDPS": 0.0,
+  "CombinedDPS": null,
   "FullDPS": 0.0
  },
  "difese": {
-  "vita": 723.0,
+  "vita": 747.0,
   "scudo_energia": 698.0,
-  "mana": 448.0,
+  "mana": 456.0,
   "armatura": 329.0,
   "evasione": 65.0,
   "res_fuoco": 67.0,
   "res_freddo": 72.0,
   "res_fulmine": 75.0,
   "res_caos": 0.0,
-  "ehp_totale": 2992.751187461
+  "ehp_totale": 2995.744904588
  },
  "spirito": {
   "totale": 234.0,
-  "libero": null,
-  "nota": "Totale da PoB2. PoB2 dice 11 libero (conta lo spettro, non gli Skeletal Warrior): valore reale mancante, inseriscilo in Configurazione."
+  "libero": 0,
+  "libero_origine": "in gioco (Giuseppe, 28/12): «0, vado in pareggio» con tutta la squadra attiva",
+  "nota": "Totale da PoB2. In gioco lo Spirito libero è 0 (28/12); PoB2 dice -1 (Plague Harvester 84, Adorned Miscreation 71, Vaal Guard 50, Raging Spirits 30; non conta gli Skeletal Warrior)."
  },
  "attributi": {
   "for": 64.0,
@@ -66,7 +67,7 @@
    "gemme": [
     {
      "nome": "Summon Infernal Hound",
-     "livello": 11,
+     "livello": 12,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -101,7 +102,7 @@
    "gemme": [
     {
      "nome": "Demon Magus",
-     "livello": 11,
+     "livello": 12,
      "qualita": 0,
      "attiva": true,
      "supporto": false
@@ -163,109 +164,18 @@
    "attivo": true,
    "gemme": [
     {
-     "nome": "Spectre: Plague Harvester",
-     "livello": 10,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Brutality II",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Minion Splash I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Elemental Army",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Flame Wall",
-     "livello": 10,
-     "qualita": 5,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Prolonged Duration I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Magnified Area I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Spectre: Adorned Scarab",
+     "nome": "Spectre: Vaal Guard",
      "livello": 9,
      "qualita": 0,
      "attiva": true,
      "supporto": false
     },
     {
-     "nome": "Rapid Attacks I",
+     "nome": "Multishot II",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
      "supporto": true
-    },
-    {
-     "nome": "Elemental Armament II",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Brutality II",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Raging Spirits",
-     "livello": 10,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": false
     },
     {
      "nome": "Elemental Armament I",
@@ -276,69 +186,6 @@
     },
     {
      "nome": "Feeding Frenzy I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Fireball",
-     "livello": 9,
-     "qualita": 10,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Controlled Destruction",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Considered Casting",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Unleash",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    }
-   ]
-  },
-  {
-   "etichetta": "",
-   "slot": null,
-   "attivo": true,
-   "gemme": [
-    {
-     "nome": "Skeletal Arsonist",
-     "livello": 9,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": false
-    },
-    {
-     "nome": "Multishot I",
-     "livello": 1,
-     "qualita": 0,
-     "attiva": true,
-     "supporto": true
-    },
-    {
-     "nome": "Elemental Armament I",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -387,6 +234,104 @@
    "attivo": true,
    "gemme": [
     {
+     "nome": "Spectre: Adorned Miscreation",
+     "livello": 9,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Rapid Attacks I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Armament II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Brutality II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Raging Spirits",
+     "livello": 11,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Elemental Armament II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Feeding Frenzy I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Fireball",
+     "livello": 9,
+     "qualita": 10,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Unleash",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Considered Casting",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Controlled Destruction",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
      "nome": "Incinerate",
      "livello": 9,
      "qualita": 0,
@@ -402,6 +347,69 @@
     },
     {
      "nome": "Searing Flame II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Flame Wall",
+     "livello": 10,
+     "qualita": 5,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Prolonged Duration I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Magnified Area I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spectre: Plague Harvester",
+     "livello": 10,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Brutality II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Minion Splash I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Army",
      "livello": 1,
      "qualita": 0,
      "attiva": true,
@@ -687,18 +695,17 @@
   ],
   "Charm 2": [
    "Rarity: MAGIC",
-   "Herbal Silver Charm of the Apprentice",
-   "Unique ID: 53d50e1c8d1287ed4f72a810bea8886e8571b3ea0e762f6330f5845579056a52",
+   "Antidote Charm of the Continuous",
+   "Unique ID: f9c7bf7ec8d7de4e398dfd63e4c466af8efd0d8bc87313166931faddd2009c8c",
    "Crafted: true",
-   "Prefix: {range:0.25}CharmGainLifeOnUse1",
-   "Suffix: {range:0}FlaskChargesUsed1",
-   "Item Level: 19",
+   "Prefix: None",
+   "Suffix: {range:0.286}FlaskChargesAddedIncreasePercent2_",
+   "Item Level: 38",
    "Quality: 0",
-   "LevelReq: 10",
+   "LevelReq: 24",
    "Implicits: 1",
-   "Used when you are affected by a Slow",
-   "{tags:charm,resource,life}{prefix}{range:0.25}Recover (8-12) Life when Used",
-   "{tags:flask}{suffix}{range:0}(15-17)% reduced Charges per use"
+   "Used when you become Poisoned",
+   "{tags:flask}{suffix}{range:0.285714}(31-38)% increased Charges gained"
   ],
   "Flask 1": [
    "Rarity: MAGIC",
@@ -923,28 +930,28 @@
   "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
   "valori": {},
   "mancanti": [
-   "tutti i valori in gioco al liv. 45"
+   "tutti i valori in gioco al liv. 47"
   ]
  },
  "discrepanze_pob2": [
   {
    "campo": "dps:Summon Infernal Hound",
-   "pob2": 155.2,
+   "pob2": 177.7,
    "gioco": null,
    "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
   },
   {
    "campo": "spirito_libero",
-   "pob2": 11,
+   "pob2": -1,
    "gioco": null,
    "nota": "PoB2 conta lo spettro (84) ma non gli Skeletal Warrior: serve il valore in gioco"
   }
  ],
  "difese_effettive": {
-  "vita": 723,
+  "vita": 747,
   "scudo_energia": 698,
   "armatura": 329,
-  "riduzione_fisica_pct": 47,
+  "riduzione_fisica_pct": 45,
   "res_fuoco": 67,
   "res_freddo": 72,
   "res_fulmine": 75,
@@ -1015,21 +1022,21 @@
  ],
  "aggiornato": "2026-12-25",
  "ricalcolo_pob2": {
-  "data": "2026-12-27 export code_12122026.txt (21:58)",
+  "data": "2026-12-28 export code_12122026.txt (20:27)",
   "config": "PoB2 0.28 (patch 1.0.1), Atto 3 (-20% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
   "dps": {
-   "Summon Infernal Hound": 155.16,
-   "Skeletal Warrior": 17.18,
-   "Spectre: Plague Harvester": 306.24,
-   "Flame Wall": 66.64,
-   "Spectre: Adorned Scarab": 248.91,
-   "Raging Spirits": 247.58,
-   "Fireball": 813.19,
-   "Skeletal Arsonist": 76.43,
-   "Spark": 435.17,
-   "Incinerate": 172.9
+   "Summon Infernal Hound": 177.71,
+   "Skeletal Warrior": 15.9,
+   "Spectre: Vaal Guard": 446.89,
+   "Spark": 463.61,
+   "Spectre: Adorned Miscreation": 262.66,
+   "Raging Spirits": 320.56,
+   "Fireball": 865.89,
+   "Incinerate": 183.0,
+   "Flame Wall": 66.29,
+   "Spectre: Plague Harvester": 302.36
   },
-  "nota": "Export liv. 45 (27/12 sera): Havoc Visor +2 servitori, Incinerate, Demon Magus con 3 incantesimi."
+  "nota": "Export liv. 47 (28/12): Adorned Miscreation e Vaal Guard al posto di Scarab e Skeletal Arsonist."
  },
  "dps_gioco": {
   "dps:Spark": null,
@@ -1038,10 +1045,10 @@
   "dps:Flame Wall": null,
   "dps:Raging Spirits": null,
   "dps:Skeletal Warrior": null,
-  "dps:Skeletal Arsonist": null,
   "dps:Summon Infernal Hound": null,
   "dps:Spectre: Plague Harvester": null,
-  "dps:Spectre: Adorned Scarab": null,
+  "dps:Spectre: Adorned Miscreation": null,
+  "dps:Spectre: Vaal Guard": null,
   "origine": "nessuno screenshot dopo il 18/12"
  },
  "schermata_gioco_ultima": {
@@ -1080,14 +1087,14 @@
   "origine": "non nel file di export"
  },
  "confronto_precedente": {
-  "data_prima": "2026-12-27 pomeriggio (liv. 44)",
+  "data_prima": "2026-12-27 sera (liv. 45)",
   "prima": {
-   "livello": 45,
+   "livello": 47,
    "difese": {
-    "vita": 723,
+    "vita": 747,
     "scudo_energia": 698,
     "armatura": 329,
-    "riduzione_fisica_pct": 47,
+    "riduzione_fisica_pct": 45,
     "res_fuoco": 67,
     "res_freddo": 72,
     "res_fulmine": 75,
@@ -1096,25 +1103,25 @@
     "origine": "PoB2 0.28 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
    },
    "dps_pob2": {
-    "Summon Infernal Hound": 155.16,
-    "Skeletal Warrior": 17.18,
-    "Spectre: Plague Harvester": 306.24,
-    "Flame Wall": 66.64,
-    "Spectre: Adorned Scarab": 248.91,
-    "Raging Spirits": 247.58,
-    "Fireball": 813.19,
-    "Skeletal Arsonist": 76.43,
-    "Spark": 435.17,
-    "Incinerate": 172.9
+    "Summon Infernal Hound": 177.71,
+    "Skeletal Warrior": 15.9,
+    "Spectre: Vaal Guard": 446.89,
+    "Spark": 463.61,
+    "Spectre: Adorned Miscreation": 262.66,
+    "Raging Spirits": 320.56,
+    "Fireball": 865.89,
+    "Incinerate": 183.0,
+    "Flame Wall": 66.29,
+    "Spectre: Plague Harvester": 302.36
    }
   },
   "dopo": {
-   "livello": 45,
+   "livello": 47,
    "difese": {
-    "vita": 723,
+    "vita": 747,
     "scudo_energia": 698,
     "armatura": 329,
-    "riduzione_fisica_pct": 47,
+    "riduzione_fisica_pct": 45,
     "res_fuoco": 67,
     "res_freddo": 72,
     "res_fulmine": 75,
@@ -1123,16 +1130,16 @@
     "origine": "PoB2 0.28 con penalità Atto 3 (-20%), nessuno screenshot nuovo"
    },
    "dps_pob2": {
-    "Summon Infernal Hound": 155.16,
-    "Skeletal Warrior": 17.18,
-    "Spectre: Plague Harvester": 306.24,
-    "Flame Wall": 66.64,
-    "Spectre: Adorned Scarab": 248.91,
-    "Raging Spirits": 247.58,
-    "Fireball": 813.19,
-    "Skeletal Arsonist": 76.43,
-    "Spark": 435.17,
-    "Incinerate": 172.9
+    "Summon Infernal Hound": 177.71,
+    "Skeletal Warrior": 15.9,
+    "Spectre: Vaal Guard": 446.89,
+    "Spark": 463.61,
+    "Spectre: Adorned Miscreation": 262.66,
+    "Raging Spirits": 320.56,
+    "Fireball": 865.89,
+    "Incinerate": 183.0,
+    "Flame Wall": 66.29,
+    "Spectre: Plague Harvester": 302.36
    }
   }
  },
@@ -1182,21 +1189,35 @@
    "Elemental Army"
   ],
   "spirito_pob2": 84,
-  "dps_pob2": 306.2,
+  "dps_pob2": 302.4,
   "origine": "export PoB2 25/12"
  },
  "spettri": [
   {
-   "mostro": "Adorned Scarab",
+   "mostro": "Adorned Miscreation",
+   "id_pob2": "Metadata/Monsters/IgguranRaider/BladeStalker",
    "gemma_livello": 9,
    "supporti": [
     "Rapid Attacks I",
     "Elemental Armament II",
     "Brutality II"
    ],
-   "spirito_gioco": 58,
-   "dps_pob2": 248.9,
-   "origine": "export PoB2 25/12 (l'import di PoB2 lo registra come un secondo Plague Harvester: corretto in Scarab)"
+   "spirito_pob2": 71,
+   "dps_pob2": 262.7,
+   "origine": "export PoB2 28/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)"
+  },
+  {
+   "mostro": "Vaal Guard (granate)",
+   "id_pob2": "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving",
+   "gemma_livello": 9,
+   "supporti": [
+    "Multishot II",
+    "Elemental Armament I",
+    "Feeding Frenzy I"
+   ],
+   "spirito_pob2": 50,
+   "dps_pob2": 446.9,
+   "origine": "export PoB2 28/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)"
   }
  ]
 }

@@ -8,7 +8,7 @@
   "spectre": {
    "classe": 2,
    "n": 3,
-   "perche": "La tua prima linea: a liv. 11 306 → 365, stesso Spirito. Serve una gemma grezza XI."
+   "perche": "La tua prima linea: a liv. 11 302 → 361, stesso Spirito. Serve una gemma grezza XI."
   },
   "scarab": {
    "classe": 2,
@@ -18,23 +18,23 @@
   "fireball": {
    "classe": 3,
    "n": 3,
-   "perche": "Fireball liv. 10: 813 → 921. Serve una gemma grezza X."
+   "perche": "Fireball liv. 10: 866 → 981. Serve una gemma grezza X."
   },
   "wall": {
    "classe": 3,
    "n": 2,
-   "perche": "Flame Wall liv. 11 alza anche Spark (435 → 459) e Fireball (813 → 835). Serve una gemma grezza XI."
+   "perche": "Flame Wall liv. 11 alza anche Spark (464 → 489) e Fireball (866 → 889). Serve una gemma grezza XI."
   },
   "spark": {
    "classe": 3,
    "n": 5,
-   "perche": "Spark liv. 11: 435 → 467. Serve una gemma grezza XI."
+   "perche": "Spark liv. 11: 464 → 497. Serve una gemma grezza XI."
   },
   "ph_rapid": {
    "classe": 3,
    "n": 3,
    "servitore": "spectre",
-   "perche": "Per un Plague Harvester usato per il danno: 306 → 350, ma perde le resistenze di Elemental Army (vita effettiva −20%)."
+   "perche": "Per un Plague Harvester usato per il danno: 302 → 346, ma perde le resistenze di Elemental Army (vita effettiva −20%)."
   },
   "scarab_la": {
    "classe": 3,
@@ -45,13 +45,13 @@
   "rs": {
    "classe": 3,
    "n": 6,
-   "perche": "Raging Spirits liv. 11: 248 → 296 per spirito. Serve una gemma grezza XI."
+   "perche": "Raging Spirits liv. 12: 321 → 377 per spirito. Serve una gemma grezza XII."
   },
   "p-manab": {
    "classe": 4,
    "n": 2,
    "guadagno": "più rigenerazione mana (PoB2)",
-   "perche": "Il mana basta: rigeneri 53,4 al secondo, Spark ne consuma 32,4. Il Demon Magus spende il tuo mana: guarda il riquadro Mana."
+   "perche": "Il mana basta: rigeneri 54,4 al secondo, Spark ne consuma 32,4. Il Demon Magus spende il tuo mana: guarda il riquadro Mana."
   },
   "p-int": {
    "no": "hai 82 Intelligenza: bastano anche per le gemme a liv. 12 (82)"
@@ -76,7 +76,7 @@
    "classe": 3,
    "n": 3,
    "servitore": "spectre",
-   "guadagno": "Vita effettiva 4.727 → 5.803 (+23%), DPS 306 → 189 (PoB2)",
+   "guadagno": "Vita effettiva 4.663 → 5.726 (+23%), DPS 302 → 186 (PoB2)",
    "perche": "Per un Plague Harvester usato come tank: al posto di Elemental Army."
   },
   "scarab_ms": {
@@ -90,7 +90,7 @@
    "classe": 4,
    "n": 1,
    "servitore": "rs",
-   "perche": "Terzo castone sui Raging Spirits: 248 → 337 per spirito. Chiede Forza.",
+   "perche": "Terzo castone sui Raging Spirits: 321 → 438 per spirito. Chiede Forza.",
    "altre": [
     [
      "Rapid Attacks I",
@@ -107,19 +107,19 @@
    "classe": 2,
    "n": 0,
    "servitore": "spectre",
-   "perche": "Hai già la gemma: il Plague Harvester passa da 306 a 400 senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
+   "perche": "Hai già la gemma: il Plague Harvester passa da 302 a 373 senza perdere difesa (Elemental Army resta). DA VERIFICARE quanti tipi di servitori conta il gioco."
   },
   "p-smd2": {
    "classe": 3,
    "n": 1,
    "mostra": "dps:Spectre: Plague Harvester",
-   "perche": "3 punti che alzano tutto il danno: servitori +23% (Plague Harvester 306 → 375), Spark +9%."
+   "perche": "3 punti che alzano tutto il danno: servitori +23% (Vaal Guard 447 → 547, Plague Harvester 302 → 371), Spark +9%."
   },
   "hound_ms_brut2": {
    "classe": 3,
    "n": 5,
    "servitore": "hound",
-   "guadagno": "DPS 155 → 394, vita effettiva 4.579 → 2.748 (PoB2)",
+   "guadagno": "DPS 178 → 451, vita effettiva 5.121 → 3.072 (PoB2)",
    "perche": "Solo se il segugio non muore più spesso: Meat Shield II lo tiene vivo, Brutality II gli dà più del doppio del danno."
   },
   "scarab10": {
@@ -130,7 +130,7 @@
   "fireball10": {
    "classe": 3,
    "n": 3,
-   "perche": "813 → 921. Serve una gemma grezza X."
+   "perche": "866 → 981. Serve una gemma grezza X."
   },
   "warrior10": {
    "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
@@ -155,7 +155,7 @@
   "fireball_fa": {
    "classe": 3,
    "n": 7,
-   "perche": "Fire Attunement al posto di Unleash: 813 → 825 e il costo in mana torna normale. Unleash ti costa il 50% di mana in più per l'1,5%."
+   "perche": "Fire Attunement al posto di Unleash: 866 → 872 e il costo in mana torna normale. Unleash ti costa il 50% di mana in più per meno dell'1%."
   },
   "fw_ignite2": {
    "no": "Magnified Area allarga il muro: per i proiettili conta più del danno del muro"
@@ -185,12 +185,12 @@
   "spectre11": {
    "classe": 2,
    "n": 3,
-   "perche": "La tua prima linea: 306 → 365, stesso Spirito. Serve una gemma grezza XI."
+   "perche": "La tua prima linea: 302 → 361, stesso Spirito. Serve una gemma grezza XI."
   },
   "spark11": {
    "classe": 3,
    "n": 5,
-   "perche": "435 → 467. Serve una gemma grezza XI."
+   "perche": "464 → 497. Serve una gemma grezza XI."
   },
   "rs11": {
    "classe": 3,
@@ -213,37 +213,37 @@
   "spectre12": {
    "classe": 2,
    "n": 4,
-   "perche": "306 → 418. Dal liv. 46."
+   "perche": "302 → 414. Serve una gemma grezza XII."
   },
   "wall11": {
    "classe": 3,
    "n": 2,
-   "perche": "Rinforza i proiettili: Spark 435 → 459, Fireball 813 → 835. Serve una gemma grezza XI."
+   "perche": "Rinforza i proiettili: Spark 464 → 489, Fireball 866 → 889. Serve una gemma grezza XI."
   },
   "wall12": {
    "classe": 3,
    "n": 4,
-   "perche": "Spark 435 → 483, Fireball 813 → 858. Dal liv. 46."
+   "perche": "Spark 464 → 514, Fireball 866 → 914. Serve una gemma grezza XII."
   },
   "fireball11": {
    "classe": 3,
    "n": 4,
-   "perche": "813 → 1.045. Serve una gemma grezza XI."
+   "perche": "866 → 1.113. Serve una gemma grezza XI."
   },
   "fireball12": {
    "classe": 3,
-   "n": 4,
-   "perche": "813 → 1.181. Dal liv. 46."
+   "n": 5,
+   "perche": "866 → 1.257. Serve una gemma grezza XII."
   },
   "spark12": {
    "classe": 3,
    "n": 6,
-   "perche": "435 → 506. Dal liv. 46."
+   "perche": "464 → 539. Serve una gemma grezza XII."
   },
   "rs12": {
    "classe": 3,
-   "n": 7,
-   "perche": "248 → 347 per spirito. Dal liv. 46."
+   "n": 6,
+   "perche": "321 → 377 per spirito. Serve una gemma grezza XII."
   },
   "warrior12": {
    "no": "alzare la gemma non cambia il DPS in PoB2: non investire sui Warrior"
@@ -257,7 +257,7 @@
    "classe": 4,
    "n": 4,
    "servitore": "hound",
-   "guadagno": "DPS 155 → 172, vita effettiva 4.579 → 4.227 (PoB2)",
+   "guadagno": "DPS 178 → 196, vita effettiva 5.121 → 4.727 (PoB2)",
    "perche": "Meat Shield II protegge di più: tienilo."
   },
   "arson_tolto": {
@@ -268,22 +268,22 @@
   "inc": {
    "classe": 3,
    "n": 8,
-   "perche": "Incinerate liv. 10: 173 → 206 (danno nel tempo). Serve una gemma grezza X."
+   "perche": "Incinerate liv. 10: 183 → 218 (danno nel tempo). Serve una gemma grezza X."
   },
   "inc10": {
    "classe": 3,
    "n": 8,
-   "perche": "173 → 206 (danno nel tempo, PoB2). Serve una gemma grezza X."
+   "perche": "183 → 218 (danno nel tempo, PoB2). Serve una gemma grezza X."
   },
   "inc11": {
    "classe": 3,
    "n": 9,
-   "perche": "173 → 244. Serve una gemma grezza XI."
+   "perche": "183 → 258. Serve una gemma grezza XI."
   },
   "inc12": {
    "classe": 4,
    "n": 6,
-   "perche": "173 → 288. Dal liv. 46."
+   "perche": "183 → 304. Serve una gemma grezza XII."
   },
   "inc_sf_wild": {
    "classe": 4,
@@ -296,10 +296,10 @@
    "perche": "PoB2 0.28 non calcola Wildfire né Burgeon I su Incinerate (risulta come togliere il supporto): dato mancante, DA VERIFICARE in gioco."
   },
   "inc_cc_wild": {
-   "no": "Considered Casting vale +35% su Incinerate in PoB2 (128 → 173): toglierlo costa di più di quanto PoB2 sappia calcolare per Wildfire"
+   "no": "Considered Casting vale +35% su Incinerate in PoB2 (136 → 183): tienilo"
   },
   "inc_cc_burg": {
-   "no": "Considered Casting vale +35% su Incinerate in PoB2 (128 → 173): tienilo"
+   "no": "Considered Casting vale +35% su Incinerate in PoB2 (136 → 183): tienilo"
   },
   "inc_3_wild": {
    "classe": 4,
@@ -309,7 +309,128 @@
   "inc_3_fa": {
    "classe": 4,
    "n": 2,
-   "perche": "Terzo castone su Incinerate: 173 → 187 (PoB2). Chiede Forza."
+   "perche": "Terzo castone su Incinerate: 183 → 198 (PoB2). Chiede Forza."
+  },
+  "spectre13": {
+   "classe": 2,
+   "n": 5,
+   "perche": "302 → 481. Dal liv. 52."
+  },
+  "misc": {
+   "classe": 2,
+   "n": 2,
+   "perche": "Prima linea con il Plague Harvester: a liv. 10 263 → 313 e vita effettiva 2.664 → 3.025. Serve una gemma grezza X."
+  },
+  "misc10": {
+   "classe": 2,
+   "n": 2,
+   "perche": "Prima linea: 263 → 313 e vita effettiva 2.664 → 3.025. Serve una gemma grezza X."
+  },
+  "misc11": {
+   "classe": 2,
+   "n": 4,
+   "perche": "263 → 378 e più vita. Serve una gemma grezza XI."
+  },
+  "misc12": {
+   "classe": 2,
+   "n": 5,
+   "perche": "263 → 435. Serve una gemma grezza XII."
+  },
+  "misc13": {
+   "classe": 2,
+   "n": 6,
+   "perche": "263 → 506. Dal liv. 52."
+  },
+  "vg": {
+   "classe": 3,
+   "n": 1,
+   "perche": "Vaal Guard liv. 10: 447 → 533 (granata esplosiva). Serve una gemma grezza X."
+  },
+  "vg10": {
+   "classe": 3,
+   "n": 1,
+   "perche": "447 → 533 (granata esplosiva, PoB2). Serve una gemma grezza X."
+  },
+  "vg11": {
+   "classe": 3,
+   "n": 4,
+   "perche": "447 → 634. Serve una gemma grezza XI."
+  },
+  "vg12": {
+   "classe": 3,
+   "n": 6,
+   "perche": "447 → 723. Serve una gemma grezza XII."
+  },
+  "vg13": {
+   "classe": 4,
+   "n": 7,
+   "perche": "447 → 838. Dal liv. 52."
+  },
+  "vg_ea_fa": {
+   "classe": 2,
+   "n": 1,
+   "servitore": "vaalguard",
+   "perche": "Il cambio che rende di più adesso: Fire Attunement al posto di Elemental Armament I, stesso slot di Forza, tier 1. Granata 447 → 601 (+34%)."
+  },
+  "vg_ff_army": {
+   "classe": 3,
+   "n": 2,
+   "servitore": "vaalguard",
+   "guadagno": "Vita effettiva 1.403 → 2.144, DPS 447 → 336 (PoB2)",
+   "perche": "Solo se il Vaal Guard muore spesso: sta nelle retrovie, di solito non serve."
+  },
+  "vg_ff_ms": {
+   "classe": 4,
+   "n": 3,
+   "servitore": "vaalguard",
+   "guadagno": "Vita effettiva 1.403 → 2.590, DPS 447 → 208 (PoB2)",
+   "perche": "Dimezza il danno: meglio Elemental Army se ti serve più vita."
+  },
+  "vg_tolto": {
+   "classe": 4,
+   "n": 5,
+   "perche": "Toglierlo libera 50 Spirito ma perdi il servitore che fa più danno, e in PoB2 anche Spark (464 → 435) e Fireball (866 → 811) scendono."
+  },
+  "wall13": {
+   "classe": 4,
+   "n": 5,
+   "perche": "Spark 464 → 546. Dal liv. 52."
+  },
+  "fireball13": {
+   "classe": 4,
+   "n": 6,
+   "perche": "866 → 1.415. Dal liv. 52."
+  },
+  "spark13": {
+   "classe": 4,
+   "n": 7,
+   "perche": "464 → 585. Dal liv. 52."
+  },
+  "rs13": {
+   "classe": 4,
+   "n": 7,
+   "perche": "321 → 444 per spirito. Dal liv. 52."
+  },
+  "inc13": {
+   "classe": 4,
+   "n": 8,
+   "perche": "183 → 356. Dal liv. 52."
+  },
+  "misc_army": {
+   "classe": 3,
+   "n": 4,
+   "servitore": "misc",
+   "guadagno": "Vita effettiva 2.664 → 3.393, +27% (PoB2)",
+   "perche": "Al posto di Brutality II: solo se la Miscreation inizia a cadere."
+  },
+  "misc_la": {
+   "classe": 3,
+   "n": 5,
+   "servitore": "misc",
+   "perche": "Lightning Attunement al posto di Brutality II: 263 → 311 in PoB2. Chiede uno slot di Destrezza invece di Forza."
+  },
+  "misc_muster": {
+   "no": "Muster ce l'hai una volta sola: sul Plague Harvester rende di più (302 → 373)"
   }
  }
 }

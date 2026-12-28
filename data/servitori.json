@@ -6,7 +6,7 @@
   "totale_origine": "PoB2 0.28",
   "usato": null,
   "libero": null,
-  "nota": "PoB2: 234 totale, 11 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
+  "nota": "PoB2: 234 totale, -1 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
  },
  "fonti_spirito": [
   {
@@ -64,7 +64,27 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 306.24
+   "dps_pob2": 302.36
+  },
+  {
+   "id": "vaal-guard-granate",
+   "nome": "Vaal Guard granatiere (spettro)",
+   "tipo": "spettro (Bind Spectre)",
+   "ruolo": "danno a distanza (granate)",
+   "spirito": 50,
+   "spirito_origine": "PoB2 (Spectres.lua; 32 per le guide): verifica in gioco",
+   "livello": "in uso (gemma liv. 9)",
+   "dove": "Utzaal (guide)",
+   "note": "Con Multishot II, Elemental Armament I e Feeding Frenzy I. Sta nelle retrovie (Giuseppe, 28/12).",
+   "fonti": [
+    "pob2-spectres-data",
+    "rankedboost-minion-infernalist-1.0"
+   ],
+   "affidabilita": "CONFERMATO",
+   "pre_1_0": false,
+   "in_uso": true,
+   "consigliato_fase": null,
+   "dps_pob2": 446.89
   },
   {
    "id": "adorned-scarab",
@@ -73,7 +93,7 @@
    "ruolo": "prima linea, tiene lontani i nemici",
    "spirito": 58,
    "spirito_origine": "in gioco (screenshot 22/12)",
-   "livello": "in uso (gemma liv. 9)",
+   "livello": "tolto (28/12): al suo posto Adorned Miscreation",
    "dove": "Atto 2 (Keth, Serpent Clan Stronghold)",
    "note": "Con Rapid Attacks I, Elemental Armament II e Brutality II. Con il Plague Harvester fa da tank (Giuseppe, 22/12).",
    "fonti": [
@@ -81,7 +101,7 @@
    ],
    "affidabilita": "CONFERMATO",
    "pre_1_0": false,
-   "in_uso": true,
+   "in_uso": false,
    "consigliato_fase": "atto2",
    "dps_pob2": 248.91
   },
@@ -102,7 +122,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 17.18
+   "dps_pob2": 15.9
   },
   {
    "id": "unearth",
@@ -132,7 +152,7 @@
    "ruolo": "danno",
    "spirito": 47,
    "spirito_origine": "schermata di gioco 14/12 (94 per 2), totale invariato al 18/12",
-   "livello": "in uso (liv. 9)",
+   "livello": "tolti (28/12): al loro posto il Vaal Guard",
    "dove": "gemma",
    "note": "Rimontati (export 27/12) con Multishot I ed Elemental Armament I.",
    "fonti": [
@@ -141,9 +161,9 @@
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
-   "in_uso": true,
+   "in_uso": false,
    "consigliato_fase": "atto1",
-   "dps_pob2": 76.43
+   "dps_pob2": null
   },
   {
    "id": "raging-spirits",
@@ -152,9 +172,9 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 10)",
+   "livello": "in uso (liv. 11)",
    "dove": "gemma",
-   "note": "Con Elemental Armament I e Feeding Frenzy I. DPS per singolo spirito.",
+   "note": "Con Elemental Armament II e Feeding Frenzy I. DPS per singolo spirito.",
    "fonti": [
     "outputlag-witch-class-1.0",
     "metaroad-minion-army-1.0"
@@ -163,7 +183,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 247.58
+   "dps_pob2": 320.56
   },
   {
    "id": "spirits-of-solerai",
@@ -189,7 +209,7 @@
    "ruolo": "danno + esplosione",
    "spirito": null,
    "spirito_origine": "PoB2 0.28 non gli assegna un costo: verifica in gioco",
-   "livello": "in uso (liv. 11)",
+   "livello": "in uso (liv. 12)",
    "dove": "Trial of the Sekhemas",
    "note": "Con Elemental Army, Magnified Area I e Meat Shield II. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
    "fonti": [
@@ -201,7 +221,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 155.16
+   "dps_pob2": 177.71
   },
   {
    "id": "demon-magus",
@@ -327,19 +347,22 @@
   },
   {
    "id": "adorned-miscreation",
-   "nome": "Adorned Miscreation",
-   "tipo": "spettro",
-   "ruolo": "tank",
-   "spirito": null,
-   "spirito_origine": null,
-   "livello": "dato mancante",
-   "dove": "dato mancante",
-   "note": "Il tuo tank previsto: non verificato su poe2db né citato dalle fonti validate.",
-   "fonti": [],
-   "affidabilita": "DA VERIFICARE",
+   "nome": "Adorned Miscreation (spettro)",
+   "tipo": "spettro (Bind Spectre)",
+   "ruolo": "prima linea, corpo a corpo",
+   "spirito": 71,
+   "spirito_origine": "PoB2 (Spectres.lua): verifica in gioco",
+   "livello": "in uso (gemma liv. 9)",
+   "dove": "DA VERIFICARE",
+   "note": "Con Rapid Attacks I, Elemental Armament II e Brutality II (al posto dello Scarab, 28/12).",
+   "fonti": [
+    "pob2-spectres-data"
+   ],
+   "affidabilita": "CONFERMATO",
    "pre_1_0": false,
-   "in_uso": false,
-   "consigliato_fase": null
+   "in_uso": true,
+   "consigliato_fase": null,
+   "dps_pob2": 262.66
   },
   {
    "id": "skeletal-sniper",
