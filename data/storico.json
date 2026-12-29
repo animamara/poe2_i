@@ -448,6 +448,53 @@
    "cosa": "Liv. 47: Adorned Miscreation al posto dello Scarab, Vaal Guard granatiere al posto degli Skeletal Arsonist; Infernal Hound e Demon Magus 12, Raging Spirits 11 con Elemental Armament II.",
    "perche": "Nuovo export di Giuseppe (28/12). Valori solo PoB2.",
    "fonti": []
+  },
+  {
+   "id": "2026-12-29-fonti",
+   "data": "2026-12-29",
+   "sezione": "fonti",
+   "cosa": "Riverificate le 4 guide in uso, le 2 del crafting e le fonti ufficiali: nessuna scaduta. Hotfix 6 e 7 della 1.0.1 (29/12): il 7 corregge un crash, il testo del 6 non è ancora leggibile. 5 guide nuove in archivio, nessuna batte le 4 in uso.",
+   "perche": "Attività pianificata del martedì",
+   "fonti": [
+    "metaroad-minion-army-1.0",
+    "mobalytics-aaron-levelling",
+    "rankedboost-minion-infernalist-1.0",
+    "outputlag-witch-class-1.0",
+    "ggg-patch-1.0.1-hotfix"
+   ]
+  },
+  {
+   "id": "2026-12-29-metaroad",
+   "data": "2026-12-29",
+   "sezione": "piano",
+   "cosa": "Metaroad aggiornata alla 1.0.1: Muster al posto di Chaos Attunement sulle Vaal Guard, Volcano di nuovo utilizzabile, Storm Mage al posto del Reaver, Demon Magus con Detonate Dead e Living Bomb nelle mappe. Vulnerability resta sconsigliata per la build a fuoco.",
+   "perche": "Aggiornamento della guida del 26/12",
+   "fonti": [
+    "metaroad-minion-army-1.0"
+   ]
+  },
+  {
+   "id": "2026-12-29-swarm",
+   "data": "2026-12-29",
+   "sezione": "piano",
+   "cosa": "Tolto il consiglio di Feeding Frenzy su Ravenous Swarm: dalla 1.0.1 lo sciame conta come servitore non danneggiabile.",
+   "perche": "Patch 1.0.1, confermata su poe2db e Metaroad",
+   "fonti": [
+    "ggg-patch-1.0.1",
+    "poe2db-nodi-1.0.1",
+    "metaroad-minion-army-1.0"
+   ]
+  },
+  {
+   "id": "2026-12-29-stato",
+   "data": "2026-12-29",
+   "sezione": "piano",
+   "cosa": "Piano riallineato al liv. 47: Demon Magus e Vaal Guard segnati come fatti, prossima ascendenza Altered Flesh (alternativa Beidat's Will), res. al fuoco al 67%, Spirito libero 0.",
+   "perche": "Il piano era fermo al liv. 33",
+   "fonti": [
+    "metaroad-minion-army-1.0",
+    "rankedboost-minion-infernalist-1.0"
+   ]
   }
  ]
 }

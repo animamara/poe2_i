@@ -1,6 +1,6 @@
 {
  "schema": "consulta_guide/v1",
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-29",
  "nota": "Le guide danno tappe o atti, non ogni livello. Dove c'è solo l'atto, i livelli della fascia sono una mia approssimazione.",
  "limiti": [
   "Metaroad: le tabelle dei supporti non si caricano; uso il testo della guida.",
@@ -92,8 +92,8 @@
       "Arcane Surge",
       "Rapid Casting I"
      ],
-     "nota": "Al posto di Volcano. Tieni la gemma al liv. 5 o meno.",
-     "v": "usa"
+     "nota": "Serviva al posto di Volcano: dal 26/12 la guida non la indica più, perché Volcano è stato corretto.",
+     "v": "cita"
     },
     {
      "g": "metaroad-minion-army-1.0",
@@ -101,8 +101,8 @@
      "a": 100,
      "tappa": "dal liv. 10",
      "sup": [],
-     "nota": "Ogni lancio evoca due Raging Spirits. Tieni la gemma al liv. 5 o meno.",
-     "v": "usa"
+     "nota": "Ogni lancio evoca due Raging Spirits. Dal 26/12 la guida torna a Volcano, che la 1.0.0c ha corretto.",
+     "v": "cita"
     },
     {
      "g": "mobalytics-aaron-levelling",
@@ -145,8 +145,10 @@
    "k": "g:Volcano",
    "ruolo": {
     "testo": "Crea i Raging Spirits",
-    "origine": "dedotto",
-    "da": null
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0"
+    ]
    },
    "righe": [
     {
@@ -157,22 +159,31 @@
      "sup": [
       "Overabundance I"
      ],
-     "nota": "La guida dice che nella 1.0 è difettoso e consiglia Flame Wall al suo posto.",
-     "v": "lascia"
+     "nota": "Di nuovo consigliato: la 1.0.0c ha corretto il lancio troppo lento.",
+     "v": "usa"
     },
     {
      "g": "metaroad-minion-army-1.0",
      "da": 40,
-     "a": 100,
+     "a": 64,
      "tappa": "Atto 4, liv. 40",
      "sup": [
+      "Overabundance I",
       "Mobility"
      ],
-     "nota": "Vale lo stesso avviso: finché è difettoso, Flame Wall.",
+     "nota": null,
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [],
+     "nota": "Esce dalla barra: i Raging Spirits li crea il Demon Magus.",
      "v": "lascia"
     }
-   ],
-   "avviso": "Le note della 1.0.0c elencano Volcano tra le correzioni: l'avviso di Metaroad potrebbe essere superato. Da provare in gioco."
+   ]
   },
   {
    "nome": "Unearth",
@@ -267,13 +278,22 @@
     {
      "g": "metaroad-minion-army-1.0",
      "da": 15,
-     "a": 100,
+     "a": 39,
      "tappa": "Atto 2, liv. 15",
      "sup": [
       "Potent Exposure"
      ],
      "nota": "Su nemici rari e boss, prima di Pain Offering.",
      "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4, liv. 40",
+     "sup": [],
+     "nota": "Sostituita da Vulnerability quando hai le Vaal Guard.",
+     "v": "lascia"
     },
     {
      "g": "mobalytics-aaron-levelling",
@@ -433,6 +453,15 @@
       "Ritualistic Curse"
      ],
      "nota": "Sui boss al posto di Frost Bomb. Lanciala presto, dove il nemico sta per arrivare.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 40,
+     "a": 100,
+     "tappa": "Atto 4, liv. 40",
+     "sup": [],
+     "nota": "Al posto di Frost Bomb quando hai le Vaal Guard.",
      "v": "usa"
     },
     {
@@ -596,6 +625,15 @@
      "v": "usa"
     },
     {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [],
+     "nota": "Lanciato dal Demon Magus insieme a Living Bomb, per creare i Raging Spirits.",
+     "v": "usa"
+    },
+    {
      "g": "outputlag-witch-class-1.0",
      "da": 22,
      "a": 100,
@@ -603,6 +641,29 @@
      "sup": [],
      "nota": "Indica solo quando si sblocca.",
      "v": "cita"
+    }
+   ]
+  },
+  {
+   "nome": "Living Bomb",
+   "gruppo": "incantesimi",
+   "k": "g:Living Bomb",
+   "ruolo": {
+    "testo": "Fuoco sul nemico: crea i Raging Spirits",
+    "origine": "guida",
+    "da": [
+     "metaroad-minion-army-1.0"
+    ]
+   },
+   "righe": [
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [],
+     "nota": "Lanciata dal Demon Magus insieme a Detonate Dead, per creare i Raging Spirits.",
+     "v": "usa"
     }
    ]
   },
@@ -618,9 +679,9 @@
    "righe": [
     {
      "g": "metaroad-minion-army-1.0",
-     "da": 35,
-     "a": 100,
-     "tappa": "Atto 3, liv. 35",
+     "da": 36,
+     "a": 64,
+     "tappa": "Atto 3, liv. 36",
      "sup": [],
      "nota": "Lanciata dal Demon Magus.",
      "v": "usa"
@@ -1039,6 +1100,15 @@
      "v": "usa"
     },
     {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [],
+     "nota": "Dal 26/12 al posto dello Skeletal Reaver. Nessun supporto indicato.",
+     "v": "usa"
+    },
+    {
      "g": "outputlag-witch-class-1.0",
      "da": 41,
      "a": 100,
@@ -1064,11 +1134,9 @@
      "da": 65,
      "a": 100,
      "tappa": "mappe",
-     "sup": [
-      "Minion Splash II"
-     ],
-     "nota": "Più avanti Rapid Attacks II al suo posto, se la cintura dà Melee Splash ai servitori.",
-     "v": "usa"
+     "sup": [],
+     "nota": "Dal 26/12 la guida lo sostituisce con lo Skeletal Storm Mage.",
+     "v": "lascia"
     },
     {
      "g": "outputlag-witch-class-1.0",
@@ -1214,7 +1282,7 @@
     {
      "g": "metaroad-minion-army-1.0",
      "da": 15,
-     "a": 34,
+     "a": 35,
      "tappa": "Atto 2, prima prova",
      "sup": [],
      "nota": "Incantesimi: Thunderstorm ed Entangle.",
@@ -1222,11 +1290,20 @@
     },
     {
      "g": "metaroad-minion-army-1.0",
-     "da": 35,
-     "a": 100,
-     "tappa": "Atto 3, liv. 35",
+     "da": 36,
+     "a": 64,
+     "tappa": "Atto 3, liv. 36",
      "sup": [],
      "nota": "Aggiunge Bonestorm.",
+     "v": "usa"
+    },
+    {
+     "g": "metaroad-minion-army-1.0",
+     "da": 65,
+     "a": 100,
+     "tappa": "mappe",
+     "sup": [],
+     "nota": "Lancia Detonate Dead e Living Bomb per creare i Raging Spirits.",
      "v": "usa"
     },
     {
@@ -1384,9 +1461,9 @@
      "a": 100,
      "tappa": "Atto 3, liv. 30",
      "sup": [
-      "Feeding Frenzy I"
+      "Rapid Attacks I"
      ],
-     "nota": null,
+     "nota": "Più avanti Overabundance I, poi Heft.",
      "v": "usa"
     },
     {
@@ -1422,7 +1499,8 @@
      "nota": "Lo indica nella strada caos, dall'Atto 1.",
      "v": "cita"
     }
-   ]
+   ],
+   "avviso": "Dalla 1.0.1 conta come servitore non danneggiabile: Feeding Frenzy non vale su di lui, anche se RankedBoost lo elenca ancora."
   },
   {
    "nome": "Vaal Guard",
@@ -1445,9 +1523,9 @@
       "Feeding Frenzy I",
       "Brutality II",
       "Multishot II",
-      "Chaos Attunement"
+      "Muster"
      ],
-     "nota": "Lega quella che lancia Explosive Grenade, a Utzaal, non le altre due.",
+     "nota": "32 Spirito per la guida. Lega quella che lancia Explosive Grenade, a Utzaal, non le altre due.",
      "v": "usa"
     },
     {

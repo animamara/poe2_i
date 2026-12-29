@@ -1,12 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v5.26 · 28/12/2026",
- "id": "2026-12-28-v5.26",
+ "versione": "v5.27 · 29/12/2026",
+ "id": "2026-12-29-v5.27",
  "novita": [
-  "Nuovo export del 28/12 (liv. 47): Adorned Miscreation al posto dello Scarab, Vaal Guard granatiere al posto degli Skeletal Arsonist. Spirito libero in gioco: 0",
-  "Confronto PoB2: Miscreation 263 DPS e vita effettiva 2.664 (Scarab 244 e 2.401); Vaal Guard 447 DPS con la granata, ma vita effettiva 1.403",
-  "Vaal Guard: Fire Attunement al posto di Elemental Armament I lo porta a 601 (stesso slot di Forza)",
-  "Gemme: card nuove per Adorned Miscreation e Vaal Guard, con i supporti provati in PoB2",
-  "Fasce: ora sei in 46-50 (gemme fino a liv. 12); dopo, 51-55"
+  "Controllo fonti del martedì: nessuna guida scaduta, nessuna guida nuova batte le 4 in uso",
+  "Metaroad è passata alla 1.0.1: Muster sulle Vaal Guard, Volcano di nuovo utilizzabile, Living Bomb confermata sul Demon Magus",
+  "Ravenous Swarm: Feeding Frenzy non vale più su di lui dalla 1.0.1, consiglio tolto",
+  "Consigli per atto riallineati al liv. 47; prossima ascendenza: Altered Flesh"
  ]
 }

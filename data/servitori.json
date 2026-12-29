@@ -1,12 +1,12 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-29",
  "spirito": {
   "totale": 234,
   "totale_origine": "PoB2 0.28",
   "usato": null,
-  "libero": null,
-  "nota": "PoB2: 234 totale, -1 libero contando lo spettro (84) ma non gli Skeletal Warrior. Inserisci lo Spirito libero in gioco in Configurazione."
+  "libero": 0,
+  "nota": "Spirito libero in gioco: 0 (Giuseppe, 28/12). PoB2: 234 totale, -1 libero, senza contare gli Skeletal Warrior."
  },
  "fonti_spirito": [
   {
@@ -75,10 +75,11 @@
    "spirito_origine": "PoB2 (Spectres.lua; 32 per le guide): verifica in gioco",
    "livello": "in uso (gemma liv. 9)",
    "dove": "Utzaal (guide)",
-   "note": "Con Multishot II, Elemental Armament I e Feeding Frenzy I. Sta nelle retrovie (Giuseppe, 28/12).",
+   "note": "Con Multishot II, Elemental Armament I e Feeding Frenzy I. Sta nelle retrovie (Giuseppe, 28/12): ha metà della vita del Plague Harvester.",
    "fonti": [
     "pob2-spectres-data",
-    "rankedboost-minion-infernalist-1.0"
+    "rankedboost-minion-infernalist-1.0",
+    "metaroad-minion-army-1.0"
    ],
    "affidabilita": "CONFERMATO",
    "pre_1_0": false,
@@ -230,9 +231,9 @@
    "ruolo": "danno",
    "spirito": null,
    "spirito_origine": null,
-   "livello": "ascendenza",
+   "livello": "in uso (gemma liv. 12)",
    "dove": "Trial of the Sekhemas",
-   "note": "Nuovo in 1.0. Lancia i tuoi incantesimi; dalla 1.0.0c quelli di fuoco creano anche spiriti di Raging Spirits / Spirits of Solerai. La 1.0.1 lo ha migliorato: lancia mentre si muove e ti segue. Il mana dei suoi incantesimi (a metà costo) lo paghi tu.",
+   "note": "Lancia Elemental Weakness, Living Bomb ed Ember Fusillade. Metaroad nelle mappe usa proprio Living Bomb, con Detonate Dead, per fargli creare i Raging Spirits. Il mana dei suoi incantesimi (a metà costo) lo paghi tu.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0c",
@@ -243,7 +244,7 @@
    ],
    "affidabilita": "DA GUIDA",
    "pre_1_0": false,
-   "in_uso": false,
+   "in_uso": true,
    "consigliato_fase": "atto3"
   },
   {
@@ -275,7 +276,7 @@
    "spirito_origine": "RankedBoost 1.0",
    "livello": "dopo Azak Bog",
    "dove": "gemma",
-   "note": "Le guide lo prendono nell'Atto 2: a te conviene quando arrivano i 30 Spirito di Azak Bog.",
+   "note": "Ti servono 30 Spirito liberi. Dalla 1.0.1 conta come non danneggiabile: Feeding Frenzy non vale su di lui.",
    "fonti": [
     "metaroad-minion-army-1.0",
     "rankedboost-minion-infernalist-1.0"
@@ -284,27 +285,6 @@
    "pre_1_0": false,
    "in_uso": false,
    "consigliato_fase": "atto3"
-  },
-  {
-   "id": "vaal-guard",
-   "nome": "Vaal Guard",
-   "tipo": "spettro",
-   "ruolo": "danno di fuoco a distanza (granate)",
-   "spirito": 32,
-   "spirito_origine": "guide 1.0 (Metaroad, RankedBoost); poe2db e PoB2 dicono 50: verifica in gioco",
-   "livello": "fine Atto 3, liv. 40-43",
-   "dove": "Utzaal",
-   "note": "È quella che lancia granate. DPS PoB2 con la gemma a liv. 7. Ha metà della vita del Plague Harvester: tienila dietro.",
-   "fonti": [
-    "outputlag-witch-class-1.0",
-    "metaroad-minion-army-1.0",
-    "rankedboost-minion-infernalist-1.0"
-   ],
-   "affidabilita": "DA GUIDA",
-   "pre_1_0": false,
-   "in_uso": false,
-   "consigliato_fase": "atto3",
-   "dps_pob2": 250.4
   },
   {
    "id": "skeletal-cleric",
@@ -335,8 +315,9 @@
    "spirito_origine": null,
    "livello": "dato mancante",
    "dove": "gemma",
-   "note": "In 1.0 20% di danno ridotto (prima 30%). Per RankedBoost ne basta uno.",
+   "note": "In 1.0 20% di danno ridotto (prima 30%). Ne basta uno, per lo Shock. Metaroad lo ha messo al posto dello Skeletal Reaver (26/12).",
    "fonti": [
+    "metaroad-minion-army-1.0",
     "rankedboost-minion-infernalist-1.0",
     "poevault-patch-classi"
    ],

@@ -1,13 +1,13 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-25",
- "livello_riferimento": 33,
+ "aggiornato": "2026-12-29",
+ "livello_riferimento": 47,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano. Dal 23/12 tra le guide contano solo le 4 in fonti.json guide_in_uso.",
  "nota_confermato": "Dal 25/12 poe2db è aggiornato alla 1.0.1: i consigli CONFERMATO vengono da lì. Le note ufficiali GGG sono ancora lette tramite copie.",
  "prossimo_livello": {
-  "livello": 34,
+  "livello": 48,
   "scelte": [],
-  "nota": "Sei al liv. 33 (Atto 3), Infernalist con Infernal Hound e spettri Plague Harvester + Adorned Scarab. Le gemme possono salire a liv. 9: le opzioni calcolate da PoB2 sono in upgrade.json, fascia 31-35."
+  "nota": "Sei al liv. 47, Infernalist con Infernal Hound e Demon Magus; spettri Plague Harvester, Adorned Miscreation e Vaal Guard con granate. Le opzioni calcolate da PoB2 sono in upgrade.json, fascia 46-50."
  },
  "fasi": [
   {
@@ -244,7 +244,7 @@
    "nome": "Atto 3",
    "livelli": "dato mancante",
    "stato": "corrente",
-   "obiettivo": "Res. al fuoco verso il 75%, altri 30 Spirito e Vaal Guard con granate a Utzaal.",
+   "obiettivo": "Res. al fuoco al 75%, altri 30 Spirito e la Vaal Guard con granate di Utzaal.",
    "passi": [
     {
      "id": "a3-jiquani",
@@ -256,7 +256,7 @@
       "poe2db-quest"
      ],
      "tipo": "difesa",
-     "nota": "Il fuoco è la tua resistenza elementale più bassa (36% in PoB2): falla presto."
+     "nota": "Porta la res. al fuoco dal 67% (PoB2, 28/12) al limite del 75%. Se in gioco sei già al 75%, è fatta."
     },
     {
      "id": "a3-azak",
@@ -281,7 +281,7 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Le guide lo prendono già nell'Atto 2, ma con i tuoi due spettri lo Spirito è quasi finito.",
+     "nota": "Ti servono 30 Spirito liberi: oggi sei a 0. Dalla 1.0.1 conta come servitore non danneggiabile, quindi Feeding Frenzy non vale su di lui; Metaroad usa Rapid Attacks I.",
      "consulta": "Ravenous Swarm"
     },
     {
@@ -293,7 +293,7 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "difesa",
-     "nota": "Il nodo sposta sul fuoco parte dei danni fisici, freddo e fulmine. Tieni anche un Dousing Charm, perché puoi prendere fuoco."
+     "nota": "Sei al 67% (PoB2, 28/12): manca poco. Il nodo sposta sul fuoco parte dei danni fisici, freddo e fulmine. Tieni anche un Dousing Charm, perché puoi prendere fuoco."
     },
     {
      "id": "a3-pain",
@@ -343,24 +343,25 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Le guide dicono 32 Spirito l'una, poe2db e PoB2 dicono 50: guarda il costo in gioco prima di contarne quattro o cinque. Le guide ci passano verso il liv. 40-43. PoB2, con la gemma a liv. 7: 250 DPS contro i 141 del Plague Harvester, ma metà della vita. Tieni il Plague Harvester davanti e aggiungi le Vaal Guard dietro.",
+     "nota": "Fatto: è nella tua squadra dal 28/12, nelle retrovie. Resta da leggere il costo in gioco: 32 Spirito per le guide, 50 per poe2db e PoB2.",
      "consulta": "Vaal Guard"
     },
     {
      "id": "a3-jeweller",
-     "testo": "Feeding Frenzy I su Raging Spirits (e su Ravenous Swarm, se lo usi)",
+     "testo": "Feeding Frenzy I su Raging Spirits",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "metaroad-minion-army-1.0"
+      "metaroad-minion-army-1.0",
+      "poe2db-nodi-1.0.1"
      ],
      "tipo": "gemma",
-     "nota": "È un supporto di tier 3: montalo quando lo trovi. Le guide mettono il secondo Lesser Jeweller's Orb su Skeletal Arsonist, che tu ora non usi: per il tuo orb segui «Cosa migliorare».",
+     "nota": "Fatto. Non metterlo su Ravenous Swarm: dalla 1.0.1 lo sciame conta come non danneggiabile e Feeding Frenzy vale solo per i servitori danneggiabili.",
      "consulta": "Raging Spirits"
     },
     {
      "id": "a3-incinerate",
-     "testo": "Prova Incinerate: ora puoi usarla",
+     "testo": "Incinerate: la stai già usando",
      "affidabilita": "DA VERIFICARE",
      "pre_1_0": false,
      "fonti": [
@@ -368,14 +369,14 @@
       "ggg-patch-1.0.1"
      ],
      "tipo": "gemma",
-     "nota": "La gemma parte dal liv. 9: chiede il liv. 31 e 57 Intelligenza, e tu ne hai 67. La 1.0.1 ha corretto la penalità di movimento, che era più alta del previsto. Si carica con il mana che spendi, quindi controlla se il mana regge. Nessuna delle 4 guide la usa e manca il DPS calcolato da PoB2."
+     "nota": "PoB2 la dà a 183 DPS (28/12), senza contare Wildfire. In gioco si carica da sola con le azioni dei servitori (confermato da te il 27/12). Nessuna delle 4 guide la usa."
     }
    ],
    "scelte": [
     {
      "id": "a3-seconda-ascendenza",
      "titolo": "Prossimi 2 punti ascendenza",
-     "perche": "Infernal Hound è già preso. RankedBoost mette Demon Magus e poi Altered Flesh; Metaroad mette Demon Magus, il segugio e poi Altered Flesh. A te mancano quindi questi due.",
+     "perche": "Infernal Hound e Demon Magus sono già presi. Metaroad e RankedBoost indicano entrambe Altered Flesh come passo dopo; Beidat's Will è l'alternativa se ti serve Spirito.",
      "categoria": "ascendenza",
      "opzioni": [
       {
@@ -385,10 +386,10 @@
        "pro": [
         "Difensivo, in linea con il tuo punto debole",
         "In 1.0 converte in fuoco, che puoi portare al 75%, e non più in caos",
-        "RankedBoost lo prende proprio nell'Atto 3, Metaroad con la terza prova"
+        "È il prossimo passo per tutte e due le guide che danno un ordine"
        ],
        "contro": [
-        "Funziona bene solo con la res. al fuoco alta: al liv. 33 sei al 36% (PoB2), da rialzare prima",
+        "Funziona bene solo con la res. al fuoco alta: sei al 67% (PoB2, 28/12), portala prima al 75%",
         "Anche il 20% dei danni da freddo e fulmine diventa fuoco: senza res. al fuoco peggiora"
        ],
        "affidabilita": "DA GUIDA",
@@ -399,38 +400,6 @@
         "metaroad-minion-army-1.0",
         "rankedboost-minion-infernalist-1.0",
         "poe2db-infernalist"
-       ],
-       "effetto_dichiarato": null,
-       "nota_adattamento": null,
-       "dopo": {
-        "origine": null,
-        "data": null,
-        "valori": null,
-        "motivo_mancante": "Nessun ricalcolo PoB2 disponibile: i valori dopo non vengono stimati a mano."
-       }
-      },
-      {
-       "id": "magus",
-       "nome": "Demon Magus (Vassal of K'Tash)",
-       "sotto": "nuovo in 1.0",
-       "pro": [
-        "Migliorato dalla 1.0.1 (23/12): lancia mentre si muove, ti segue e non si blocca più sui nemici lontani",
-        "Dalla 1.0.0c gli incantesimi di fuoco lanciati dal Magus creano spiriti di Raging Spirits e Spirits of Solerai (sinergia con Flame Wall/Incinerate da provare)",
-        "È la prima scelta di Metaroad e di RankedBoost"
-       ],
-       "contro": [
-        "I suoi incantesimi costano il 50% in meno, ma il mana lo paghi tu: è già la tua debolezza, e Metaroad avverte che in campagna è poco. Provalo prima di contarci"
-       ],
-       "affidabilita": "DA GUIDA",
-       "pre_1_0": false,
-       "fonti": [
-        "poevault-patch-classi",
-        "ggg-patch-1.0.0c",
-        "outputlag-witch-class-1.0",
-        "metaroad-minion-army-1.0",
-        "rankedboost-minion-infernalist-1.0",
-        "ggg-patch-1.0.1",
-        "poe2db-nodi-1.0.1"
        ],
        "effetto_dichiarato": null,
        "nota_adattamento": null,
@@ -545,22 +514,23 @@
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "rankedboost-minion-infernalist-1.0"
+      "rankedboost-minion-infernalist-1.0",
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "servitore",
-     "nota": "32 Spirito l'una per RankedBoost, 50 per poe2db e PoB2: vale il costo che leggi in gioco.",
+     "nota": "Sei a 0 Spirito libero: la prossima arriva solo con altro Spirito o togliendo un servitore. Costo: 32 per RankedBoost e Metaroad, 50 per poe2db e PoB2; vale quello che leggi in gioco.",
      "consulta": "Vaal Guard"
     },
     {
      "id": "a4-bind",
-     "testo": "Supporti di Bind Spectre per le Vaal Guard: Feeding Frenzy I, Multishot II, Brutality II, Chaos Attunement",
+     "testo": "Supporti di Bind Spectre per le Vaal Guard: Feeding Frenzy I, Multishot II, Brutality II, Muster",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
       "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Multishot II chiede uno slot Destrezza: controlla la capacità supporti.",
+     "nota": "Metaroad ha messo Muster al posto di Chaos Attunement (26/12). Per la tua Vaal Guard segui prima il confronto PoB2 in «Gemme»: il suo danno è di fuoco. Multishot II chiede uno slot Destrezza.",
      "consulta": "Vaal Guard"
     },
     {
@@ -569,10 +539,11 @@
      "affidabilita": "DA VERIFICARE",
      "pre_1_0": false,
      "fonti": [
-      "rankedboost-minion-infernalist-1.0"
+      "rankedboost-minion-infernalist-1.0",
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Aumenta il danno fisico, quello del Plague Harvester. Per i tuoi incantesimi di fuoco resta migliore Elemental Weakness: scegli in base a chi fa più danno.",
+     "nota": "Ora la consigliano sia RankedBoost sia Metaroad, ma aumenta il danno fisico. La tua squadra e i tuoi incantesimi puntano sul fuoco: per te resta migliore Elemental Weakness, che il Demon Magus lancia già.",
      "consulta": "Vulnerability"
     },
     {
@@ -734,15 +705,29 @@
     },
     {
      "id": "m-detonate",
-     "testo": "Detonate Dead lanciato dal Demon Magus, con la gemma non oltre il liv. 12",
+     "testo": "Detonate Dead lanciato dal Demon Magus, con la gemma non oltre il liv. 12; Metaroad ci affianca Living Bomb",
      "affidabilita": "DA GUIDA",
      "pre_1_0": false,
      "fonti": [
-      "rankedboost-minion-infernalist-1.0"
+      "rankedboost-minion-infernalist-1.0",
+      "metaroad-minion-army-1.0"
      ],
      "tipo": "gemma",
-     "nota": "Per RankedBoost Flame Wall serve solo per salire di livello.",
+     "nota": "Servono a far creare i Raging Spirits al Magus. Living Bomb ce l'hai già montata: una conferma della tua scelta. Il limite del liv. 12 è di RankedBoost.",
      "consulta": "Detonate Dead"
+    },
+    {
+     "id": "m-storm",
+     "testo": "Uno Skeletal Storm Mage: Shock sui nemici e un tipo di servitore in più per Muster",
+     "affidabilita": "DA GUIDA",
+     "pre_1_0": false,
+     "fonti": [
+      "metaroad-minion-army-1.0",
+      "rankedboost-minion-infernalist-1.0"
+     ],
+     "tipo": "servitore",
+     "nota": "Metaroad lo ha messo al posto dello Skeletal Reaver (26/12). Per RankedBoost ne basta uno.",
+     "consulta": "Skeletal Storm Mage"
     }
    ]
   }
