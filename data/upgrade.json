@@ -519,7 +519,7 @@
      "id": "vg_tolto",
      "tipo": "gemma",
      "titolo": "Vaal Guard: toglierlo",
-     "descrizione": "Libera 50 Spirito (PoB2: libero -1 → 49); oggi fa 446,9 DPS",
+     "descrizione": "Libera 32 Spirito (costo in gioco); oggi fa 446,9 DPS",
      "fonti": [],
      "nota": "Lo Spirito vero lo vedi in gioco.",
      "dopo": {
@@ -963,7 +963,7 @@
      "titolo": "Spectre: Vaal Guard a liv. 10",
      "descrizione": "Alza Spectre: Vaal Guard a liv. 10 (oggi 9 nell'export) con una gemma grezza X",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (50 in PoB2 per Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (32 in gioco per la tua Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
@@ -1152,7 +1152,7 @@
      "titolo": "Spectre: Vaal Guard a liv. 11",
      "descrizione": "Alza Spectre: Vaal Guard a liv. 11 (oggi 9 nell'export) con una gemma grezza XI",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (50 in PoB2 per Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (32 in gioco per la tua Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
@@ -1395,7 +1395,7 @@
      "titolo": "Spectre: Vaal Guard a liv. 12",
      "descrizione": "Alza Spectre: Vaal Guard a liv. 12 (oggi 9 nell'export) con una gemma grezza XII",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (50 in PoB2 per Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (32 in gioco per la tua Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
@@ -1729,7 +1729,7 @@
      "titolo": "Spectre: Vaal Guard a liv. 13",
      "descrizione": "Alza Spectre: Vaal Guard a liv. 13 (oggi 9 nell'export)",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (50 in PoB2 per Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (32 in gioco per la tua Vaal Guard), non dal livello della gemma. DPS della granata esplosiva.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,

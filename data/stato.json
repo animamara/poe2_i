@@ -52,7 +52,17 @@
   "totale": 234.0,
   "libero": 0,
   "libero_origine": "in gioco (Giuseppe, 28/12): «0, vado in pareggio» con tutta la squadra attiva",
-  "nota": "Totale da PoB2. In gioco lo Spirito libero è 0 (28/12); PoB2 dice -1 (Plague Harvester 84, Adorned Miscreation 71, Vaal Guard 50, Raging Spirits 30; non conta gli Skeletal Warrior)."
+  "nota": "Totale da PoB2. In gioco lo Spirito libero è 0 (Giuseppe, 28/12). Con i costi noti (Plague Harvester 84, Adorned Miscreation 71 da PoB2, Vaal Guard 32 in gioco, Raging Spirits 30) resterebbero 17 punti: non sono liberi, un costo o il totale in gioco è diverso da PoB2.",
+  "riferimento": {
+   "libero": 0,
+   "gemme": [
+    "spectre",
+    "misc",
+    "vaalguard",
+    "rs"
+   ],
+   "origine": "in gioco (Giuseppe, 28/12)"
+  }
  },
  "attributi": {
   "for": 64.0,
@@ -962,7 +972,7 @@
  "posizione": {
   "atto": 3,
   "zona": null,
-  "origine": "config PoB2 di Giuseppe (penalità Atto 3, -20%), 23/12"
+  "origine": "confermato da Giuseppe (29/12)"
  },
  "dps": [
   {
@@ -1217,7 +1227,8 @@
    ],
    "spirito_pob2": 50,
    "dps_pob2": 446.9,
-   "origine": "export PoB2 28/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)"
+   "origine": "export PoB2 28/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)",
+   "spirito_gioco": 32
   }
  ]
 }

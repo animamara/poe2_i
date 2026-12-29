@@ -818,7 +818,7 @@ function simVoci(){const V=[];
   else{const g=(D.scat?.gemme||[]).find(x=>x.id===o.id);if(g){c=catCosto(g.costi,o.liv||1);min=g.tipo==='servitore';nome=g.nome}}
   V.push({key:'p:'+o.id+':'+i,idx:i,nome,liv,costo:c,min,real:o.attivo?1:0,free:0,tua:true,att:!!o.attivo,sup:o.supporti})});
  V.forEach(v=>{v.n=Math.max(0,Math.min(v.min?20:1,SIM[v.key]??v.real));v.sub=v.costo==null?0:v.costo*Math.max(0,v.n-v.free)});return V}
-function simStato(tot){const V=simVoci(),used=V.reduce((a,v)=>a+v.sub,0);return {V,used,lib:tot!=null?tot-used:null,diff:V.some(v=>v.n!==v.real)}}
+function simStato(tot){const V=simVoci(),used=V.reduce((a,v)=>a+v.sub,0)+spNonSp();return {V,used,lib:tot!=null?tot-used:null,diff:V.some(v=>v.n!==v.real)}}
 function simHtml(tot,S){const {V,used,lib,diff}=S;
  const row=v=>`<div class="simr${v.n?'':' off'}"><span class="nm">${esc(v.nome)}${v.liv!=null?` <span class="mut">liv. ${esc(v.liv)}</span>`:''}${v.tua?(v.att?` <span class="chip c-fire">montata</span>${v.sup?` <span class="small mut">${esc(v.sup.join(' · '))}</span>`:''}`:' <span class="chip c-off">in borsa</span>'):''}</span>
   <span class="cu small mut">${v.costo==null?'costo mancante':`${esc(v.costo)} ${v.min?'per servitore':'Spirito'}`}${v.free?` · ${esc(v.free)} gratis dallo scettro`:''}</span>
@@ -829,6 +829,7 @@ function simHtml(tot,S){const {V,used,lib,diff}=S;
  const spn=[...new Set((D.spe?.spettri||[]).map(x=>x.nome))].sort();
  return `<div class="sim"><h3>Simula lo Spirito <span class="cap">· aumenta, diminuisci o spegni ogni voce: la barra segue. Non cambia la Configurazione.</span></h3>
  ${V.map(row).join('')}
+ ${spNonSp()?`<p class="small mut" style="margin:8px 0">Nel totale ci sono <b>${esc(spNonSp())}</b> Spirito non spiegati: in gioco sei a ${esc(D.stato.spirito.riferimento.libero)} liberi, ma i costi noti non bastano ad arrivarci. Se leggi in gioco un costo diverso, scrivilo sul servitore e questa voce si corregge da sola.</p>`:''}
  <div class="simt"><span>Totale <b>${esc(used)}</b> / <b>${esc(tot??'–')}</b></span><span>Libero <b style="color:${lib!=null&&lib<0?'var(--badt)':'var(--okt)'}">${esc(lib??'–')}</b>${diff?` <span class="small mut">(oggi ${esc(spiritoLibero().libero??'–')})</span>`:''}</span></div>
  <div class="simadd">${diff?'<button type="button" class="btn" id="simReset">Torna ai valori di oggi</button>':''}</div>
  <p class="small mut" style="margin:8px 0 0">Costi da PoB2 al livello della gemma (servitori: per servitore; spettri: Spirito del mostro). Le gemme «in borsa» (dall'inventario, non nell'export) partono da off. L'Infernal Hound in PoB2 non ha costo.</p></div>`}
@@ -1139,9 +1140,12 @@ const montato=r=>r?gemList().find(g=>g.nome==='Spectre: '+r.nome):null;
 function spirR(r){if(!r)return null;const g=montato(r);return spOver('s:'+r.id)??(g?costoBase(g):null)??r.spirito??null}
 function setSpir(k,v,liv){const L=(CFG.spir||[]).filter(x=>x.k!==k);if(v!=null&&v>=0)L.push(k.startsWith('s:')?{k,v}:{k,v,liv});CFG.spir=L;saveCfg();renderPanel();renderDeb();renderServ();renderSpLista();updCfgLive()}
 const spFld=(k,v,ph,liv,nome)=>`<div class="num sm"><button type="button" data-spd="-1" aria-label="Spirito di ${esc(nome)}: meno">−</button><input data-spk="${esc(k)}" data-liv="${esc(liv??'')}" inputmode="numeric" value="${esc(v??'')}" placeholder="${esc(ph??'–')}" aria-label="Costo in Spirito di ${esc(nome)}, valore in gioco"><button type="button" data-spd="1" aria-label="Spirito di ${esc(nome)}: più">+</button></div>`;
+/* differenza tra PoB2 e lo Spirito libero visto in gioco con la squadra di riferimento (stato.spirito.riferimento, da rifare a ogni export): non sono punti disponibili */
+function spNonSp(){const r=D.stato?.spirito?.riferimento,tot=CFG.spTot??D.stato?.spirito?.totale;if(!r||tot==null)return 0;const L=gemList(),c=r.gemme.map(id=>{const g=L.find(x=>x.id===id);return g?costoGem(g):null});return c.some(x=>x==null)?0:tot-r.libero-c.reduce((a,b)=>a+b,0)}
 function spiritoLibero(){const tot=CFG.spTot??D.stato?.spirito?.totale;if(tot==null)return {tot:null,usato:null,libero:null,voci:[]};
  const voci=gemList().map(g=>{const p=D.pg?.gemme?.[g.id];const c=costoGem(g);if(!c)return null;const n=p.servitori?Math.max(0,g.srv-g.free):1;return {nome:g.nome+(p.servitori?` ×${g.srv}${g.free?` (${g.free} dallo scettro)`:''}`:''),costo:c*n}}).filter(Boolean);
  possLibere().map(x=>x.o).filter(o=>o.attivo).forEach(o=>{const c=o.tipo==='spettro'?(o.spirito??spirR(spByNome(o.nome))):catCosto((D.scat?.gemme||[]).find(x=>x.id===o.id)?.costi,o.liv||1);if(c!=null)voci.push({nome:(o.tipo==='spettro'?'Spectre: ':'')+(o.nome||o.id),costo:c})});
+ const ns=spNonSp();if(ns)voci.push({nome:'Non spiegato (in gioco sei a '+D.stato.spirito.riferimento.libero+')',costo:ns});
  const usato=voci.reduce((s,v)=>s+v.costo,0);return {tot,usato,libero:tot-usato,voci}}
 /* applica la configurazione ai valori «oggi» e «dopo» del riquadro */
 function applyCfg(){if(!D.up0)return;const a0=D.up0.attuale,a={...a0};

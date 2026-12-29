@@ -6,7 +6,7 @@
   "totale_origine": "PoB2 0.28",
   "usato": null,
   "libero": 0,
-  "nota": "Spirito libero in gioco: 0 (Giuseppe, 28/12). PoB2: 234 totale, -1 libero, senza contare gli Skeletal Warrior."
+  "nota": "Spirito libero in gioco: 0 (Giuseppe, 28/12). I costi noti sommano 217 su 234: i 17 che mancano non sono liberi, un costo o il totale in gioco è diverso da PoB2."
  },
  "fonti_spirito": [
   {
@@ -71,8 +71,8 @@
    "nome": "Vaal Guard granatiere (spettro)",
    "tipo": "spettro (Bind Spectre)",
    "ruolo": "danno a distanza (granate)",
-   "spirito": 50,
-   "spirito_origine": "PoB2 (Spectres.lua; 32 per le guide): verifica in gioco",
+   "spirito": 32,
+   "spirito_origine": "in gioco (Giuseppe, 29/12); poe2db e PoB2 dicono 50",
    "livello": "in uso (gemma liv. 9)",
    "dove": "Utzaal (guide)",
    "note": "Con Multishot II, Elemental Armament I e Feeding Frenzy I. Sta nelle retrovie (Giuseppe, 28/12): ha metà della vita del Plague Harvester.",

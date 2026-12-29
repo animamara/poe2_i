@@ -47,7 +47,7 @@
    "nome": "Distanza",
    "cosa": "Colpisce da lontano con fuoco o fulmine",
    "coperto": "Coperto.",
-   "manca": "È la prossima aggiunta da fare, in Atto 3: Azak Bog dà +30 Spirito e in quell'atto trovi due spettri di fuoco da circa 250 DPS che restano dietro la prima linea. Per le guide Vaal Guard costa 32 Spirito: con i tuoi 2 liberi ci starebbe giusto. PoB2 dice 50, quindi controlla in gioco.",
+   "manca": "Se resti senza, rimetti una Vaal Guard con granate: costa 32 Spirito in gioco e resta dietro la prima linea.",
    "candidati": [
     "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving",
     "Metadata/Monsters/VaalConstructs/Skitterbot/VaalConstructSkitterbot"
@@ -330,7 +330,7 @@
     },
     "dps": {
      "voto": 2,
-     "perche": "447 DPS per 50 Spirito (PoB2).",
+     "perche": "447 DPS (PoB2) per 32 Spirito (in gioco).",
      "terzo": "Fire Attunement",
      "attr": "str",
      "effetto": "più danno di fuoco"

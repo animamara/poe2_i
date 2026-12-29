@@ -495,6 +495,14 @@
     "metaroad-minion-army-1.0",
     "rankedboost-minion-infernalist-1.0"
    ]
+  },
+  {
+   "id": "2026-12-29-spirito",
+   "data": "2026-12-29",
+   "sezione": "servitori",
+   "cosa": "Vaal Guard a 32 Spirito (era 50 da PoB2). Lo Spirito libero resta 0: i 17 punti che i costi noti non spiegano sono mostrati a parte. Atto 3 confermato, fuoco al 71%.",
+   "perche": "Valori letti in gioco da Giuseppe",
+   "fonti": []
   }
  ]
 }

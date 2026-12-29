@@ -1,11 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v5.27 · 29/12/2026",
- "id": "2026-12-29-v5.27",
+ "versione": "v5.28 · 29/12/2026",
+ "id": "2026-12-29-v5.28",
  "novita": [
-  "Controllo fonti del martedì: nessuna guida scaduta, nessuna guida nuova batte le 4 in uso",
-  "Metaroad è passata alla 1.0.1: Muster sulle Vaal Guard, Volcano di nuovo utilizzabile, Living Bomb confermata sul Demon Magus",
-  "Ravenous Swarm: Feeding Frenzy non vale più su di lui dalla 1.0.1, consiglio tolto",
-  "Consigli per atto riallineati al liv. 47; prossima ascendenza: Altered Flesh"
+  "Vaal Guard: 32 Spirito, come hai letto in gioco (PoB2 diceva 50)",
+  "Spirito libero: resta 0 come in gioco. La differenza con PoB2 compare come «Non spiegato», così non sembrano punti disponibili",
+  "Atto 3 confermato e resistenza al fuoco al 71% nei consigli",
+  "Controllo fonti del martedì: Metaroad aggiornata alla 1.0.1, nessuna guida scaduta"
  ]
 }

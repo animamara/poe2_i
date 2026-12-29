@@ -14,7 +14,7 @@
      "tipo": "libera",
      "altro": "freddo +15, armatura +166, carica fiaschette",
      "alt": null,
-     "nota": "Libera: vita e fuoco (67%, la tua resistenza più bassa).",
+     "nota": "Libera: vita e fuoco (71%, la tua resistenza più bassa).",
      "slot": "Cintura",
      "nome": "Cataclysm Locket",
      "bonus": "+12 Forza"
@@ -58,7 +58,7 @@
       "bonus": "+10-15 Forza",
       "altro": "implicito; deve avere anche +1 incantesimi"
      },
-     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 67%).",
+     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 71%).",
      "slot": "Amuleto",
      "nome": "Kraken Pendant",
      "bonus": "—"
@@ -138,7 +138,7 @@
     },
     {
      "k": "Fuoco",
-     "v": "67% su 75%",
+     "v": "71% su 75%",
      "c": "warn"
     },
     {
@@ -151,17 +151,17 @@
     {
      "t": "Lesser Essence of Insulation sul Topaz Ring",
      "d": "fuoco +11-15%",
-     "n": "Diventa raro e tiene fulmine e Destrezza. Oggi il fuoco è a 67%, limite 75%."
+     "n": "Diventa raro e tiene fulmine e Destrezza. Oggi il fuoco è a 71%, limite 75%."
     },
     {
      "t": "Lesser Essence of Insulation sul Sapphire Ring",
      "d": "fuoco +11-15%",
-     "n": "Diventa raro e tiene freddo e Forza. Oggi il fuoco è a 67%, limite 75%."
+     "n": "Diventa raro e tiene freddo e Forza. Oggi il fuoco è a 71%, limite 75%."
     },
     {
      "t": "Greater Desert Rune nell'elmo",
      "d": "fuoco +8%",
-     "n": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30. Oggi il fuoco è a 67%, limite 75%."
+     "n": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30. Oggi il fuoco è a 71%, limite 75%."
     }
    ],
    "opzioni": []

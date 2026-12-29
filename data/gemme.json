@@ -135,7 +135,7 @@
    "dps_pob2_dopo": 600.7,
    "chiave_gioco": "dps:Spectre: Vaal Guard",
    "perche": "PoB2 calcola la granata esplosiva: 446,9 DPS, il servitore che fa più danno. È anche il più fragile: vita effettiva 1.403. Fire Attunement al posto di Elemental Armament I (stessa Forza, tier 1) lo porta a 600,7. Senza Feeding Frenzy I scende a 335,9: qui va bene, non è un tank. Multishot II: PoB2 conta una sola granata a segno, quindi non misura il guadagno di lanciarne di più (senza, PoB2 dice 609,3): tienilo.",
-   "costo": "50 Spirito in PoB2 (32 per le guide): verifica in gioco",
+   "costo": "32 Spirito in gioco (29/12)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],

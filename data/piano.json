@@ -256,7 +256,7 @@
       "poe2db-quest"
      ],
      "tipo": "difesa",
-     "nota": "Porta la res. al fuoco dal 67% (PoB2, 28/12) al limite del 75%. Se in gioco sei già al 75%, è fatta."
+     "nota": "Se non l'hai ancora presa ti porta oltre il limite del 75%: ora sei al 71% (in gioco, 29/12)."
     },
     {
      "id": "a3-azak",
@@ -293,7 +293,7 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "difesa",
-     "nota": "Sei al 67% (PoB2, 28/12): manca poco. Il nodo sposta sul fuoco parte dei danni fisici, freddo e fulmine. Tieni anche un Dousing Charm, perché puoi prendere fuoco."
+     "nota": "Sei al 71% (in gioco, 29/12): manca poco. Il nodo sposta sul fuoco parte dei danni fisici, freddo e fulmine. Tieni anche un Dousing Charm, perché puoi prendere fuoco."
     },
     {
      "id": "a3-pain",
@@ -343,7 +343,7 @@
       "rankedboost-minion-infernalist-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Fatto: è nella tua squadra dal 28/12, nelle retrovie. Resta da leggere il costo in gioco: 32 Spirito per le guide, 50 per poe2db e PoB2.",
+     "nota": "Fatto: è nella tua squadra dal 28/12, nelle retrovie. Costa 32 Spirito, letto da te in gioco il 29/12 (poe2db e PoB2 dicono 50).",
      "consulta": "Vaal Guard"
     },
     {
@@ -389,7 +389,7 @@
         "È il prossimo passo per tutte e due le guide che danno un ordine"
        ],
        "contro": [
-        "Funziona bene solo con la res. al fuoco alta: sei al 67% (PoB2, 28/12), portala prima al 75%",
+        "Funziona bene solo con la res. al fuoco alta: sei al 71% (in gioco, 29/12), portala prima al 75%",
         "Anche il 20% dei danni da freddo e fulmine diventa fuoco: senza res. al fuoco peggiora"
        ],
        "affidabilita": "DA GUIDA",
@@ -518,7 +518,7 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Sei a 0 Spirito libero: la prossima arriva solo con altro Spirito o togliendo un servitore. Costo: 32 per RankedBoost e Metaroad, 50 per poe2db e PoB2; vale quello che leggi in gioco.",
+     "nota": "Ti servono 32 Spirito liberi (costo letto da te in gioco) e oggi sei a 0: la prossima arriva con altro Spirito o togliendo un servitore.",
      "consulta": "Vaal Guard"
     },
     {
