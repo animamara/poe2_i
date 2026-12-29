@@ -244,7 +244,7 @@
    "nome": "Atto 3",
    "livelli": "dato mancante",
    "stato": "corrente",
-   "obiettivo": "Res. al fuoco al 75%, altri 30 Spirito e la Vaal Guard con granate di Utzaal.",
+   "obiettivo": "Res. al fuoco al 75% e la Vaal Guard con granate di Utzaal.",
    "passi": [
     {
      "id": "a3-jiquani",
@@ -269,7 +269,7 @@
       "poe2db-quest"
      ],
      "tipo": "spirito",
-     "nota": null
+     "nota": "Risulta già presa: scettro (134), corazza (+40) e due ricompense da 30 fanno i tuoi 234."
     },
     {
      "id": "a3-swarm",
@@ -518,7 +518,7 @@
       "metaroad-minion-army-1.0"
      ],
      "tipo": "servitore",
-     "nota": "Ti servono 32 Spirito liberi (costo letto da te in gioco) e oggi sei a 0: la prossima arriva con altro Spirito o togliendo un servitore.",
+     "nota": "Costa 32 Spirito e oggi sei a 0. Il terzo Skeletal Warrior ne occupa 23: togliendolo te ne mancano solo 9.",
      "consulta": "Vaal Guard"
     },
     {

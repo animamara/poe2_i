@@ -174,7 +174,7 @@
     },
     "tank": {
      "voto": 1,
-     "perche": "Seconda linea dietro ai due spettri. Il terzo Warrior è il primo da togliere quando ti serve Spirito.",
+     "perche": "Seconda linea dietro ai due spettri. Due sono gratis; il terzo costa 23 Spirito ed è il primo da togliere quando te ne serve.",
      "togli": "Rage I",
      "metti": "Elemental Army",
      "effetto": "vita effettiva +27%, stesso DPS in PoB2"
@@ -287,7 +287,7 @@
    "ruoli": {
     "aggro": {
      "voto": 2,
-     "perche": "In prima linea con il Plague Harvester e i Warrior (scelta tua, 28/12): 2.497 di vita, 263 DPS per 71 Spirito (PoB2).",
+     "perche": "In prima linea con il Plague Harvester e i Warrior (scelta tua, 28/12): 2.497 di vita, 263 DPS (PoB2) per 65 Spirito (in gioco).",
      "terzo": "Elemental Army",
      "attr": "int",
      "effetto": "più resistenze, stesso DPS"

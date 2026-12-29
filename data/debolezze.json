@@ -322,7 +322,7 @@
    "stato": "app",
    "vedo": [
     {
-     "k": "Totale (PoB2)",
+     "k": "Totale",
      "v": "234",
      "c": "ink"
     },
@@ -334,9 +334,9 @@
    ],
    "mosse": [
     {
-     "t": "Spirito libero in gioco",
-     "d": "da inserire",
-     "n": "PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione."
+     "t": "Togli il terzo Skeletal Warrior",
+     "d": "+23 Spirito",
+     "n": "Ne mancano 9 per una seconda Vaal Guard (32)."
     }
    ],
    "opzioni": []

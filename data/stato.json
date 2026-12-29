@@ -51,18 +51,8 @@
  "spirito": {
   "totale": 234.0,
   "libero": 0,
-  "libero_origine": "in gioco (Giuseppe, 28/12): «0, vado in pareggio» con tutta la squadra attiva",
-  "nota": "Totale da PoB2. In gioco lo Spirito libero è 0 (Giuseppe, 28/12). Con i costi noti (Plague Harvester 84, Adorned Miscreation 71 da PoB2, Vaal Guard 32 in gioco, Raging Spirits 30) resterebbero 17 punti: non sono liberi, un costo o il totale in gioco è diverso da PoB2.",
-  "riferimento": {
-   "libero": 0,
-   "gemme": [
-    "spectre",
-    "misc",
-    "vaalguard",
-    "rs"
-   ],
-   "origine": "in gioco (Giuseppe, 28/12)"
-  }
+  "libero_origine": "in gioco (screenshot 29/12)",
+  "nota": "Tutto dallo screenshot del 29/12: Plague Harvester 84, Adorned Miscreation 65, Vaal Guard 32, Raging Spirits 30, Skeletal Warrior 23 (il terzo: due sono gratis). Demon Magus e Infernal Hound 0. Somma 234 su 234."
  },
  "attributi": {
   "for": 64.0,
@@ -953,8 +943,8 @@
   {
    "campo": "spirito_libero",
    "pob2": -1,
-   "gioco": null,
-   "nota": "PoB2 conta lo spettro (84) ma non gli Skeletal Warrior: serve il valore in gioco"
+   "gioco": 0,
+   "nota": "PoB2 conta 71 per la Miscreation e 50 per la Vaal Guard (in gioco 65 e 32) e non conta il terzo Skeletal Warrior (23)."
   }
  ],
  "difese_effettive": {
@@ -1214,7 +1204,8 @@
    ],
    "spirito_pob2": 71,
    "dps_pob2": 262.7,
-   "origine": "export PoB2 28/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)"
+   "origine": "export PoB2 28/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)",
+   "spirito_gioco": 65
   },
   {
    "mostro": "Vaal Guard (granate)",

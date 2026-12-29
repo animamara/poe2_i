@@ -936,7 +936,7 @@
      "titolo": "Spectre: Adorned Miscreation a liv. 10",
      "descrizione": "Alza Spectre: Adorned Miscreation a liv. 10 (oggi 9 nell'export) con una gemma grezza X",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (71 in PoB2 per Adorned Miscreation), non dal livello della gemma.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (65 in gioco per Adorned Miscreation), non dal livello della gemma.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
@@ -1125,7 +1125,7 @@
      "titolo": "Spectre: Adorned Miscreation a liv. 11",
      "descrizione": "Alza Spectre: Adorned Miscreation a liv. 11 (oggi 9 nell'export) con una gemma grezza XI",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (71 in PoB2 per Adorned Miscreation), non dal livello della gemma.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (65 in gioco per Adorned Miscreation), non dal livello della gemma.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
@@ -1368,7 +1368,7 @@
      "titolo": "Spectre: Adorned Miscreation a liv. 12",
      "descrizione": "Alza Spectre: Adorned Miscreation a liv. 12 (oggi 9 nell'export) con una gemma grezza XII",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (71 in PoB2 per Adorned Miscreation), non dal livello della gemma.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (65 in gioco per Adorned Miscreation), non dal livello della gemma.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
@@ -1702,7 +1702,7 @@
      "titolo": "Spectre: Adorned Miscreation a liv. 13",
      "descrizione": "Alza Spectre: Adorned Miscreation a liv. 13 (oggi 9 nell'export)",
      "fonti": [],
-     "nota": "Lo Spirito dello spettro dipende dal mostro (71 in PoB2 per Adorned Miscreation), non dal livello della gemma.",
+     "nota": "Lo Spirito dello spettro dipende dal mostro (65 in gioco per Adorned Miscreation), non dal livello della gemma.",
      "dopo": {
       "dps:Summon Infernal Hound": 177.71,
       "dps:Skeletal Warrior": 15.9,
