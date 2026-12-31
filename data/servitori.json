@@ -1,6 +1,6 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-29",
+ "aggiornato": "2026-12-31",
  "spirito": {
   "totale": 234,
   "totale_origine": "PoB2 0.28",
@@ -53,7 +53,7 @@
    "ruolo": "prima linea, danno fisico",
    "spirito": 84,
    "spirito_origine": "confermato in gioco (22/12)",
-   "livello": "in uso (gemma liv. 10)",
+   "livello": "in uso (gemma liv. 11)",
    "dove": "Atto 2 (luoghi in PoB2)",
    "note": "Con Brutality II, Minion Splash I ed Elemental Army. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
    "fonti": [
@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 302.36
+   "dps_pob2": 380.93
   },
   {
    "id": "vaal-guard-granate",
@@ -73,9 +73,9 @@
    "ruolo": "danno a distanza (granate)",
    "spirito": 32,
    "spirito_origine": "in gioco (screenshot 29/12); poe2db e PoB2 dicono 50",
-   "livello": "in uso (gemma liv. 9)",
+   "livello": "in uso (gemma liv. 12)",
    "dove": "Utzaal (guide)",
-   "note": "Con Multishot II, Elemental Armament I e Feeding Frenzy I. Sta nelle retrovie (Giuseppe, 28/12): ha metà della vita del Plague Harvester.",
+   "note": "Con Multishot II, Fire Attunement e Feeding Frenzy II. Sta nelle retrovie.",
    "fonti": [
     "pob2-spectres-data",
     "rankedboost-minion-infernalist-1.0",
@@ -85,7 +85,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": null,
-   "dps_pob2": 446.89
+   "dps_pob2": 1137.11
   },
   {
    "id": "adorned-scarab",
@@ -123,7 +123,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 15.9
+   "dps_pob2": 15.31
   },
   {
    "id": "unearth",
@@ -175,7 +175,7 @@
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
    "livello": "in uso (liv. 11)",
    "dove": "gemma",
-   "note": "Con Elemental Armament II e Feeding Frenzy I. DPS per singolo spirito.",
+   "note": "Con Fire Exposure, Feeding Frenzy I e Infernal Legion I. DPS per singolo spirito.",
    "fonti": [
     "outputlag-witch-class-1.0",
     "metaroad-minion-army-1.0"
@@ -184,7 +184,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 320.56
+   "dps_pob2": 270.56
   },
   {
    "id": "spirits-of-solerai",
@@ -222,7 +222,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 177.71
+   "dps_pob2": 180.42
   },
   {
    "id": "demon-magus",
@@ -333,7 +333,7 @@
    "ruolo": "prima linea, corpo a corpo",
    "spirito": 65,
    "spirito_origine": "in gioco (screenshot 29/12); PoB2 dice 71",
-   "livello": "in uso (gemma liv. 9)",
+   "livello": "in uso (gemma liv. 12)",
    "dove": "DA VERIFICARE",
    "note": "Con Rapid Attacks I, Elemental Armament II e Brutality II (al posto dello Scarab, 28/12).",
    "fonti": [
@@ -343,7 +343,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": null,
-   "dps_pob2": 262.66
+   "dps_pob2": 457.5
   },
   {
    "id": "skeletal-sniper",

@@ -6,7 +6,7 @@ import json, os, re, subprocess, sys, tempfile
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 XML, SRC, LJ = open(sys.argv[1]).read(), Path(sys.argv[2]).resolve(), str(Path(sys.argv[3]).resolve())
-INC = {'Elemental Weakness': 9, 'Living Bomb': 9, 'Ember Fusillade': 9}  # export 27/12 sera: tutti e tre nel Magus a liv. 9
+INC = {'Elemental Weakness': 9, 'Living Bomb': 9, 'Ember Fusillade': 11}  # export 31/12: Ember Fusillade 11
 LIV = range(7, 14)
 VISTO = "Visto da te in gioco (27/12): con i soli servitori il mana quasi non scende; quando lanci anche tu cala, ma non resti a secco."
 GEMS = open(SRC / 'Data/Gems.lua').read()

@@ -10,16 +10,16 @@ ROOT = Path(__file__).resolve().parent.parent
 f = ROOT / 'data' / 'upgrade.json'
 up = json.loads(f.read_text(encoding='utf-8'))
 
-ATTO = {'f46': 3}  # liv. 47 al 28/12 con la penalità dell'Atto 3 nel PoB2 di Giuseppe
+ATTO = {'f51': 4}  # liv. 51 al 31/12 con la penalità dell'Atto 4 nel PoB2 di Giuseppe
 TOGLI = {
-    'f46': [
-        {'gemma': 'spectre', 'titolo': 'Plague Harvester: Minion Splash I → Muster', 'testo': "Muster è tier 3 e ce l'hai: più danno, Elemental Army resta. DA VERIFICARE quanti tipi di servitori conta il gioco.", 'opzione': 'ph_muster', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
-        {'gemma': 'hound', 'titolo': 'Segugio: Meat Shield II → Brutality II (solo se non muore)', 'testo': "Meat Shield II gli dà +67% di vita effettiva ma dimezza quasi il colpo. Se il segugio regge, Brutality II rende molto di più.", 'opzione': 'hound_ms_brut2', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
-        {'gemma': 'flamewall', 'titolo': 'Prolonged Duration I → Concentrated Area', 'testo': 'Su Flame Wall: libera 1 supporto di Forza, ne usa 1 di Intelligenza.', 'opzione': 'fw_ignite_ca', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+    'f51': [
+        {'gemma': 'spectre', 'titolo': 'Plague Harvester: Minion Splash I → Muster', 'testo': "Muster ce l'hai: più danno, Elemental Army resta. DA VERIFICARE quanti tipi di servitori conta il gioco.", 'opzione': 'ph_muster', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'fireball', 'titolo': 'Fireball → Firestorm', 'testo': "Firestorm (gemma grezza XI) con Considered Casting, Concentrated Area e Controlled Destruction: in PoB2 rende più del doppio. Abilità nuova per te: provala in gioco.", 'opzione': 'fs_fireball', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'hound', 'titolo': 'Segugio: Meat Shield II → Brutality II (solo se non muore)', 'testo': "Meat Shield II lo tiene vivo ma abbassa il colpo. Se il segugio regge, Brutality II rende di più.", 'opzione': 'hound_ms_brut2', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
     ],
 }
 AGGIUNGI = {
-    'f46': [
+    'f51': [
         {'gemma': None, 'titolo': 'Flammability (maledizione)', 'testo': 'Al posto di Enfeeble. Non la trovo nei dati di PoB2 per la 1.0: controlla in gioco che esista ancora.', 'opzione': None, 'fonti': [], 'fonti_archivio': ['maxroll-minion-army-leveling'], 'affidabilita': 'DA VERIFICARE', 'pre_1_0': True},
         {'gemma': 'cleric', 'titolo': 'Skeletal Cleric', 'testo': 'Solo con Spirito avanzato: Metaroad lo aggiunge negli Atti 5 e 6.', 'opzione': None, 'fonti': ['metaroad-minion-army-1.0', 'rankedboost-minion-infernalist-1.0'], 'affidabilita': 'DA GUIDA'},
     ],

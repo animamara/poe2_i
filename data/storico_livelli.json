@@ -423,6 +423,36 @@
     "libero": 0
    },
    "nota": "Adorned Miscreation e Vaal Guard al posto di Scarab e Arsonist; Spirito libero 0 in gioco"
+  },
+  {
+   "livello": 51,
+   "data": "2026-12-31",
+   "origine": "export PoB2 0.28 (Atto 4)",
+   "dps": {},
+   "dps_pob2": {
+    "Infernal Hound": 180.42,
+    "Vaal Guard": 1137.11,
+    "Spark": 501.28,
+    "Adorned Miscreation": 457.5,
+    "Raging Spirits": 270.56,
+    "Fireball": 1191.13,
+    "Incinerate": 305.31,
+    "Flame Wall": 61.88,
+    "Plague Harvester": 380.93
+   },
+   "vita": 805.0,
+   "es": 799.0,
+   "res": {
+    "fuoco": 61.0,
+    "freddo": 62.0,
+    "fulmine": 65.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 234,
+    "libero": 0
+   },
+   "nota": "Atto 4 (-30% res); Vaal Guard con Fire Attunement e Feeding Frenzy II; Flame Wall di nuovo montato"
   }
  ]
 }

@@ -709,7 +709,7 @@ function prioLista(f){
   const x={o,t,g,v,i,per,classe:fuori?4:t.length?0:cop.length&&cop.every(c=>scartata(c.id))?4:v.classe??4,n:v.n??99,attende:v.attende&&!scartata(v.attende)?cat.find(c=>c.id===v.attende&&c.stato!=='ok'):null};
   if(o.tipo==='passivo'){x.serve=nPunti(o)===1?'1 punto passivo':`${nPunti(o)} punti passivi`;punti.push(x)}
   else if(o.castone){x.serve="1 Lesser Jeweller's Orb";castoni.push(x)}
-  else{const l=/ a liv\. (\d+)$/.exec(o.titolo);x.serve=l?`gemma grezza di liv. ${l[1]}`:'scambio di supporti';ora.push(x)}});
+  else{const l=/ a liv\. (\d+)$/.exec(o.titolo);x.serve=o.serve||(l?`gemma grezza di liv. ${l[1]}`:'scambio di supporti');ora.push(x)}});
  const r=cat.find(c=>c.id==='res'),mr=r?.mosse?.[0];
  if(mr&&r.stato==='critica'&&!scartata('res')&&f===D.up.fasce.find(x=>x.atto==null||x.atto===attoSel))ora.push({equip:true,titolo:`Cambia ${mr.t}`,g:'Chiude il buco più grande nelle resistenze',v:{perche:mr.n},t:CFG.deb?.res==='si'?[r.nome]:[],classe:0,n:0,i:-1,serve:'un oggetto nuovo'});
  const ord=(a,b)=>a.classe-b.classe||a.n-b.n||a.i-b.i;ora.sort(ord);punti.sort(ord);castoni.sort(ord);

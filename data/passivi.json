@@ -1,9 +1,9 @@
 {
  "schema": "passivi/v1",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2026-12-31",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 47,
- "presi": 66,
+ "livello": 51,
+ "presi": 75,
  "gruppi": [
   {
    "id": "quest",
@@ -151,6 +151,15 @@
      "icona": "img/passivi/energyshield.png"
     },
     {
+     "id": 34006,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
      "id": 44871,
      "nome": "Energy Shield",
      "tipo": "Piccolo",
@@ -161,6 +170,15 @@
     },
     {
      "id": 48030,
+     "nome": "Energy Shield",
+     "tipo": "Piccolo",
+     "stats": [
+      "15% increased maximum Energy Shield"
+     ],
+     "icona": "img/passivi/energyshield.png"
+    },
+    {
+     "id": 62436,
      "nome": "Energy Shield",
      "tipo": "Piccolo",
      "stats": [
@@ -227,7 +245,7 @@
     }
    ],
    "totale": [
-    "126% increased maximum Energy Shield",
+    "156% increased maximum Energy Shield",
     "Add 20% of maximum Energy Shield to your Stun Threshold",
     "Add 20% of maximum Energy Shield to your Ailment Threshold",
     "30% faster start of Energy Shield Recharge",
@@ -238,6 +256,16 @@
    "id": "min",
    "nome": "Servitori",
    "nodi": [
+    {
+     "id": 41905,
+     "nome": "Gravedigger",
+     "tipo": "Notable",
+     "stats": [
+      "Minions Revive 15% faster",
+      "Recover 2% of maximum Life when one of your Minions is Revived"
+     ],
+     "icona": "img/passivi/minionlife.png"
+    },
     {
      "id": 17973,
      "nome": "Living Death",
@@ -364,6 +392,26 @@
      "icona": "img/passivi/miniondamageblue.png"
     },
     {
+     "id": 36286,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Spell Damage",
+      "Minions deal 10% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
+     "id": 41965,
+     "nome": "Spell and Minion Damage",
+     "tipo": "Piccolo",
+     "stats": [
+      "8% increased Spell Damage",
+      "Minions deal 8% increased Damage"
+     ],
+     "icona": "img/passivi/miniondamageblue.png"
+    },
+    {
      "id": 60230,
      "nome": "Spell and Minion Damage",
      "tipo": "Piccolo",
@@ -375,11 +423,11 @@
     }
    ],
    "totale": [
+    "Minions Revive 48% faster",
+    "Recover 2% of maximum Life when one of your Minions is Revived",
     "Minions have 55% increased maximum Life",
-    "Minions Revive 33% faster",
-    "Minions deal 97% increased Damage",
-    "Minions have 4% increased Attack and Cast Speed",
-    "52% increased Spell Damage"
+    "Minions deal 115% increased Damage",
+    "Minions have 4% increased Attack and Cast Speed"
    ]
   },
   {
@@ -546,6 +594,15 @@
      "icona": "img/passivi/manaregeneration.png"
     },
     {
+     "id": 7971,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
      "id": 13769,
      "nome": "Mana Regeneration",
      "tipo": "Piccolo",
@@ -564,6 +621,15 @@
      "icona": "img/passivi/manaregeneration.png"
     },
     {
+     "id": 43576,
+     "nome": "Mana Regeneration",
+     "tipo": "Piccolo",
+     "stats": [
+      "10% increased Mana Regeneration Rate"
+     ],
+     "icona": "img/passivi/manaregeneration.png"
+    },
+    {
      "id": 43736,
      "nome": "Mana Regeneration",
      "tipo": "Piccolo",
@@ -574,7 +640,7 @@
     }
    ],
    "totale": [
-    "100% increased Mana Regeneration Rate",
+    "120% increased Mana Regeneration Rate",
     "36% increased Mana Cost Efficiency",
     "+20 to maximum Mana",
     "11% increased Cast Speed"
@@ -586,6 +652,15 @@
    "nodi": [
     {
      "id": 4456,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 8616,
      "nome": "Attribute",
      "tipo": "Piccolo",
      "stats": [
@@ -664,10 +739,19 @@
       "+5 to any Attribute"
      ],
      "icona": "img/passivi/plusattribute.png"
+    },
+    {
+     "id": 59376,
+     "nome": "Attribute",
+     "tipo": "Piccolo",
+     "stats": [
+      "+5 to any Attribute"
+     ],
+     "icona": "img/passivi/plusattribute.png"
     }
    ],
    "totale": [
-    "+45 to any Attribute"
+    "+55 to any Attribute"
    ]
   },
   {
@@ -725,8 +809,8 @@
   },
   {
    "opzione": "p-manab",
-   "titolo": "Intelligence",
-   "descrizione": "1 punto (nodo 8349): +8 to Intelligence",
+   "titolo": "Arcane Blossom",
+   "descrizione": "2 punto (nodo 14324): 15% increased Mana Recovery rate",
    "nota": null,
    "punti": 1,
    "nodi": [
@@ -743,57 +827,19 @@
    "affidabilita": "DA VERIFICARE"
   },
   {
-   "opzione": "p-es1",
-   "titolo": "Energy Shield 15% (1 punto)",
-   "descrizione": "Il nodo Energy Shield 15% accanto a quelli presi",
-   "nota": null,
-   "punti": 1,
-   "nodi": [
-    {
-     "id": 62436,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-es2",
-   "titolo": "Energy Shield 15% ×2 (2 punti)",
-   "descrizione": "I 2 nodi Energy Shield 15% accanto a quelli presi",
-   "nota": null,
-   "punti": 2,
-   "nodi": [
-    {
-     "id": 62436,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 34006,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    }
-   ],
+   "opzione": "p-int8",
+   "titolo": "Intelligenza +8 (1 punto)",
+   "descrizione": "Int 93 → 102",
+   "nota": "Serve solo se cambi scettro o togli Int dall'equipaggiamento.",
+   "punti": null,
+   "nodi": [],
    "affidabilita": "DA VERIFICARE"
   },
   {
    "opzione": "p-melding",
-   "titolo": "Melding (2 punti)",
-   "descrizione": "Energy Shield 15% e Melding (+40% Energy Shield, -10% mana massimo)",
-   "nota": "Mana massimo −10%, rigenerazione 52,9 → 47,7 al secondo (PoB2): resta sopra il consumo di Spark.",
+   "titolo": "Melding (1 punto)",
+   "descrizione": "Scudo 799 → 924, ma mana massimo −10% (rigenerazione 62,8 → 56,6)",
+   "nota": null,
    "punti": 2,
    "nodi": [
     {
@@ -821,7 +867,7 @@
   {
    "opzione": "p-smd2",
    "titolo": "Emboldening Lead, danno di servitori e incantesimi (3 punti)",
-   "descrizione": "2× Spell and Minion Damage (10%) e Emboldening Lead (servitori +30% danno se hai colpito di recente)",
+   "descrizione": "Vaal Guard 1137,1 → 1330,4, Plague Harvester 380,9 → 445,6",
    "nota": "PoB2 considera che tu abbia colpito di recente.",
    "punti": 3,
    "nodi": [
@@ -853,43 +899,6 @@
       "Minions deal 30% increased Damage if you've Hit Recently"
      ],
      "icona": "img/passivi/miniondamageblue.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-recoup",
-   "titolo": "Taut Flesh (3 punti)",
-   "descrizione": "Taut Flesh (20% del danno fisico subito recuperato come vita) e 2 nodi Life Recoup",
-   "nota": "PoB2 non calcola il recupero di vita: il guadagno vero non si vede nei numeri.",
-   "punti": 3,
-   "nodi": [
-    {
-     "id": 58090,
-     "nome": "Life Recoup",
-     "tipo": "Piccolo",
-     "stats": [
-      "4% of Damage taken Recouped as Life"
-     ],
-     "icona": "img/passivi/liferecoupnode.png"
-    },
-    {
-     "id": 34367,
-     "nome": "Life Recoup",
-     "tipo": "Piccolo",
-     "stats": [
-      "4% of Damage taken Recouped as Life"
-     ],
-     "icona": "img/passivi/liferecoupnode.png"
-    },
-    {
-     "id": 48774,
-     "nome": "Taut Flesh",
-     "tipo": "Notable",
-     "stats": [
-      "20% of Physical Damage taken Recouped as Life"
-     ],
-     "icona": "img/passivi/liferecoupnotable.png"
     }
    ],
    "affidabilita": "DA VERIFICARE"

@@ -30,6 +30,14 @@
  "fascia_verdetti": 1,
  "subito": [
   {
+   "id": "runa-gl-Body Armour",
+   "t": "Greater Glacial Rune nella corazza",
+   "d": "Al posto della Lesser Glacial Rune: da +10% a +18% al freddo (PoB2, Atto 4: freddo 62 → 70). La runa che rende di più adesso.",
+   "res": "freddo",
+   "da": 8,
+   "a": 8
+  },
+  {
    "id": "Ring 1",
    "t": "Lesser Essence of Insulation sul Topaz Ring",
    "d": "Diventa raro e tiene fulmine e Destrezza.",
@@ -48,10 +56,10 @@
   {
    "id": "runa-Helmet",
    "t": "Greater Desert Rune nell'elmo",
-   "d": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30.",
+   "d": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30.",
    "res": "fuoco",
-   "da": 8,
-   "a": 8
+   "da": 4,
+   "a": 4
   },
   {
    "id": "runa-Boots",
@@ -1084,9 +1092,9 @@
     25
    ],
    "verdetto": [
-    "occhio",
-    "Se avanzano orb",
-    "Non ha vita, ma ti dà freddo +15 e Forza +12."
+    "tieni",
+    "Tieni",
+    "Freddo +15 e Forza +12: con la Wide Belt (2 charm) perderesti 24 vita, 15% al freddo e 12 Forza (PoB2)."
    ],
    "img0": "plate_belt",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1316,8 +1324,8 @@
    ],
    "verdetto": [
     "occhio",
-    "Solo con Spirito",
-    "134 Spirito: è quello che tiene in piedi i servitori."
+    "Clasped Sceptre da provare",
+    "134 Spirito e +46% danno agli alleati. Il Count's Clasped Sceptre che hai trovato dà 146 Spirito: con la 2ª Vaal Guard al posto degli Skeletal Warrior la squadra passa da 2.442 a 2.854 DPS (PoB2), ma ogni servitore fa il 20% in meno e l'Int scende di 6."
    ],
    "img0": "rattling_sceptre",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -2093,6 +2101,10 @@
     }
    ],
    "porta": [
+    {
+     "k": "intelligenza",
+     "t": "Intelligenza +6"
+    },
     {
      "k": "livelli",
      "t": "+1 livello incantesimi"

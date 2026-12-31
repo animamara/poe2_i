@@ -130,7 +130,7 @@
    "nome": "Havoc Visor",
    "base": "Visored Helm",
    "valori": {
-    "fuoco": 10,
+    "fuoco": 14,
     "intelligenza": 9,
     "fulmine": 19
    }
@@ -141,7 +141,7 @@
    "nome": "Blood Shelter",
    "base": "Altar Robe",
    "valori": {
-    "es_base": 114,
+    "es_base": 116,
     "freddo": 10,
     "spirito": 40,
     "fuoco": 14,
@@ -154,7 +154,7 @@
    "nome": "Vengeance Caress",
    "base": "Intricate Gloves",
    "valori": {
-    "es_base": 47,
+    "es_base": 48,
     "fulmine": 10,
     "fuoco": 20,
     "vita": 19,
@@ -179,6 +179,7 @@
    "base": "Crimson Amulet",
    "valori": {
     "es": 20,
+    "intelligenza": 6,
     "fuoco": 12
    }
   },

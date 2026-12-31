@@ -154,8 +154,8 @@ VERDETTI={
  "focus": ["occhio", "Exalted se avanzano", "Oggetto di livello {l}: ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."],
  "stivali": ["tieni", "Tieni", "Oggetto di livello {l}: velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."],
  "corazza": ["tieni", "Tieni", "Spirito +40, fuoco e fulmine. Ha un prefisso libero."],
- "cintura": ["occhio", "Se avanzano orb", "Non ha vita, ma ti dà freddo +15 e Forza +12."],
- "scettro": ["occhio", "Solo con Spirito", "134 Spirito: è quello che tiene in piedi i servitori."],
+ "cintura": ["tieni", "Tieni", "Freddo +15 e Forza +12: con la Wide Belt (2 charm) perderesti 24 vita, 15% al freddo e 12 Forza (PoB2)."],
+ "scettro": ["occhio", "Clasped Sceptre da provare", "134 Spirito e +46% danno agli alleati. Il Count's Clasped Sceptre che hai trovato dà 146 Spirito: con la 2ª Vaal Guard al posto degli Skeletal Warrior la squadra passa da 2.442 a 2.854 DPS (PoB2), ma ogni servitore fa il 20% in meno e l'Int scende di 6."],
  "anelli": ["ora", "Essenza subito", "Sono magici: basta un'essenza ciascuno, vedi in alto."],
  "elmo": ["tieni", "Tieni", "+2 ai servitori fatto con il marcatore (27/12, ora fratturato). Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."],
  "amuleto": ["rifai", "Marcatore, come l'elmo", "Oggetto di livello {l}: rientra nel limite del tuo marcatore (34). Sull'elmo ha portato il +1 a +2 (visto da te in gioco): qui può portare a +2 gli incantesimi. Ha anche 2 prefissi e un suffisso liberi."]}
@@ -170,6 +170,9 @@ for k,n,tiene in (('Ring 1','Topaz Ring','fulmine e Destrezza'),('Ring 2','Sapph
         subito.append({'id':k,'t':f'Lesser Essence of Insulation sul {n}','d':f'Diventa raro e tiene {tiene}.','res':'fuoco','da':int(f1[0]),'a':int(f1[1])})
 for k,dove in (('Helmet',"nell'elmo"),('Body Armour','nella corazza'),('Boots','negli stivali')):
     for r in EQ[k]:
+        if r in('Rune: Lesser Glacial Rune','Rune: Glacial Rune'):
+            ora,poi=runa(r[6:]),runa('Greater Glacial Rune')
+            subito.insert(0,{'id':'runa-gl-'+k,'t':f'Greater Glacial Rune {dove}','d':f'Al posto della {r[6:]}: da +{ora}% a +{poi}% al freddo (PoB2, Atto 4: freddo 62 → 70). La runa che rende di più adesso.','res':'freddo','da':poi-ora,'a':poi-ora})
         if r in('Rune: Lesser Desert Rune','Rune: Desert Rune'):
             ora,poi=runa(r[6:]),runa('Greater Desert Rune')
             subito.append({'id':'runa-'+k,'t':f'Greater Desert Rune {dove}','d':f'Al posto della {r[6:]}: da +{ora}% a +{poi}%. Richiede il livello 30.','res':'fuoco','da':poi-ora,'a':poi-ora})

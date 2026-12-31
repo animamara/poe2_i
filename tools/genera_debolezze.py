@@ -57,10 +57,10 @@ I, S = b['Int'], b['Str']; ir = req['int_req']
 cap = st.get('capacita_supporti')  # non nell'export: valori da Configurazione nell'app
 attr1 = [c for c in C if c['nome'] == 'Attribute' and len(c['path']) == 1]
 ib = [c for c in best('Int') if c['nome'] != 'Attribute']
-mosse = [{'t': '«+5 a un attributo» (1 punto)', 'd': '+5 Int o For', 'n': f"{len(attr1)} nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a {f(I+5,0)}: le gemme a liv. 12 (liv. 46) ne chiedono {ir['12']}."}]
+mosse = [{'t': '«+5 a un attributo» (1 punto)', 'd': '+5 Int o For', 'n': f"{len(attr1)} nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a {f(I+5,0)}: le gemme a liv. 13 (liv. 52) ne chiedono {ir['13']}."}]
 mosse += [{'t': f"{c['nome']} ({len(c['path'])} punti)", 'd': f"+{f(c['v']['Int']-I,0)} Int", 'n': c['stats'].replace(' · ', ', ') + '.'} for c in ib[:1]]
 # Pezzi che «tengono» gli attributi (nota di Giuseppe 21/12: non può cambiarli senza perdere Forza/Intelligenza richieste)
-RS, RI = req['str_req'], ir['11']
+RS, RI = req['str_req'], ir['12']
 legati = []
 for sl in eq['slot']:
     fz, it = sl['valori'].get('forza', 0), sl['valori'].get('intelligenza', 0)
@@ -112,7 +112,7 @@ for r in righe:
     sl = SL.get(r['k'], {}); r['slot'] = sl.get('slot', r['k']); r['nome'] = sl.get('nome', '—'); r['bonus'] = bon(r['k'])
 piano = {'righe': righe, 'base_forza': base_f, 'base_int': base_i,
   'totali': [{'n': 'Forza', 'att': S, 'alt': f"{f(base_f+10+9,0)}-{f(base_f+15+12,0)}", 'req': f"{RS} richiesti"},
-             {'n': 'Intelligenza', 'att': I, 'alt': f"{f(base_i+13,0)}-{f(base_i+16,0)}", 'req': f"{RI} per le gemme a liv. 11 ({ir['12']} al liv. 12)"},
+             {'n': 'Intelligenza', 'att': I, 'alt': f"{f(base_i+13,0)}-{f(base_i+16,0)}", 'req': f"{RI} per le gemme a liv. 12 ({ir['13']} al liv. 13)"},
              {'n': 'Destrezza', 'att': b['Dex'], 'alt': f(b['Dex'],0), 'req': f"{f(b['ReqDex'],0)} richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"}],
   'nota': f"Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = {f(base_f,0)} Forza e {f(base_i,0)} Int di base (classe + albero) più i nuovi pezzi."}
 out = {'attributi': {'forza': S, 'intelligenza': I, 'destrezza': b['Dex'], 'req_forza': RS, 'req_int': b['ReqInt'], 'req_int_gemme9': RI, 'req_destrezza': b['ReqDex'], 'piano': piano},

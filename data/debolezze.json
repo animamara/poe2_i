@@ -1,11 +1,11 @@
 {
  "attributi": {
-  "forza": 64.0,
-  "intelligenza": 82.0,
+  "forza": 69.0,
+  "intelligenza": 93.0,
   "destrezza": 26.0,
-  "req_forza": 50,
-  "req_int": 74.0,
-  "req_int_gemme9": 74,
+  "req_forza": 55,
+  "req_int": 82.0,
+  "req_int_gemme9": 82,
   "req_destrezza": 20.0,
   "piano": {
    "righe": [
@@ -14,7 +14,7 @@
      "tipo": "libera",
      "altro": "freddo +15, armatura +166, carica fiaschette",
      "alt": null,
-     "nota": "Libera: vita e fuoco (71%, la tua resistenza più bassa).",
+     "nota": "Libera: vita e fuoco (61%, la tua resistenza più bassa).",
      "slot": "Cintura",
      "nome": "Cataclysm Locket",
      "bonus": "+12 Forza"
@@ -58,10 +58,10 @@
       "bonus": "+10-15 Forza",
       "altro": "implicito; deve avere anche +1 incantesimi"
      },
-     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 71%).",
+     "nota": "Prende la Forza della Cintura. Perdi fuoco +12 (sei al 61%).",
      "slot": "Amuleto",
      "nome": "Kraken Pendant",
-     "bonus": "—"
+     "bonus": "+6 Int"
     },
     {
      "k": "Helmet",
@@ -92,20 +92,20 @@
      "bonus": "—"
     }
    ],
-   "base_forza": 42.0,
-   "base_int": 67.0,
+   "base_forza": 47.0,
+   "base_int": 72.0,
    "totali": [
     {
      "n": "Forza",
-     "att": 64.0,
-     "alt": "61-69",
-     "req": "50 richiesti"
+     "att": 69.0,
+     "alt": "66-74",
+     "req": "55 richiesti"
     },
     {
      "n": "Intelligenza",
-     "att": 82.0,
-     "alt": "80-83",
-     "req": "74 per le gemme a liv. 11 (82 al liv. 12)"
+     "att": 93.0,
+     "alt": "85-88",
+     "req": "82 per le gemme a liv. 12 (92 al liv. 13)"
     },
     {
      "n": "Destrezza",
@@ -114,11 +114,11 @@
      "req": "20 richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"
     }
    ],
-   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 42 Forza e 67 Int di base (classe + albero) più i nuovi pezzi."
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 47 Forza e 72 Int di base (classe + albero) più i nuovi pezzi."
   }
  },
  "schema": "debolezze/v1",
- "aggiornato": "2026-12-26",
+ "aggiornato": "2026-12-31",
  "categorie": [
   {
    "id": "res",
@@ -128,17 +128,17 @@
    "vedo": [
     {
      "k": "Freddo",
-     "v": "72% su 75%",
+     "v": "62% su 75%",
      "c": "warn"
     },
     {
      "k": "Fulmine",
-     "v": "75% su 75%",
-     "c": "ok"
+     "v": "65% su 75%",
+     "c": "warn"
     },
     {
      "k": "Fuoco",
-     "v": "71% su 75%",
+     "v": "61% su 75%",
      "c": "warn"
     },
     {
@@ -151,17 +151,17 @@
     {
      "t": "Lesser Essence of Insulation sul Topaz Ring",
      "d": "fuoco +11-15%",
-     "n": "Diventa raro e tiene fulmine e Destrezza. Oggi il fuoco è a 71%, limite 75%."
+     "n": "Diventa raro e tiene fulmine e Destrezza. Oggi il fuoco è a 61%, limite 75%."
     },
     {
      "t": "Lesser Essence of Insulation sul Sapphire Ring",
      "d": "fuoco +11-15%",
-     "n": "Diventa raro e tiene freddo e Forza. Oggi il fuoco è a 71%, limite 75%."
+     "n": "Diventa raro e tiene freddo e Forza. Oggi il fuoco è a 61%, limite 75%."
     },
     {
      "t": "Greater Desert Rune nell'elmo",
-     "d": "fuoco +8%",
-     "n": "Al posto della Lesser Desert Rune: da +10% a +18%. Richiede il livello 30. Oggi il fuoco è a 71%, limite 75%."
+     "d": "fuoco +4%",
+     "n": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30. Oggi il fuoco è a 61%, limite 75%."
     }
    ],
    "opzioni": []
@@ -174,7 +174,7 @@
    "vedo": [
     {
      "k": "Rigenerazione",
-     "v": "54,4 al secondo",
+     "v": "62,8 al secondo",
      "c": "ink"
     },
     {
@@ -184,30 +184,30 @@
     },
     {
      "k": "Saldo",
-     "v": "+22,0 al secondo",
+     "v": "+30,4 al secondo",
      "c": "ok"
     },
     {
      "k": "Mana massimo",
-     "v": "456",
+     "v": "494",
      "c": "ink"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Intelligence (1 punto)",
-     "d": "54,4 → 56,3 /s",
-     "n": "+8 to Intelligence (nodo 8349)."
+     "t": "Passivo Arcane Blossom (2 punti)",
+     "d": "62,8 → 67,8 /s",
+     "n": "15% increased Mana Recovery rate (nodo 14324)."
     },
     {
      "t": "Passivo Intelligence (1 punto)",
-     "d": "54,4 → 56,3 /s",
-     "n": "+8 to Intelligence (nodo 56564)."
+     "d": "62,8 → 65,1 /s",
+     "n": "+8 to Intelligence (nodo 8349)."
     },
     {
      "t": "Attenzione quando alzi le gemme",
      "d": "il costo sale con il livello",
-     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 54,4. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
+     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 32,4 al secondo e ne rigeneri 62,8. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
     }
    ],
    "opzioni": [
@@ -223,7 +223,7 @@
    "vedo": [
     {
      "k": "Intelligenza",
-     "v": "82",
+     "v": "93",
      "c": "ink"
     },
     {
@@ -232,14 +232,14 @@
      "c": "ok"
     },
     {
-     "k": "Forza (serve 50)",
-     "v": "64 · margine 14",
+     "k": "Forza (serve 55)",
+     "v": "69 · margine 14",
      "c": "ok"
     },
     {
      "k": "Pezzi da cui dipendi per gli attributi",
-     "v": "Elmo (Int +9)",
-     "c": "warn"
+     "v": "nessuno",
+     "c": "ok"
     },
     {
      "k": "Supporti Forza / Destrezza",
@@ -249,18 +249,13 @@
    ],
    "mosse": [
     {
-     "t": "Elmo Havoc Visor: ti tiene l'Intelligenza",
-     "d": "+9 Int",
-     "n": "Senza questo pezzo scendi a 73, sotto i 74 richiesti dalle gemme a liv. 11: il sostituto deve darne almeno 1. Ogni punto «+5 Intelligenza» preso nell'albero abbassa questa soglia di 5."
-    },
-    {
      "t": "«+5 a un attributo» (1 punto)",
      "d": "+5 Int o For",
-     "n": "9 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 87: le gemme a liv. 12 (liv. 46) ne chiedono 82."
+     "n": "9 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 98: le gemme a liv. 13 (liv. 52) ne chiedono 92."
     },
     {
      "t": "Intelligence (1 punti)",
-     "d": "+8 Int",
+     "d": "+9 Int",
      "n": "+8 to Intelligence."
     }
    ],
@@ -277,35 +272,30 @@
    "vedo": [
     {
      "k": "Vita",
-     "v": "747",
+     "v": "805",
      "c": "ink"
     },
     {
      "k": "Energy Shield",
-     "v": "698",
+     "v": "799",
      "c": "ink"
     },
     {
      "k": "Armatura / Evasione",
-     "v": "329 / 65",
+     "v": "334 / 69",
      "c": "warn"
     },
     {
-     "k": "Riferimento delle guide al liv. 47",
+     "k": "Riferimento delle guide al liv. 51",
      "v": "manca",
      "c": "miss"
     }
    ],
    "mosse": [
     {
-     "t": "Passivo Energy Shield (2 punti, nodo 3215)",
-     "d": "ES 698 → 868",
+     "t": "Passivo Energy Shield (1 punto, nodo 3215)",
+     "d": "ES 799 → 924",
      "n": "40% increased maximum Energy Shield · 10% reduced maximum Mana."
-    },
-    {
-     "t": "Passivo Energy Shield (1 punto, nodo 62436)",
-     "d": "ES 698 → 745",
-     "n": "15% increased maximum Energy Shield."
     }
    ],
    "opzioni": [
@@ -322,7 +312,7 @@
    "stato": "app",
    "vedo": [
     {
-     "k": "Totale",
+     "k": "Totale (PoB2)",
      "v": "234",
      "c": "ink"
     },
@@ -334,9 +324,9 @@
    ],
    "mosse": [
     {
-     "t": "Togli il terzo Skeletal Warrior",
-     "d": "+23 Spirito",
-     "n": "Ne mancano 9 per una seconda Vaal Guard (32)."
+     "t": "Spirito libero in gioco",
+     "d": "da inserire",
+     "n": "PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione."
     }
    ],
    "opzioni": []
@@ -349,17 +339,17 @@
    "vedo": [
     {
      "k": "Spark (attraverso Flame Wall)",
-     "v": "463,6",
+     "v": "501,3",
      "c": "ink"
     },
     {
      "k": "Fireball",
-     "v": "865,9",
+     "v": "1191,1",
      "c": "ink"
     },
     {
      "k": "Plague Harvester",
-     "v": "302,4",
+     "v": "380,9",
      "c": "ink"
     }
    ],

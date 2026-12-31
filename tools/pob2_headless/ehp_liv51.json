@@ -1,0 +1,77 @@
+{
+ "attuale_ph": {
+  "ehp": 5171.0,
+  "dps": 380.9,
+  "vita": 3943.0
+ },
+ "ph_muster": {
+  "ehp": 5171.0,
+  "dps": 469.1,
+  "vita": 3943.0
+ },
+ "spectre12": {
+  "ehp": 5874.0,
+  "dps": 437.5,
+  "vita": 4393.0
+ },
+ "spectre13": {
+  "ehp": 6567.0,
+  "dps": 509.2,
+  "vita": 4870.0
+ },
+ "attuale_mi": {
+  "ehp": 3805.0,
+  "dps": 457.5,
+  "vita": 3514.0
+ },
+ "misc13": {
+  "ehp": 4293.0,
+  "dps": 534.0,
+  "vita": 3895.0
+ },
+ "misc_army": {
+  "ehp": 4868.0,
+  "dps": 340.3,
+  "vita": 3514.0
+ },
+ "misc_muster": {
+  "ehp": 3805.0,
+  "dps": 566.3,
+  "vita": 3514.0
+ },
+ "attuale_vg": {
+  "ehp": 1848.0,
+  "dps": 1137.1,
+  "vita": 2196.0
+ },
+ "vg_ff_army": {
+  "ehp": 3074.0,
+  "dps": 818.5,
+  "vita": 2196.0
+ },
+ "vg13": {
+  "ehp": 2064.0,
+  "dps": 1323.1,
+  "vita": 2435.0
+ },
+ "attuale_ho": {
+  "ehp": 5037.0,
+  "dps": 180.4,
+  "vita": 1931.0
+ },
+ "hound_senza_ms": {
+  "ehp": 3022.0,
+  "dps": 344.1,
+  "vita": 1931.0
+ },
+ "hound_ms_brut2": {
+  "ehp": 3022.0,
+  "dps": 470.1,
+  "vita": 1931.0
+ },
+ "hound_ms1": {
+  "ehp": 4649.0,
+  "dps": 201.0,
+  "vita": 1931.0
+ }
+}
