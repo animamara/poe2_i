@@ -1,0 +1,273 @@
+{
+ "schema": "priorita/v1",
+ "regola": "Prima il buco nelle resistenze e i problemi che hai confermato in «Debolezze», poi i servitori che ti fanno da scudo, poi il danno delle abilità che usi di più.",
+ "affidabilita": "DA VERIFICARE",
+ "in_cima": 6,
+ "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata. Le opzioni con castone {gemma, supporto, attr} in upgrade.json hanno un ordine a parte, unico per «Cosa migliorare» e «Gemme»; per i servitori vale solo il supporto del primo ruolo (terzo in data/ruoli.json). altre = supporti alternativi con il motivo per cui non sono i primi.",
+ "voci": {
+  "runa_corazza_glacial_g": {
+   "classe": 1,
+   "n": 1,
+   "perche": "Atto 4: tutte le resistenze sotto il 75%. Freddo 62 → 70: la runa che rende di più."
+  },
+  "tatuaggi_res": {
+   "classe": 1,
+   "n": 2,
+   "perche": "Halls of the Dead: scegli le resistenze. Fuoco 61 → 66, freddo 62 → 67, fulmine 65 → 70."
+  },
+  "runa_elmo_desert_g": {
+   "classe": 1,
+   "n": 3,
+   "perche": "Fuoco 61 → 65: dopo la Glacial."
+  },
+  "runa_corazza_body_g": {
+   "classe": 1,
+   "n": 4,
+   "perche": "Vita 805 → 880, ma scudo 799 → 763."
+  },
+  "p-melding": {
+   "classe": 1,
+   "n": 5,
+   "mostra": "es",
+   "perche": "Scudo 799 → 924. Costa il 10% del mana massimo: il mana basta."
+  },
+  "ph_muster": {
+   "classe": 2,
+   "n": 1,
+   "perche": "Hai già la gemma: il Plague Harvester passa da 381 a 469 senza perdere difesa."
+  },
+  "spectre": {
+   "classe": 2,
+   "n": 2,
+   "perche": "La tua prima linea, l'unico spettro ancora sotto il liv. 12: prima gemma XIII per lui (più danno e più vita)."
+  },
+  "misc": {
+   "classe": 2,
+   "n": 4,
+   "perche": "Prima linea con il Plague Harvester."
+  },
+  "misc_army": {
+   "classe": 3,
+   "n": 6,
+   "perche": "Al posto di Brutality II: solo se la Miscreation inizia a cadere."
+  },
+  "fs_fireball": {
+   "classe": 3,
+   "n": 1,
+   "perche": "In PoB2 Firestorm fa 2.706 contro i 1.191 di Fireball. Abilità nuova: provala in gioco. Serve una gemma grezza XI.",
+   "guadagno": "Firestorm 2.706 DPS contro Fireball 1.191 (PoB2)"
+  },
+  "vg": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Il servitore che fa più danno: gemma XIII dopo il Plague Harvester."
+  },
+  "fireball": {
+   "classe": 3,
+   "n": 3,
+   "perche": "Se tieni Fireball: gemma XIII dopo Vaal Guard. Se passi a Firestorm, la gemma va su Firestorm."
+  },
+  "p-smd2": {
+   "classe": 3,
+   "n": 4,
+   "perche": "3 punti che alzano il danno di tutti i servitori.",
+   "mostra": "dps:Spectre: Vaal Guard"
+  },
+  "rs": {
+   "classe": 3,
+   "n": 5,
+   "perche": "Per singolo spirito."
+  },
+  "wall": {
+   "classe": 3,
+   "n": 6,
+   "perche": "Alza anche Spark e Fireball che passano nel muro."
+  },
+  "spark": {
+   "classe": 3,
+   "n": 7,
+   "perche": "Il tuo lancio frequente con i critici."
+  },
+  "inc": {
+   "classe": 3,
+   "n": 8,
+   "perche": "Danno nel tempo (PoB2)."
+  },
+  "misc_muster": {
+   "classe": 3,
+   "n": 9,
+   "perche": "Muster lo monti una volta sola: va bene anche qui, ma il Plague Harvester è la tua prima linea."
+  },
+  "scettro_clasped_2vg": {
+   "classe": 3,
+   "n": 10,
+   "perche": "Più danno totale con la 2ª Vaal Guard, ma ogni servitore −20% e Int −6: provalo senza spendere orb.",
+   "guadagno": "Squadra 2.442 → 2.854 DPS (PoB2, +17%)"
+  },
+  "fireball_cc_fa": {
+   "classe": 4,
+   "n": 1,
+   "perche": "Chiede uno slot di Forza per poco guadagno."
+  },
+  "hound_ms_brut2": {
+   "classe": 3,
+   "n": 11,
+   "perche": "Solo se il segugio non muore più spesso: Meat Shield II lo tiene vivo."
+  },
+  "hound_ms1": {
+   "classe": 4,
+   "n": 4,
+   "perche": "Meat Shield II protegge di più: tienilo."
+  },
+  "vg_ff_army": {
+   "classe": 4,
+   "n": 2,
+   "perche": "Solo se la Vaal Guard muore spesso: sta nelle retrovie."
+  },
+  "fs_spark": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Spark è il tuo lancio frequente con i critici: se provi Firestorm, toglilo a Fireball.",
+   "guadagno": "Firestorm 2.343 DPS contro Spark 501 (PoB2)"
+  },
+  "fb_spark": {
+   "classe": 4,
+   "n": 5,
+   "perche": "PoB2 0.28 non calcola Flameblast (cariche): provalo in gioco dal liv. 52.",
+   "guadagno": "DPS non calcolabile in PoB2"
+  },
+  "rs_senza_fe": {
+   "classe": 4,
+   "n": 6,
+   "perche": "PoB2 non conta l'esposizione al fuoco: tieni Fire Exposure se in gioco vedi più danno."
+  },
+  "fe_sul_muro": {
+   "classe": 4,
+   "n": 7,
+   "perche": "PoB2 non conta l'esposizione: nessun guadagno misurabile."
+  },
+  "tatuaggi_attr": {
+   "no": "le resistenze servono di più nell'Atto 4; Int ne hai 93"
+  },
+  "cintura_wide": {
+   "no": "perdi freddo, vita e Forza: tieni la Cataclysm Locket"
+  },
+  "p-int8": {
+   "no": "hai 93 Int: bastano per le gemme XIII (92). Serve solo con il Clasped Sceptre"
+  },
+  "spectre12": {
+   "classe": 2,
+   "n": 2,
+   "perche": "381 → 438. Serve una gemma grezza XII."
+  },
+  "spectre13": {
+   "classe": 2,
+   "n": 2,
+   "perche": "381 → 509. Dal liv. 52."
+  },
+  "spectre14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "381 → 598. Dal liv. 58."
+  },
+  "misc13": {
+   "classe": 2,
+   "n": 4,
+   "perche": "458 → 534. Dal liv. 52."
+  },
+  "misc14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "458 → 626. Dal liv. 58."
+  },
+  "vg13": {
+   "classe": 3,
+   "n": 2,
+   "perche": "1.137 → 1.323. Dal liv. 52."
+  },
+  "vg14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "1.137 → 1.570. Dal liv. 58."
+  },
+  "fireball12": {
+   "classe": 3,
+   "n": 3,
+   "perche": "1.191 → 1.346. Serve una gemma grezza XII."
+  },
+  "fireball13": {
+   "classe": 3,
+   "n": 3,
+   "perche": "1.191 → 1.515. Dal liv. 52."
+  },
+  "fireball14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "1.191 → 1.713. Dal liv. 58."
+  },
+  "rs12": {
+   "classe": 3,
+   "n": 5,
+   "perche": "271 → 316. Serve una gemma grezza XII."
+  },
+  "rs13": {
+   "classe": 3,
+   "n": 5,
+   "perche": "271 → 372. Dal liv. 52."
+  },
+  "rs14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "271 → 436. Dal liv. 58."
+  },
+  "wall12": {
+   "classe": 3,
+   "n": 6,
+   "perche": "501 → 558 (Spark). Serve una gemma grezza XII."
+  },
+  "wall13": {
+   "classe": 3,
+   "n": 6,
+   "perche": "501 → 590 (Spark). Dal liv. 52."
+  },
+  "wall14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "501 → 625 (Spark). Dal liv. 58."
+  },
+  "spark12": {
+   "classe": 3,
+   "n": 7,
+   "perche": "501 → 584. Serve una gemma grezza XII."
+  },
+  "spark13": {
+   "classe": 3,
+   "n": 7,
+   "perche": "501 → 636. Dal liv. 52."
+  },
+  "spark14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "501 → 685. Dal liv. 58."
+  },
+  "inc13": {
+   "classe": 3,
+   "n": 8,
+   "perche": "305 → 357. Dal liv. 52."
+  },
+  "inc14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "305 → 418. Dal liv. 58."
+  },
+  "p-manab": {
+   "classe": 4,
+   "n": 8,
+   "perche": "Il mana basta: rigeneri 62,8 al secondo, Spark ne consuma 32,4."
+  },
+  "p-int": {
+   "no": "hai 93 Intelligenza: bastano anche per le gemme a liv. 13 (92)"
+  }
+ },
+ "note_aggiornamento": "31/12 liv. 51: voci rifatte sull'export del liv. 51 (Atto 4)."
+}

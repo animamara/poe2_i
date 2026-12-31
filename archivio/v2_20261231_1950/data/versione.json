@@ -1,0 +1,11 @@
+{
+ "schema": "versione/v1",
+ "versione": "v5.31 · 31/12/2026",
+ "id": "2026-12-31-v5.31",
+ "novita": [
+  "Gemme: nuova tabella «Gradi dei supporti», quando passare al grado superiore o cambiare supporto, con DPS e vita effettiva PoB2",
+  "Primo: Hulking Minions sul segugio al posto di Magnified Area I (danno +27%, vita effettiva +20%), Spirito da verificare in gioco",
+  "Spark: Deliberation al posto di Pierce I (+20%); Rapid Attacks II sulla Miscreation e Feeding Frenzy II sui Raging Spirits (+4%)",
+  "Searing Flame III e Meat Shield II non servono; il resto è già al grado più alto o aspetta il grado V"
+ ]
+}

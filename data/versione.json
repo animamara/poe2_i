@@ -1,12 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v5.30 · 31/12/2026",
- "id": "2026-12-31-v5.30",
+ "versione": "v5.31 · 31/12/2026",
+ "id": "2026-12-31-v5.31",
  "novita": [
-  "Nuova base: export del liv. 51, Atto 4 (resistenze -30%)",
-  "Verificati in PoB2 i consigli di oggi: Firestorm, gemme XIII, rune, Clasped Sceptre, tatuaggi di Halls of the Dead, cintura",
-  "Firestorm al posto di Fireball: 1.191 → 2.706 DPS in PoB2, da provare in gioco",
-  "Prima la Greater Glacial Rune sulla corazza (freddo 62 → 70), poi la Desert",
-  "Flameblast e Fire Exposure: PoB2 non sa calcolarli, scritto dove compaiono"
+  "Gemme: nuova tabella «Gradi dei supporti», quando passare al grado superiore o cambiare supporto, con DPS e vita effettiva PoB2",
+  "Primo: Hulking Minions sul segugio al posto di Magnified Area I (danno +27%, vita effettiva +20%), Spirito da verificare in gioco",
+  "Spark: Deliberation al posto di Pierce I (+20%); Rapid Attacks II sulla Miscreation e Feeding Frenzy II sui Raging Spirits (+4%)",
+  "Searing Flame III e Meat Shield II non servono; il resto è già al grado più alto o aspetta il grado V"
  ]
 }

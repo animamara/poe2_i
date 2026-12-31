@@ -1,0 +1,1236 @@
+{
+ "schema": "stato/v1",
+ "fonte": "C:\\progetti\\POE2_I\\code_12122026.txt (31/12, PoB2 0.28)",
+ "decodificato_il": "2026-12-31T16:54:23.367729Z",
+ "personaggio": {
+  "classe": "Witch",
+  "ascendenza": "Infernalist",
+  "livello": 51,
+  "versione_albero": "1_0",
+  "nome": "Eliha",
+  "lega": "Conquerors of Wraeclast"
+ },
+ "abilita_principale": {
+  "etichetta": "",
+  "slot": null,
+  "attivo": true,
+  "gemme": [
+   {
+    "nome": "Flame Wall",
+    "livello": 2,
+    "qualita": 0,
+    "attiva": true,
+    "supporto": false
+   },
+   {
+    "nome": "Prolonged Duration I",
+    "livello": 1,
+    "qualita": 0,
+    "attiva": true,
+    "supporto": true
+   }
+  ]
+ },
+ "dps_abilita_principale": {
+  "TotalDPS": 0.0,
+  "CombinedDPS": null,
+  "FullDPS": 0.0
+ },
+ "difese": {
+  "vita": 805.0,
+  "scudo_energia": 799.0,
+  "mana": 494.0,
+  "armatura": 334.0,
+  "evasione": 69.0,
+  "res_fuoco": 61.0,
+  "res_freddo": 62.0,
+  "res_fulmine": 65.0,
+  "res_caos": 0.0,
+  "ehp_totale": 3110.7153608694
+ },
+ "spirito": {
+  "totale": 234.0,
+  "libero": 0,
+  "libero_origine": "in gioco (screenshot 29/12)",
+  "nota": "Totale da PoB2 (234). Costi in gioco (screenshot 29/12): Vaal Guard 32, Plague Harvester 84, Adorned Miscreation 65, Raging Spirits 30, 3° Skeletal Warrior 23. PoB2 dice -1 libero perché conta Vaal Guard 50 e Miscreation 71. Fire Exposure sui Raging Spirits può alzarne il costo: controlla in gioco."
+ },
+ "attributi": {
+  "for": 69.0,
+  "des": 26.0,
+  "int": 93.0
+ },
+ "gruppi_abilita": [
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Summon Infernal Hound",
+     "livello": 12,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Elemental Army",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Magnified Area I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Meat Shield II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Demon Magus",
+     "livello": 12,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Elemental Weakness",
+     "livello": 9,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Living Bomb",
+     "livello": 9,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Ember Fusillade",
+     "livello": 11,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": "Weapon 1",
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Skeletal Warrior",
+     "livello": 6,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Meat Shield I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Army",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spectre: Vaal Guard",
+     "livello": 12,
+     "qualita": 5,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Multishot II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Fire Attunement",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Feeding Frenzy II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spark",
+     "livello": 10,
+     "qualita": 5,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Rapid Casting I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Pierce I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Projectile Acceleration",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spectre: Adorned Miscreation",
+     "livello": 12,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Rapid Attacks I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Armament II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Brutality II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Raging Spirits",
+     "livello": 11,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Fire Exposure",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Feeding Frenzy I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Infernal Legion I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Fireball",
+     "livello": 11,
+     "qualita": 10,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Unleash",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Considered Casting",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Controlled Destruction",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Incinerate",
+     "livello": 12,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Considered Casting",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Searing Flame II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Burgeon II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Flame Wall",
+     "livello": 10,
+     "qualita": 5,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Magnified Area I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Prolonged Duration I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  },
+  {
+   "etichetta": "",
+   "slot": null,
+   "attivo": true,
+   "gemme": [
+    {
+     "nome": "Spectre: Plague Harvester",
+     "livello": 11,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": false
+    },
+    {
+     "nome": "Brutality II",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Minion Splash I",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    },
+    {
+     "nome": "Elemental Army",
+     "livello": 1,
+     "qualita": 0,
+     "attiva": true,
+     "supporto": true
+    }
+   ]
+  }
+ ],
+ "equipaggiamento": {
+  "Weapon 1": [
+   "Rarity: RARE",
+   "Damnation Grinder",
+   "Rattling Sceptre",
+   "Spirit: 134",
+   "Unique ID: debc3519f3434f7ffd64da0b487f50e24b352461a24794b540901ed3d20b0dfb",
+   "Crafted: true",
+   "Prefix: {range:0.111}NearbyAlliesAllDamage3",
+   "Prefix: {fractured}{range:0.2}LocalIncreasedSpiritPercent3",
+   "Prefix: None",
+   "Suffix: {range:0}NearbyAlliesCriticalMultiplier1",
+   "Suffix: {range:0}NearbyAlliesLifeRegeneration1",
+   "Suffix: {range:0.5}LightRadiusAndManaRegeneration1",
+   "Item Level: 20",
+   "Quality: 0",
+   "Sockets: S",
+   "Rune: Lesser Resolve Rune",
+   "LevelReq: 0",
+   "Implicits: 2",
+   "{enchant}{rune}+6 to Intelligence",
+   "Grants Skill: Level 6 Skeletal Warrior Minion",
+   "{prefix}{fractured}{range:0.2}(33-38)% increased Spirit",
+   "{tags:damage}{prefix}{range:0.111111}Allies in your Presence deal (45-54)% increased Damage",
+   "{tags:damage,critical}{suffix}{range:0}Allies in your Presence have (10-14)% increased Critical Damage Bonus",
+   "{tags:resource,life}{suffix}{range:0}Allies in your Presence Regenerate (1-2) Life per second",
+   "{tags:resource,mana}{suffix}{range:0.5}(8-12)% increased Mana Regeneration Rate",
+   "{tags:resource,mana}{suffix}5% increased Light Radius"
+  ],
+  "Weapon 2": [
+   "Rarity: RARE",
+   "Beast Emblem",
+   "Plumed Focus",
+   "Energy Shield: 81",
+   "Unique ID: 405fd0ee19fdd319905b100260a836e8c7a28bc728a63cb25fb7b43d116ce406",
+   "Crafted: true",
+   "Prefix: {range:0.2}LocalIncreasedEnergyShieldPercent2",
+   "Prefix: {range:0.556}IncreasedMana3",
+   "Prefix: {range:0}LocalIncreasedEnergyShield3",
+   "Suffix: {range:1}ManaRegeneration3",
+   "Suffix: {range:0.5}SpellCriticalStrikeChance1",
+   "Suffix: None",
+   "Item Level: 44",
+   "Quality: 2",
+   "Sockets: S",
+   "Rune: Lesser Glacial Rune",
+   "LevelReq: 36",
+   "Implicits: 3",
+   "{enchant}{rune}Bonded: +20 to maximum Life",
+   "{enchant}{rune}Bonded: +20 to maximum Mana",
+   "{enchant}{rune}+10% to Cold Resistance",
+   "{tags:defences,energy_shield}{prefix}{range:0}+(25-30) to maximum Energy Shield",
+   "{tags:defences,energy_shield}{prefix}{range:0.2}(27-42)% increased Energy Shield",
+   "{tags:resource,mana}{prefix}{range:0.555556}+(25-34) to maximum Mana",
+   "{tags:caster_critical,caster,critical}{suffix}{range:0.5}(27-33)% increased Critical Hit Chance for Spells",
+   "{tags:resource,mana}{suffix}{range:1}(30-39)% increased Mana Regeneration Rate"
+  ],
+  "Helmet": [
+   "Rarity: RARE",
+   "Havoc Visor",
+   "Visored Helm",
+   "Armour: 79",
+   "Evasion: 62",
+   "Unique ID: a6b3c67ca7d45d1f302dbc09a5f837b1c7f75b681bdd9d932cf7fa736275b0e6",
+   "Crafted: true",
+   "Prefix: {range:1,0.75}LocalBaseArmourAndEvasionRating1",
+   "Prefix: None",
+   "Prefix: None",
+   "Suffix: {range:0.75}LightningResist3",
+   "Suffix: {range:0}Intelligence2",
+   "Suffix: {fractured}{range:0.5}GlobalMinionSpellSkillGemLevel2",
+   "Item Level: 29",
+   "Quality: 13",
+   "Sockets: S",
+   "Rune: Desert Rune",
+   "LevelReq: 16",
+   "Implicits: 3",
+   "{enchant}{rune}Bonded: +20 to maximum Life",
+   "{enchant}{rune}Bonded: +20 to maximum Mana",
+   "{enchant}{rune}+14% to Fire Resistance",
+   "{tags:minion,gem}{suffix}{fractured}+2 to Level of all Minion Skills",
+   "{tags:defences,armour,evasion}{prefix}{range:1}+(9-16) to Armour",
+   "{tags:defences,armour,evasion}{prefix}{range:0.75}+(6-10) to Evasion Rating",
+   "{tags:attribute}{suffix}{range:0}+(9-12) to Intelligence",
+   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{range:0.75}+(16-20)% to Lightning Resistance"
+  ],
+  "Body Armour": [
+   "Rarity: RARE",
+   "Blood Shelter",
+   "Altar Robe",
+   "Energy Shield: 116",
+   "Unique ID: d67853fabe1ce8dc5a11e3701a593a51604527bb778099bc6d244f491155c4d4",
+   "Crafted: true",
+   "Prefix: {range:0.5}IncreasedSpirit3",
+   "Prefix: {range:0.5,0.333333}AttackerTakesDamage2",
+   "Prefix: None",
+   "Suffix: {crafted}{range:0.75}LightningResist2",
+   "Suffix: {range:0.75}FireResist2",
+   "Suffix: {range:0.421}LifeRegeneration4",
+   "Item Level: 39",
+   "Quality: 7",
+   "Sockets: S S",
+   "Rune: Lesser Iron Rune",
+   "Rune: Lesser Glacial Rune",
+   "LevelReq: 40",
+   "Implicits: 4",
+   "{enchant}{rune}14% increased Armour, Evasion and Energy Shield",
+   "{enchant}{rune}Bonded: +40 to maximum Life",
+   "{enchant}{rune}Bonded: +40 to maximum Mana",
+   "{enchant}{rune}+10% to Cold Resistance",
+   "{prefix}{range:0.5}+(38-42) to Spirit",
+   "{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}{range:0.75}+(11-15)% to Fire Resistance",
+   "{tags:flat_life_regen,resource,life}{suffix}{range:0.421053}(4.1-6) Life Regeneration per second",
+   "{tags:physical_damage,damage,physical}{prefix}6 to 8 Physical Thorns damage",
+   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{crafted}{range:0.75}+(11-15)% to Lightning Resistance"
+  ],
+  "Gloves": [
+   "Rarity: RARE",
+   "Vengeance Caress",
+   "Intricate Gloves",
+   "Energy Shield: 48",
+   "Unique ID: 00d0392005f155ff5c8c104f651a12a6fc2a7c80cd3b0c74d66b2ae293ba86f7",
+   "Crafted: true",
+   "Prefix: {range:0.583}LocalIncreasedEnergyShieldPercent3",
+   "Prefix: {range:0.571429,0.666667}LocalIncreasedEnergyShieldAndLife1",
+   "Prefix: {range:0}IncreasedLife1",
+   "Suffix: {range:1}ColdResist3",
+   "Suffix: {fractured}{range:1}FireResist3",
+   "Suffix: None",
+   "Item Level: 35",
+   "Quality: 12",
+   "Sockets: S",
+   "Rune: Lesser Storm Rune",
+   "LevelReq: 33",
+   "Implicits: 3",
+   "{enchant}{rune}Bonded: +20 to maximum Life",
+   "{enchant}{rune}Bonded: +20 to maximum Mana",
+   "{enchant}{rune}+10% to Lightning Resistance",
+   "{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}{fractured}{range:1}+(16-20)% to Fire Resistance",
+   "{tags:defences,energy_shield}{prefix}{range:0.583333}(43-55)% increased Energy Shield",
+   "{tags:defences,resource,life,energy_shield}{prefix}{range:0.571429}(6-13)% increased Energy Shield",
+   "{tags:defences,resource,life,energy_shield}{prefix}{range:0.666667}+(7-10) to maximum Life",
+   "{tags:resource,life}{prefix}{range:0}+(10-19) to maximum Life",
+   "{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{suffix}{range:1}+(16-20)% to Cold Resistance"
+  ],
+  "Boots": [
+   "Rarity: RARE",
+   "Rapture League",
+   "Pelt Leggings",
+   "Armour: 89",
+   "Energy Shield: 27",
+   "Unique ID: d27430735b519260da99a7b14082ec8ae4ddc3ecc47ab679b2fc698fce8eecfd",
+   "Crafted: true",
+   "Prefix: {range:0.5}MovementVelocity3",
+   "Prefix: {range:0.666667,0.3}LocalArmourAndEnergyShieldAndStunThreshold2",
+   "Prefix: None",
+   "Suffix: {range:0.75}LightningResist2",
+   "Suffix: {range:0.842}LifeRegeneration4",
+   "Suffix: {range:0.25}FireResist1",
+   "Item Level: 43",
+   "Quality: 3",
+   "Sockets: S",
+   "Rune: Desert Rune",
+   "LevelReq: 33",
+   "Implicits: 3",
+   "{enchant}{rune}Bonded: +20 to maximum Life",
+   "{enchant}{rune}Bonded: +20 to maximum Mana",
+   "{enchant}{rune}+14% to Fire Resistance",
+   "{tags:speed}{prefix}20% increased Movement Speed",
+   "{prefix}{range:0.666667}(14-20)% increased Armour and Energy Shield",
+   "{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}{range:0.25}+(6-10)% to Fire Resistance",
+   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{suffix}{range:0.75}+(11-15)% to Lightning Resistance",
+   "{tags:flat_life_regen,resource,life}{suffix}{range:0.842105}(4.1-6) Life Regeneration per second",
+   "{prefix}{range:0.3}+(14-24) to Stun Threshold"
+  ],
+  "Amulet": [
+   "Rarity: RARE",
+   "Kraken Pendant",
+   "Crimson Amulet",
+   "Unique ID: be437913df1cee39c21a8ffbdd761537ac9ab8bbf22afc8e715da70f08c11d7a",
+   "Crafted: true",
+   "Prefix: {range:1}IncreasedEnergyShield2",
+   "Prefix: None",
+   "Prefix: None",
+   "Suffix: {crafted}{range:0.25}FireResist2",
+   "Suffix: {range:0.5}GlobalSpellGemsLevel1",
+   "Suffix: {range:0.333}Intelligence1",
+   "Item Level: 18",
+   "LevelReq: 9",
+   "Implicits: 1",
+   "{tags:flat_life_regen,resource,life}{range:0.4}(2-4) Life Regeneration per second",
+   "{tags:defences,energy_shield}{prefix}{range:1}+(15-20) to maximum Energy Shield",
+   "{tags:caster,gem}{suffix}+1 to Level of all Spell Skills",
+   "{tags:attribute}{suffix}{range:0.333333}+(5-8) to Intelligence",
+   "{tags:elemental_resistance,fire_resistance,elemental,fire,resistance}{suffix}{crafted}{range:0.25}+(11-15)% to Fire Resistance"
+  ],
+  "Ring 1": [
+   "Rarity: MAGIC",
+   "Cobalt Topaz Ring of the Fox",
+   "Unique ID: ec665d0faa58fe846bf4deca035f969dcfa94ba63de819254b50690a411f44e7",
+   "Crafted: true",
+   "Prefix: {range:1}IncreasedMana2",
+   "Suffix: {range:0.333}Dexterity3",
+   "Item Level: 26",
+   "LevelReq: 17",
+   "Implicits: 1",
+   "{tags:elemental_resistance,lightning_resistance,elemental,lightning,resistance}{range:0.8}+(20-30)% to Lightning Resistance",
+   "{tags:resource,mana}{prefix}{range:1}+(15-24) to maximum Mana",
+   "{tags:attribute}{suffix}{range:0.333333}+(13-16) to Dexterity"
+  ],
+  "Ring 2": [
+   "Rarity: MAGIC",
+   "Searing Sapphire Ring of the Wrestler",
+   "Unique ID: 996b750d19eae46d07c68345a42072daac5160ca125340ee4bec1ae8bfb7bcf1",
+   "Crafted: true",
+   "Prefix: {range:-2}FireDamagePercent1",
+   "Suffix: {range:0.333}Strength2",
+   "Item Level: 12",
+   "LevelReq: 12",
+   "Implicits: 1",
+   "{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{range:0.7}+(20-30)% to Cold Resistance",
+   "{tags:elemental_damage,damage,elemental,fire}{prefix}8% increased Fire Damage",
+   "{tags:attribute}{suffix}{range:0.333333}+(9-12) to Strength"
+  ],
+  "Belt": [
+   "Rarity: RARE",
+   "Cataclysm Locket",
+   "Plate Belt",
+   "Charm Slots: 1",
+   "Unique ID: 55c0467af82898f8b3df7fd8b840f1651db825f4b4197ac82fc520eb86c32860",
+   "Crafted: true",
+   "Prefix: {range:1}BeltFlaskChargeGeneration1",
+   "Prefix: {range:0.6}BeltFlaskLifeRecoveryRate1",
+   "Prefix: None",
+   "Suffix: {crafted}{range:1}ColdResist2",
+   "Suffix: {range:1}Strength2",
+   "Suffix: None",
+   "Item Level: 25",
+   "LevelReq: 24",
+   "Implicits: 2",
+   "{tags:defences,armour}{range:0.65}+(140-180) to Armour",
+   "{tags:charm}Has 1 Charm Slot",
+   "{tags:flask,resource,life}{prefix}{range:0.6}(5-10)% increased Flask Life Recovery rate",
+   "{tags:attribute}{suffix}{range:1}+(9-12) to Strength",
+   "{prefix}{range:1}Flasks gain (0.3-0.35) charges per Second",
+   "{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{suffix}{crafted}{range:1}+(11-15)% to Cold Resistance"
+  ],
+  "Charm 1": [
+   "Rarity: MAGIC",
+   "Floral Stone Charm of the Wide",
+   "Unique ID: 258181a71e0fc91474746ebdf089bd69ee4d23ea001599585032db2373534d1e",
+   "Crafted: true",
+   "Prefix: {range:0.941}CharmGainLifeOnUse2",
+   "Suffix: {range:0.571}FlaskExtraCharges1",
+   "Item Level: 15",
+   "Quality: 0",
+   "LevelReq: 11",
+   "Implicits: 1",
+   "Used when you become Stunned",
+   "{tags:charm,resource,life}{prefix}{range:0.941176}Recover (35-52) Life when Used",
+   "{tags:flask}{suffix}{range:0.571429}(23-30)% increased maximum Charges"
+  ],
+  "Charm 2": [
+   "Rarity: MAGIC",
+   "Dawnlit Staunching Charm of the Continuous",
+   "Unique ID: 3a63b3ac2b489e2781b43b0aa8adb85a2a6a5c3132a54346ee507e9328eeff95",
+   "Crafted: true",
+   "Prefix: {range:0.581}CharmGuardWhileActive2",
+   "Suffix: {range:0.286}FlaskChargesAddedIncreasePercent2_",
+   "Item Level: 32",
+   "Quality: 0",
+   "LevelReq: 18",
+   "Implicits: 1",
+   "Used when you start Bleeding",
+   "{tags:charm}{prefix}{range:0.581395}Also grants (85-128) Guard",
+   "{tags:flask}{suffix}{range:0.285714}(31-38)% increased Charges gained"
+  ],
+  "Flask 1": [
+   "Rarity: MAGIC",
+   "Substantial Transcendent Life Flask of the Wide",
+   "Unique ID: 76ec8088918186e1cbc24a6ce6a491eb3189c49a5b4766571c4551990ebabc02",
+   "Crafted: true",
+   "Prefix: {range:1}FlaskIncreasedRecoveryAmount5",
+   "Suffix: {range:0.571}FlaskExtraCharges1",
+   "Item Level: 52",
+   "Quality: 0",
+   "LevelReq: 50",
+   "Implicits: 0",
+   "{tags:flask}{prefix}{range:1}(61-65)% increased Amount Recovered",
+   "{tags:flask}{suffix}{range:0.571429}(23-30)% increased maximum Charges"
+  ],
+  "Flask 2": [
+   "Rarity: MAGIC",
+   "Opaque Gargantuan Mana Flask of the Plentiful",
+   "Unique ID: 7d97b1d7f2b229239ef48e3d324421a265429672996a97f0b927db3ee3a86bb8",
+   "Crafted: true",
+   "Prefix: {range:0.25}FlaskIncreasedRecoveryAmount1",
+   "Suffix: {range:0.571}FlaskExtraCharges3_",
+   "Item Level: 41",
+   "Quality: 14",
+   "LevelReq: 40",
+   "Implicits: 0",
+   "{tags:flask}{prefix}{range:0.25}(41-45)% increased Amount Recovered",
+   "{tags:flask}{suffix}{range:0.571429}(39-46)% increased maximum Charges"
+  ]
+ },
+ "passivi": {
+  "numero_nodi": 76,
+  "nodi": [
+   "116",
+   "2254",
+   "2732",
+   "3242",
+   "3823",
+   "4456",
+   "4739",
+   "4748",
+   "6715",
+   "7971",
+   "8616",
+   "9642",
+   "10320",
+   "11672",
+   "13174",
+   "13769",
+   "14354",
+   "14666",
+   "14739",
+   "15358",
+   "15408",
+   "16790",
+   "17386",
+   "17754",
+   "17973",
+   "18845",
+   "19125",
+   "22314",
+   "22691",
+   "22820",
+   "22821",
+   "23880",
+   "24655",
+   "29502",
+   "29695",
+   "30346",
+   "31644",
+   "32699",
+   "33254",
+   "34006",
+   "34058",
+   "34570",
+   "36286",
+   "36302",
+   "39037",
+   "39470",
+   "39886",
+   "40783",
+   "41372",
+   "41573",
+   "41905",
+   "41965",
+   "42077",
+   "42127",
+   "43576",
+   "43736",
+   "44871",
+   "46213",
+   "47555",
+   "48030",
+   "49123",
+   "49235",
+   "49308",
+   "51184",
+   "52660",
+   "53975",
+   "54447",
+   "55104",
+   "56935",
+   "57710",
+   "59376",
+   "59636",
+   "60230",
+   "61027",
+   "62436",
+   "65393"
+  ]
+ },
+ "stats_grezze": {
+  "AverageHit": 0.0,
+  "AverageBurstDamage": 0.0,
+  "Speed": 1.0,
+  "PreEffectiveCritChance": 5.0,
+  "CritChance": 5.0,
+  "CritMultiplier": 2.0,
+  "HitChance": 100.0,
+  "TotalDPS": 0.0,
+  "TotalDot": 1.175,
+  "WithDotDPS": 1.175,
+  "WithBleedDPS": 0.0,
+  "IgniteDPS": 0.00099490905011009,
+  "WithIgniteDPS": 0.00099490905011009,
+  "WithPoisonDPS": 0.0,
+  "TotalDotDPS": 1.1759949090501,
+  "CullingDPS": 0.0,
+  "ReservationDPS": 0.0,
+  "CombinedDPS": 1.1759949090501,
+  "ManaCost": 14.0,
+  "ManaPercentCost": 0.0,
+  "ManaPerSecondCost": 14.0,
+  "ManaPercentPerSecondCost": 0.0,
+  "LifeCost": 0.0,
+  "LifePercentCost": 0.0,
+  "LifePerSecondCost": 0.0,
+  "LifePercentPerSecondCost": 0.0,
+  "ESCost": 0.0,
+  "ESPerSecondCost": 0.0,
+  "ESPercentPerSecondCost": 0.0,
+  "WardCost": 0.0,
+  "WardPercentCost": 0.0,
+  "WardPerSecondCost": 0.0,
+  "RageCost": 0.0,
+  "SoulCost": 0.0,
+  "Str": 15.0,
+  "ReqStr": 10.0,
+  "Dex": 7.0,
+  "Int": 26.0,
+  "ReqInt": 9.0,
+  "Devotion": 0.0,
+  "Tribute": 0.0,
+  "TotalEHP": 123.09627276612,
+  "PhysicalMaximumHitTaken": 214.0,
+  "LightningMaximumHitTaken": 130.0,
+  "FireMaximumHitTaken": 124.0,
+  "ColdMaximumHitTaken": 124.0,
+  "ChaosMaximumHitTaken": 174.0,
+  "Darkness": 0.0,
+  "ReservedDarkness": 0.0,
+  "Spirit": 100.0,
+  "SpiritUnreserved": 100.0,
+  "SpiritUnreservedPercent": 100.0,
+  "Life": 148.0,
+  "Spec:LifeInc": 0.0,
+  "LifeUnreserved": 148.0,
+  "LifeRecoverable": 148.0,
+  "LifeUnreservedPercent": 100.0,
+  "LifeRegenRecovery": 2.2,
+  "LifeLeechGainRate": 0.0,
+  "LifeLeechAmountTotal": 0.0,
+  "LifeLeechDuration": 1.0,
+  "Mana": 138.0,
+  "Spec:ManaInc": 0.0,
+  "ManaUnreserved": 138.0,
+  "ManaUnreservedPercent": 100.0,
+  "ManaRegenRecovery": 6.6,
+  "ManaLeechGainRate": 0.0,
+  "ManaLeechAmountTotal": 0.0,
+  "ManaLeechDuration": 1.0,
+  "EnergyShield": 51.0,
+  "EnergyShieldRecoveryCap": 51.0,
+  "Spec:EnergyShieldInc": 0.0,
+  "EnergyShieldRegenRecovery": 0.0,
+  "EnergyShieldLeechGainRate": 0.0,
+  "EnergyShieldLeechAmountTotal": 0.0,
+  "EnergyShieldLeechDuration": 1.0,
+  "Ward": 0.0,
+  "WardRegenRecovery": 0.0,
+  "RageRegenRecovery": 0.0,
+  "Evasion": 7.0,
+  "Spec:EvasionInc": 0.0,
+  "EvadeChance": 0.0,
+  "MeleeEvadeChance": 0.0,
+  "ProjectileEvadeChance": 0.0,
+  "SpellEvadeChance": 0.0,
+  "SpellProjectileEvadeChance": 0.0,
+  "DeflectionRating": 0.0,
+  "DeflectChance": 0.0,
+  "Armour": 170.0,
+  "Spec:ArmourInc": 0.0,
+  "PhysicalDamageReduction": 2.0,
+  "EffectiveBlockChance": 0.0,
+  "EffectiveSpellBlockChance": 0.0,
+  "AttackDodgeChance": 0.0,
+  "SpellDodgeChance": 0.0,
+  "EffectiveSpellSuppressionChance": 0.0,
+  "FireResist": -60.0,
+  "FireResistOverCap": 0.0,
+  "ColdResist": -60.0,
+  "ColdResistOverCap": 0.0,
+  "LightningResist": -53.0,
+  "LightningResistOverCap": 0.0,
+  "ChaosResist": 0.0,
+  "ChaosResistOverCap": 0.0,
+  "EffectiveMovementSpeedMod": 0.95,
+  "MovementSpeedWhileUsingSkill": 0.285,
+  "PresenceRadiusMetres": 4.0,
+  "FullDPS": 0.0,
+  "FullDotDPS": 0.0,
+  "PowerCharges": 0.0,
+  "PowerChargesMax": 3.0,
+  "FrenzyCharges": 0.0,
+  "FrenzyChargesMax": 3.0,
+  "EnduranceCharges": 0.0,
+  "EnduranceChargesMax": 3.0
+ },
+ "schermata_gioco": {
+  "fonte": "nessuno screenshot dei valori dopo il 29/12 (Spirito)",
+  "priorita": "i valori sono solo PoB2 finché non arrivano screenshot nuovi o valori in Configurazione",
+  "valori": {},
+  "mancanti": [
+   "resistenze e vita in gioco al liv. 51 (Atto 4)"
+  ]
+ },
+ "discrepanze_pob2": [
+  {
+   "campo": "dps:Summon Infernal Hound",
+   "pob2": 180.4,
+   "gioco": null,
+   "nota": "PoB2 conta solo il colpo: non l'ignite dell'aura né l'esplosione, e non cambia con il livello della gemma"
+  },
+  {
+   "campo": "spirito_libero",
+   "pob2": -1,
+   "gioco": 0,
+   "nota": "PoB2 conta Vaal Guard 50 e Miscreation 71: in gioco 32 e 65 (screenshot 29/12)"
+  }
+ ],
+ "difese_effettive": {
+  "vita": 805,
+  "scudo_energia": 799,
+  "armatura": 334,
+  "riduzione_fisica_pct": 42,
+  "res_fuoco": 61,
+  "res_freddo": 62,
+  "res_fulmine": 65,
+  "res_caos": 0,
+  "res_max": 75,
+  "origine": "PoB2 0.28 con penalità Atto 4 (-30%), nessuno screenshot nuovo"
+ },
+ "posizione": {
+  "atto": 4,
+  "zona": null,
+  "origine": "Giuseppe 31/12 e config del suo PoB2 (penalità Atto 4, -30%)"
+ },
+ "dps": [
+  {
+   "nome": "Spark",
+   "tipo": "abilità",
+   "valore": 5.84,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": null
+  },
+  {
+   "nome": "Flame Wall",
+   "tipo": "abilità",
+   "valore": 1.18,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS da bruciatura a terra"
+  },
+  {
+   "nome": "Incinerate",
+   "tipo": "abilità",
+   "valore": null,
+   "origine": null,
+   "nota": "Non ancora nel build"
+  },
+  {
+   "nome": "Skeletal Warrior",
+   "tipo": "servitore",
+   "valore": 1.31,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS del servitore"
+  },
+  {
+   "nome": "Unearth",
+   "tipo": "servitore",
+   "valore": 0.62,
+   "origine": "Ricalcolo PoB2 v0.25.0 (albero 1.0) senza interfaccia sul tuo export code_12122026.txt, penalità resistenze Atto 1",
+   "nota": "DPS del servitore"
+  },
+  {
+   "nome": "Skeletal Arsonist",
+   "tipo": "servitore",
+   "valore": null,
+   "origine": null,
+   "nota": "Non ancora nel build"
+  }
+ ],
+ "effetti": [
+  {
+   "nome": "Fire Exposure",
+   "attivo": false,
+   "nota": "Non nel build"
+  },
+  {
+   "nome": "Elemental Weakness",
+   "attivo": false,
+   "nota": "Non nel build"
+  }
+ ],
+ "aggiornato": "2026-12-31",
+ "ricalcolo_pob2": {
+  "data": "2026-12-31 export code_12122026.txt",
+  "config": "PoB2 0.28 (patch 1.0.1), Atto 4 (-30% res), nemico senza resistenze, Spark principale attraverso Flame Wall",
+  "dps": {
+   "Summon Infernal Hound": 180.42,
+   "Skeletal Warrior": 15.31,
+   "Spectre: Vaal Guard": 1137.11,
+   "Spark": 501.28,
+   "Spectre: Adorned Miscreation": 457.5,
+   "Raging Spirits": 270.56,
+   "Fireball": 1191.13,
+   "Incinerate": 305.31,
+   "Flame Wall": 61.88,
+   "Spectre: Plague Harvester": 380.93
+  },
+  "nota": "Export liv. 51 (31/12): Vaal Guard con Fire Attunement e Feeding Frenzy II, Raging Spirits con Fire Exposure, Flame Wall di nuovo montato."
+ },
+ "dps_gioco": {
+  "dps:Spark": null,
+  "dps:Fireball": null,
+  "dps:Incinerate": null,
+  "dps:Flame Wall": null,
+  "dps:Raging Spirits": null,
+  "dps:Skeletal Warrior": null,
+  "dps:Summon Infernal Hound": null,
+  "dps:Spectre: Plague Harvester": null,
+  "dps:Spectre: Adorned Miscreation": null,
+  "dps:Spectre: Vaal Guard": null,
+  "origine": "nessuno screenshot dopo il 18/12"
+ },
+ "schermata_gioco_ultima": {
+  "data": "2026-12-12 sera",
+  "livello": 11,
+  "vita": 258,
+  "scudo_energia": 156,
+  "mana": 207,
+  "spirito_hud": "11/132",
+  "spirito_nota": "La barra in basso mostra Spirito 11/132; il pannello abilità mostra 26 Spirito. Non è chiaro quale sia il libero: DA VERIFICARE.",
+  "gemme": {
+   "Skeletal Warrior": 4,
+   "Unearth": 3,
+   "Spark": 3,
+   "Flame Wall": 3,
+   "Skeletal Arsonist": 4,
+   "Fireball": 3
+  },
+  "dps_gioco": {
+   "Unearth": 14,
+   "Spark": 21,
+   "Flame Wall": 17.5,
+   "Fireball": 28.2
+  },
+  "supporti_visibili": "Spark 1 supporto (Int), Fireball 1 supporto (Int), Flame Wall 1 supporto (Str, probabilmente ancora Prolonged Duration), Skeletal Arsonist 1 supporto (Dex). Nomi non leggibili: DA VERIFICARE.",
+  "capacita_supporti": {
+   "str": "1/5",
+   "dex": "1/1",
+   "int": "2/9"
+  },
+  "resistenze": "non visibili negli ultimi screenshot: restano quelle del 12/12 14:15 (0/0/7/0), DA VERIFICARE"
+ },
+ "scettro": "Honour Crack (Rattling Sceptre rara): Skeletal Warrior liv. 4, Spirito 132 (+32%), alleati nella Presenza +36% danno e 3-5 freddo agli attacchi",
+ "punti_passivi_liberi": {
+  "valore": null,
+  "origine": "non nel file di export"
+ },
+ "confronto_precedente": {
+  "data_prima": "2026-12-28 (liv. 47, Atto 3)",
+  "prima": {
+   "livello": 51,
+   "difese": {
+    "vita": 805,
+    "scudo_energia": 799,
+    "armatura": 334,
+    "riduzione_fisica_pct": 42,
+    "res_fuoco": 61,
+    "res_freddo": 62,
+    "res_fulmine": 65,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "PoB2 0.28 con penalità Atto 4 (-30%), nessuno screenshot nuovo"
+   },
+   "dps_pob2": {
+    "Summon Infernal Hound": 180.42,
+    "Skeletal Warrior": 15.31,
+    "Spectre: Vaal Guard": 1137.11,
+    "Spark": 501.28,
+    "Spectre: Adorned Miscreation": 457.5,
+    "Raging Spirits": 270.56,
+    "Fireball": 1191.13,
+    "Incinerate": 305.31,
+    "Flame Wall": 61.88,
+    "Spectre: Plague Harvester": 380.93
+   }
+  },
+  "dopo": {
+   "livello": 51,
+   "difese": {
+    "vita": 805,
+    "scudo_energia": 799,
+    "armatura": 334,
+    "riduzione_fisica_pct": 42,
+    "res_fuoco": 61,
+    "res_freddo": 62,
+    "res_fulmine": 65,
+    "res_caos": 0,
+    "res_max": 75,
+    "origine": "PoB2 0.28 con penalità Atto 4 (-30%), nessuno screenshot nuovo"
+   },
+   "dps_pob2": {
+    "Summon Infernal Hound": 180.42,
+    "Skeletal Warrior": 15.31,
+    "Spectre: Vaal Guard": 1137.11,
+    "Spark": 501.28,
+    "Spectre: Adorned Miscreation": 457.5,
+    "Raging Spirits": 270.56,
+    "Fireball": 1191.13,
+    "Incinerate": 305.31,
+    "Flame Wall": 61.88,
+    "Spectre: Plague Harvester": 380.93
+   }
+  }
+ },
+ "ricompense_missione": {
+  "prese": [
+   "Candlemass' Essence (+20 vita)",
+   "Head of the Winter Wolf (+10% res freddo)",
+   "Gembloom Skull (+30 Spirito)"
+  ],
+  "non_prese_in_pob2": [
+   "Sisters of Garukhan (Atto 2)",
+   "Vorana's Boon",
+   "Medved's Boon",
+   "Mysterious Vial (Atto 5)"
+  ],
+  "nota": "PoB2 0.27 le tratta come nodi dell'albero: se ne hai prese altre in gioco, attivale in PoB2 prima dell'export."
+ },
+ "ascendenza": {
+  "classe": "Infernalist",
+  "nodi": [
+   {
+    "id": 17754,
+    "nome": "Loyal Hellhound",
+    "effetto": "Abilità Summon Infernal Hound"
+   },
+   {
+    "id": 39470,
+    "nome": "Minion Life",
+    "effetto": "Servitori +12% vita massima"
+   },
+   {
+    "id": 13174,
+    "nome": "Vassal of K'Tash",
+    "effetto": "Demon Magus: lancia gli incantesimi incastonati"
+   }
+  ],
+  "origine": "export PoB2 27/12",
+  "prossima": "terza ascendenza: DA VERIFICARE con le guide validate"
+ },
+ "spettro": {
+  "mostro": "Plague Harvester",
+  "id_pob2": "Metadata/Monsters/PlagueBringer/PlagueBringer",
+  "gemma_livello": 11,
+  "supporti": [
+   "Brutality II",
+   "Minion Splash I",
+   "Elemental Army"
+  ],
+  "spirito_pob2": 84,
+  "dps_pob2": 380.9,
+  "origine": "export PoB2 31/12"
+ },
+ "spettri": [
+  {
+   "mostro": "Adorned Miscreation",
+   "id_pob2": "Metadata/Monsters/IgguranRaider/BladeStalker",
+   "gemma_livello": 12,
+   "supporti": [
+    "Rapid Attacks I",
+    "Elemental Armament II",
+    "Brutality II"
+   ],
+   "spirito_pob2": 71,
+   "spirito_gioco": 65,
+   "dps_pob2": 457.5,
+   "origine": "export PoB2 31/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)"
+  },
+  {
+   "mostro": "Vaal Guard (granate)",
+   "id_pob2": "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving",
+   "gemma_livello": 12,
+   "supporti": [
+    "Multishot II",
+    "Fire Attunement",
+    "Feeding Frenzy II"
+   ],
+   "spirito_pob2": 50,
+   "spirito_gioco": 32,
+   "dps_pob2": 1137.1,
+   "origine": "export PoB2 31/12 (l'import di PoB2 lo registra come Plague Harvester: corretto)"
+  }
+ ]
+}

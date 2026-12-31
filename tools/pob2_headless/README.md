@@ -26,3 +26,7 @@ A ogni nuovo export, dopo `scenari_livNN.py`, `genera_livNN.py` e `genera_debole
 `LUA_CPATH="<cartella di lua-utf8.so>/?.so;;" ATTO=3 python3 tools/genera_mana.py <cartella scenari> <PathOfBuilding-PoE2/src> <luajit> tools/pob2_headless/debolezze_livNN.json <livello> <data export>` → `data/mana.json` (circa 1 minuto; `SOLO=id,id` rifà solo quelle opzioni).
 Aggiornare `SCELTE` nel file quando una scelta di Giuseppe entra nell'export. Un'opzione senza scenario resta null e l'app scrive che il mana non è calcolato.
 Demon Magus (v5.24): subito dopo, con le stesse variabili, `python3 tools/genera_mana_magus.py tools/pob2_headless/build_livNN.xml <PathOfBuilding-PoE2/src> <luajit>` scrive il blocco `magus` (costi a lancio, circa 15 secondi). Aggiornare `INC` con gli incantesimi che ha dentro.
+
+## Gradi dei supporti (v5.31, 31/12): data/gradi.json
+Dopo ogni export, da `poe2_i/`: `ATTO=<atto> python3 -I tools/genera_gradi.py tools/pob2_headless/build_livNN.xml <PathOfBuilding-PoE2/src> <luajit> data/gradi.json <data export> <grado max delle gemme grezze di supporto trovate>` (circa 1,5 minuti).
+Per ogni supporto montato: grado superiore della stessa famiglia (Gems.lua gemFamily + Tier, nome in comune), misure PoB2 (misura_gruppo.lua) e miglior supporto dello stesso attributo al suo posto (scambio_slot.lua). Regole (ESCLUSI, SOLO_SU, BUFF, TANK, NOTE) in testa a genera_gradi.py: aggiornarle se cambia la squadra.
