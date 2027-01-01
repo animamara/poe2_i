@@ -56,16 +56,12 @@
     "Minion Splash I",
     "Elemental Army"
    ],
-   "togli": [
-    "Minion Splash I"
-   ],
-   "supporti": [
-    "Muster"
-   ],
+   "togli": [],
+   "supporti": [],
    "dps_pob2_prima": 380.93,
-   "dps_pob2_dopo": 469.15,
+   "dps_pob2_dopo": null,
    "chiave_gioco": "dps:Spectre: Plague Harvester",
-   "perche": "Liv. 11, l'unico spettro sotto il 12. Muster al posto di Minion Splash I: 380,9 → 469,1, vita effettiva invariata (5.171). Prima gemma XIII da usare: 380,9 → 509,2 e vita effettiva 5.171 → 6.567.",
+   "perche": "Liv. 11, l'unico spettro sotto il 12. Tieni Minion Splash I per il danno ad area (scelta tua, 01/01): Muster darebbe 380,9 → 440, perché tutti gli spettri contano come un solo tipo. Prima gemma XIII da usare: 380,9 → 509,2 e vita effettiva 5.171 → 6.567.",
    "costo": "84 Spirito (confermato in gioco)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -78,8 +74,8 @@
       "dps": 380.9
      },
      {
-      "caso": "Muster al posto di Minion Splash I",
-      "dps": 469.1
+      "caso": "Muster al posto di Minion Splash I (2 tipi: spettri + Warrior; scartato da te)",
+      "dps": 440.0
      },
      {
       "caso": "Spettro liv. 12",

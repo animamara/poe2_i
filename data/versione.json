@@ -1,11 +1,11 @@
 {
  "schema": "versione/v1",
- "versione": "v5.31 · 31/12/2026",
- "id": "2026-12-31-v5.31",
+ "versione": "v5.32 · 01/01/2027",
+ "id": "2027-01-01-v5.32",
  "novita": [
-  "Gemme: nuova tabella «Gradi dei supporti», quando passare al grado superiore o cambiare supporto, con DPS e vita effettiva PoB2",
-  "Primo: Hulking Minions sul segugio al posto di Magnified Area I (danno +27%, vita effettiva +20%), Spirito da verificare in gioco",
-  "Spark: Deliberation al posto di Pierce I (+20%); Rapid Attacks II sulla Miscreation e Feeding Frenzy II sui Raging Spirits (+4%)",
-  "Searing Flame III e Meat Shield II non servono; il resto è già al grado più alto o aspetta il grado V"
+  "Muster ricalcolato: tutti gli spettri contano come un solo tipo di servitore",
+  "Plague Harvester: Muster scartato, tieni Minion Splash I per il danno ad area (sarebbe stato 381 → 440)",
+  "Adorned Miscreation: Muster al posto di Elemental Armament II 457 → 530 con lo scettro attuale, 366 → 395 col Clasped Sceptre",
+  "DA VERIFICARE in gioco se Muster conta anche i Raging Spirits (PoB2 sì)"
  ]
 }
