@@ -1,0 +1,891 @@
+{
+ "schema": "gradi/v1",
+ "aggiornato": "2027-01-01",
+ "grado_max": 4,
+ "origine": "PoB2 0.28 headless sul build del 2027-01-01, nemico 0% res, Atto 4. Grado = livello della gemma grezza di supporto (Tier in PoB2). Alternative: stesso attributo del supporto tolto, gradi fino a 4.",
+ "esclusi": {
+  "Minion Pact I": "prosciuga la vita dei servitori",
+  "Minion Pact II": "prosciuga la vita dei servitori",
+  "Ambrosia I": "consuma le cariche della fiasca mana",
+  "Ambrosia II": "consuma le cariche della fiasca mana",
+  "Cold Attunement": "toglie danno da fuoco",
+  "Controlled Destruction": "toglie i critici o vale solo per incantesimi",
+  "Chaos Attunement": "toglie il danno da fuoco (build a fuoco, e l'ignite dell'aura del segugio)"
+ },
+ "voci": [
+  {
+   "gemma": "Spark",
+   "supporto": "Pierce I",
+   "grado": 1,
+   "attr": "Des",
+   "salti": [
+    {
+     "a": "Pierce II",
+     "grado": 3,
+     "dps": 615.0,
+     "ehp": null,
+     "area": null,
+     "durata": 2.013,
+     "mana_sec": 37.8,
+     "pierce": 1.0,
+     "altro": []
+    },
+    {
+     "a": "Pierce III",
+     "grado": 5,
+     "dps": 615.0,
+     "ehp": null,
+     "area": null,
+     "durata": 2.013,
+     "mana_sec": 37.8,
+     "pierce": 100.0,
+     "altro": [
+      "trapassa tutti i bersagli"
+     ]
+    }
+   ],
+   "prima": {
+    "dps": 615.0,
+    "ehp": null,
+    "area": null,
+    "durata": 2.013,
+    "mana_sec": 37.8
+   },
+   "alternativa": {
+    "nome": "Deliberation",
+    "grado": 3,
+    "dps": 736.4,
+    "ehp": null
+   },
+   "verdetto": "Meglio cambiare: Deliberation",
+   "classe": "cambia",
+   "guad_dps": 0.0,
+   "guad_ehp": null,
+   "alt_dps": 19.7,
+   "alt_ehp": null,
+   "nota": "Deliberation ti rallenta mentre lanci Spark."
+  },
+  {
+   "gemma": "Spark",
+   "supporto": "Rapid Casting I",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [
+    {
+     "a": "Rapid Casting II",
+     "grado": 4,
+     "dps": 639.4,
+     "ehp": null,
+     "area": null,
+     "durata": 2.013,
+     "mana_sec": 39.3,
+     "pierce": 1.0,
+     "altro": []
+    },
+    {
+     "a": "Shifting Rapid Casting",
+     "grado": 5,
+     "dps": 541.8,
+     "ehp": null,
+     "area": null,
+     "durata": 2.013,
+     "mana_sec": 33.3,
+     "pierce": 1.0,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 615.0,
+    "ehp": null,
+    "area": null,
+    "durata": 2.013,
+    "mana_sec": 37.8
+   },
+   "alternativa": {
+    "nome": "Elemental Focus",
+    "grado": 3,
+    "dps": 675.9,
+    "ehp": null
+   },
+   "verdetto": "Meglio cambiare: Elemental Focus",
+   "classe": "cambia",
+   "guad_dps": 4.0,
+   "guad_ehp": null,
+   "alt_dps": 9.9,
+   "alt_ehp": null,
+   "nota": "Con Elemental Focus Spark non infligge più shock né altre alterazioni elementali."
+  },
+  {
+   "gemma": "Raging Spirits",
+   "supporto": "Feeding Frenzy I",
+   "grado": 3,
+   "attr": "Int",
+   "salti": [
+    {
+     "a": "Feeding Frenzy II",
+     "grado": 4,
+     "dps": 331.6,
+     "ehp": 482.4,
+     "area": null,
+     "durata": 5.016,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 317.6,
+    "ehp": 522.5,
+    "area": null,
+    "durata": 5.016,
+    "mana_sec": null
+   },
+   "alternativa": {
+    "nome": "Elemental Army",
+    "grado": 1,
+    "dps": 237.8,
+    "ehp": 802.0
+   },
+   "verdetto": "Conviene: Feeding Frenzy II",
+   "classe": "si",
+   "guad_dps": 4.4,
+   "guad_ehp": -7.7,
+   "alt_dps": -25.1,
+   "alt_ehp": 53.5,
+   "nota": "Gli spiriti subiscono il 30% di danno in più (prima 20%): durano poco, va bene."
+  },
+  {
+   "gemma": "Spectre: Adorned Miscreation",
+   "supporto": "Rapid Attacks I",
+   "grado": 1,
+   "attr": "Des",
+   "salti": [
+    {
+     "a": "Rapid Attacks II",
+     "grado": 4,
+     "dps": 473.2,
+     "ehp": 3803.9,
+     "area": null,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 454.1,
+    "ehp": 3803.9,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "alternativa": {
+    "nome": "Lightning Attunement",
+    "grado": 1,
+    "dps": 485.2,
+    "ehp": 3804.0
+   },
+   "verdetto": "Conviene: Rapid Attacks II",
+   "classe": "si",
+   "guad_dps": 4.2,
+   "guad_ehp": 0.0,
+   "alt_dps": 6.8,
+   "alt_ehp": 0.0,
+   "nota": null
+  },
+  {
+   "gemma": "Flame Wall",
+   "supporto": "Magnified Area I",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [
+    {
+     "a": "Magnified Area II",
+     "grado": 3,
+     "dps": 84.7,
+     "ehp": null,
+     "area": 1.45,
+     "durata": 7.293,
+     "mana_sec": 59.9,
+     "pierce": null,
+     "altro": [
+      "area +35% → +45%"
+     ]
+    }
+   ],
+   "prima": {
+    "dps": 84.7,
+    "ehp": null,
+    "area": 1.35,
+    "durata": 7.293,
+    "mana_sec": 59.9
+   },
+   "verdetto": "Solo area +35% → +45%",
+   "classe": "poco",
+   "guad_dps": 0.0,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": "Sul muro conta il bonus a Spark e Fireball che lo attraversano, e PoB2 non lo cambia con i supporti del muro: area e durata più grandi rendono più facile farci passare i proiettili."
+  },
+  {
+   "gemma": "Flame Wall",
+   "supporto": "Prolonged Duration I",
+   "grado": 1,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Prolonged Duration II",
+     "grado": 3,
+     "dps": 84.7,
+     "ehp": null,
+     "area": 1.35,
+     "durata": 7.59,
+     "mana_sec": 59.9,
+     "pierce": null,
+     "altro": [
+      "durata 7,3 → 7,6 s"
+     ]
+    }
+   ],
+   "prima": {
+    "dps": 84.7,
+    "ehp": null,
+    "area": 1.35,
+    "durata": 7.293,
+    "mana_sec": 59.9
+   },
+   "verdetto": "Solo durata 7,3 → 7,6 s",
+   "classe": "poco",
+   "guad_dps": 0.0,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": "Sul muro conta il bonus a Spark e Fireball che lo attraversano, e PoB2 non lo cambia con i supporti del muro: area e durata più grandi rendono più facile farci passare i proiettili."
+  },
+  {
+   "gemma": "Summon Infernal Hound",
+   "supporto": "Magnified Area I",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [
+    {
+     "a": "Magnified Area II",
+     "grado": 3,
+     "dps": 500.3,
+     "ehp": 4045.5,
+     "area": null,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 500.3,
+    "ehp": 4045.5,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "alternativa": {
+    "nome": "Supercritical",
+    "grado": 3,
+    "dps": 511.2,
+    "ehp": 4045.0
+   },
+   "verdetto": "PoB2 non vede differenza: Magnified Area II da provare in gioco",
+   "classe": "nd",
+   "guad_dps": 0.0,
+   "guad_ehp": 0.0,
+   "alt_dps": 2.2,
+   "alt_ehp": -0.0,
+   "nota": null
+  },
+  {
+   "gemma": "Flameblast",
+   "supporto": "Burgeon I",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [
+    {
+     "a": "Burgeon II",
+     "grado": 4,
+     "dps": 1643.2,
+     "ehp": null,
+     "area": 1.0,
+     "durata": null,
+     "mana_sec": 24.3,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 1643.2,
+    "ehp": null,
+    "area": 1.0,
+    "durata": null,
+    "mana_sec": 24.3
+   },
+   "verdetto": "PoB2 non vede differenza: Burgeon II da provare in gioco",
+   "classe": "nd",
+   "guad_dps": 0.0,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": "PoB2 0.28 non calcola le cariche di Flameblast: il confronto tra supporti non è affidabile, provali in gioco."
+  },
+  {
+   "gemma": "Incinerate",
+   "supporto": "Searing Flame II",
+   "grado": 3,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Searing Flame III",
+     "grado": 4,
+     "dps": 279.0,
+     "ehp": null,
+     "area": 1.0,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 278.9,
+    "ehp": null,
+    "area": 1.0,
+    "durata": null,
+    "mana_sec": null
+   },
+   "alternativa": {
+    "nome": "Searing Flame I",
+    "grado": 2,
+    "dps": 278.8,
+    "ehp": null
+   },
+   "verdetto": "Non serve",
+   "classe": "no",
+   "guad_dps": 0.0,
+   "guad_ehp": null,
+   "alt_dps": -0.0,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Flameblast",
+   "supporto": "Searing Flame II",
+   "grado": 3,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Searing Flame III",
+     "grado": 4,
+     "dps": 1233.3,
+     "ehp": null,
+     "area": 1.0,
+     "durata": null,
+     "mana_sec": 24.3,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 1643.2,
+    "ehp": null,
+    "area": 1.0,
+    "durata": null,
+    "mana_sec": 24.3
+   },
+   "verdetto": "Non serve",
+   "classe": "no",
+   "guad_dps": -24.9,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": "PoB2 0.28 non calcola le cariche di Flameblast: il confronto tra supporti non è affidabile, provali in gioco."
+  },
+  {
+   "gemma": "Spectre: Adorned Miscreation",
+   "supporto": "Elemental Armament II",
+   "grado": 2,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Elemental Confluence",
+     "grado": 5,
+     "dps": 454.1,
+     "ehp": 3803.9,
+     "area": null,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 454.1,
+    "ehp": 3803.9,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado V più avanti",
+   "classe": "poi",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spectre: Adorned Miscreation",
+   "supporto": "Brutality II",
+   "grado": 2,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Pure Brutality",
+     "grado": 5,
+     "dps": 454.1,
+     "ehp": 3803.9,
+     "area": null,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 454.1,
+    "ehp": 3803.9,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado V più avanti",
+   "classe": "poi",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Raging Spirits",
+   "supporto": "Infernal Legion I",
+   "grado": 2,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Infernal Legion II",
+     "grado": 5,
+     "dps": 317.6,
+     "ehp": 549.1,
+     "area": null,
+     "durata": 5.016,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 317.6,
+    "ehp": 522.5,
+    "area": null,
+    "durata": 5.016,
+    "mana_sec": null
+   },
+   "verdetto": "Grado V più avanti",
+   "classe": "poi",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spectre: Plague Harvester",
+   "supporto": "Brutality II",
+   "grado": 2,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Pure Brutality",
+     "grado": 5,
+     "dps": 434.9,
+     "ehp": 5869.4,
+     "area": null,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 434.9,
+    "ehp": 5869.4,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado V più avanti",
+   "classe": "poi",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spectre: Plague Harvester",
+   "supporto": "Minion Splash I",
+   "grado": 2,
+   "attr": "For",
+   "salti": [
+    {
+     "a": "Minion Splash II",
+     "grado": 5,
+     "dps": 434.9,
+     "ehp": 5869.4,
+     "area": null,
+     "durata": null,
+     "mana_sec": null,
+     "pierce": null,
+     "altro": []
+    }
+   ],
+   "prima": {
+    "dps": 434.9,
+    "ehp": 5869.4,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado V più avanti",
+   "classe": "poi",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Summon Infernal Hound",
+   "supporto": "Elemental Army",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 500.3,
+    "ehp": 4045.5,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Summon Infernal Hound",
+   "supporto": "Hulking Minions",
+   "grado": 4,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 500.3,
+    "ehp": 4045.5,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "supporto": "Meat Shield II",
+   "grado": 3,
+   "attr": "For",
+   "salti": [],
+   "prima": {
+    "dps": 12.9,
+    "ehp": 2835.7,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": "Gli Skeletal Warrior li tieni ai 2 gratis dello scettro (e col Clasped Sceptre spariscono): non conviene investirci."
+  },
+  {
+   "gemma": "Skeletal Warrior",
+   "supporto": "Elemental Army",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 12.9,
+    "ehp": 2835.7,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": "Gli Skeletal Warrior li tieni ai 2 gratis dello scettro (e col Clasped Sceptre spariscono): non conviene investirci."
+  },
+  {
+   "gemma": "Spectre: Vaal Guard",
+   "supporto": "Multishot II",
+   "grado": 2,
+   "attr": "Des",
+   "salti": [],
+   "prima": {
+    "dps": 1136.9,
+    "ehp": 1847.9,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spectre: Vaal Guard",
+   "supporto": "Fire Attunement",
+   "grado": 1,
+   "attr": "For",
+   "salti": [],
+   "prima": {
+    "dps": 1136.9,
+    "ehp": 1847.9,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spectre: Vaal Guard",
+   "supporto": "Feeding Frenzy II",
+   "grado": 4,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 1136.9,
+    "ehp": 1847.9,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spark",
+   "supporto": "Projectile Acceleration",
+   "grado": 1,
+   "attr": "Des",
+   "salti": [],
+   "prima": {
+    "dps": 615.0,
+    "ehp": null,
+    "area": null,
+    "durata": 2.013,
+    "mana_sec": 37.8
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Raging Spirits",
+   "supporto": "Fire Exposure",
+   "grado": 4,
+   "attr": "For",
+   "salti": [],
+   "prima": {
+    "dps": 317.6,
+    "ehp": 522.5,
+    "area": null,
+    "durata": 5.016,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Fireball",
+   "supporto": "Unleash",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 1006.3,
+    "ehp": null,
+    "area": null,
+    "durata": null,
+    "mana_sec": 40.0
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Fireball",
+   "supporto": "Considered Casting",
+   "grado": 2,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 1006.3,
+    "ehp": null,
+    "area": null,
+    "durata": null,
+    "mana_sec": 40.0
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Fireball",
+   "supporto": "Controlled Destruction",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 1006.3,
+    "ehp": null,
+    "area": null,
+    "durata": null,
+    "mana_sec": 40.0
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Incinerate",
+   "supporto": "Considered Casting",
+   "grado": 2,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 278.9,
+    "ehp": null,
+    "area": 1.0,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Incinerate",
+   "supporto": "Burgeon II",
+   "grado": 4,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 278.9,
+    "ehp": null,
+    "area": 1.0,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  },
+  {
+   "gemma": "Spectre: Plague Harvester",
+   "supporto": "Elemental Army",
+   "grado": 1,
+   "attr": "Int",
+   "salti": [],
+   "prima": {
+    "dps": 434.9,
+    "ehp": 5869.4,
+    "area": null,
+    "durata": null,
+    "mana_sec": null
+   },
+   "verdetto": "Grado massimo",
+   "classe": "max",
+   "guad_dps": null,
+   "guad_ehp": null,
+   "alt_dps": null,
+   "alt_ehp": null,
+   "nota": null
+  }
+ ]
+}

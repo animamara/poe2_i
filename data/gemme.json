@@ -1,10 +1,10 @@
 {
  "schema": "gemme/v3",
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "stima_gioco": false,
- "origine": "Ricalcolo PoB2 0.28 (patch 1.0.1) sul tuo export del 31/12 (liv. 51), Atto 4, nemico senza resistenze, Spark attraverso Flame Wall.",
+ "origine": "Ricalcolo PoB2 0.28 (patch 1.0.1) sul tuo export del 01/01 (liv. 52), Atto 4, nemico senza resistenze, Spark attraverso Flame Wall.",
  "capacita": {
-  "testo": "Capacità supporti: con il Topaz Ring hai 4 slot Destrezza (Giuseppe, 22/12); Forza e Intelligenza dall'ultimo dato inserito. Aggiornale in Configurazione. Intelligenza 93 (PoB2): basta per le gemme XIII (92). Consiglio supporti di tier 1-2 e quelli di grado superiore che hai (Muster, Feeding Frenzy II, Searing Flame II, Burgeon II, Fire Exposure)."
+  "testo": "Capacità supporti: Forza, Destrezza e Intelligenza dall'ultimo dato inserito in Configurazione. Intelligenza 98 (PoB2, richiesta 92), Forza 68 (richiesta 60). Consiglio supporti che hai fino al grado IV."
  },
  "avviso": "Infernal Hound: PoB2 0.28 calcola solo il colpo del segugio. Non conta l'aura che incendia i nemici vicini né l'esplosione a comando. I consigli sui suoi supporti sono quindi DA VERIFICARE in gioco.",
  "consigli": [
@@ -14,36 +14,32 @@
    "supporti_attuali": [
     "Elemental Army",
     "Magnified Area I",
-    "Meat Shield II"
+    "Hulking Minions"
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 180.42,
-   "dps_pob2_dopo": 180.42,
+   "dps_pob2_prima": 500.3,
+   "dps_pob2_dopo": 500.3,
    "chiave_gioco": "dps:Summon Infernal Hound",
-   "perche": "Liv. 12. Meat Shield II: vita effettiva 3.022 → 5.037, ma il colpo scende da 344,1 a 180,4. Se il segugio non muore più spesso, Brutality II al suo posto lo porta a 470,1. I castoni si sbloccano salendo di livello, non con gli orb.",
-   "costo": "Spirito: 0 in gioco",
+   "perche": "Liv. 13. Con Hulking Minions al posto di Meat Shield II il colpo sale da 213,2 a 500,3, ma la vita effettiva scende da 5.617 a 4.045. Se muore spesso: Meat Shield II al posto di Magnified Area I (6.742). I castoni si sbloccano salendo di livello, non con gli orb.",
+   "costo": "Spirito: 0 in gioco (verifica che Hulking Minions non lo alzi)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
    "tabella": {
-    "testo": "Infernal Hound: supporti provati in PoB2 (DPS del colpo di un segugio)",
+    "testo": "Infernal Hound: supporti provati in PoB2 (DPS del colpo e vita effettiva di un segugio)",
     "righe": [
      {
-      "caso": "Oggi: Elemental Army + Magnified Area I + Meat Shield II",
-      "dps": 180.4
+      "caso": "Oggi: Elemental Army + Magnified Area I + Hulking Minions (vita effettiva 4.045)",
+      "dps": 500.3
      },
      {
-      "caso": "Meat Shield I al posto di Meat Shield II",
-      "dps": 201.0
+      "caso": "Prima: Meat Shield II al posto di Hulking Minions (vita effettiva 5.617)",
+      "dps": 213.2
      },
      {
-      "caso": "Senza Meat Shield",
-      "dps": 344.1
-     },
-     {
-      "caso": "Brutality II al posto di Meat Shield II",
-      "dps": 470.1
+      "caso": "Meat Shield II al posto di Magnified Area I, con Hulking Minions (vita effettiva 6.742)",
+      "dps": 269.2
      }
     ]
    }
@@ -58,36 +54,28 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 380.93,
-   "dps_pob2_dopo": null,
+   "dps_pob2_prima": 434.86,
+   "dps_pob2_dopo": 434.86,
    "chiave_gioco": "dps:Spectre: Plague Harvester",
-   "perche": "Liv. 11, l'unico spettro sotto il 12. Tieni Minion Splash I per il danno ad area (scelta tua, 01/01): Muster darebbe 380,9 → 440, perché tutti gli spettri contano come un solo tipo. Prima gemma XIII da usare: 380,9 → 509,2 e vita effettiva 5.171 → 6.567.",
+   "perche": "Liv. 12. Tieni Minion Splash I per il danno ad area (scelta tua, 01/01). Vita effettiva 5.869. Gemma XIII: 434,9 → 506,4 e vita effettiva 6.562.",
    "costo": "84 Spirito (confermato in gioco)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
    "tabella": {
-    "testo": "Spettro Plague Harvester: supporti e livelli provati in PoB2",
+    "testo": "Spettro Plague Harvester: livelli provati in PoB2",
     "righe": [
      {
-      "caso": "Oggi (liv. 11): Brutality II + Minion Splash I + Elemental Army",
-      "dps": 380.9
-     },
-     {
-      "caso": "Muster al posto di Minion Splash I (2 tipi: spettri + Warrior; scartato da te)",
-      "dps": 440.0
-     },
-     {
-      "caso": "Spettro liv. 12",
-      "dps": 437.5
+      "caso": "Oggi (liv. 12): Brutality II + Minion Splash I + Elemental Army",
+      "dps": 434.9
      },
      {
       "caso": "Spettro liv. 13 (gemma XIII)",
-      "dps": 509.2
+      "dps": 506.4
      }
     ]
    },
-   "prossimo_passo": "Spectre liv. 13 (gemma XIII, dal liv. 52): 380,9 → 509,2 DPS PoB2."
+   "prossimo_passo": "Spectre liv. 13 (gemma XIII): 434,9 → 506,4 DPS PoB2."
   },
   {
    "gemma": "Adorned Miscreation (spettro)",
@@ -99,19 +87,19 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 457.5,
-   "dps_pob2_dopo": 457.5,
+   "dps_pob2_prima": 454.08,
+   "dps_pob2_dopo": 454.08,
    "chiave_gioco": "dps:Spectre: Adorned Miscreation",
-   "perche": "Liv. 12. Vita effettiva 3.805. Gemma XIII: 457,5 → 534,0 e vita effettiva 4.293.",
+   "perche": "Liv. 12. Vita effettiva 3.804. Muster al posto di Elemental Armament II: 454,1 → 526,7. Gemma XIII: 454,1 → 530,4.",
    "costo": "65 Spirito in gioco (PoB2 71)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Spectre liv. 13 (gemma XIII, dal liv. 52): 457,5 → 534,0 DPS PoB2."
+   "prossimo_passo": "Spectre liv. 13 (gemma XIII): 454,1 → 530,4 DPS PoB2."
   },
   {
    "gemma": "Vaal Guard granatiere (spettro)",
-   "ruolo": "Dalle retrovie: lancia granate",
+   "ruolo": "Dalle retrovie: lancia granate (ora sono due)",
    "supporti_attuali": [
     "Multishot II",
     "Fire Attunement",
@@ -119,44 +107,40 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 1137.11,
-   "dps_pob2_dopo": 1137.11,
+   "dps_pob2_prima": 1136.94,
+   "dps_pob2_dopo": 1136.94,
    "chiave_gioco": "dps:Spectre: Vaal Guard",
-   "perche": "Fire Attunement e Feeding Frenzy II montati: 840,5 con Elemental Armament I, ora 1137,1, il servitore che fa più danno. Feeding Frenzy II vale il 4,6% sul grado I. È il più fragile: vita effettiva 1.848. Multishot II: PoB2 conta una sola granata a segno, quindi non misura il guadagno di lanciarne di più: tienilo.",
-   "costo": "32 Spirito in gioco (PoB2 50)",
+   "perche": "Due Vaal Guard al posto del 3° Skeletal Warrior: 1136,9 ciascuna, il servitore che fa più danno. Sono le più fragili: vita effettiva 1.848 (con Elemental Army al posto di Feeding Frenzy II 3.071). Multishot II: PoB2 conta una sola granata a segno.",
+   "costo": "32 Spirito in gioco ciascuna (PoB2 50)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
    "tabella": {
-    "testo": "Vaal Guard granatiere: supporti provati in PoB2 (DPS della granata esplosiva)",
+    "testo": "Vaal Guard granatiere: supporti provati in PoB2 (DPS della granata esplosiva di una Vaal Guard)",
     "righe": [
      {
       "caso": "Oggi (liv. 12): Multishot II + Fire Attunement + Feeding Frenzy II",
-      "dps": 1137.1
-     },
-     {
-      "caso": "Elemental Armament I al posto di Fire Attunement (prima)",
-      "dps": 840.5
+      "dps": 1136.9
      },
      {
       "caso": "Feeding Frenzy I al posto di Feeding Frenzy II",
-      "dps": 1087.2
+      "dps": 1087.1
      },
      {
       "caso": "Senza Multishot II (PoB2 conta una sola granata)",
-      "dps": 1561.9
+      "dps": 1560.5
      },
      {
       "caso": "Elemental Army al posto di Feeding Frenzy II",
-      "dps": 818.5
+      "dps": 818.7
      },
      {
       "caso": "Spectre liv. 13 (gemma XIII)",
-      "dps": 1323.1
+      "dps": 1322.5
      }
     ]
    },
-   "prossimo_passo": "Spectre liv. 13 (gemma XIII, dal liv. 52): 1137,1 → 1323,1 DPS PoB2."
+   "prossimo_passo": "Spectre liv. 13 (gemma XIII): 1136,9 → 1322,5 DPS PoB2."
   },
   {
    "gemma": "Spark",
@@ -168,34 +152,74 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 501.28,
-   "dps_pob2_dopo": 501.28,
+   "dps_pob2_prima": 620.77,
+   "dps_pob2_dopo": 620.77,
    "chiave_gioco": "dps:Spark",
-   "perche": "Liv. 10. Tieni i critici (scelta tua, 26/12): niente Controlled Destruction. Passare attraverso Flame Wall lo porta da 270,1 a 501,3. Flameblast al suo posto: PoB2 0.28 non sa calcolarlo.",
+   "perche": "Liv. 12. Tieni i critici (scelta tua, 26/12): niente Controlled Destruction. Passare attraverso Flame Wall lo porta da 335,0 a 620,8. Resta al suo posto: Flameblast va al posto di Fireball.",
    "costo": "mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Spark liv. 12: 501,3 → 584,4 DPS PoB2."
+   "prossimo_passo": "Spark liv. 13: 620,8 → 670,9 DPS PoB2."
   },
   {
    "gemma": "Flame Wall",
    "ruolo": "Muro: rinforza Spark e Fireball, evoca spiriti",
    "supporti_attuali": [
-    "Prolonged Duration I",
-    "Magnified Area I"
+    "Magnified Area I",
+    "Prolonged Duration I"
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 61.88,
-   "dps_pob2_dopo": 96.55,
+   "dps_pob2_prima": 84.72,
+   "dps_pob2_dopo": 106.05,
    "chiave_gioco": "dps:Flame Wall",
-   "perche": "Hai fatto bene a tornarci: senza il muro Spark scende da 501,3 a 270,1 e Fireball da 1191,1 a 974,3. Flame Wall liv. 12 porta anche Spark a 557,8 e Fireball a 1243,3.",
+   "perche": "Liv. 12. Senza il muro Spark scende da 620,8 a 335,0 e Fireball da 1192,3 a 916,0. Flame Wall liv. 13 porta Spark a 651,3.",
    "costo": "mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Flame Wall liv. 12 (gemma grezza XII): muro 61,9 → 96,5."
+   "prossimo_passo": "Flame Wall liv. 13 (gemma grezza XIII): muro 84,7 → 106,0."
+  },
+  {
+   "gemma": "Flameblast",
+   "ruolo": "Colpo da boss: si carica tenendo premuto",
+   "supporti_attuali": [
+    "Searing Flame II",
+    "Burgeon I"
+   ],
+   "togli": [],
+   "supporti": [],
+   "dps_pob2_prima": 805.18,
+   "dps_pob2_dopo": 805.18,
+   "chiave_gioco": "dps:Flameblast",
+   "perche": "Liv. 13, montato. Va al posto di Fireball (tuo lancio lento da boss), non di Spark. PoB2 0.28 non calcola le cariche: 805,2 è il valore senza cariche, contro 1192,3 di Fireball. Da provare in gioco.",
+   "costo": "mana a lancio",
+   "affidabilita": "DA VERIFICARE",
+   "pre_1_0": false,
+   "fonti": [],
+   "nota": "PoB2 0.28 non gestisce le cariche di Flameblast: il suo DPS vero non è calcolabile, il valore mostrato è senza cariche.",
+   "tabella": {
+    "testo": "Fireball, Flameblast e Firestorm a confronto (PoB2)",
+    "righe": [
+     {
+      "caso": "Oggi: Fireball liv. 11 (Unleash + Considered Casting + Controlled Destruction)",
+      "dps": 1192.3
+     },
+     {
+      "caso": "Flameblast liv. 13 (Searing Flame II + Burgeon I), senza cariche: PoB2 non le calcola",
+      "dps": 805.2
+     },
+     {
+      "caso": "Firestorm liv. 11 (Considered Casting + Concentrated Area + Controlled Destruction)",
+      "dps": 2583.7
+     },
+     {
+      "caso": "Fireball liv. 13 (gemma XIII)",
+      "dps": 1519.5
+     }
+    ]
+   }
   },
   {
    "gemma": "Fireball",
@@ -209,38 +233,17 @@
     "Fireball"
    ],
    "supporti": [
-    "Firestorm"
+    "Flameblast"
    ],
-   "dps_pob2_prima": 1191.13,
-   "dps_pob2_dopo": 2705.84,
+   "dps_pob2_prima": 1192.31,
+   "dps_pob2_dopo": 805.18,
    "chiave_gioco": "dps:Fireball",
-   "perche": "Liv. 11. Firestorm al suo posto (Considered Casting + Concentrated Area + Controlled Destruction) in PoB2 fa 2705,8: DA VERIFICARE in gioco.",
+   "perche": "Liv. 11. La sostituisci con Flameblast (tua scelta, 01/01). In alternativa Firestorm: 2583,7 in PoB2.",
    "costo": "mana a lancio (+50% con Unleash)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "tabella": {
-    "testo": "Firestorm e Fireball a confronto (PoB2)",
-    "righe": [
-     {
-      "caso": "Oggi: Fireball liv. 11 (Unleash + Considered Casting + Controlled Destruction)",
-      "dps": 1191.1
-     },
-     {
-      "caso": "Firestorm liv. 11 (Considered Casting + Concentrated Area + Controlled Destruction)",
-      "dps": 2705.8
-     },
-     {
-      "caso": "Firestorm liv. 11 (Considered Casting + Concentrated Area + Unleash)",
-      "dps": 2342.7
-     },
-     {
-      "caso": "Fireball liv. 13 (gemma XIII)",
-      "dps": 1514.7
-     }
-    ]
-   },
-   "prossimo_passo": "Fireball liv. 13 (gemma XIII): 1191,1 → 1514,7 DPS PoB2."
+   "prossimo_passo": "Se la tieni, Fireball liv. 13 (gemma XIII): 1192,3 → 1519,5 DPS PoB2."
   },
   {
    "gemma": "Incinerate",
@@ -252,10 +255,10 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 305.31,
-   "dps_pob2_dopo": 305.31,
+   "dps_pob2_prima": 278.9,
+   "dps_pob2_dopo": 278.9,
    "chiave_gioco": "dps:Incinerate",
-   "perche": "Liv. 12. Si carica con il mana speso da qualsiasi abilità: tu vedi che si carica mentre agiscono i servitori. PoB2 calcola solo il danno nel tempo (305,3) e non calcola Burgeon II.",
+   "perche": "Liv. 12. Si carica con il mana speso da qualsiasi abilità. PoB2 calcola solo il danno nel tempo (278,9) e non calcola Burgeon II.",
    "costo": "carburante dal mana speso, non mana a lancio",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -265,24 +268,20 @@
     "righe": [
      {
       "caso": "Oggi: Considered Casting + Searing Flame II + Burgeon II",
-      "dps": 305.3
+      "dps": 278.9
      },
      {
       "caso": "Burgeon I al posto di Burgeon II",
-      "dps": 305.3
-     },
-     {
-      "caso": "Senza Burgeon II (PoB2 0.28 non calcola Burgeon)",
-      "dps": 305.3
+      "dps": 278.9
      },
      {
       "caso": "Incinerate liv. 13 (gemma XIII)",
-      "dps": 357.4
+      "dps": 329.3
      }
     ]
    },
    "nota": "PoB2 calcola solo il danno nel tempo di Incinerate (bruciatura e ignite): DA VERIFICARE in gioco.",
-   "prossimo_passo": "Incinerate liv. 13 (gemma XIII): 305,3 → 357,4 DPS PoB2."
+   "prossimo_passo": "Incinerate liv. 13 (gemma XIII): 278,9 → 329,3 DPS PoB2."
   },
   {
    "gemma": "Demon Magus",
@@ -297,7 +296,7 @@
    "dps_pob2_prima": null,
    "dps_pob2_dopo": null,
    "chiave_gioco": "dps:Demon Magus",
-   "perche": "Lancia Elemental Weakness, Living Bomb ed Ember Fusillade (liv. 11). PoB2 0.28 non calcola il suo danno, ma conta la maledizione: senza Elemental Weakness Spark scenderebbe da 501,3 a 346,8, Fireball da 1191,1 a 824,0 e la Vaal Guard da 1137,1 a 953,6.",
+   "perche": "Liv. 13 con Elemental Weakness 12, Living Bomb 12 ed Ember Fusillade 11. PoB2 0.28 non calcola il suo danno, ma conta la maledizione: senza Elemental Weakness Spark scenderebbe da 620,8 a 424,1 e la Vaal Guard da 1136,9 a 947,6.",
    "costo": "Spirito: 0 in gioco",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
@@ -349,34 +348,83 @@
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 270.56,
-   "dps_pob2_dopo": 270.56,
+   "dps_pob2_prima": 317.62,
+   "dps_pob2_dopo": 317.62,
    "chiave_gioco": "dps:Raging Spirits",
-   "perche": "Liv. 11 con Fire Exposure. PoB2 non conta l'esposizione al fuoco che Fire Exposure mette sui nemici (nessuna abilità cambia): il guadagno vero non si vede. Il supporto ha un moltiplicatore di costo del 120%: controlla in gioco lo Spirito dei Raging Spirits (prima 30). Con Elemental Armament II al posto di Fire Exposure: 336,3.",
-   "costo": "30 Spirito (prima di Fire Exposure)",
+   "perche": "Liv. 12 con Fire Exposure. PoB2 non conta l'esposizione al fuoco che Fire Exposure mette sui nemici (nessuna abilità cambia): il guadagno vero non si vede. Il supporto ha un moltiplicatore di costo del 120%: controlla in gioco lo Spirito dei Raging Spirits (prima 30). Con Elemental Armament II al posto di Fire Exposure: 395,0.",
+   "costo": "30 Spirito",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
    "fonti": [],
-   "prossimo_passo": "Raging Spirits liv. 13 (gemma XIII): 270,6 → 372,1 DPS per spirito.",
+   "prossimo_passo": "Raging Spirits liv. 13 (gemma XIII): 317,6 → 373,2 DPS per spirito.",
    "nota": "PoB2 non calcola quanti spiriti evochi: il DPS è per singolo spirito."
   },
   {
    "gemma": "Skeletal Warrior",
-   "ruolo": "Tank secondario (2 gratis dallo scettro, il 3° costa 23)",
+   "ruolo": "Tank secondario (2 gratis dallo scettro)",
    "supporti_attuali": [
-    "Meat Shield I",
+    "Meat Shield II",
     "Elemental Army"
    ],
    "togli": [],
    "supporti": [],
-   "dps_pob2_prima": 15.31,
-   "dps_pob2_dopo": 15.31,
+   "dps_pob2_prima": 12.93,
+   "dps_pob2_dopo": 12.93,
    "chiave_gioco": "dps:Skeletal Warrior",
-   "perche": "Non investire. Con il Clasped Sceptre spariscono: al loro posto la 2ª Vaal Guard.",
-   "costo": "23 Spirito per il terzo (in gioco)",
+   "perche": "Ora solo i 2 gratis dello scettro: il 3° l'hai tolto per la seconda Vaal Guard. Non investire.",
+   "costo": "0 Spirito (dallo scettro)",
    "affidabilita": "DA VERIFICARE",
    "pre_1_0": false,
-   "fonti": []
+   "fonti": [],
+   "tabella": {
+    "testo": "Scettro: cosa cambia per la squadra (somma dei DPS dei servitori, PoB2)",
+    "righe": [
+     {
+      "caso": "Damnation Grinder senza affissi (solo lo scettro base)",
+      "dps": 3211.9
+     },
+     {
+      "caso": "Oggi: Damnation Grinder (35% Spirito, 46% danno agli alleati)",
+      "dps": 3993.7
+     },
+     {
+      "caso": "+ Exalted: danno fuoco agli alleati",
+      "dps": 4933.4
+     },
+     {
+      "caso": "+ Exalted: +1 livello servitori",
+      "dps": 4661.7
+     },
+     {
+      "caso": "+ Exalted: danno fulmine agli alleati",
+      "dps": 4602.7
+     },
+     {
+      "caso": "+ Exalted: danno freddo agli alleati",
+      "dps": 4451.4
+     },
+     {
+      "caso": "+ Exalted: danno fisico agli alleati",
+      "dps": 4296.4
+     },
+     {
+      "caso": "Count's Clasped Sceptre (senza Skeletal Warrior)",
+      "dps": 3190.4
+     },
+     {
+      "caso": "Nuovo: 47% Spirito + 70% danno agli alleati",
+      "dps": 4499.7
+     },
+     {
+      "caso": "Nuovo: 47% Spirito + 3 livelli servitori",
+      "dps": 5206.8
+     },
+     {
+      "caso": "Nuovo ideale (livello oggetto 55+)",
+      "dps": 7578.3
+     }
+    ]
+   }
   }
  ],
  "nota": "Nessuna guida validata usa questa combinazione: è un calcolo PoB2, da verificare in gioco."

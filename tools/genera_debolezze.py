@@ -79,17 +79,22 @@ cats.append({'id': 'attr', 'gruppo': 'Attributi', 'nome': 'Intelligenza e Forza'
 # Vita ed ES
 eb = best('EnergyShield')
 mosse = [{'t': f"Passivo Energy Shield ({len(c['path'])} punt{'o' if len(c['path'])==1 else 'i'}, nodo {c['id']})", 'd': f"ES {f(b['EnergyShield'],0)} → {f(c['v']['EnergyShield'],0)}", 'n': c['stats'] + '.'} for c in eb[:2]]
+# 01/01 liv. 52: con le resistenze al limite le rune di resistenza in eccesso diventano vita (upgrade.json, opzioni runa_*)
+_up = {o['id']: o for fa in json.load(open(R / 'upgrade.json'))['fasce'] for o in fa['opzioni']}
+for _k, _t in (('runa_stivali_body', 'Body Rune negli stivali al posto della Desert'), ('runa_guanti_body', 'Body Rune nei guanti al posto della Lesser Storm')):
+    if _k in _up and _up[_k].get('dopo', {}).get('vita'):
+        mosse.insert(0, {'t': _t, 'd': f"vita {f(A['vita'],0)} → {f(_up[_k]['dopo']['vita'],0)}", 'n': 'La resistenza che perdi resta sopra il limite (PoB2).'})
 cats.append({'id': 'vita', 'gruppo': 'Difesa', 'nome': 'Vita ed Energy Shield', 'stato': 'occhio',
   'vedo': [{'k': 'Vita', 'v': f(A['vita'], 0), 'c': 'ink'}, {'k': 'Energy Shield', 'v': f(A['es'], 0), 'c': 'ink'}, {'k': 'Armatura / Evasione', 'v': f"{f(b['Armour'],0)} / {f(st['difese'].get('evasione') or 0,0)}", 'c': 'warn'},
            {'k': f"Riferimento delle guide al liv. {st['personaggio']['livello']}", 'v': 'manca', 'c': 'miss'}],
-  'mosse': mosse, 'opzioni': ['p-es1', 'p-es2', 'p-melding', 'p-recoup']})
+  'mosse': mosse, 'opzioni': ['runa_stivali_body', 'runa_guanti_body', 'p-es1', 'p-es2', 'p-melding', 'p-recoup']})
 # Spirito (calcolato nell'app dalla Configurazione)
 cats.append({'id': 'spirito', 'gruppo': 'Risorse', 'nome': 'Spirito', 'stato': 'app', 'vedo': [{'k': 'Totale (PoB2)', 'v': f(b['Spirit'], 0), 'c': 'ink'}, {'k': 'Libero', 'v': 'sp', 'c': 'sp'}],
   'mosse': [{'t': 'Spirito libero in gioco', 'd': 'da inserire', 'n': 'PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione.'}], 'opzioni': []})
 # Danno
 cats.append({'id': 'danno', 'gruppo': 'Danno', 'nome': 'Danno sul bersaglio singolo', 'stato': 'ok',
   'vedo': [{'k': 'Spark (attraverso Flame Wall)', 'v': f(A['dps:Spark']), 'c': 'ink'}, {'k': 'Fireball', 'v': f(A['dps:Fireball']), 'c': 'ink'}, {'k': 'Plague Harvester', 'v': f(A['dps:Spectre: Plague Harvester']), 'c': 'ink'}],
-  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ph_muster', 'wall10', 'p-smd2']})
+  'mosse': [{'t': 'Nessuna priorità', 'd': '', 'n': 'Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali.'}], 'opzioni': ['ex_danno_fuoco', 'wall13', 'p-smd2']})
 # Piano «Attributi dagli oggetti» (mockup approvato da Giuseppe 21/12): attuale / alternativa per slot.
 # Alternative dai dati di PoB2 (Bases, ModItem): Amber Amulet implicito +10-15 For; suffissi For/Int +9-12 (liv. 11), +13-16 (liv. 22).
 SL = {x['k']: x for x in eq['slot']}
@@ -101,19 +106,19 @@ def bon(k):
 base_f = S - sum(x['valori'].get('forza', 0) for x in eq['slot']); base_i = I - sum(x['valori'].get('intelligenza', 0) for x in eq['slot'])
 righe = [
  {'k': 'Belt', 'tipo': 'libera', 'altro': 'freddo +15, armatura +166, carica fiaschette', 'alt': None, 'nota': f"Libera: vita e {peggiore} ({f(res[peggiore],0)}%, la tua resistenza più bassa)."},
- {'k': 'Ring 2', 'tipo': 'libera', 'altro': 'freddo +27, danno fuoco +8% (magico)', 'alt': None, 'nota': 'Libera solo se il nuovo anello tiene freddo ≥ +27.'},
- {'k': 'Gloves', 'tipo': 'libera', 'altro': 'fuoco +8, fulmine +10 (runa), mana, critico', 'alt': None, 'nota': 'Libera: diventano da resistenze.'},
+ {'k': 'Ring 2', 'tipo': 'libera', 'altro': 'fuoco +49, tutte le resistenze +9, fulmine +10, danno fuoco e freddo (raro)', 'alt': None, 'nota': 'Libera solo se il nuovo anello tiene le resistenze: senza il Gale Knot il fuoco scende sotto il limite.'},
+ {'k': 'Gloves', 'tipo': 'libera', 'altro': 'fuoco +20, freddo +20, fulmine +10 (runa), Energy Shield', 'alt': None, 'nota': 'Libera: diventano da resistenze.'},
  {'k': 'Weapon 1', 'tipo': 'libera', 'altro': 'la runa resta con lo scettro', 'alt': None, 'nota': 'Libera: puoi cambiare scettro senza pensare alla runa.'},
- {'k': 'Amulet', 'tipo': 'riceve', 'altro': '+1 incantesimi, ES +20, fuoco +12', 'alt': {'nome': 'Amber Amulet', 'bonus': '+10-15 Forza', 'altro': 'implicito; deve avere anche +1 incantesimi'}, 'nota': f"Prende la Forza della Cintura. Perdi fuoco +12 (sei al {f(b['FireResist'],0)}%)."},
- {'k': 'Helmet', 'tipo': 'riceve', 'altro': '+1 servitori, fulmine +19, fuoco +10 (runa)', 'alt': {'nome': 'elmo raro', 'bonus': '+13-16 Int', 'altro': 'suffisso (oggetti liv. 22+); deve tenere +1 servitori'}, 'nota': "Havoc Visor dà già +9 Int: un elmo con +13-16 ne darebbe 4-7 in più."},
- {'k': 'Ring 1', 'tipo': 'riceve', 'altro': 'fulmine +28, Destrezza +16 (magico, suffisso già pieno)', 'alt': {'nome': 'anello raro', 'bonus': '+9-12 Forza', 'altro': 'con fulmine ~+28 e Destrezza (ti dà gli slot supporto Destrezza)'}, 'nota': "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo»."},
+ {'k': 'Amulet', 'tipo': 'riceve', 'altro': 'Spirito +14, danno incantesimi +18%, ES +10%, freddo +25, Destrezza +19', 'alt': {'nome': 'Amber Amulet', 'bonus': '+10-15 Forza', 'altro': 'implicito; deve avere anche Spirito'}, 'nota': "Prende la Forza della Cintura, ma perdi i 14 Spirito del Solar Amulet: senza, la 2ª Vaal Guard non ci sta."},
+ {'k': 'Helmet', 'tipo': 'riceve', 'altro': '+2 servitori, fulmine +19, Robust Rune +9 Forza', 'alt': {'nome': 'elmo raro', 'bonus': '+13-16 Int', 'altro': 'suffisso (oggetti liv. 22+); deve tenere +1 servitori'}, 'nota': "Havoc Visor dà già +9 Int: un elmo con +13-16 ne darebbe 4-7 in più."},
+ {'k': 'Ring 1', 'tipo': 'riceve', 'altro': 'fulmine +28, mana +24, Destrezza +14 (magico, suffisso già pieno)', 'alt': {'nome': 'anello raro', 'bonus': '+9-12 Forza', 'altro': 'con fulmine ~+28 e Destrezza (ti dà gli slot supporto Destrezza)'}, 'nota': "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo»."},
 ]
 for r in righe:
     sl = SL.get(r['k'], {}); r['slot'] = sl.get('slot', r['k']); r['nome'] = sl.get('nome', '—'); r['bonus'] = bon(r['k'])
 piano = {'righe': righe, 'base_forza': base_f, 'base_int': base_i,
   'totali': [{'n': 'Forza', 'att': S, 'alt': f"{f(base_f+10+9,0)}-{f(base_f+15+12,0)}", 'req': f"{RS} richiesti"},
              {'n': 'Intelligenza', 'att': I, 'alt': f"{f(base_i+13,0)}-{f(base_i+16,0)}", 'req': f"{RI} per le gemme a liv. 12 ({ir['13']} al liv. 13)"},
-             {'n': 'Destrezza', 'att': b['Dex'], 'alt': f(b['Dex'],0), 'req': f"{f(b['ReqDex'],0)} richiesti; l'Anello 1 dà +16 (slot supporto Destrezza)"}],
+             {'n': 'Destrezza', 'att': b['Dex'], 'alt': f(b['Dex'],0), 'req': f"{f(b['ReqDex'],0)} richiesti; l'Anello 1 dà +14 e l'amuleto +19 (slot supporto Destrezza)"}],
   'nota': f"Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = {f(base_f,0)} Forza e {f(base_i,0)} Int di base (classe + albero) più i nuovi pezzi."}
 out = {'attributi': {'forza': S, 'intelligenza': I, 'destrezza': b['Dex'], 'req_forza': RS, 'req_int': b['ReqInt'], 'req_int_gemme9': RI, 'req_destrezza': b['ReqDex'], 'piano': piano},
   'schema': 'debolezze/v1', 'aggiornato': up['aggiornato'], 'categorie': cats,

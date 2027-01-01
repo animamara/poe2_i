@@ -10,12 +10,11 @@ ROOT = Path(__file__).resolve().parent.parent
 f = ROOT / 'data' / 'upgrade.json'
 up = json.loads(f.read_text(encoding='utf-8'))
 
-ATTO = {'f51': 4}  # liv. 51 al 31/12 con la penalità dell'Atto 4 nel PoB2 di Giuseppe
+ATTO = {'f51': 4}  # liv. 52 al 01/01 con la penalità dell'Atto 4 nel PoB2 di Giuseppe
 TOGLI = {
     'f51': [
-        {'gemma': 'spectre', 'titolo': 'Plague Harvester: Minion Splash I → Muster', 'testo': "Muster ce l'hai: più danno, Elemental Army resta. DA VERIFICARE quanti tipi di servitori conta il gioco.", 'opzione': 'ph_muster', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
-        {'gemma': 'fireball', 'titolo': 'Fireball → Firestorm', 'testo': "Firestorm (gemma grezza XI) con Considered Casting, Concentrated Area e Controlled Destruction: in PoB2 rende più del doppio. Abilità nuova per te: provala in gioco.", 'opzione': 'fs_fireball', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
-        {'gemma': 'hound', 'titolo': 'Segugio: Meat Shield II → Brutality II (solo se non muore)', 'testo': "Meat Shield II lo tiene vivo ma abbassa il colpo. Se il segugio regge, Brutality II rende di più.", 'opzione': 'hound_ms_brut2', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'fireball', 'titolo': 'Fireball → Flameblast', 'testo': "Scelta tua (01/01): Flameblast 13 è già montato con Searing Flame II e Burgeon I. PoB2 0.28 non calcola le cariche: provalo in gioco sui boss. Alternativa calcolata: Firestorm.", 'opzione': 'fs_fireball', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
+        {'gemma': 'hound', 'titolo': 'Segugio: Magnified Area I → Meat Shield II (solo se muore spesso)', 'testo': "Con Hulking Minions il segugio colpisce di più ma è più fragile di prima. Se muore spesso, Meat Shield II al posto di Magnified Area I lo rende il più resistente della squadra.", 'opzione': 'hound_ms2_al_posto_ma', 'fonti': [], 'affidabilita': 'DA VERIFICARE'},
     ],
 }
 AGGIUNGI = {

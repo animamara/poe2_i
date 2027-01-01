@@ -839,7 +839,14 @@
     "40": 90
    },
    "icona": "img/gemme/scarab.png",
-   "nota": "Spirito 58 in gioco (screenshot 22/12); PoB2 dice 67"
+   "nota": "Spirito 32 in gioco ciascuna (screenshot 29/12); PoB2 dice 50. Dal 01/01 sono due."
+  },
+  "flameblast": {
+   "nome": "Flameblast",
+   "servitori": null,
+   "spirito_per_livello": null,
+   "livello_richiesto": null,
+   "icona": "img/gemme/flameblast.png"
   }
  }
 }

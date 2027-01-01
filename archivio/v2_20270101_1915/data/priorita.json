@@ -1,0 +1,262 @@
+{
+ "schema": "priorita/v1",
+ "regola": "Prima il buco nelle resistenze e i problemi che hai confermato in «Debolezze», poi i servitori che ti fanno da scudo, poi il danno delle abilità che usi di più.",
+ "affidabilita": "DA VERIFICARE",
+ "in_cima": 6,
+ "note": "Chiave = id dell'opzione in upgrade.json, oppure id senza il livello finale (spectre8 -> spectre). classe: 1 difesa e problemi confermati, 2 servitori in prima linea, 3 danno, 4 resto. n = ordine dentro la classe. Se una debolezza confermata contiene l'opzione, l'app la porta in classe 0. attende = categoria di Debolezze da risolvere prima. guadagno = testo usato quando il DPS non cambia. no = motivo per cui non serve adesso. mostra = quale valore mettere in evidenza. servitore + ruoli = l'opzione vale per quel servitore solo se ha uno di quei ruoli (data/ruoli.json e CFG.ruoli), altrimenti scende in classe 4. L'ordine dei passivi vale sia per «Cosa migliorare» sia per «Passivi». compreso = l'opzione è già dentro un'altra, finché quella debolezza non viene scartata. Le opzioni con castone {gemma, supporto, attr} in upgrade.json hanno un ordine a parte, unico per «Cosa migliorare» e «Gemme»; per i servitori vale solo il supporto del primo ruolo (terzo in data/ruoli.json). altre = supporti alternativi con il motivo per cui non sono i primi.",
+ "voci": {
+  "runa_stivali_body": {
+   "classe": 1,
+   "n": 1,
+   "perche": "Resistenze già tutte al 75%: ora conta la vita. Body Rune al posto della Desert negli stivali: vita 815 → 875, il fuoco resta al limite (102 prima del limite)."
+  },
+  "runa_guanti_body": {
+   "classe": 1,
+   "n": 2,
+   "perche": "Body Rune al posto della Lesser Storm nei guanti: vita 815 → 875, fulmine resta al limite (89 prima del limite)."
+  },
+  "runa_corazza_body_g": {
+   "classe": 1,
+   "n": 3,
+   "perche": "Greater Body Rune al posto della Lesser Iron nella corazza: vita 815 → 890, ma scudo 777 → 739. La Glacial resta."
+  },
+  "runa_elmo_robust_g": {
+   "classe": 1,
+   "n": 4,
+   "perche": "Forza 68 → 71 (ne servono 60): ti serve solo se in gioco la Forza non basta per un supporto."
+  },
+  "runa_corazza_glacial_g": {
+   "no": "il freddo è già al limite (78 prima del limite): la Greater Glacial non aggiunge nulla"
+  },
+  "hound_ms2_al_posto_ma": {
+   "classe": 2,
+   "n": 1,
+   "perche": "Solo se il segugio muore spesso: vita effettiva 4.045 → 6.742, colpo 500 → 269."
+  },
+  "spectre": {
+   "classe": 2,
+   "n": 2,
+   "perche": "La tua prima linea: prima gemma XIII per lui (più danno e più vita)."
+  },
+  "spectre13": {
+   "classe": 2,
+   "n": 2,
+   "perche": "435 → 506. Vita effettiva 5.869 → 6.562."
+  },
+  "misc": {
+   "classe": 2,
+   "n": 3,
+   "perche": "Prima linea con il Plague Harvester."
+  },
+  "misc13": {
+   "classe": 2,
+   "n": 3,
+   "perche": "454 → 530. Vita effettiva 3.804 → 4.247."
+  },
+  "ex_danno_fuoco": {
+   "classe": 3,
+   "n": 1,
+   "perche": "Exalted Orb sullo scettro (1 prefisso libero). Se esce danno fuoco agli alleati: squadra 3.994 → 4.933. Esce a caso tra i prefissi possibili: provalo una volta sola.",
+   "guadagno": "Squadra 3.994 → 4.933"
+  },
+  "ex_livelli": {
+   "classe": 3,
+   "n": 2,
+   "perche": "Stesso Exalted: se esce +1 livello servitori, squadra 3.994 → 4.662.",
+   "guadagno": "Squadra 3.994 → 4.662"
+  },
+  "vg": {
+   "classe": 3,
+   "n": 3,
+   "perche": "Il servitore che fa più danno (sono due): gemma XIII dopo i due in prima linea."
+  },
+  "vg13": {
+   "classe": 3,
+   "n": 3,
+   "perche": "1.137 → 1.322. Vale per ciascuna delle due."
+  },
+  "nuovo_spirito_livelli": {
+   "classe": 3,
+   "n": 4,
+   "perche": "Scettro nuovo (livello oggetto 55+, almeno 30% Spirito + livelli servitori): squadra 3.994 → 5.207. Da cercare, non da fabbricare ora.",
+   "guadagno": "Squadra 3.994 → 5.207"
+  },
+  "nuovo_spirito_danno": {
+   "classe": 3,
+   "n": 5,
+   "perche": "Scettro nuovo con 47% Spirito + 70% danno alleati: squadra 3.994 → 4.500.",
+   "guadagno": "Squadra 3.994 → 4.500"
+  },
+  "nuovo_pieno": {
+   "classe": 3,
+   "n": 6,
+   "perche": "Scettro ideale (Spirito + danno alleati + livelli): squadra 3.994 → 7.578. Obiettivo a lungo termine.",
+   "guadagno": "Squadra 3.994 → 7.578"
+  },
+  "fs_fireball": {
+   "classe": 3,
+   "n": 7,
+   "perche": "Hai scelto Flameblast al posto di Fireball. Se non ti convince, Firestorm: 2.584 in PoB2 contro 1.192 di Fireball.",
+   "guadagno": "Firestorm 2.584 DPS"
+  },
+  "rs": {
+   "classe": 3,
+   "n": 8,
+   "perche": "Per singolo spirito."
+  },
+  "rs13": {
+   "classe": 3,
+   "n": 8,
+   "perche": "318 → 373. Per singolo spirito."
+  },
+  "wall": {
+   "classe": 3,
+   "n": 9,
+   "perche": "Alza anche Spark che passa nel muro."
+  },
+  "wall13": {
+   "classe": 3,
+   "n": 9,
+   "perche": "Spark 621 → 651."
+  },
+  "spark": {
+   "classe": 3,
+   "n": 10,
+   "perche": "Il tuo lancio frequente con i critici."
+  },
+  "spark13": {
+   "classe": 3,
+   "n": 10,
+   "perche": "621 → 671."
+  },
+  "inc": {
+   "classe": 3,
+   "n": 11,
+   "perche": "Danno nel tempo (PoB2)."
+  },
+  "inc13": {
+   "classe": 3,
+   "n": 11,
+   "perche": "279 → 329."
+  },
+  "fireball": {
+   "classe": 4,
+   "n": 1,
+   "perche": "Solo se torni a Fireball: la sostituisci con Flameblast."
+  },
+  "fireball13": {
+   "classe": 4,
+   "n": 1,
+   "perche": "1.192 → 1.519. Solo se torni a Fireball."
+  },
+  "misc_muster": {
+   "classe": 3,
+   "n": 12,
+   "perche": "Muster al posto di Elemental Armament II (2 tipi di servitori: spettri e Warrior): 454 → 527."
+  },
+  "misc_army": {
+   "classe": 4,
+   "n": 2,
+   "perche": "Solo se la Miscreation cade: vita effettiva 3.804 → 4.862, danno 454 → 337."
+  },
+  "vg_ff_army": {
+   "classe": 4,
+   "n": 3,
+   "perche": "Solo se le Vaal Guard muoiono spesso: vita effettiva 1.848 → 3.071, danno 1.137 → 819."
+  },
+  "rs_senza_fe": {
+   "classe": 4,
+   "n": 4,
+   "perche": "PoB2 non conta l'esposizione al fuoco: tieni Fire Exposure se in gioco vedi più danno."
+  },
+  "clasped": {
+   "no": "con 2 Vaal Guard lo Spirito ti basta già (248): il Clasped toglie i Warrior e il 46% di danno agli alleati, squadra 3.994 → 3.190"
+  },
+  "ph_muster": {
+   "classe": 2,
+   "no": "l'hai scartato tu (01/01): preferisci il danno ad area di Minion Splash I"
+  },
+  "tatuaggi_attr": {
+   "no": "resistenze già al limite; Int 98 basta per le gemme XIII"
+  },
+  "cintura_wide": {
+   "no": "perdi freddo, vita e Forza: tieni la Cataclysm Locket"
+  },
+  "p-int": {
+   "no": "hai 98 Intelligenza: bastano per le gemme a liv. 13 (92)"
+  },
+  "p-int8": {
+   "no": "hai 98 Int: bastano per le gemme XIII"
+  },
+  "spectre14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "435 → 595. Dal liv. 58."
+  },
+  "misc14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "454 → 622. Dal liv. 58."
+  },
+  "vg14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "1.137 → 1.569. Dal liv. 58."
+  },
+  "rs14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "318 → 437. Dal liv. 58."
+  },
+  "spark14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "621 → 726. Dal liv. 58."
+  },
+  "inc14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "279 → 385. Dal liv. 58."
+  },
+  "fireball14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "1.192 → 1.706. Dal liv. 58."
+  },
+  "wall14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "Spark 621 → 687. Dal liv. 58."
+  },
+  "flameblast14": {
+   "classe": 4,
+   "n": 9,
+   "perche": "PoB2 non calcola le cariche di Flameblast: guadagno da vedere in gioco. Dal liv. 58.",
+   "guadagno": "DPS non calcolabile in PoB2"
+  },
+  "flameblast": {
+   "classe": 4,
+   "n": 9,
+   "perche": "PoB2 non calcola le cariche di Flameblast: guadagno da vedere in gioco. Dal liv. 58.",
+   "guadagno": "DPS non calcolabile in PoB2"
+  },
+  "p-melding": {
+   "classe": 1,
+   "n": 5,
+   "mostra": "es",
+   "perche": "Scudo 799 → 924. Costa il 10% del mana massimo: il mana basta."
+  },
+  "p-smd2": {
+   "classe": 3,
+   "n": 4,
+   "perche": "3 punti che alzano il danno di tutti i servitori.",
+   "mostra": "dps:Spectre: Vaal Guard"
+  },
+  "p-manab": {
+   "classe": 4,
+   "n": 8,
+   "perche": "Il mana basta: rigeneri 62,8 al secondo, Spark ne consuma 32,4."
+  }
+ },
+ "note_aggiornamento": "01/01 liv. 52: voci rifatte sull'export del liv. 52 (resistenze al limite: prima la vita)."
+}

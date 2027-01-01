@@ -13,6 +13,6 @@ for f in src:
         elif l.startswith('ERR') or 'base cambiata' in l: err.append(l.strip()[:200])
 pul = lambda n: n.replace('Spectre: ', '')
 L = sorted(G.values(), key=lambda r: r['nome'])
-json.dump(dict(schema='gemme_catalogo/v1', aggiornato=data, origine='PoB2 0.28 sul build liv. 51 (export 31/12), Atto 4, nemico senza resistenze',
+json.dump(dict(schema='gemme_catalogo/v1', aggiornato=data, origine='PoB2 0.28 sul build liv. 52 (export 01/01), Atto 4, nemico senza resistenze',
     livelli=list(range(7, 15)), base={pul(k): v for k, v in base.items()}, gemme=L), open(out, 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(L), 'attive', sum(not r['sup'] for r in L), 'con dps', sum(1 for r in L if r.get('dps')), 'con effetto', sum(1 for r in L if r.get('eff')), 'errori', err[:5])

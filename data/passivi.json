@@ -1,9 +1,9 @@
 {
  "schema": "passivi/v1",
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "origine": "Albero 1.0 di PoB2 sul tuo export; consigliati calcolati con PoB2 sul tuo albero (pesi: difesa 1, danno e servitori 0,3).",
- "livello": 51,
- "presi": 75,
+ "livello": 52,
+ "presi": 79,
  "gruppi": [
   {
    "id": "quest",
@@ -23,6 +23,15 @@
      "nome": "Clan Relics",
      "tipo": "missione",
      "stats": [],
+     "icona": null
+    },
+    {
+     "id": 9654,
+     "nome": "Eye of Hinekora",
+     "tipo": "missione",
+     "stats": [
+      "5% increased maximum Mana"
+     ],
      "icona": null
     },
     {
@@ -62,6 +71,27 @@
      "icona": null
     },
     {
+     "id": 7855,
+     "nome": "Tattoo of Ngamahu",
+     "tipo": "missione",
+     "stats": [],
+     "icona": null
+    },
+    {
+     "id": 61559,
+     "nome": "Tattoo of Tasalio",
+     "tipo": "missione",
+     "stats": [],
+     "icona": null
+    },
+    {
+     "id": 30762,
+     "nome": "Tattoo of Tawhoa",
+     "tipo": "missione",
+     "stats": [],
+     "icona": null
+    },
+    {
      "id": 49123,
      "nome": "The Flame Core",
      "tipo": "missione",
@@ -80,10 +110,10 @@
    ],
    "totale": [
     "+20 to maximum Life",
+    "5% increased maximum Mana",
     "+60 to Spirit",
     "+10% to Cold Resistance",
-    "+10% to Lightning Resistance",
-    "+10% to Fire Resistance"
+    "+10% to Lightning Resistance"
    ]
   },
   {
@@ -822,83 +852,6 @@
       "+8 to Intelligence"
      ],
      "icona": "img/passivi/energyshieldnode.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-int8",
-   "titolo": "Intelligenza +8 (1 punto)",
-   "descrizione": "Int 93 → 102",
-   "nota": "Serve solo se cambi scettro o togli Int dall'equipaggiamento.",
-   "punti": null,
-   "nodi": [],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-melding",
-   "titolo": "Melding (1 punto)",
-   "descrizione": "Scudo 799 → 924, ma mana massimo −10% (rigenerazione 62,8 → 56,6)",
-   "nota": null,
-   "punti": 2,
-   "nodi": [
-    {
-     "id": 62436,
-     "nome": "Energy Shield",
-     "tipo": "Piccolo",
-     "stats": [
-      "15% increased maximum Energy Shield"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    },
-    {
-     "id": 3215,
-     "nome": "Melding",
-     "tipo": "Notable",
-     "stats": [
-      "40% increased maximum Energy Shield",
-      "10% reduced maximum Mana"
-     ],
-     "icona": "img/passivi/energyshield.png"
-    }
-   ],
-   "affidabilita": "DA VERIFICARE"
-  },
-  {
-   "opzione": "p-smd2",
-   "titolo": "Emboldening Lead, danno di servitori e incantesimi (3 punti)",
-   "descrizione": "Vaal Guard 1137,1 → 1330,4, Plague Harvester 380,9 → 445,6",
-   "nota": "PoB2 considera che tu abbia colpito di recente.",
-   "punti": 3,
-   "nodi": [
-    {
-     "id": 36286,
-     "nome": "Spell and Minion Damage",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased Spell Damage",
-      "Minions deal 10% increased Damage"
-     ],
-     "icona": "img/passivi/miniondamageblue.png"
-    },
-    {
-     "id": 14033,
-     "nome": "Spell and Minion Damage",
-     "tipo": "Piccolo",
-     "stats": [
-      "10% increased Spell Damage",
-      "Minions deal 10% increased Damage"
-     ],
-     "icona": "img/passivi/miniondamageblue.png"
-    },
-    {
-     "id": 34553,
-     "nome": "Emboldening Lead",
-     "tipo": "Notable",
-     "stats": [
-      "Minions deal 30% increased Damage if you've Hit Recently"
-     ],
-     "icona": "img/passivi/miniondamageblue.png"
     }
    ],
    "affidabilita": "DA VERIFICARE"

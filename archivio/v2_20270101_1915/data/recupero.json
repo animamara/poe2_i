@@ -1,0 +1,17 @@
+{
+ "schema": "recupero/v1",
+ "aggiornato": "2026-12-24",
+ "righe": [
+  {"cosa": "Con castoni per rune", "dove": "Salvage Bench", "resa": "1 Artificer's Shard per castone", "dieci": "Artificer's Orb", "serve": "aggiunge un castone per rune", "fonti": ["outputlag-crafting-1.0", "exiletr-vendor-salvage"], "affidabilita": "DA GUIDA"},
+  {"cosa": "Con qualità", "dove": "Salvage Bench", "resa": "Armourer's Scrap (armature e focus), Arcanist's Etcher (bacchette, bastoni, scettri), Blacksmith's Whetstone (altre armi)", "serve": "alzano la qualità dello stesso tipo di pezzo", "fonti": ["outputlag-crafting-1.0", "exiletr-vendor-salvage"], "affidabilita": "DA GUIDA"},
+  {"cosa": "Raro", "dove": "Mercante, Disenchant", "resa": "1 Regal Shard (2 con 6 o più affissi)", "dieci": "Regal Orb", "serve": "porta un pezzo da magico a raro", "fonti": ["exiletr-vendor-salvage"], "affidabilita": "DA VERIFICARE"},
+  {"cosa": "Magico", "dove": "Mercante, Disenchant", "resa": "1 Transmutation Shard", "dieci": "Orb of Transmutation", "serve": "porta un pezzo da bianco a magico", "fonti": ["exiletr-vendor-salvage"], "affidabilita": "DA VERIFICARE"},
+  {"cosa": "Unico che non usi", "dove": "Mercante, Disenchant", "resa": "1 Chance Shard", "dieci": "Orb of Chance", "serve": "rende unico un pezzo bianco oppure lo distrugge", "fonti": ["exiletr-vendor-salvage"], "affidabilita": "DA VERIFICARE"},
+  {"cosa": "3 con stessa base e rarità", "dove": "Forgemaster's Bench (Atto 3)", "resa": "1 pezzo nuovo da identificare, con il livello oggetto più basso dei tre", "serve": "un altro tentativo sulla stessa base", "fonti": ["conquestcapped-crafting-1.0"], "affidabilita": "DA VERIFICARE"}
+ ],
+ "note": [
+  "Il Salvage Bench si sblocca con la missione Finding the Forge (Atto 1), il Forgemaster's Bench con Treasures of Utzaal (Atto 3). Nelle guide vecchie il secondo si chiama Reforging Bench.",
+  "Anelli e amuleti non vanno al Salvage Bench: disincantali. I pezzi bianchi senza castoni né qualità vendili per l'oro.",
+  "Gli Exalted Orb non si ricavano dai pezzi: li trovi o li scambi."
+ ]
+}

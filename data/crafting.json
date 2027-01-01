@@ -1,6 +1,6 @@
 {
  "schema": "crafting/v1",
- "aggiornato": "2026-12-25",
+ "aggiornato": "2027-01-01",
  "fonti": [
   "rankedboost-crafting-1.0",
   "outputlag-crafting-1.0"
@@ -28,48 +28,7 @@
   }
  ],
  "fascia_verdetti": 1,
- "subito": [
-  {
-   "id": "runa-gl-Body Armour",
-   "t": "Greater Glacial Rune nella corazza",
-   "d": "Al posto della Lesser Glacial Rune: da +10% a +18% al freddo (PoB2, Atto 4: freddo 62 → 70). La runa che rende di più adesso.",
-   "res": "freddo",
-   "da": 8,
-   "a": 8
-  },
-  {
-   "id": "Ring 1",
-   "t": "Lesser Essence of Insulation sul Topaz Ring",
-   "d": "Diventa raro e tiene fulmine e Destrezza.",
-   "res": "fuoco",
-   "da": 11,
-   "a": 15
-  },
-  {
-   "id": "Ring 2",
-   "t": "Lesser Essence of Insulation sul Sapphire Ring",
-   "d": "Diventa raro e tiene freddo e Forza.",
-   "res": "fuoco",
-   "da": 11,
-   "a": 15
-  },
-  {
-   "id": "runa-Helmet",
-   "t": "Greater Desert Rune nell'elmo",
-   "d": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30.",
-   "res": "fuoco",
-   "da": 4,
-   "a": 4
-  },
-  {
-   "id": "runa-Boots",
-   "t": "Greater Desert Rune negli stivali",
-   "d": "Al posto della Desert Rune: da +14% a +18%. Richiede il livello 30.",
-   "res": "fuoco",
-   "da": 4,
-   "a": 4
-  }
- ],
+ "subito": [],
  "pezzi": [
   {
    "k": "guanti",
@@ -81,7 +40,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "Nuovi (oggetto di livello 35): fuoco e freddo +20, Energy Shield e vita. Resta un suffisso libero."
+    "Oggetto di livello 35: fuoco e freddo +20, Energy Shield e vita, un suffisso libero. Il fulmine è al limite anche senza la runa Lesser Storm: una Body Rune al suo posto dà +60 vita (PoB2)."
    ],
    "img0": "intricate_gloves",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -371,7 +330,7 @@
    "verdetto": [
     "occhio",
     "Exalted se avanzano",
-    "Oggetto di livello 44: ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."
+    "Oggetto di livello 44: ha un suffisso libero. Resistenze già al limite: cerca vita o Energy Shield."
    ],
    "img0": "voodoo_focus",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -577,7 +536,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "Oggetto di livello 43: velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."
+    "Oggetto di livello 43: velocità 20%, fuoco e fulmine. Il fuoco è a 102 prima del limite: una Body Rune al posto della Desert dà +60 vita (PoB2). Dal 46 la velocità sale a 25%."
    ],
    "img0": "feathered_sandals",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -827,7 +786,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "Spirito +40, fuoco e fulmine. Ha un prefisso libero."
+    "Spirito +40, fuoco e fulmine, un prefisso libero. Tieni la Glacial: senza, il freddo scende da 78 a 64."
    ],
    "img0": "votive_raiment",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1094,7 +1053,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "Freddo +15 e Forza +12: con la Wide Belt (2 charm) perderesti 24 vita, 15% al freddo e 12 Forza (PoB2)."
+    "Freddo +15 e Forza +12: con la Wide Belt (2 charm) perderesti vita, freddo e Forza (PoB2)."
    ],
    "img0": "plate_belt",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1324,8 +1283,8 @@
    ],
    "verdetto": [
     "occhio",
-    "Clasped Sceptre da provare",
-    "134 Spirito e +46% danno agli alleati. Il Count's Clasped Sceptre che hai trovato dà 146 Spirito: con la 2ª Vaal Guard al posto degli Skeletal Warrior la squadra passa da 2.442 a 2.854 DPS (PoB2), ma ogni servitore fa il 20% in meno e l'Int scende di 6."
+    "Tieni, un Exalted",
+    "35% Spirito (fratturato) e 46% danno agli alleati, oggetto di livello 20: un prefisso libero. Un Exalted può dare danno fuoco agli alleati (squadra 3.994 → 4.933) o +1 servitori (4.662). Poi cerca uno scettro nuovo di livello oggetto 46-55 con almeno 30% Spirito. Il Clasped non serve più: 3.190."
    ],
    "img0": "rattling_sceptre",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1541,15 +1500,15 @@
   {
    "k": "anelli",
    "nome": "Anelli",
-   "ora": "Topaz e Sapphire, magici",
+   "ora": "Topaz magico e Gale Knot raro",
    "liv": [
     26,
-    12
+    48
    ],
    "verdetto": [
-    "ora",
-    "Essenza subito",
-    "Sono magici: basta un'essenza ciascuno, vedi in alto."
+    "tieni",
+    "Tieni",
+    "Topaz (fulmine, Destrezza) e Gale Knot (fuoco, freddo, tutte le resistenze): resistenze tutte al limite. Ti manca un po' di Forza solo se un supporto la chiede."
    ],
    "img0": "topaz_ring",
    "niente": "In questa fascia non serve una base nuova: usa le due essenze qui sopra. Poi un Exalted Orb su ciascuno per cercare vita o freddo, se te ne avanzano.",
@@ -1711,11 +1670,6 @@
      "k": "destrezza",
      "t": "Destrezza +14",
      "dove": "Cobalt Topaz Ring of the Fox"
-    },
-    {
-     "k": "forza",
-     "t": "Forza +10",
-     "dove": "Searing Sapphire Ring of the Wrestler"
     }
    ]
   },
@@ -1729,7 +1683,7 @@
    "verdetto": [
     "tieni",
     "Tieni",
-    "+2 ai servitori fatto con il marcatore (27/12, ora fratturato). Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."
+    "+2 ai servitori (fratturato). Robust Rune +9 Forza. Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."
    ],
    "img0": "visored_helm",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
@@ -1912,6 +1866,10 @@
    ],
    "porta": [
     {
+     "k": "forza",
+     "t": "Forza +9"
+    },
+    {
      "k": "intelligenza",
      "t": "Intelligenza +9"
     },
@@ -1924,16 +1882,16 @@
   {
    "k": "amuleto",
    "nome": "Amuleto",
-   "ora": "Kraken Pendant",
+   "ora": "Havoc Rosary",
    "liv": [
-    18
+    50
    ],
    "verdetto": [
-    "rifai",
-    "Marcatore, come l'elmo",
-    "Oggetto di livello 18: rientra nel limite del tuo marcatore (34). Sull'elmo ha portato il +1 a +2 (visto da te in gioco): qui può portare a +2 gli incantesimi. Ha anche 2 prefissi e un suffisso liberi."
+    "tieni",
+    "Tieni",
+    "Havoc Rosary (Solar Amulet, oggetto di livello 50): +14 Spirito, danno incantesimi e Int. Un prefisso libero: Exalted per vita o Energy Shield."
    ],
-   "img0": "crimson_amulet",
+   "img0": "solar_amulet",
    "niente": "In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.",
    "percorsi": [
     null,
@@ -2103,11 +2061,15 @@
    "porta": [
     {
      "k": "intelligenza",
-     "t": "Intelligenza +6"
+     "t": "Intelligenza +10"
     },
     {
-     "k": "livelli",
-     "t": "+1 livello incantesimi"
+     "k": "destrezza",
+     "t": "Destrezza +19"
+    },
+    {
+     "k": "spirito",
+     "t": "Spirito +14"
     }
    ]
   }
@@ -2119,7 +2081,6 @@
   "bound_sandals": "img/pezzi/bound_sandals.webp",
   "braided_cuffs": "img/pezzi/braided_cuffs.webp",
   "cleric_vestments": "img/pezzi/cleric_vestments.webp",
-  "crimson_amulet": "img/pezzi/crimson_amulet.webp",
   "cultist_focus": "img/pezzi/cultist_focus.webp",
   "double_belt": "img/pezzi/double_belt.webp",
   "druidic_crown": "img/pezzi/druidic_crown.webp",

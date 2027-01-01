@@ -453,6 +453,37 @@
     "libero": 0
    },
    "nota": "Atto 4 (-30% res); Vaal Guard con Fire Attunement e Feeding Frenzy II; Flame Wall di nuovo montato"
+  },
+  {
+   "livello": 52,
+   "data": "2027-01-01",
+   "origine": "export PoB2 0.28 (Atto 4)",
+   "dps": {},
+   "dps_pob2": {
+    "Infernal Hound": 500.3,
+    "Vaal Guard": 1136.94,
+    "Spark": 620.77,
+    "Adorned Miscreation": 454.08,
+    "Flameblast": 805.18,
+    "Raging Spirits": 317.62,
+    "Fireball": 1192.31,
+    "Incinerate": 278.9,
+    "Flame Wall": 84.72,
+    "Plague Harvester": 434.86
+   },
+   "vita": 815,
+   "es": 777,
+   "res": {
+    "fuoco": 75.0,
+    "freddo": 75.0,
+    "fulmine": 75.0,
+    "caos": 0.0
+   },
+   "spirito": {
+    "tot": 248,
+    "libero": 5
+   },
+   "nota": "Due Vaal Guard (via il 3° Skeletal Warrior), Hulking Minions sul segugio, Flameblast 13 montato, Havoc Rosary e Gale Knot: resistenze tutte al limite. Spirito libero 5 = conto in gioco (243 su 248), da confermare"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "schema": "servitori/v1",
- "aggiornato": "2026-12-31",
+ "aggiornato": "2027-01-01",
  "spirito": {
   "totale": 234,
   "totale_origine": "PoB2 0.28",
@@ -53,7 +53,7 @@
    "ruolo": "prima linea, danno fisico",
    "spirito": 84,
    "spirito_origine": "confermato in gioco (22/12)",
-   "livello": "in uso (gemma liv. 11)",
+   "livello": "in uso (gemma liv. 12)",
    "dove": "Atto 2 (luoghi in PoB2)",
    "note": "Con Brutality II, Minion Splash I ed Elemental Army. Molto più forte degli Skeletal Warrior come prima linea (Giuseppe, 21/12).",
    "fonti": [
@@ -64,7 +64,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 380.93
+   "dps_pob2": 434.86
   },
   {
    "id": "vaal-guard-granate",
@@ -73,9 +73,9 @@
    "ruolo": "danno a distanza (granate)",
    "spirito": 32,
    "spirito_origine": "in gioco (screenshot 29/12); poe2db e PoB2 dicono 50",
-   "livello": "in uso (gemma liv. 12)",
+   "livello": "in uso: due (gemme liv. 12)",
    "dove": "Utzaal (guide)",
-   "note": "Con Multishot II, Fire Attunement e Feeding Frenzy II. Sta nelle retrovie.",
+   "note": "Due Vaal Guard con Multishot II, Fire Attunement e Feeding Frenzy II. Stanno nelle retrovie.",
    "fonti": [
     "pob2-spectres-data",
     "rankedboost-minion-infernalist-1.0",
@@ -85,7 +85,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": null,
-   "dps_pob2": 1137.11
+   "dps_pob2": 1136.94
   },
   {
    "id": "adorned-scarab",
@@ -115,7 +115,7 @@
    "spirito_origine": "in gioco (screenshot 29/12)",
    "livello": "in uso: 3, di cui 2 gratis dallo scettro",
    "dove": "scettro Damnation Grinder",
-   "note": "Con Meat Shield I ed Elemental Army. La prima linea ora sono gli spettri.",
+   "note": "Solo i 2 gratis dello scettro (01/01).",
    "fonti": [
     "mobalytics-aaron-levelling"
    ],
@@ -123,7 +123,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 15.31
+   "dps_pob2": 12.93
   },
   {
    "id": "unearth",
@@ -173,7 +173,7 @@
    "ruolo": "danno",
    "spirito": 30,
    "spirito_origine": "PoB2 (gemma liv. 4); tooltip in gioco: 30",
-   "livello": "in uso (liv. 11)",
+   "livello": "in uso (liv. 12)",
    "dove": "gemma",
    "note": "Con Fire Exposure, Feeding Frenzy I e Infernal Legion I. DPS per singolo spirito.",
    "fonti": [
@@ -184,7 +184,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto1",
-   "dps_pob2": 270.56
+   "dps_pob2": 317.62
   },
   {
    "id": "spirits-of-solerai",
@@ -210,9 +210,9 @@
    "ruolo": "danno + esplosione",
    "spirito": 0,
    "spirito_origine": "in gioco (screenshot 29/12)",
-   "livello": "in uso (liv. 12)",
+   "livello": "in uso (liv. 13)",
    "dove": "Trial of the Sekhemas",
-   "note": "Con Elemental Army, Magnified Area I e Meat Shield II. PoB2 calcola solo il colpo (non l'ignite dell'aura). In 1.0 non è più Companion; Loyal Pack aggiunge 2 segugi.",
+   "note": "Con Elemental Army, Magnified Area I e Hulking Minions.",
    "fonti": [
     "poevault-patch-classi",
     "ggg-patch-1.0.0",
@@ -222,7 +222,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": "atto2",
-   "dps_pob2": 180.42
+   "dps_pob2": 500.3
   },
   {
    "id": "demon-magus",
@@ -343,7 +343,7 @@
    "pre_1_0": false,
    "in_uso": true,
    "consigliato_fase": null,
-   "dps_pob2": 457.5
+   "dps_pob2": 454.08
   },
   {
    "id": "skeletal-sniper",

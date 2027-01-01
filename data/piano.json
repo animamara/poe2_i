@@ -1,13 +1,13 @@
 {
  "schema": "piano/v1",
- "aggiornato": "2026-12-29",
- "livello_riferimento": 47,
+ "aggiornato": "2027-01-01",
+ "livello_riferimento": 52,
  "regole": "Solo fonti VALIDATE alimentano il piano. Affidabilità: CONFERMATO (dati ufficiali letti direttamente), DA GUIDA (fonti validate), DA VERIFICARE (ipotesi o fonti in conflitto). Flag PRE_1.0 se il consiglio viene da una fonte precedente alla 1.0. Nessun valore 'dopo' stimato a mano. Dal 23/12 tra le guide contano solo le 4 in fonti.json guide_in_uso.",
  "nota_confermato": "Dal 25/12 poe2db è aggiornato alla 1.0.1: i consigli CONFERMATO vengono da lì. Le note ufficiali GGG sono ancora lette tramite copie.",
  "prossimo_livello": {
-  "livello": 48,
+  "livello": 53,
   "scelte": [],
-  "nota": "Sei al liv. 47, Infernalist con Infernal Hound e Demon Magus; spettri Plague Harvester, Adorned Miscreation e Vaal Guard con granate. Le opzioni calcolate da PoB2 sono in upgrade.json, fascia 46-50."
+  "nota": "Sei al liv. 52 (Atto 4), Infernalist con Infernal Hound e Demon Magus; spettri Plague Harvester, Adorned Miscreation e due Vaal Guard con granate; Flameblast al posto di Fireball. Le opzioni calcolate da PoB2 sono in upgrade.json, fascia 51-55."
  },
  "fasi": [
   {

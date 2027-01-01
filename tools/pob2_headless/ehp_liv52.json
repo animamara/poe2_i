@@ -1,0 +1,82 @@
+{
+ "attuale_ph": {
+  "ehp": 5869.0,
+  "dps": 434.9,
+  "vita": 4393.0
+ },
+ "attuale_mi": {
+  "ehp": 3804.0,
+  "dps": 454.1,
+  "vita": 3514.0
+ },
+ "attuale_vg": {
+  "ehp": 1848.0,
+  "dps": 1136.9,
+  "vita": 2196.0
+ },
+ "attuale_ho": {
+  "ehp": 4045.0,
+  "dps": 500.3,
+  "vita": 2571.0
+ },
+ "misc_army": {
+  "ehp": 4862.0,
+  "dps": 337.1,
+  "vita": 3514.0
+ },
+ "vg_ff_army": {
+  "ehp": 3071.0,
+  "dps": 818.7,
+  "vita": 2196.0
+ },
+ "hound_ms2_al_posto_ma": {
+  "ehp": 6742.0,
+  "dps": 269.2,
+  "vita": 2571.0
+ },
+ "hound_senza_hulk": {
+  "ehp": 5617.0,
+  "dps": 213.2,
+  "vita": 2142.0
+ },
+ "spectre13": {
+  "ehp": 6562.0,
+  "dps": 506.4,
+  "vita": 4870.0
+ },
+ "misc13": {
+  "ehp": 4247.0,
+  "dps": 530.4,
+  "vita": 3895.0
+ },
+ "vg13": {
+  "ehp": 2064.0,
+  "dps": 1322.5,
+  "vita": 2435.0
+ },
+ "hound13": {
+  "ehp": 4045.0,
+  "dps": 500.3,
+  "vita": 2571.0
+ },
+ "misc_muster": {
+  "ehp": 3804.0,
+  "dps": 526.7198,
+  "vita": 3514.0
+ },
+ "clasped_vg": {
+  "ehp": 1848.0,
+  "dps": 914.2,
+  "vita": 2196.0
+ },
+ "nuovo_pieno_vg": {
+  "ehp": 3542.0,
+  "dps": 1975.1,
+  "vita": 3681.0
+ },
+ "ex_livelli_vg": {
+  "ehp": 2064.0,
+  "dps": 1322.5,
+  "vita": 2435.0
+ }
+}

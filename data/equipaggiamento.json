@@ -130,7 +130,7 @@
    "nome": "Havoc Visor",
    "base": "Visored Helm",
    "valori": {
-    "fuoco": 14,
+    "forza": 9,
     "intelligenza": 9,
     "fulmine": 19
    }
@@ -142,7 +142,7 @@
    "base": "Altar Robe",
    "valori": {
     "es_base": 116,
-    "freddo": 10,
+    "freddo": 14,
     "spirito": 40,
     "fuoco": 14,
     "fulmine": 14
@@ -175,12 +175,13 @@
   {
    "k": "Amulet",
    "slot": "Amuleto",
-   "nome": "Kraken Pendant",
-   "base": "Crimson Amulet",
+   "nome": "Havoc Rosary",
+   "base": "Solar Amulet",
    "valori": {
-    "es": 20,
-    "intelligenza": 6,
-    "fuoco": 12
+    "spirito": 14,
+    "intelligenza": 10,
+    "freddo": 25,
+    "destrezza": 19
    }
   },
   {
@@ -196,11 +197,12 @@
   {
    "k": "Ring 2",
    "slot": "Anello 2",
-   "nome": "Searing Sapphire Ring of the Wrestler",
-   "base": "",
+   "nome": "Gale Knot",
+   "base": "Ruby Ring",
    "valori": {
-    "freddo": 27,
-    "forza": 10
+    "fuoco": 58,
+    "freddo": 9,
+    "fulmine": 19
    }
   },
   {

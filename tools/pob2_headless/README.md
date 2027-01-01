@@ -30,3 +30,6 @@ Demon Magus (v5.24): subito dopo, con le stesse variabili, `python3 tools/genera
 ## Gradi dei supporti (v5.31, 31/12): data/gradi.json
 Dopo ogni export, da `poe2_i/`: `ATTO=<atto> python3 -I tools/genera_gradi.py tools/pob2_headless/build_livNN.xml <PathOfBuilding-PoE2/src> <luajit> data/gradi.json <data export> <grado max delle gemme grezze di supporto trovate>` (circa 1,5 minuti).
 Per ogni supporto montato: grado superiore della stessa famiglia (Gems.lua gemFamily + Tier, nome in comune), misure PoB2 (misura_gruppo.lua) e miglior supporto dello stesso attributo al suo posto (scambio_slot.lua). Regole (ESCLUSI, SOLO_SU, BUFF, TANK, NOTE) in testa a genera_gradi.py: aggiornarle se cambia la squadra.
+
+## Export liv. 52 (01/01/2027, v5.33)
+Build `build_liv52.xml` (2 Vaal Guard = gruppo duplicato; Spark gruppo 6), scenari `scenari_liv52.py`, `genera_liv52.py`, e `tools/genera_priorita_liv52.py` (scrive le voci di data/priorita.json dai numeri PoB2: da adattare al prossimo export invece di correggere a mano). genera_gradi salta i gruppi doppi, esclude Chaos Attunement e tratta Flameblast come BUFF (PoB2 0.28 non calcola le cariche). Flameblast e Incinerate non compaiono nel riquadro Mana (mana_riquadro.lua conta solo il costo a lancio).

@@ -150,17 +150,17 @@ def liv(k): return next((int(r.split(':')[1]) for r in EQ[k] if r.startswith('It
 # [classe, etichetta, motivo] per la fascia attuale: 0 = 33-40
 # [classe, etichetta, motivo] per la fascia attuale: 1 = 41-54 (export liv. 42, 26/12)
 VERDETTI={
- "fascia": 1, "guanti": ["tieni", "Tieni", "Nuovi (oggetto di livello {l}): fuoco e freddo +20, Energy Shield e vita. Resta un suffisso libero."],
- "focus": ["occhio", "Exalted se avanzano", "Oggetto di livello {l}: ha un suffisso libero, un Exalted Orb può aggiungere una resistenza."],
- "stivali": ["tieni", "Tieni", "Oggetto di livello {l}: velocità 20%, fuoco e fulmine. Dal 46 la velocità sale a 25%."],
- "corazza": ["tieni", "Tieni", "Spirito +40, fuoco e fulmine. Ha un prefisso libero."],
- "cintura": ["tieni", "Tieni", "Freddo +15 e Forza +12: con la Wide Belt (2 charm) perderesti 24 vita, 15% al freddo e 12 Forza (PoB2)."],
- "scettro": ["occhio", "Clasped Sceptre da provare", "134 Spirito e +46% danno agli alleati. Il Count's Clasped Sceptre che hai trovato dà 146 Spirito: con la 2ª Vaal Guard al posto degli Skeletal Warrior la squadra passa da 2.442 a 2.854 DPS (PoB2), ma ogni servitore fa il 20% in meno e l'Int scende di 6."],
- "anelli": ["ora", "Essenza subito", "Sono magici: basta un'essenza ciascuno, vedi in alto."],
- "elmo": ["tieni", "Tieni", "+2 ai servitori fatto con il marcatore (27/12, ora fratturato). Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."],
- "amuleto": ["rifai", "Marcatore, come l'elmo", "Oggetto di livello {l}: rientra nel limite del tuo marcatore (34). Sull'elmo ha portato il +1 a +2 (visto da te in gioco): qui può portare a +2 gli incantesimi. Ha anche 2 prefissi e un suffisso liberi."]}
+ "fascia": 1, "guanti": ["tieni", "Tieni", "Oggetto di livello {l}: fuoco e freddo +20, Energy Shield e vita, un suffisso libero. Il fulmine è al limite anche senza la runa Lesser Storm: una Body Rune al suo posto dà +60 vita (PoB2)."],
+ "focus": ["occhio", "Exalted se avanzano", "Oggetto di livello {l}: ha un suffisso libero. Resistenze già al limite: cerca vita o Energy Shield."],
+ "stivali": ["tieni", "Tieni", "Oggetto di livello {l}: velocità 20%, fuoco e fulmine. Il fuoco è a 102 prima del limite: una Body Rune al posto della Desert dà +60 vita (PoB2). Dal 46 la velocità sale a 25%."],
+ "corazza": ["tieni", "Tieni", "Spirito +40, fuoco e fulmine, un prefisso libero. Tieni la Glacial: senza, il freddo scende da 78 a 64."],
+ "cintura": ["tieni", "Tieni", "Freddo +15 e Forza +12: con la Wide Belt (2 charm) perderesti vita, freddo e Forza (PoB2)."],
+ "scettro": ["occhio", "Tieni, un Exalted", "35% Spirito (fratturato) e 46% danno agli alleati, oggetto di livello {l}: un prefisso libero. Un Exalted può dare danno fuoco agli alleati (squadra 3.994 → 4.933) o +1 servitori (4.662). Poi cerca uno scettro nuovo di livello oggetto 46-55 con almeno 30% Spirito. Il Clasped non serve più: 3.190."],
+ "anelli": ["tieni", "Tieni", "Topaz (fulmine, Destrezza) e Gale Knot (fuoco, freddo, tutte le resistenze): resistenze tutte al limite. Ti manca un po' di Forza solo se un supporto la chiede."],
+ "elmo": ["tieni", "Tieni", "+2 ai servitori (fratturato). Robust Rune +9 Forza. Ha 2 prefissi liberi: un Exalted Orb può aggiungere vita o Energy Shield."],
+ "amuleto": ["tieni", "Tieni", "Havoc Rosary (Solar Amulet, oggetto di livello {l}): +14 Spirito, danno incantesimi e Int. Un prefisso libero: Exalted per vita o Energy Shield."]}
 NIENTE={'anelli':'In questa fascia non serve una base nuova: usa le due essenze qui sopra. Poi un Exalted Orb su ciascuno per cercare vita o freddo, se te ne avanzano.'}
-BASE_ORA={'elmo':'Visored Helm','amuleto':'Crimson Amulet','anelli':'Topaz Ring'}
+BASE_ORA={'elmo':'Visored Helm','amuleto':'Solar Amulet','anelli':'Topaz Ring'}
 def chiave(n): return re.sub(r'[^a-z]+','_',n.lower())
 def runa(n): return int(re.search(r'\+(\d+)',RUNE[n]['armour']['1'] if isinstance(RUNE[n]['armour'],dict) else RUNE[n]['armour'][0])[1])
 f1=ess('Lesser Essence of Insulation','anelli').split('-')
@@ -172,14 +172,15 @@ for k,dove in (('Helmet',"nell'elmo"),('Body Armour','nella corazza'),('Boots','
     for r in EQ[k]:
         if r in('Rune: Lesser Glacial Rune','Rune: Glacial Rune'):
             ora,poi=runa(r[6:]),runa('Greater Glacial Rune')
-            subito.insert(0,{'id':'runa-gl-'+k,'t':f'Greater Glacial Rune {dove}','d':f'Al posto della {r[6:]}: da +{ora}% a +{poi}% al freddo (PoB2, Atto 4: freddo 62 → 70). La runa che rende di più adesso.','res':'freddo','da':poi-ora,'a':poi-ora})
+            subito.insert(0,{'id':'runa-gl-'+k,'t':f'Greater Glacial Rune {dove}','d':f'Al posto della {r[6:]}: da +{ora}% a +{poi}% al freddo (PoB2, Atto 4).','res':'freddo','da':poi-ora,'a':poi-ora})
         if r in('Rune: Lesser Desert Rune','Rune: Desert Rune'):
             ora,poi=runa(r[6:]),runa('Greater Desert Rune')
             subito.append({'id':'runa-'+k,'t':f'Greater Desert Rune {dove}','d':f'Al posto della {r[6:]}: da +{ora}% a +{poi}%. Richiede il livello 30.','res':'fuoco','da':poi-ora,'a':poi-ora})
+subito=[]  # 01/01 liv. 52: resistenze tutte al 75% in PoB2, nessun intervento sulle resistenze serve adesso
 pezzi=[]
 for k,(nome,ks) in SLOT.items():
     v=VERDETTI[k]; l=[liv(x) for x in ks]; magici=len(ks)>1
-    pezzi.append({'k':k,'nome':nome,'ora':'Topaz e Sapphire, magici' if magici else EQ[ks[0]][1],'liv':l,'verdetto':[v[0],v[1],v[2].format(l=l[0])],'img0':chiave(BASE_ORA.get(k) or out[k][0]['basi'][0]['n']),'niente':NIENTE.get(k,'In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.'),'percorsi':out[k]})
+    pezzi.append({'k':k,'nome':nome,'ora':'Topaz magico e Gale Knot raro' if magici else EQ[ks[0]][1],'liv':l,'verdetto':[v[0],v[1],v[2].format(l=l[0])],'img0':chiave(BASE_ORA.get(k) or out[k][0]['basi'][0]['n']),'niente':NIENTE.get(k,'In questa fascia non spendere orb qui. Dalla fascia 41-54 trovi i passi per rifarlo con il +2.'),'percorsi':out[k]})
 nomi={b['n'] for p in pezzi for r in p['percorsi'] if r for b in r['basi']}|set(BASE_ORA.values())
 os.makedirs(R+'/app/img/pezzi',exist_ok=True)
 mancano=[n for n in sorted(nomi) if not os.path.exists(f'{R}/app/img/pezzi/{chiave(n)}.webp')]
@@ -189,7 +190,7 @@ if mancano:
     for v in json.load(open(P+'base_items.json')).values():
         if v.get('name') in mancano and v.get('visual_identity'): art.setdefault(v['name'],v['visual_identity']['dds_file'])
     for n in mancano: scarica('https://cdn.poe2db.tw/image/'+art[n].replace('.dds','.webp'),f'{R}/app/img/pezzi/{chiave(n)}.webp')
-json.dump({'schema':'crafting/v1','aggiornato':'2026-12-25','fonti':FONTI,
+json.dump({'schema':'crafting/v1','aggiornato':'2027-01-01','fonti':FONTI,
  'fasce':[{'nome':n,'da':d,'nota':t} for n,d,t in (
   ('33-40',33,'Novità sugli oggetti dal livello 33: velocità 20%, vita fino a +79.'),
   ('41-54',41,'Dal livello oggetto 41: +2 ai servitori su elmo e amuleto. Dal 46: velocità 25%.'),

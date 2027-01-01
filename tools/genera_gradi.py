@@ -18,11 +18,11 @@ for k,b in re.findall(r'\["([^"]+)"\] = \{(.*?)\n\t\},',GEMS,re.S):
     a='For' if int(g('reqStr') or 0) else 'Des' if int(g('reqDex') or 0) else 'Int' if int(g('reqInt') or 0) else '-'
     SUP[g('name')]=dict(fam=g('gemFamily'),t=int(g('Tier') or 0),attr=a,gid=g('gameId'),var=g('variantId'),eff=g('grantedEffectId'))
 # regole di Giuseppe e di progetto: supporti mai proposti
-ESCLUSI={'Minion Pact I':'prosciuga la vita dei servitori','Minion Pact II':'prosciuga la vita dei servitori','Ambrosia I':'consuma le cariche della fiasca mana','Ambrosia II':'consuma le cariche della fiasca mana','Cold Attunement':'toglie danno da fuoco','Controlled Destruction':'toglie i critici o vale solo per incantesimi'}
+ESCLUSI={'Minion Pact I':'prosciuga la vita dei servitori','Minion Pact II':'prosciuga la vita dei servitori','Ambrosia I':'consuma le cariche della fiasca mana','Ambrosia II':'consuma le cariche della fiasca mana','Cold Attunement':'toglie danno da fuoco','Controlled Destruction':'toglie i critici o vale solo per incantesimi','Chaos Attunement':'toglie il danno da fuoco (build a fuoco, e l\'ignite dell\'aura del segugio)'}
 # supporti ammessi solo su certe gemme: Hulking Minions alza lo Spirito (libero 0), solo il segugio costa 0 in gioco
 SOLO_SU={'Hulking Minions':{'Summon Infernal Hound'}}
 # gemme che contano per il bonus che danno ad altre abilità (il muro a Spark e Fireball): niente alternative calcolate sul proprio DPS
-BUFF={'Flame Wall':'Sul muro conta il bonus a Spark e Fireball che lo attraversano, e PoB2 non lo cambia con i supporti del muro: area e durata più grandi rendono più facile farci passare i proiettili.'}
+BUFF={'Flameblast':'PoB2 0.28 non calcola le cariche di Flameblast: il confronto tra supporti non è affidabile, provali in gioco.','Flame Wall':'Sul muro conta il bonus a Spark e Fireball che lo attraversano, e PoB2 non lo cambia con i supporti del muro: area e durata più grandi rendono più facile farci passare i proiettili.'}
 TANK={'Summon Infernal Hound','Spectre: Plague Harvester','Spectre: Adorned Miscreation','Skeletal Warrior'}  # prima linea: niente Feeding Frenzy
 NOTE={('Skeletal Warrior',None):'Gli Skeletal Warrior li tieni ai 2 gratis dello scettro (e col Clasped Sceptre spariscono): non conviene investirci.',
  ('Summon Infernal Hound','Hulking Minions'):'Hulking Minions fa costare di più in Spirito i servitori supportati: il segugio in gioco costa 0, verifica in gioco che resti a 0 (Spirito libero 0).',
@@ -35,8 +35,10 @@ def gruppi(x):
         gs=[(re.search(r'nameSpec="([^"]*)"',g).group(1)) for g in re.findall(r'<Gem [^>]*enabled="true"[^>]*/>',m.group(1))]
         if gs: yield m,gs
 def tag(n): s=SUP[n]; return f'<Gem count="1" enableGlobal1="true" enableGlobal2="true" enabled="true" gemId="{s["gid"]}" level="1" nameSpec="{n}" quality="0" skillId="{s["eff"]}" variantId="{s["var"]}"/>'
-tmp=tempfile.mkdtemp(); voci=[]
+tmp=tempfile.mkdtemp(); voci=[]; _visti=set()
 for m,gs in gruppi(X):
+    if tuple(gs) in _visti: continue  # gruppo doppio (2 Vaal Guard): una riga sola
+    _visti.add(tuple(gs))
     main=gs[0]
     if main=='Demon Magus': continue
     for s in gs[1:]:

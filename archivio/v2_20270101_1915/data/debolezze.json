@@ -1,0 +1,377 @@
+{
+ "attributi": {
+  "forza": 68.0,
+  "intelligenza": 98.0,
+  "destrezza": 45.0,
+  "req_forza": 60,
+  "req_int": 92.0,
+  "req_int_gemme9": 82,
+  "req_destrezza": 25.0,
+  "piano": {
+   "righe": [
+    {
+     "k": "Belt",
+     "tipo": "libera",
+     "altro": "freddo +15, armatura +166, carica fiaschette",
+     "alt": null,
+     "nota": "Libera: vita e fuoco (75%, la tua resistenza più bassa).",
+     "slot": "Cintura",
+     "nome": "Cataclysm Locket",
+     "bonus": "+12 Forza"
+    },
+    {
+     "k": "Ring 2",
+     "tipo": "libera",
+     "altro": "fuoco +49, tutte le resistenze +9, fulmine +10, danno fuoco e freddo (raro)",
+     "alt": null,
+     "nota": "Libera solo se il nuovo anello tiene le resistenze: senza il Gale Knot il fuoco scende sotto il limite.",
+     "slot": "Anello 2",
+     "nome": "Gale Knot",
+     "bonus": "—"
+    },
+    {
+     "k": "Gloves",
+     "tipo": "libera",
+     "altro": "fuoco +20, freddo +20, fulmine +10 (runa), Energy Shield",
+     "alt": null,
+     "nota": "Libera: diventano da resistenze.",
+     "slot": "Guanti",
+     "nome": "Vengeance Caress",
+     "bonus": "—"
+    },
+    {
+     "k": "Weapon 1",
+     "tipo": "libera",
+     "altro": "la runa resta con lo scettro",
+     "alt": null,
+     "nota": "Libera: puoi cambiare scettro senza pensare alla runa.",
+     "slot": "Scettro",
+     "nome": "Damnation Grinder",
+     "bonus": "+6 Int"
+    },
+    {
+     "k": "Amulet",
+     "tipo": "riceve",
+     "altro": "Spirito +14, danno incantesimi +18%, ES +10%, freddo +25, Destrezza +19",
+     "alt": {
+      "nome": "Amber Amulet",
+      "bonus": "+10-15 Forza",
+      "altro": "implicito; deve avere anche Spirito"
+     },
+     "nota": "Prende la Forza della Cintura, ma perdi i 14 Spirito del Solar Amulet: senza, la 2ª Vaal Guard non ci sta.",
+     "slot": "Amuleto",
+     "nome": "Havoc Rosary",
+     "bonus": "+10 Int"
+    },
+    {
+     "k": "Helmet",
+     "tipo": "riceve",
+     "altro": "+2 servitori, fulmine +19, Robust Rune +9 Forza",
+     "alt": {
+      "nome": "elmo raro",
+      "bonus": "+13-16 Int",
+      "altro": "suffisso (oggetti liv. 22+); deve tenere +1 servitori"
+     },
+     "nota": "Havoc Visor dà già +9 Int: un elmo con +13-16 ne darebbe 4-7 in più.",
+     "slot": "Elmo",
+     "nome": "Havoc Visor",
+     "bonus": "+9 Forza · +9 Int"
+    },
+    {
+     "k": "Ring 1",
+     "tipo": "riceve",
+     "altro": "fulmine +28, mana +24, Destrezza +14 (magico, suffisso già pieno)",
+     "alt": {
+      "nome": "anello raro",
+      "bonus": "+9-12 Forza",
+      "altro": "con fulmine ~+28 e Destrezza (ti dà gli slot supporto Destrezza)"
+     },
+     "nota": "Prende la Forza dell'Anello 2, ma deve tenere anche la Destrezza. In alternativa 2 nodi «+5 a un attributo».",
+     "slot": "Anello 1",
+     "nome": "Cobalt Topaz Ring of the Fox",
+     "bonus": "—"
+    }
+   ],
+   "base_forza": 47.0,
+   "base_int": 73.0,
+   "totali": [
+    {
+     "n": "Forza",
+     "att": 68.0,
+     "alt": "66-74",
+     "req": "60 richiesti"
+    },
+    {
+     "n": "Intelligenza",
+     "att": 98.0,
+     "alt": "86-89",
+     "req": "82 per le gemme a liv. 12 (92 al liv. 13)"
+    },
+    {
+     "n": "Destrezza",
+     "att": 45.0,
+     "alt": "45",
+     "req": "25 richiesti; l'Anello 1 dà +14 e l'amuleto +19 (slot supporto Destrezza)"
+    }
+   ],
+   "nota": "Gli attributi sono suffissi, come le resistenze. Basi, impliciti e livelli degli affissi dai dati di PoB2: DA VERIFICARE in gioco. Totali «alternativa» = 47 Forza e 73 Int di base (classe + albero) più i nuovi pezzi."
+  }
+ },
+ "schema": "debolezze/v1",
+ "aggiornato": "2027-01-01",
+ "categorie": [
+  {
+   "id": "res",
+   "gruppo": "Difesa",
+   "nome": "Resistenze",
+   "stato": "ok",
+   "vedo": [
+    {
+     "k": "Freddo",
+     "v": "75% su 75%",
+     "c": "ok"
+    },
+    {
+     "k": "Fulmine",
+     "v": "75% su 75%",
+     "c": "ok"
+    },
+    {
+     "k": "Fuoco",
+     "v": "75% su 75%",
+     "c": "ok"
+    },
+    {
+     "k": "Caos",
+     "v": "0%",
+     "c": "warn"
+    }
+   ],
+   "mosse": [],
+   "opzioni": []
+  },
+  {
+   "id": "mana",
+   "gruppo": "Risorse",
+   "nome": "Mana",
+   "stato": "ok",
+   "vedo": [
+    {
+     "k": "Rigenerazione",
+     "v": "67,8 al secondo",
+     "c": "ink"
+    },
+    {
+     "k": "Spark lanciato di continuo",
+     "v": "37,8 al secondo",
+     "c": "ink"
+    },
+    {
+     "k": "Saldo",
+     "v": "+30,0 al secondo",
+     "c": "ok"
+    },
+    {
+     "k": "Mana massimo",
+     "v": "533",
+     "c": "ink"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Passivo Arcane Blossom (2 punti)",
+     "d": "67,8 → 73,1 /s",
+     "n": "15% increased Mana Recovery rate (nodo 14324)."
+    },
+    {
+     "t": "Passivo Intelligence (1 punto)",
+     "d": "67,8 → 70,0 /s",
+     "n": "+8 to Intelligence (nodo 8349)."
+    },
+    {
+     "t": "Attenzione quando alzi le gemme",
+     "d": "il costo sale con il livello",
+     "n": "Ogni livello di Spark alza il costo in mana: oggi lanciato di continuo consuma 37,8 al secondo e ne rigeneri 67,8. Fireball con Unleash costa il 50% in più: usala sui boss, non di continuo."
+    }
+   ],
+   "opzioni": [
+    "fireball_fa",
+    "p-manab"
+   ]
+  },
+  {
+   "id": "attr",
+   "gruppo": "Attributi",
+   "nome": "Intelligenza e Forza",
+   "stato": "ok",
+   "vedo": [
+    {
+     "k": "Intelligenza",
+     "v": "98",
+     "c": "ink"
+    },
+    {
+     "k": "Serve per gemme liv. 11 / 12",
+     "v": "74 / 82",
+     "c": "ok"
+    },
+    {
+     "k": "Forza (serve 60)",
+     "v": "68 · margine 8",
+     "c": "warn"
+    },
+    {
+     "k": "Pezzi da cui dipendi per gli attributi",
+     "v": "Elmo (For +9), Cintura (For +12)",
+     "c": "warn"
+    },
+    {
+     "k": "Supporti Forza / Destrezza",
+     "v": "cap",
+     "c": "cap"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Cintura Cataclysm Locket: ti tiene la Forza",
+     "d": "+12 For",
+     "n": "Senza questo pezzo scendi a 56, sotto i 60 richiesti: il sostituto deve darne almeno 4. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
+    },
+    {
+     "t": "Elmo Havoc Visor: ti tiene la Forza",
+     "d": "+9 For",
+     "n": "Senza questo pezzo scendi a 59, sotto i 60 richiesti: il sostituto deve darne almeno 1. Ogni punto «+5 Forza» preso nell'albero abbassa questa soglia di 5."
+    },
+    {
+     "t": "«+5 a un attributo» (1 punto)",
+     "d": "+5 Int o For",
+     "n": "9 nodi così a 1 punto dal tuo albero: uno su Intelligenza porta a 103: le gemme a liv. 13 (liv. 52) ne chiedono 92."
+    },
+    {
+     "t": "Intelligence (1 punti)",
+     "d": "+8 Int",
+     "n": "+8 to Intelligence."
+    }
+   ],
+   "opzioni": [
+    "p-int"
+   ],
+   "nota": "Hai segnalato che i pezzi con Forza e Intelligenza ti bloccano i cambi: con un margine di 8 Forza non puoi togliere un pezzo che ne dà di più. «Valuta un oggetto» ora ti avvisa se un oggetto ti porta sotto il richiesto."
+  },
+  {
+   "id": "vita",
+   "gruppo": "Difesa",
+   "nome": "Vita ed Energy Shield",
+   "stato": "occhio",
+   "vedo": [
+    {
+     "k": "Vita",
+     "v": "815",
+     "c": "ink"
+    },
+    {
+     "k": "Energy Shield",
+     "v": "777",
+     "c": "ink"
+    },
+    {
+     "k": "Armatura / Evasione",
+     "v": "334 / 69",
+     "c": "warn"
+    },
+    {
+     "k": "Riferimento delle guide al liv. 52",
+     "v": "manca",
+     "c": "miss"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Body Rune nei guanti al posto della Lesser Storm",
+     "d": "vita 815 → 875",
+     "n": "La resistenza che perdi resta sopra il limite (PoB2)."
+    },
+    {
+     "t": "Body Rune negli stivali al posto della Desert",
+     "d": "vita 815 → 875",
+     "n": "La resistenza che perdi resta sopra il limite (PoB2)."
+    },
+    {
+     "t": "Passivo Energy Shield (1 punto, nodo 3215)",
+     "d": "ES 777 → 894",
+     "n": "40% increased maximum Energy Shield · 10% reduced maximum Mana."
+    }
+   ],
+   "opzioni": [
+    "runa_stivali_body",
+    "runa_guanti_body",
+    "p-es1",
+    "p-es2",
+    "p-melding",
+    "p-recoup"
+   ]
+  },
+  {
+   "id": "spirito",
+   "gruppo": "Risorse",
+   "nome": "Spirito",
+   "stato": "app",
+   "vedo": [
+    {
+     "k": "Totale (PoB2)",
+     "v": "248",
+     "c": "ink"
+    },
+    {
+     "k": "Libero",
+     "v": "sp",
+     "c": "sp"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Spirito libero in gioco",
+     "d": "da inserire",
+     "n": "PoB2 non conta tutti i servitori (gli Skeletal Warrior gratis dello scettro, il segugio): inserisci lo Spirito libero in Configurazione."
+    }
+   ],
+   "opzioni": []
+  },
+  {
+   "id": "danno",
+   "gruppo": "Danno",
+   "nome": "Danno sul bersaglio singolo",
+   "stato": "ok",
+   "vedo": [
+    {
+     "k": "Spark (attraverso Flame Wall)",
+     "v": "620,8",
+     "c": "ink"
+    },
+    {
+     "k": "Fireball",
+     "v": "1192,3",
+     "c": "ink"
+    },
+    {
+     "k": "Plague Harvester",
+     "v": "434,9",
+     "c": "ink"
+    }
+   ],
+   "mosse": [
+    {
+     "t": "Nessuna priorità",
+     "d": "",
+     "n": "Non vedo un buco nei dati: resta fuori dalle priorità finché non lo segnali."
+    }
+   ],
+   "opzioni": [
+    "ex_danno_fuoco",
+    "wall13",
+    "p-smd2"
+   ]
+  }
+ ],
+ "origine": "Calcolato con PoB2 0.28 sul tuo export (passivi raggiungibili in 1-3 punti, requisiti di attributo delle gemme) e sull'equipaggiamento. Soglie: resistenza critica se più di 20 punti sotto il limite; mana critico se rigeneri meno di quanto consuma Spark lanciato di continuo. Consigli DA VERIFICARE."
+}
